@@ -1,6 +1,6 @@
 {
-  "revision": 654,
-  "lastUpdated": "2026-11-28T16:12:43.453Z",
+  "revision": 655,
+  "lastUpdated": "2026-11-28T16:13:57.284Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -7298,10 +7298,10 @@
       "termsAcceptedAt": "2026-11-28T16:09:05.959Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "revoked_sid_01a91dea12635cac730a42a3",
-      "lastLoginAt": "2026-11-28T16:09:05.959Z",
-      "lastActiveAt": "2026-11-28T16:12:15.454Z",
-      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
+      "activeSessionId": "sid_eecfacfb2d00f5462baf3443",
+      "lastLoginAt": "2026-11-28T16:13:57.284Z",
+      "lastActiveAt": "2026-11-28T16:13:57.284Z",
+      "currentSection": "Signed in (Class 12)",
       "deviceInfo": "Chrome on Android",
       "ipAddress": "27.34.72.163",
       "activityLog": [
