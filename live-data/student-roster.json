@@ -1,6 +1,6 @@
 {
-  "revision": 628,
-  "lastUpdated": "2026-11-28T15:25:03.018Z",
+  "revision": 629,
+  "lastUpdated": "2026-11-28T16:06:06.972Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795881966972_4ypy",
+      "timestamp": "2026-11-28T16:06:06.972Z",
+      "userId": "usr_8deb53e87d3e",
+      "email": "dhunganag098@gmail.com",
+      "actor": "Gaurab Dhungana (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795878407851_gtbo",
       "timestamp": "2026-11-28T15:06:47.851Z",
@@ -979,18 +988,58 @@
       "actor": "Sampurna Sharma (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795702454441_360r",
-      "timestamp": "2026-11-26T14:14:14.441Z",
-      "userId": "usr_9d8cd15a8dc7",
-      "email": "janusgurung@gmail.com",
-      "actor": "Janus gurung (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_8deb53e87d3e",
+      "name": "Gaurab Dhungana",
+      "username": "gaurab",
+      "email": "dhunganag098@gmail.com",
+      "canonicalEmail": "dhunganag098@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-28T16:06:06.900Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$5e641088d105f270dd25c4d3d6e031f2$3bc65a0ff0188c5496fc09a7dc2a73bab1e6bc753501fe9a53a4f982460121575a199b9b93e0501bcfbaeb470c756f0e563f1b980de1b755f18d6e97338132b7",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-28T16:06:06.900Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_970135853408bb2c9f10c273",
+      "lastLoginAt": "2026-11-28T16:06:06.900Z",
+      "lastActiveAt": "2026-11-28T16:06:06.900Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "188.253.101.152",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-28",
+      "updatedAt": "2026-11-28T16:06:06.971Z",
+      "lastModifiedBy": "Gaurab Dhungana (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795881966971_5nk9",
+          "timestamp": "2026-11-28T16:06:06.971Z",
+          "actor": "Gaurab Dhungana (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_cf95f2af83fc",
       "name": "Sushanta Subedi",
