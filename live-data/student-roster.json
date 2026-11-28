@@ -1,6 +1,6 @@
 {
-  "revision": 638,
-  "lastUpdated": "2026-11-28T16:08:43.029Z",
+  "revision": 639,
+  "lastUpdated": "2026-11-28T16:09:05.959Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -7291,27 +7291,34 @@
       "googleSub": "",
       "avatarUrl": "",
       "hasPassword": true,
-      "passkey": "scrypt$a4350d90a9c2cbe48aa34f39dcd90bd0$25e7dbe6a5174fa0d05e6c6c427c12a49ac9e7eb402149729ac258b645454f6d85af062568892891384e77dea4dfaf67ebe592d61dfcc4834d53daf14cc33f30",
-      "otpVerified": false,
-      "termsAccepted": false,
-      "termsVersion": "",
-      "termsAcceptedAt": "",
+      "passkey": "scrypt$b225bc13c3f79d10b180eb2f0d03dc6c$4db7499b6a5f06685342e4830047271f3c4aae2d19041b454fec5987e0568c980ce5a716b1e0e68a78b8c8dd4007f22f4c199c66060e1e3d360b2f368ad3a5c1",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-28T16:09:05.959Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "",
-      "lastLoginAt": "",
-      "lastActiveAt": "",
+      "activeSessionId": "sid_ea4ece59c4b35e442f13bb4b",
+      "lastLoginAt": "2026-11-28T16:09:05.959Z",
+      "lastActiveAt": "2026-11-28T16:09:05.959Z",
       "currentSection": "",
-      "deviceInfo": "",
-      "ipAddress": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.163",
       "activityLog": [],
       "readNotificationIds": [
         "notif_1795622839468"
       ],
       "joinedAt": "2026-11-25",
-      "updatedAt": "2026-11-25T16:10:10.336Z",
-      "lastModifiedBy": "Binita Lamichhane (Email OTP Sign-Up)",
+      "updatedAt": "2026-11-28T16:09:05.959Z",
+      "lastModifiedBy": "Binita Lamichhane (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1795882145959_p0ra",
+          "timestamp": "2026-11-28T16:09:05.959Z",
+          "actor": "Binita Lamichhane (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1795623010336_9nw8",
           "timestamp": "2026-11-25T16:10:10.336Z",
