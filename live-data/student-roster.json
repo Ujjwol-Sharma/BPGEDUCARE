@@ -1,6 +1,6 @@
 {
-  "revision": 792,
-  "lastUpdated": "2026-11-29T07:30:57.465Z",
+  "revision": 794,
+  "lastUpdated": "2026-11-29T07:31:00.374Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795937459233_frgd",
+      "timestamp": "2026-11-29T07:30:59.233Z",
+      "userId": "usr_063d27744daf",
+      "email": "rushnakarki85@gmail.com",
+      "actor": "Rusna Karki (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795934576493_gpi8",
       "timestamp": "2026-11-29T06:42:56.493Z",
@@ -979,18 +988,58 @@
       "actor": "Brandedexpress (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795708915407_38tu",
-      "timestamp": "2026-11-26T16:01:55.407Z",
-      "userId": "usr_2de62fbb0993",
-      "email": "lukemat716@gmail.com",
-      "actor": "Luke (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_063d27744daf",
+      "name": "Rusna Karki",
+      "username": "rusna_karki",
+      "email": "rushnakarki85@gmail.com",
+      "canonicalEmail": "rushnakarki85@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T07:30:59.163Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$acc57ec0c5eda3764ff1db8618e809ea$5bb9c5027a797302085ee3f62d885917b92cb63a17934dc3d89c0f4d72cdac17d26a443c7e24d7e3379879155cfaebb1ed3cce05c0641da00c9253a376c3eec1",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T07:30:59.163Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_5a8b1a30c09beca8b1f18e92",
+      "lastLoginAt": "2026-11-29T07:30:59.163Z",
+      "lastActiveAt": "2026-11-29T07:30:59.163Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.240",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T07:30:59.233Z",
+      "lastModifiedBy": "Rusna Karki (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795937459233_1x8g",
+          "timestamp": "2026-11-29T07:30:59.233Z",
+          "actor": "Rusna Karki (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_aac8c3bf4122",
       "name": "Supriya Mahato",
@@ -5136,11 +5185,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_7bac4484fb256365ecce8877",
       "lastLoginAt": "2026-11-29T07:30:30.071Z",
-      "lastActiveAt": "2026-11-29T07:30:57.464Z",
-      "currentSection": "Grade XI Mathematics · syllabus",
+      "lastActiveAt": "2026-11-29T07:31:00.374Z",
+      "currentSection": "Grade XI Mathematics · live",
       "deviceInfo": "Chrome on Android",
       "ipAddress": "120.89.104.237",
       "activityLog": [
+        {
+          "at": "2026-11-29T07:31:00.374Z",
+          "section": "Grade XI Mathematics · live",
+          "device": "Chrome on Android",
+          "ip": "120.89.104.237"
+        },
         {
           "at": "2026-11-29T07:30:57.464Z",
           "section": "Grade XI Mathematics · syllabus",
