@@ -1,6 +1,6 @@
 {
-  "revision": 813,
-  "lastUpdated": "2026-11-29T07:40:51.668Z",
+  "revision": 814,
+  "lastUpdated": "2026-11-29T07:40:54.646Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -3318,11 +3318,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T07:40:51.668Z",
-      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
+      "lastActiveAt": "2026-11-29T07:40:54.645Z",
+      "currentSection": "Grade XII Mathematics · notes",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "27.34.72.244",
       "activityLog": [
+        {
+          "at": "2026-11-29T07:40:54.645Z",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.244"
+        },
         {
           "at": "2026-11-29T07:40:51.668Z",
           "section": "IOE (Entrance Prep) Mathematics · notes",
@@ -3434,12 +3440,6 @@
         {
           "at": "2026-11-27T16:28:07.600Z",
           "section": "IOE (Entrance Prep) Mathematics · notes",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.129"
-        },
-        {
-          "at": "2026-11-27T16:28:05.896Z",
-          "section": "Viewing Posts (achievements)",
           "device": "Chrome on Windows",
           "ip": "27.34.72.129"
         }
