@@ -1,6 +1,6 @@
 {
-  "revision": 1202,
-  "lastUpdated": "2026-11-29T16:51:18.205Z",
+  "revision": 1204,
+  "lastUpdated": "2026-11-29T16:51:22.073Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6430,11 +6430,25 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T16:51:18.205Z",
-      "currentSection": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Practice Questions PDF) · Page 4/25",
+      "lastActiveAt": "2026-11-29T16:51:22.073Z",
+      "currentSection": "Viewing Unit 01 Algebra → 1.4 Sequence and Series (Concept PDF)",
       "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-11-29T16:51:22.073Z",
+          "type": "pdf_view",
+          "section": "Viewing Unit 01 Algebra → 1.4 Sequence and Series (Concept PDF)",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
+        {
+          "at": "2026-11-29T16:51:22.066Z",
+          "type": "view",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T16:51:18.205Z",
           "type": "pdf_page",
@@ -6558,20 +6572,6 @@
           "at": "2026-11-29T16:50:37.894Z",
           "type": "heartbeat",
           "section": "Grade XII Mathematics · notes",
-          "device": "Chrome on macOS",
-          "ip": "27.34.73.78"
-        },
-        {
-          "at": "2026-11-29T16:47:43.986Z",
-          "type": "view",
-          "section": "Viewing CLASS-12 PDF",
-          "device": "Chrome on macOS",
-          "ip": "27.34.73.78"
-        },
-        {
-          "at": "2026-11-29T16:47:38.273Z",
-          "type": "view",
-          "section": "Viewing CLASS-12 Lesson",
           "device": "Chrome on macOS",
           "ip": "27.34.73.78"
         }
