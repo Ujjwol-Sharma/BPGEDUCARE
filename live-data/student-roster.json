@@ -1,6 +1,6 @@
 {
-  "revision": 794,
-  "lastUpdated": "2026-11-29T07:31:00.374Z",
+  "revision": 795,
+  "lastUpdated": "2026-11-29T07:34:00.655Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1019,10 +1019,10 @@
       "termsAcceptedAt": "2026-11-29T07:30:59.163Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_5a8b1a30c09beca8b1f18e92",
-      "lastLoginAt": "2026-11-29T07:30:59.163Z",
-      "lastActiveAt": "2026-11-29T07:30:59.163Z",
-      "currentSection": "",
+      "activeSessionId": "sid_ca6e769d0634de93dbbbb4ef",
+      "lastLoginAt": "2026-11-29T07:34:00.655Z",
+      "lastActiveAt": "2026-11-29T07:34:00.655Z",
+      "currentSection": "Signed in (Class 12)",
       "deviceInfo": "Chrome on Android",
       "ipAddress": "27.34.72.240",
       "activityLog": [],
