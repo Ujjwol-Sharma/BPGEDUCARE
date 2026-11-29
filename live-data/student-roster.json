@@ -1,6 +1,6 @@
 {
-  "revision": 1276,
-  "lastUpdated": "2026-11-29T17:37:20.516Z",
+  "revision": 1277,
+  "lastUpdated": "2026-11-29T17:37:47.290Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6656,20 +6656,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T17:37:20.516Z",
+      "lastActiveAt": "2026-11-29T17:37:47.290Z",
       "onlineSinceAt": "2026-11-29T17:34:00.188Z",
-      "currentView": "Grade XII Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "Viewing CLASS-12 Lesson",
+      "currentView": "Grade XII → Unit 07 Statistics and Probability",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 07 Statistics and Probability · Sub-Topics & PDFs",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:37:47.290Z",
+          "type": "heartbeat",
+          "view": "Grade XII → Unit 07 Statistics and Probability",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 07 Statistics and Probability · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T17:37:20.516Z",
           "type": "view",
