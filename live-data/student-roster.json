@@ -1,6 +1,6 @@
 {
-  "revision": 1063,
-  "lastUpdated": "2026-11-29T15:48:34.152Z",
+  "revision": 1064,
+  "lastUpdated": "2026-11-29T15:48:37.031Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1070,11 +1070,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9da233f7ea506363d3c8ded6",
       "lastLoginAt": "2026-11-29T15:47:46.664Z",
-      "lastActiveAt": "2026-11-29T15:48:34.152Z",
-      "currentSection": "Grade XI Mathematics · live",
+      "lastActiveAt": "2026-11-29T15:48:37.031Z",
+      "currentSection": "Grade XI Mathematics · notes",
       "deviceInfo": "Edge on Windows",
       "ipAddress": "27.34.73.29",
       "activityLog": [
+        {
+          "at": "2026-11-29T15:48:37.031Z",
+          "section": "Grade XI Mathematics · notes",
+          "device": "Edge on Windows",
+          "ip": "27.34.73.29"
+        },
         {
           "at": "2026-11-29T15:48:34.152Z",
           "section": "Grade XI Mathematics · live",
