@@ -1,6 +1,6 @@
 {
-  "revision": 1192,
-  "lastUpdated": "2026-11-29T16:51:00.310Z",
+  "revision": 1194,
+  "lastUpdated": "2026-11-29T16:51:02.984Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6430,11 +6430,25 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T16:51:00.310Z",
+      "lastActiveAt": "2026-11-29T16:51:02.984Z",
       "currentSection": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
       "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-11-29T16:51:02.984Z",
+          "type": "pdf_view",
+          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
+        {
+          "at": "2026-11-29T16:51:02.978Z",
+          "type": "view",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T16:51:00.310Z",
           "type": "pdf_view",
@@ -6558,19 +6572,6 @@
           "at": "2026-11-29T16:47:07.295Z",
           "type": "view",
           "section": "Viewing Others · Question Bank",
-          "device": "Chrome on macOS",
-          "ip": "27.34.73.78"
-        },
-        {
-          "at": "2026-11-29T16:47:04.431Z",
-          "type": "view",
-          "section": "Viewing Others · Olympiad Questions",
-          "device": "Chrome on macOS",
-          "ip": "27.34.73.78"
-        },
-        {
-          "at": "2026-11-29T12:17:59.774Z",
-          "section": "Grade XII Mathematics · mocktests",
           "device": "Chrome on macOS",
           "ip": "27.34.73.78"
         }
