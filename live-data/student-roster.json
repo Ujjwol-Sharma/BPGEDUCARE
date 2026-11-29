@@ -1,6 +1,6 @@
 {
-  "revision": 820,
-  "lastUpdated": "2026-11-29T07:52:34.132Z",
+  "revision": 821,
+  "lastUpdated": "2026-11-29T07:52:53.369Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,11 +1021,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_c47dcf95403e4120b687b963",
       "lastLoginAt": "2026-11-29T07:52:20.966Z",
-      "lastActiveAt": "2026-11-29T07:52:34.132Z",
-      "currentSection": "Viewing CLASS-12 Lesson",
+      "lastActiveAt": "2026-11-29T07:52:53.369Z",
+      "currentSection": "Viewing CLASS-12 PDF",
       "deviceInfo": "Edge on Windows",
       "ipAddress": "27.34.72.246",
       "activityLog": [
+        {
+          "at": "2026-11-29T07:52:53.369Z",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Edge on Windows",
+          "ip": "27.34.72.246"
+        },
         {
           "at": "2026-11-29T07:52:34.132Z",
           "section": "Viewing CLASS-12 Lesson",
