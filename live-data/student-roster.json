@@ -1,6 +1,6 @@
 {
-  "revision": 1033,
-  "lastUpdated": "2026-11-29T15:28:48.173Z",
+  "revision": 1034,
+  "lastUpdated": "2026-11-29T15:30:26.234Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795966226234_xdpn",
+      "timestamp": "2026-11-29T15:30:26.234Z",
+      "userId": "usr_46d5a3f65c4c",
+      "email": "migrategamerz7@gmail.com",
+      "actor": "Gagan Subedi (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795965999794_o3l8",
       "timestamp": "2026-11-29T15:26:39.794Z",
@@ -979,18 +988,58 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Spandan Gorkhali: payment ORD-1795701894581-E03223 marked FAILED"
-    },
-    {
-      "id": "raud_1795777350621_xk0f",
-      "timestamp": "2026-11-27T11:02:30.621Z",
-      "userId": "usr_9850039770ec",
-      "email": "rupeshbhandari071@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Rupesh Bhandari: payment ORD-1795702128245-20E221 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_46d5a3f65c4c",
+      "name": "Gagan Subedi",
+      "username": "gagan_subedi",
+      "email": "migrategamerz7@gmail.com",
+      "canonicalEmail": "migrategamerz7@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T15:30:26.179Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$9cbd25d5c07fe1f7f3791143783ce5ff$29afe4baeb622da101d8e7453da0d1960c92697d18520fd5a1f864cb7c50ec4d598874a682ce89561bb96aa01076aff5fbc0c840bb69a3319b97a4a007a4730d",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T15:30:26.179Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_6c687ca8eb098306808268be",
+      "lastLoginAt": "2026-11-29T15:30:26.179Z",
+      "lastActiveAt": "2026-11-29T15:30:26.179Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "150.107.107.39",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T15:30:26.234Z",
+      "lastModifiedBy": "Gagan Subedi (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795966226234_6wzf",
+          "timestamp": "2026-11-29T15:30:26.234Z",
+          "actor": "Gagan Subedi (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_8166013926ed",
       "name": "Suprim Pariyar",
