@@ -1,6 +1,6 @@
 {
-  "revision": 1298,
-  "lastUpdated": "2026-11-29T17:40:34.309Z",
+  "revision": 1299,
+  "lastUpdated": "2026-11-29T17:40:38.023Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,20 +1021,30 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_244fb8fb5c1ece1620bb517f",
       "lastLoginAt": "2026-11-29T17:40:34.238Z",
-      "lastActiveAt": "2026-11-29T17:40:34.238Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-11-29T17:40:38.023Z",
+      "onlineSinceAt": "2026-11-29T17:40:38.023Z",
+      "currentView": "Grade XII Mathematics · mocktests",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XII Mathematics · mocktests",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.72.241",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-11-29T17:40:38.023Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · mocktests",
+          "detail": "",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.241"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T17:40:34.308Z",
