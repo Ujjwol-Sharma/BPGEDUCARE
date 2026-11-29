@@ -1,6 +1,6 @@
 {
-  "revision": 765,
-  "lastUpdated": "2026-11-29T04:43:31.552Z",
+  "revision": 766,
+  "lastUpdated": "2026-11-29T05:00:54.771Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795928454771_vike",
+      "timestamp": "2026-11-29T05:00:54.771Z",
+      "userId": "usr_7b3e5877d58f",
+      "email": "sangamchhetri551@gmail.com",
+      "actor": "Sangam Chhetri (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1795927381144_j4an",
       "timestamp": "2026-11-29T04:43:01.144Z",
@@ -979,18 +988,58 @@
       "actor": "Sampurna Sharma (Google Sign-In)",
       "action": "GOOGLE_SIGN_IN",
       "details": "Signed in with Google (Class 12 · FREE)"
-    },
-    {
-      "id": "raud_1795708219229_pakc",
-      "timestamp": "2026-11-26T15:50:19.229Z",
-      "userId": "usr_46742bb1e818",
-      "email": "sumitpoudel666@gmail.com",
-      "actor": "Sumit Poudel (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_7b3e5877d58f",
+      "name": "Sangam Chhetri",
+      "username": "sangam18",
+      "email": "sangamchhetri551@gmail.com",
+      "canonicalEmail": "sangamchhetri551@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T05:00:54.693Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$7856340f9e3068bbb4d0baa2aa5328ae$333630e94cd7ab73a14accf71b0a5620eda4d45978302fd839ea6b2cd8272a19a75e571b666290f1aaf83392ae7954355d6d35069a730f08bfbd7c7e531aa0e4",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T05:00:54.693Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_f119767237f8e15e8a0bfd08",
+      "lastLoginAt": "2026-11-29T05:00:54.693Z",
+      "lastActiveAt": "2026-11-29T05:00:54.693Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.73.65",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T05:00:54.771Z",
+      "lastModifiedBy": "Sangam Chhetri (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795928454771_dp27",
+          "timestamp": "2026-11-29T05:00:54.771Z",
+          "actor": "Sangam Chhetri (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_aebc9011493d",
       "name": "Suyena Gautam",
