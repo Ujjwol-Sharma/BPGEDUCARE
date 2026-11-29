@@ -1,6 +1,6 @@
 {
-  "revision": 1139,
-  "lastUpdated": "2026-11-29T16:42:28.023Z",
+  "revision": 1140,
+  "lastUpdated": "2026-11-29T16:43:42.556Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6170,11 +6170,18 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T16:42:28.023Z",
-      "currentSection": "Viewing Others · Question Bank",
+      "lastActiveAt": "2026-11-29T16:43:42.556Z",
+      "currentSection": "Grade XII Mathematics · notes",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T16:43:42.556Z",
+          "type": "heartbeat",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T16:42:28.023Z",
           "type": "view",
@@ -6304,12 +6311,6 @@
         {
           "at": "2026-11-29T16:30:58.743Z",
           "section": "Grade XII Mathematics · notes",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T15:27:42.125Z",
-          "section": "Viewing CLASS-12 PDF",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
