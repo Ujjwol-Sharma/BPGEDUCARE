@@ -1,6 +1,6 @@
 {
-  "revision": 1075,
-  "lastUpdated": "2026-11-29T15:50:00.983Z",
+  "revision": 1076,
+  "lastUpdated": "2026-11-29T15:52:08.088Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795967528088_i04n",
+      "timestamp": "2026-11-29T15:52:08.088Z",
+      "userId": "usr_64140f0f0780",
+      "email": "jahaanjig@gmail.com",
+      "actor": "Jahaan Upadhya (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1795967312711_udk9",
       "timestamp": "2026-11-29T15:48:32.711Z",
@@ -979,18 +988,58 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Rupesh Bhandari: payment ORD-1795699830157-910540 marked FAILED"
-    },
-    {
-      "id": "raud_1795777356214_miy8",
-      "timestamp": "2026-11-27T11:02:36.214Z",
-      "userId": "usr_30107fabf8ce",
-      "email": "saksham.co.pou@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Saksham poudel: payment ORD-1795700051438-DFCAB5 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_64140f0f0780",
+      "name": "Jahaan Upadhya",
+      "username": "jahaan_from_manchester11",
+      "email": "jahaanjig@gmail.com",
+      "canonicalEmail": "jahaanjig@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T15:52:08.028Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$d3ad41799dc318ec78526f0bfebfdee4$a8091d95ffa93fb5e6aa059b3f60dbe2ab31517ec91b3248adb1749064bf515f89cafb3ed54fbe3e82605a24a4e68441cf2cb977550b69a3d657785491f6490e",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T15:52:08.028Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_b0a157a8a3f41e6d7d211b3f",
+      "lastLoginAt": "2026-11-29T15:52:08.028Z",
+      "lastActiveAt": "2026-11-29T15:52:08.028Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "103.129.135.134",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T15:52:08.088Z",
+      "lastModifiedBy": "Jahaan Upadhya (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795967528088_xe84",
+          "timestamp": "2026-11-29T15:52:08.088Z",
+          "actor": "Jahaan Upadhya (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_162cc8ac2d54",
       "name": "Sudha thapa",
