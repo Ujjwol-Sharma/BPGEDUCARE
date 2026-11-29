@@ -1,6 +1,6 @@
 {
-  "revision": 1297,
-  "lastUpdated": "2026-11-29T17:40:24.052Z",
+  "revision": 1298,
+  "lastUpdated": "2026-11-29T17:40:34.309Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795974034309_xnt2",
+      "timestamp": "2026-11-29T17:40:34.309Z",
+      "userId": "usr_ec98142645fa",
+      "email": "sigdelanusha6@gmail.com",
+      "actor": "Anusha Sigdel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795970925737_cpm0",
       "timestamp": "2026-11-29T16:48:45.737Z",
@@ -979,18 +988,67 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Bishal chhetri: payment ORD-1795625212966-0A48E0 marked FAILED"
-    },
-    {
-      "id": "raud_1795777885933_zh5t",
-      "timestamp": "2026-11-27T11:11:25.933Z",
-      "userId": "usr_35b207967208",
-      "email": "poudlearadhya@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Aradhya Paudel: payment ORD-1795627153199-6EECC3 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_ec98142645fa",
+      "name": "Anusha Sigdel",
+      "username": "anusha_08",
+      "email": "sigdelanusha6@gmail.com",
+      "canonicalEmail": "sigdelanusha6@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T17:40:34.238Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$7dd321e44b6504d9469fdb37e710acf5$40065b3c28811a952d39fdcc41cb31b95bb3595889cbc91f1352d91df5a59780a137811ba821b03b4ad0860eab98daa977210cf0cdc63f5144dcc626dbfe5ddd",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T17:40:34.238Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_244fb8fb5c1ece1620bb517f",
+      "lastLoginAt": "2026-11-29T17:40:34.238Z",
+      "lastActiveAt": "2026-11-29T17:40:34.238Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.241",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T17:40:34.308Z",
+      "lastModifiedBy": "Anusha Sigdel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795974034308_r0cw",
+          "timestamp": "2026-11-29T17:40:34.308Z",
+          "actor": "Anusha Sigdel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_478974071e31",
       "name": "Kinjal Pokhrel",
