@@ -1,6 +1,6 @@
 {
-  "revision": 971,
-  "lastUpdated": "2026-11-29T15:07:56.565Z",
+  "revision": 972,
+  "lastUpdated": "2026-11-29T15:07:58.750Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795964878750_9i7j",
+      "timestamp": "2026-11-29T15:07:58.750Z",
+      "userId": "usr_22a50667436d",
+      "email": "kritigautam546@gmail.com",
+      "actor": "Kriti gautam (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795964858523_vphw",
       "timestamp": "2026-11-29T15:07:38.523Z",
@@ -979,18 +988,58 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "NIraj Bhattarai: payment ORD-1795775080365-DDCDCD marked FAILED"
-    },
-    {
-      "id": "raud_1795777161188_60am",
-      "timestamp": "2026-11-27T10:59:21.188Z",
-      "userId": "usr_1b558269b9fa",
-      "email": "thapaparibesh01@gmail.com",
-      "actor": "Paribesh Thapa (Google Sign-In)",
-      "action": "GOOGLE_SIGN_IN",
-      "details": "Signed in with Google (Class 12 · FREE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_22a50667436d",
+      "name": "Kriti gautam",
+      "username": "kritigautam",
+      "email": "kritigautam546@gmail.com",
+      "canonicalEmail": "kritigautam546@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T15:07:58.691Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$d5df02bb556a936dc70221f7ce266eac$7821a8cec9562669c902684435ff18747da5827a4eb1286827640c8cb23138d44176881d22dcd012b8333dc1b3b0aacb5e5475ad7fc2e5d7614a2f63011244ce",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T15:07:58.691Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_249498ad1d2e37a8b8c361a8",
+      "lastLoginAt": "2026-11-29T15:07:58.691Z",
+      "lastActiveAt": "2026-11-29T15:07:58.691Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Linux",
+      "ipAddress": "27.34.72.136",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T15:07:58.749Z",
+      "lastModifiedBy": "Kriti gautam (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795964878749_qv57",
+          "timestamp": "2026-11-29T15:07:58.749Z",
+          "actor": "Kriti gautam (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_db24e89da5fa",
       "name": "pragya",
