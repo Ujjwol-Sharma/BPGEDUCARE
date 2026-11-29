@@ -1,6 +1,6 @@
 {
-  "revision": 1327,
-  "lastUpdated": "2026-11-29T17:50:48.425Z",
+  "revision": 1328,
+  "lastUpdated": "2026-11-29T17:50:52.059Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -7403,20 +7403,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T17:50:48.425Z",
+      "lastActiveAt": "2026-11-29T17:50:52.059Z",
       "onlineSinceAt": "2026-11-29T17:49:24.002Z",
       "currentView": "PDF Reader · Unit 04 Vectors",
       "currentDetail": "Product of vectors key points and practice questions · Concept PDF (Page 1/5)",
-      "currentSection": "PDF Reader · Unit 04 Vectors · Product of vectors key points and practice questions · Concept PDF (Page 1/5)",
+      "currentSection": "Viewing CLASS-12 Lesson",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · macOS",
+      "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:50:52.059Z",
+          "type": "view",
+          "view": "PDF Reader · Unit 04 Vectors",
+          "detail": "Product of vectors key points and practice questions · Concept PDF (Page 1/5)",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T17:50:48.425Z",
           "type": "pdf_page",
