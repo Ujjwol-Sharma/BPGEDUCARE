@@ -1,6 +1,6 @@
 {
-  "revision": 666,
-  "lastUpdated": "2026-11-29T01:52:03.089Z",
+  "revision": 667,
+  "lastUpdated": "2026-11-29T01:52:04.601Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,11 +1021,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_a914ec0f4b737f080675597d",
       "lastLoginAt": "2026-11-29T01:50:58.130Z",
-      "lastActiveAt": "2026-11-29T01:52:03.089Z",
-      "currentSection": "Grade XI Mathematics · notes",
+      "lastActiveAt": "2026-11-29T01:52:04.601Z",
+      "currentSection": "Viewing CLASS-11 Lesson",
       "deviceInfo": "Chrome on Android",
       "ipAddress": "113.199.234.241",
       "activityLog": [
+        {
+          "at": "2026-11-29T01:52:04.601Z",
+          "section": "Viewing CLASS-11 Lesson",
+          "device": "Chrome on Android",
+          "ip": "113.199.234.241"
+        },
         {
           "at": "2026-11-29T01:52:03.089Z",
           "section": "Grade XI Mathematics · notes",
