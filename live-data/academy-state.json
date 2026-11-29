@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T03:35:06.441Z",
+  "lastUpdated": "2026-11-29T06:42:56.492Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -3726,14 +3726,14 @@
       "transactionId": "BHJJBH",
       "senderInfo": "",
       "orderSignature": "9819f9add932d96f0e25c23eb3a1aaf28b6d09cb85955cd861905ba25391f99f",
-      "status": "pending",
-      "rejectionReason": "",
-      "verifiedBy": "",
+      "status": "failed",
+      "rejectionReason": "Transaction code not found",
+      "verifiedBy": "Admin Console",
       "verifiedAt": "",
-      "adminNote": "Submitted Fonepay / Mobile Banking TxCode BHJJBH; pending admin verification.",
+      "adminNote": "Transaction code not found",
       "createdAt": "2026-11-28T13:50:02.306Z",
-      "updatedAt": "2026-11-28T13:50:25.688Z",
-      "reviewedAt": ""
+      "updatedAt": "2026-11-29T06:42:56.492Z",
+      "reviewedAt": "2026-11-29T06:42:56.492Z"
     },
     {
       "id": "pay_1795871465813_5f3m",
@@ -5173,7 +5173,7 @@
       "verifiedBy": "Admin Console"
     }
   ],
-  "revision": 283,
+  "revision": 285,
   "explicitDeleteUploadId": "lpdf_1795573857054_0",
   "posts": [],
   "adminUsers": []

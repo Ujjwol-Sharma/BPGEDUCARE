@@ -1,6 +1,6 @@
 {
-  "revision": 783,
-  "lastUpdated": "2026-11-29T06:13:28.262Z",
+  "revision": 784,
+  "lastUpdated": "2026-11-29T06:42:56.493Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795934576493_gpi8",
+      "timestamp": "2026-11-29T06:42:56.493Z",
+      "userId": "usr_b6ecedc3642d",
+      "email": "dhakalanish601@gmail.com",
+      "actor": "Admin Console",
+      "action": "PAYMENT_FAILED",
+      "details": "Anish Dhakal: payment BPG-2026-00112 marked FAILED"
+    },
     {
       "id": "raud_1795929129828_0m79",
       "timestamp": "2026-11-29T05:12:09.828Z",
@@ -979,15 +988,6 @@
       "actor": "Luke (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795708561238_uzkb",
-      "timestamp": "2026-11-26T15:56:01.238Z",
-      "userId": "usr_a786d18f0f8c",
-      "email": "smithkandel593@gmail.com",
-      "actor": "Smith Kandel (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 11)"
     }
   ],
   "accounts": [
@@ -2370,7 +2370,7 @@
       "planExplicitlySet": false,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "pending",
+      "paymentStatus": "failed",
       "emailVerified": true,
       "verifiedAt": "2026-11-28T13:45:01.846Z",
       "verificationMethod": "email_otp",
@@ -2407,9 +2407,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-28",
-      "updatedAt": "2026-11-28T13:50:25.688Z",
-      "lastModifiedBy": "Anish Dhakal (Student)",
+      "updatedAt": "2026-11-29T06:42:56.492Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1795934576493_1tjl",
+          "timestamp": "2026-11-29T06:42:56.492Z",
+          "actor": "Admin Console",
+          "action": "PAYMENT_FAILED",
+          "details": "Order BPG-2026-00112 marked FAILED (Transaction code not found)"
+        },
         {
           "id": "aud_1795873825688_0pjf",
           "timestamp": "2026-11-28T13:50:25.688Z",
