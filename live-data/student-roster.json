@@ -1,6 +1,6 @@
 {
-  "revision": 1150,
-  "lastUpdated": "2026-11-29T16:47:07.295Z",
+  "revision": 1151,
+  "lastUpdated": "2026-11-29T16:47:11.207Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6416,11 +6416,18 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T16:47:07.295Z",
-      "currentSection": "Viewing Others · Question Bank",
+      "lastActiveAt": "2026-11-29T16:47:11.207Z",
+      "currentSection": "Grade XII Mathematics · notes",
       "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-11-29T16:47:11.207Z",
+          "type": "heartbeat",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T16:47:07.295Z",
           "type": "view",
@@ -6535,12 +6542,6 @@
           "at": "2026-11-27T16:30:11.909Z",
           "section": "Grade XII Mathematics · mocktests",
           "device": "Chrome on iPhone",
-          "ip": "27.34.73.64"
-        },
-        {
-          "at": "2026-11-27T16:27:32.736Z",
-          "section": "Grade XII Mathematics · notes",
-          "device": "Chrome on macOS",
           "ip": "27.34.73.64"
         }
       ],
