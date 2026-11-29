@@ -1,6 +1,6 @@
 {
-  "revision": 1055,
-  "lastUpdated": "2026-11-29T15:44:39.877Z",
+  "revision": 1056,
+  "lastUpdated": "2026-11-29T15:47:46.720Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795967266720_p804",
+      "timestamp": "2026-11-29T15:47:46.720Z",
+      "userId": "usr_98825f27f918",
+      "email": "abhiskaracharya277@gmail.com",
+      "actor": "Abhiskar Acharya (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1795966564627_snll",
       "timestamp": "2026-11-29T15:36:04.627Z",
@@ -979,18 +988,58 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Rebika Thapa: payment ORD-1795700772678-DE8FBB marked FAILED"
-    },
-    {
-      "id": "raud_1795777353183_tqjn",
-      "timestamp": "2026-11-27T11:02:33.183Z",
-      "userId": "usr_d6872f7a8cbc",
-      "email": "bishalchhetri0099@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Bishal chhetri: payment ORD-1795701118073-A996D7 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_98825f27f918",
+      "name": "Abhiskar Acharya",
+      "username": "abhiskar_7",
+      "email": "abhiskaracharya277@gmail.com",
+      "canonicalEmail": "abhiskaracharya277@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T15:47:46.664Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$af260fa9570aec2a09004c20dbe55f54$f8d663984031c1404a92fc7ff13a9721f4b48ddea8f858f07686bf53c4f0d4e3f08ea4bad6894d497a5b399c918747fafb0bb98b1329ef686119b88bea49facc",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T15:47:46.664Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_9da233f7ea506363d3c8ded6",
+      "lastLoginAt": "2026-11-29T15:47:46.664Z",
+      "lastActiveAt": "2026-11-29T15:47:46.664Z",
+      "currentSection": "",
+      "deviceInfo": "Edge on Windows",
+      "ipAddress": "27.34.73.29",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T15:47:46.719Z",
+      "lastModifiedBy": "Abhiskar Acharya (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795967266719_l9lu",
+          "timestamp": "2026-11-29T15:47:46.719Z",
+          "actor": "Abhiskar Acharya (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_8850ce2abd5d",
       "name": "Sawal",
