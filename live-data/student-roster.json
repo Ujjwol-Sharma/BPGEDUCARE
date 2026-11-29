@@ -1,6 +1,6 @@
 {
-  "revision": 870,
-  "lastUpdated": "2026-11-29T08:56:31.181Z",
+  "revision": 871,
+  "lastUpdated": "2026-11-29T09:48:41.925Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795945721924_lka7",
+      "timestamp": "2026-11-29T09:48:41.924Z",
+      "userId": "usr_cd98a6eb0ac2",
+      "email": "promaxgunu19@gmail.com",
+      "actor": "GUNU DHAKAL (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795942095061_i7x2",
       "timestamp": "2026-11-29T08:48:15.061Z",
@@ -979,18 +988,58 @@
       "actor": "Sahara Chhetri (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795730555564_jyiu",
-      "timestamp": "2026-11-26T22:02:35.564Z",
-      "userId": "usr_89791ac8e21b",
-      "email": "pratisthaa16@gmail.com",
-      "actor": "Pratisthaa (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (After 12 Entrance)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_cd98a6eb0ac2",
+      "name": "GUNU DHAKAL",
+      "username": "promisedhakal",
+      "email": "promaxgunu19@gmail.com",
+      "canonicalEmail": "promaxgunu19@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T09:48:41.863Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$71738e8ab1d91e7e32d03228a6a39333$e3f2c6500e47a4c8c7ee9f84bc6c68ed295d62595747b9ef8ee84267364443cd790c4f251db578eaa5d50ea7c46ec2f73b0e7d0c0f76bc4f328a81d8ef64a57c",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T09:48:41.863Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_8e2f9dfa732c135f1112edf4",
+      "lastLoginAt": "2026-11-29T09:48:41.863Z",
+      "lastActiveAt": "2026-11-29T09:48:41.863Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.73.117",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T09:48:41.924Z",
+      "lastModifiedBy": "GUNU DHAKAL (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795945721924_hpso",
+          "timestamp": "2026-11-29T09:48:41.924Z",
+          "actor": "GUNU DHAKAL (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_2c93e19bac25",
       "name": "Sujal Paudel",
