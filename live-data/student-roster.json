@@ -1,6 +1,6 @@
 {
-  "revision": 751,
-  "lastUpdated": "2026-11-29T04:17:46.683Z",
+  "revision": 752,
+  "lastUpdated": "2026-11-29T04:22:46.486Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795926166486_on2h",
+      "timestamp": "2026-11-29T04:22:46.486Z",
+      "userId": "usr_e02f2c3d290c",
+      "email": "sajeenakunwar@gmail.com",
+      "actor": "Sajina Kunwar (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795924445952_5c1m",
       "timestamp": "2026-11-29T03:54:05.952Z",
@@ -979,18 +988,58 @@
       "actor": "Safal Gautam (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795706317149_61ej",
-      "timestamp": "2026-11-26T15:18:37.149Z",
-      "userId": "usr_0eaf0c6aaff2",
-      "email": "swonupa.gc25@gmail.com",
-      "actor": "Swonupa Gc (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_e02f2c3d290c",
+      "name": "Sajina Kunwar",
+      "username": "user64",
+      "email": "sajeenakunwar@gmail.com",
+      "canonicalEmail": "sajeenakunwar@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T04:22:46.419Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$c5cff2db78e38ce9d5e4d77f5c343532$578e0bf3cc518ee838a46835044af31c2f842f168da59e88539fe22a42e0cd4b6d03c4016520515845e0f3c08146d17c15462d4f0d2da4d24c30dfcc4ba926dc",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T04:22:46.419Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_a1620dbba3ecf542a027fa9b",
+      "lastLoginAt": "2026-11-29T04:22:46.419Z",
+      "lastActiveAt": "2026-11-29T04:22:46.419Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.72.187",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T04:22:46.486Z",
+      "lastModifiedBy": "Sajina Kunwar (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795926166486_qi8p",
+          "timestamp": "2026-11-29T04:22:46.486Z",
+          "actor": "Sajina Kunwar (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_4b3385bc3869",
       "name": "Prajal Subedi",
