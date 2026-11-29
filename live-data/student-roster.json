@@ -1,6 +1,6 @@
 {
-  "revision": 810,
-  "lastUpdated": "2026-11-29T07:40:48.464Z",
+  "revision": 811,
+  "lastUpdated": "2026-11-29T07:40:49.205Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -3318,11 +3318,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T07:40:48.463Z",
-      "currentSection": "Grade XII Mathematics · syllabus",
+      "lastActiveAt": "2026-11-29T07:40:49.205Z",
+      "currentSection": "Grade XII Mathematics · mocktests",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "27.34.72.244",
       "activityLog": [
+        {
+          "at": "2026-11-29T07:40:49.205Z",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.244"
+        },
         {
           "at": "2026-11-29T07:40:48.463Z",
           "section": "Grade XII Mathematics · syllabus",
@@ -3434,12 +3440,6 @@
         {
           "at": "2026-11-27T16:27:37.100Z",
           "section": "IOE (Entrance Prep) Mathematics · notes",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.129"
-        },
-        {
-          "at": "2026-11-27T16:27:34.469Z",
-          "section": "Grade XII Mathematics · notes",
           "device": "Chrome on Windows",
           "ip": "27.34.72.129"
         }
