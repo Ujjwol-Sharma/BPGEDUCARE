@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T07:45:25.091Z",
+  "lastUpdated": "2026-11-29T12:18:39.662Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -3650,14 +3650,14 @@
       "transactionId": "SDSFSDF",
       "senderInfo": "",
       "orderSignature": "df6420649d919b9181f52548f64cff02fe5ce572fcc520ad5bc8611886cb02e8",
-      "status": "pending",
-      "rejectionReason": "",
-      "verifiedBy": "",
+      "status": "failed",
+      "rejectionReason": "Payment verification failed or transaction code not found.",
+      "verifiedBy": "Admin Console",
       "verifiedAt": "",
-      "adminNote": "Submitted eSewa TxCode SDSFSDF; pending admin verification.",
+      "adminNote": "Payment verification failed or transaction code not found.",
       "createdAt": "2026-11-29T07:45:15.619Z",
-      "updatedAt": "2026-11-29T07:45:25.091Z",
-      "reviewedAt": ""
+      "updatedAt": "2026-11-29T12:18:39.662Z",
+      "reviewedAt": "2026-11-29T12:18:39.662Z"
     },
     {
       "id": "pay_1795923306441_0qhk",
@@ -5211,7 +5211,7 @@
       "verifiedBy": "Admin Console"
     }
   ],
-  "revision": 290,
+  "revision": 292,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [],
   "adminUsers": []
