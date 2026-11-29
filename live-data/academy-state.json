@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:54:49.136Z",
+  "lastUpdated": "2026-11-29T14:56:47.232Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -5072,8 +5072,22 @@
       "verifiedBy": "Admin Console"
     }
   ],
-  "revision": 300,
+  "revision": 301,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
-  "posts": [],
+  "posts": [
+    {
+      "id": "post_1795964206871",
+      "category": "news",
+      "title": "Materials Update",
+      "body": "Integration complete set is available free",
+      "photos": [],
+      "videoUrl": "",
+      "publishStatus": "published",
+      "publishAt": "",
+      "createdAt": "2026-11-29T14:56:46.871Z",
+      "updatedAt": "2026-11-29T14:56:46.871Z",
+      "author": "BPG EDUCARE"
+    }
+  ],
   "adminUsers": []
 }
