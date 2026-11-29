@@ -1,6 +1,6 @@
 {
-  "revision": 1163,
-  "lastUpdated": "2026-11-29T16:49:52.632Z",
+  "revision": 1165,
+  "lastUpdated": "2026-11-29T16:49:53.711Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6170,11 +6170,25 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T16:49:52.632Z",
-      "currentSection": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-11-29T16:49:53.711Z",
+      "currentSection": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T16:49:53.711Z",
+          "type": "pdf_view",
+          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
+        {
+          "at": "2026-11-29T16:49:53.704Z",
+          "type": "view",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T16:49:22.468Z",
           "type": "heartbeat",
@@ -6298,20 +6312,6 @@
           "at": "2026-11-29T16:42:02.113Z",
           "type": "pdf_page",
           "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF) · Page 2/25",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:41:59.147Z",
-          "type": "pdf_page",
-          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF) · Page 3/25",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:41:59.130Z",
-          "type": "pdf_page",
-          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF) · Page 4/25",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
