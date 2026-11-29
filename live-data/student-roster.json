@@ -1,6 +1,6 @@
 {
-  "revision": 957,
-  "lastUpdated": "2026-11-29T15:06:31.806Z",
+  "revision": 958,
+  "lastUpdated": "2026-11-29T15:06:32.426Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795964792426_zexj",
+      "timestamp": "2026-11-29T15:06:32.426Z",
+      "userId": "usr_229f997e25e9",
+      "email": "basantachapagain72@gmail.com",
+      "actor": "Basanta Chapagain (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795963354362_rd7o",
       "timestamp": "2026-11-29T14:42:34.362Z",
@@ -979,18 +988,58 @@
       "actor": "NIraj Bhattarai (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795749121132_w325",
-      "timestamp": "2026-11-27T03:12:01.132Z",
-      "userId": "usr_437be9c554cc",
-      "email": "abhimanyupoudel24@gmail.com",
-      "actor": "Abhimanyu Poudel (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (After 12 Entrance)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_229f997e25e9",
+      "name": "Basanta Chapagain",
+      "username": "basanta_10",
+      "email": "basantachapagain72@gmail.com",
+      "canonicalEmail": "basantachapagain72@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T15:06:32.371Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$7162b4e214fd38522a0c0581b1f08d56$1df389268fa4e189c78b8dcb0fef05917a7272f430b3c77687b3d95e12ab03f21e864d5ee979295b317ab842789dcdcdc9bfb3c72b1fb054c47da24121813e95",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T15:06:32.371Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_d62327be8b0f867501c53914",
+      "lastLoginAt": "2026-11-29T15:06:32.371Z",
+      "lastActiveAt": "2026-11-29T15:06:32.371Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.48",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T15:06:32.426Z",
+      "lastModifiedBy": "Basanta Chapagain (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795964792426_yxw1",
+          "timestamp": "2026-11-29T15:06:32.426Z",
+          "actor": "Basanta Chapagain (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_7e97c69cda43",
       "name": "Bisheshta Tiwari",
