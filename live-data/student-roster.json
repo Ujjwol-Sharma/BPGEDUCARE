@@ -1,6 +1,6 @@
 {
-  "revision": 977,
-  "lastUpdated": "2026-11-29T15:08:32.737Z",
+  "revision": 978,
+  "lastUpdated": "2026-11-29T15:08:44.404Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795964924403_xzrz",
+      "timestamp": "2026-11-29T15:08:44.403Z",
+      "userId": "usr_8b53205a2ff4",
+      "email": "snehajaisii0220@gmail.com",
+      "actor": "Sneha Jaisi (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795964878750_9i7j",
       "timestamp": "2026-11-29T15:07:58.750Z",
@@ -979,18 +988,58 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Suryansh: payment ORD-1795743681387-DD3319 marked FAILED"
-    },
-    {
-      "id": "raud_1795777322730_nted",
-      "timestamp": "2026-11-27T11:02:02.730Z",
-      "userId": "usr_cfe03652d5e2",
-      "email": "neerjbhattarai625@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "NIraj Bhattarai: payment ORD-1795775080365-DDCDCD marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_8b53205a2ff4",
+      "name": "Sneha Jaisi",
+      "username": "sneha_2",
+      "email": "snehajaisii0220@gmail.com",
+      "canonicalEmail": "snehajaisii0220@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T15:08:44.339Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$036089237ce66f76f483198a62a9251f$49d748b50f250c66a6f2c8266f9f9cba4767d045379f2335b5f8f5636b6079821396cfd4a43be0f4012923f8a365362b4635b2e698cbe55fa76832866dd7d45e",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T15:08:44.339Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_3d64a5e55fa37fe3d3e610f1",
+      "lastLoginAt": "2026-11-29T15:08:44.339Z",
+      "lastActiveAt": "2026-11-29T15:08:44.339Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.168",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T15:08:44.403Z",
+      "lastModifiedBy": "Sneha Jaisi (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795964924403_v2a5",
+          "timestamp": "2026-11-29T15:08:44.403Z",
+          "actor": "Sneha Jaisi (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_22a50667436d",
       "name": "Kriti gautam",
