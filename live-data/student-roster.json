@@ -1,6 +1,6 @@
 {
-  "revision": 846,
-  "lastUpdated": "2026-11-29T08:21:46.465Z",
+  "revision": 847,
+  "lastUpdated": "2026-11-29T08:47:28.493Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795942048493_ja6k",
+      "timestamp": "2026-11-29T08:47:28.493Z",
+      "userId": "usr_be1c30ac737d",
+      "email": "bpoudel089@gmail.com",
+      "actor": "Biswas poudel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795940306838_lb99",
       "timestamp": "2026-11-29T08:18:26.838Z",
@@ -979,18 +988,58 @@
       "actor": "Api Thapa (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795712985394_tc01",
-      "timestamp": "2026-11-26T17:09:45.394Z",
-      "userId": "usr_61483efe2565",
-      "email": "ashbin998@gmail.com",
-      "actor": "Ashbin Adhikari (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_be1c30ac737d",
+      "name": "Biswas poudel",
+      "username": "pat",
+      "email": "bpoudel089@gmail.com",
+      "canonicalEmail": "bpoudel089@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T08:47:28.425Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$57f2a24da49a20664201a5a443cfeaaa$5a5560fa4d3a50152328d0e1f68983c97f6703bdc9691b0a5bad61bf0f072d2ae4ca15abef2e08bb5ad9916f288c1e7acafdc30d570e4d39c391a8f05726da3f",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T08:47:28.425Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_aeb73377e50fa267c05a6281",
+      "lastLoginAt": "2026-11-29T08:47:28.425Z",
+      "lastActiveAt": "2026-11-29T08:47:28.425Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.165",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T08:47:28.493Z",
+      "lastModifiedBy": "Biswas poudel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795942048493_sm5n",
+          "timestamp": "2026-11-29T08:47:28.493Z",
+          "actor": "Biswas poudel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_63a9a97f73b1",
       "name": "Bishal chhetri",
