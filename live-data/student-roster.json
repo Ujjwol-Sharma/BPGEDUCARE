@@ -1,6 +1,6 @@
 {
-  "revision": 781,
-  "lastUpdated": "2026-11-29T06:12:07.750Z",
+  "revision": 782,
+  "lastUpdated": "2026-11-29T06:12:58.131Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1903,7 +1903,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5810862edb698d6b75fd9366",
       "lastLoginAt": "2026-11-29T06:11:24.319Z",
-      "lastActiveAt": "2026-11-29T06:12:07.750Z",
+      "lastActiveAt": "2026-11-29T06:12:58.131Z",
       "currentSection": "Viewing CLASS-12 PDF",
       "deviceInfo": "Safari on iPhone",
       "ipAddress": "27.34.72.145",
