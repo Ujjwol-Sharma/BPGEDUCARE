@@ -1,6 +1,6 @@
 {
-  "revision": 826,
-  "lastUpdated": "2026-11-29T07:54:33.846Z",
+  "revision": 827,
+  "lastUpdated": "2026-11-29T08:12:35.645Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795939955645_y2c5",
+      "timestamp": "2026-11-29T08:12:35.645Z",
+      "userId": "usr_cbfbff9ae680",
+      "email": "garimasharmaa66@gmail.com",
+      "actor": "Garima Sharma (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795938741026_zz4j",
       "timestamp": "2026-11-29T07:52:21.026Z",
@@ -979,18 +988,58 @@
       "actor": "Roji Poudel (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795709750584_4lwg",
-      "timestamp": "2026-11-26T16:15:50.584Z",
-      "userId": "usr_2e57cd27d3d8",
-      "email": "ganeshsharma0224@gmail.com",
-      "actor": "Ganesh Sharma (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_cbfbff9ae680",
+      "name": "Garima Sharma",
+      "username": "garimaaa",
+      "email": "garimasharmaa66@gmail.com",
+      "canonicalEmail": "garimasharmaa66@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T08:12:35.589Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$1f69e97a19ff49c518480467f92d5587$29f6361b9080f4166cdfe213d3e916e13d62ec2e7090579430114aa3ae4b9c8a9461ac48ec25259ab9c8f357fba9ec211ecc7e1a24a45d4913bdc3a77c5160e8",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T08:12:35.589Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_76f74888383033c834ea96d8",
+      "lastLoginAt": "2026-11-29T08:12:35.589Z",
+      "lastActiveAt": "2026-11-29T08:12:35.589Z",
+      "currentSection": "",
+      "deviceInfo": "Safari on macOS",
+      "ipAddress": "160.250.254.71",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T08:12:35.645Z",
+      "lastModifiedBy": "Garima Sharma (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795939955645_o5nr",
+          "timestamp": "2026-11-29T08:12:35.645Z",
+          "actor": "Garima Sharma (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_5178d1460698",
       "name": "Jasmine Gurung",
