@@ -1,6 +1,6 @@
 {
-  "revision": 1255,
-  "lastUpdated": "2026-11-29T17:35:40.727Z",
+  "revision": 1256,
+  "lastUpdated": "2026-11-29T17:35:43.275Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6656,12 +6656,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T17:35:40.727Z",
+      "lastActiveAt": "2026-11-29T17:35:43.275Z",
       "onlineSinceAt": "2026-11-29T17:34:00.188Z",
       "currentView": "IOE (Entrance Prep) Mathematics · notes",
       "currentDetail": "",
       "currentSection": "IOE (Entrance Prep) Mathematics · notes",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
