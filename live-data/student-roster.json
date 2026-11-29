@@ -1,6 +1,6 @@
 {
-  "revision": 761,
-  "lastUpdated": "2026-11-29T04:29:19.612Z",
+  "revision": 762,
+  "lastUpdated": "2026-11-29T04:43:01.144Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795927381144_j4an",
+      "timestamp": "2026-11-29T04:43:01.144Z",
+      "userId": "usr_aebc9011493d",
+      "email": "suyenagautam@gmail.com",
+      "actor": "Suyena Gautam (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795926166486_on2h",
       "timestamp": "2026-11-29T04:22:46.486Z",
@@ -979,18 +988,58 @@
       "actor": "Sumit Poudel (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795706477964_bdgn",
-      "timestamp": "2026-11-26T15:21:17.964Z",
-      "userId": "usr_52bb1993566a",
-      "email": "safalgautam2009@gmail.com",
-      "actor": "Safal Gautam (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_aebc9011493d",
+      "name": "Suyena Gautam",
+      "username": "suyena_gautam",
+      "email": "suyenagautam@gmail.com",
+      "canonicalEmail": "suyenagautam@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T04:43:01.084Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$9cd8a25c3e315d7c0afc8c0e30ec8990$d3bcc77e242ee0fef709d8b2213cdbab949b1811f05928f3f7c00bb91c69ff555e59de988992fa41e653b9e9b55eff311dc132bdaa7e06fdf8a020cd601f2e9e",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T04:43:01.084Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_5e3c150028f6782082b97092",
+      "lastLoginAt": "2026-11-29T04:43:01.084Z",
+      "lastActiveAt": "2026-11-29T04:43:01.084Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "111.119.35.52",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T04:43:01.144Z",
+      "lastModifiedBy": "Suyena Gautam (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795927381144_pi25",
+          "timestamp": "2026-11-29T04:43:01.144Z",
+          "actor": "Suyena Gautam (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_e02f2c3d290c",
       "name": "Sajina Kunwar",
