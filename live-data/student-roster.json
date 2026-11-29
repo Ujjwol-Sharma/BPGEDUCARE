@@ -1,6 +1,6 @@
 {
-  "revision": 887,
-  "lastUpdated": "2026-11-29T11:22:25.202Z",
+  "revision": 888,
+  "lastUpdated": "2026-11-29T11:28:44.195Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795951724195_b5zs",
+      "timestamp": "2026-11-29T11:28:44.195Z",
+      "userId": "usr_29ec8bc96277",
+      "email": "randomsignin10@gmail.com",
+      "actor": "Sampanna Adhikari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795950733061_8ztd",
       "timestamp": "2026-11-29T11:12:13.061Z",
@@ -979,18 +988,58 @@
       "actor": "Suraj Paudel (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 11)"
-    },
-    {
-      "id": "raud_1795742215785_02mg",
-      "timestamp": "2026-11-27T01:16:55.785Z",
-      "userId": "usr_950e7a880fa7",
-      "email": "rupbahadurgurung89@gmail.com",
-      "actor": "Sahima gurung (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_29ec8bc96277",
+      "name": "Sampanna Adhikari",
+      "username": "sampanna",
+      "email": "randomsignin10@gmail.com",
+      "canonicalEmail": "randomsignin10@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T11:28:44.140Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$bfaa331193590db3da216e04534f8643$1726a27af510185b4b569e89573d46564a0162b73297a6db48f45478726b0d8e93390e3ffbc82f6b5a1eff5c57df399383da6a6f049ebb210645289e99c0e06f",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T11:28:44.140Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_4f36a88e84ef39e8ce117ad3",
+      "lastLoginAt": "2026-11-29T11:28:44.140Z",
+      "lastActiveAt": "2026-11-29T11:28:44.140Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.107",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T11:28:44.195Z",
+      "lastModifiedBy": "Sampanna Adhikari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795951724195_xmed",
+          "timestamp": "2026-11-29T11:28:44.195Z",
+          "actor": "Sampanna Adhikari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_358b294bfb3b",
       "name": "Binisa Gautam",
