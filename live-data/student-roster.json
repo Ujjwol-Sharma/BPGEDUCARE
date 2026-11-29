@@ -1,6 +1,6 @@
 {
-  "revision": 1109,
-  "lastUpdated": "2026-11-29T16:11:32.106Z",
+  "revision": 1110,
+  "lastUpdated": "2026-11-29T16:29:43.078Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795969783077_t7vy",
+      "timestamp": "2026-11-29T16:29:43.077Z",
+      "userId": "usr_478974071e31",
+      "email": "kinjalpokhrel85@gmail.com",
+      "actor": "Kinjal Pokhrel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795968677679_qpju",
       "timestamp": "2026-11-29T16:11:17.679Z",
@@ -979,18 +988,58 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Aradhya Paudel: payment ORD-1795666951486-FC0F91 marked FAILED"
-    },
-    {
-      "id": "raud_1795777853378_kss5",
-      "timestamp": "2026-11-27T11:10:53.378Z",
-      "userId": "usr_d6872f7a8cbc",
-      "email": "bishalchhetri0099@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Bishal chhetri: payment ORD-1795692273368-6E8BC5 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_478974071e31",
+      "name": "Kinjal Pokhrel",
+      "username": "kinjal",
+      "email": "kinjalpokhrel85@gmail.com",
+      "canonicalEmail": "kinjalpokhrel85@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T16:29:43.010Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$518a3bbf5c2ccaa7aaf0cb8b05d5ffca$937291b68c3ba43acdf9e3b7c038999babf9d9bd8c0e825c5c2bbec53a4c9c2629c4564104a92888d6020aeb9d57be326ed7fc6f8311dd06bc719ac4d937fd44",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T16:29:43.010Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_e1c225e8c7bc9d7a887d2e6c",
+      "lastLoginAt": "2026-11-29T16:29:43.010Z",
+      "lastActiveAt": "2026-11-29T16:29:43.010Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.100",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T16:29:43.077Z",
+      "lastModifiedBy": "Kinjal Pokhrel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795969783077_n8m3",
+          "timestamp": "2026-11-29T16:29:43.077Z",
+          "actor": "Kinjal Pokhrel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_350c3efab5ef",
       "name": "Aayush Bhandari",
