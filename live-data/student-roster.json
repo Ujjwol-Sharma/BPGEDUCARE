@@ -1,6 +1,6 @@
 {
-  "revision": 1061,
-  "lastUpdated": "2026-11-29T15:48:27.921Z",
+  "revision": 1062,
+  "lastUpdated": "2026-11-29T15:48:32.711Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795967312711_udk9",
+      "timestamp": "2026-11-29T15:48:32.711Z",
+      "userId": "usr_162cc8ac2d54",
+      "email": "sudhathapa462@gmail.com",
+      "actor": "Sudha thapa (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795967266720_p804",
       "timestamp": "2026-11-29T15:47:46.720Z",
@@ -979,18 +988,58 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Saksham poudel: payment ORD-1795700051438-DFCAB5 marked FAILED"
-    },
-    {
-      "id": "raud_1795777354687_qcws",
-      "timestamp": "2026-11-27T11:02:34.687Z",
-      "userId": "usr_0edbe94bc081",
-      "email": "rebikathapa2009@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Rebika Thapa: payment ORD-1795700772678-DE8FBB marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_162cc8ac2d54",
+      "name": "Sudha thapa",
+      "username": "sudha_08",
+      "email": "sudhathapa462@gmail.com",
+      "canonicalEmail": "sudhathapa462@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T15:48:32.656Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$5b91e734a43c0eac99a30e1c4462ae6a$4be0dc319159e27721c974d1c9114f73b795fec5aa698c05ad9fc1bc60043cad700d88e87eb8ee26b049dde77ebd798bc197a35472e0811065dc2e8449691f86",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T15:48:32.656Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_01e20a37d962e715810afffc",
+      "lastLoginAt": "2026-11-29T15:48:32.656Z",
+      "lastActiveAt": "2026-11-29T15:48:32.656Z",
+      "currentSection": "",
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "167.17.64.195",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T15:48:32.711Z",
+      "lastModifiedBy": "Sudha thapa (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795967312711_5tjc",
+          "timestamp": "2026-11-29T15:48:32.711Z",
+          "actor": "Sudha thapa (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_98825f27f918",
       "name": "Abhiskar Acharya",
