@@ -1,6 +1,6 @@
 {
-  "revision": 581,
-  "lastUpdated": "2026-11-29T09:52:53.965Z",
+  "revision": 582,
+  "lastUpdated": "2026-11-29T09:53:56.881Z",
   "attempts": [
     {
       "id": "att_1795945896676_2376",
@@ -17,7 +17,8 @@
       "startedAt": 1795945896676,
       "finishAt": 1795946496676,
       "answers": {
-        "q_1795623984764_0": "A"
+        "q_1795623984764_0": "A",
+        "q_1795624239159_1": "C"
       },
       "submitted": false,
       "submittedAt": null,
