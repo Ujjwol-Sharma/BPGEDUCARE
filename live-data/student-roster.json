@@ -1,6 +1,6 @@
 {
-  "revision": 854,
-  "lastUpdated": "2026-11-29T08:47:51.034Z",
+  "revision": 855,
+  "lastUpdated": "2026-11-29T08:48:15.061Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795942095061_i7x2",
+      "timestamp": "2026-11-29T08:48:15.061Z",
+      "userId": "usr_2c93e19bac25",
+      "email": "paudelsujal07@gmail.com",
+      "actor": "Sujal Paudel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (IOE)"
+    },
     {
       "id": "raud_1795942048493_ja6k",
       "timestamp": "2026-11-29T08:47:28.493Z",
@@ -979,18 +988,58 @@
       "actor": "Pratisthaa (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (After 12 Entrance)"
-    },
-    {
-      "id": "raud_1795713233084_nqvp",
-      "timestamp": "2026-11-26T17:13:53.084Z",
-      "userId": "usr_88cfec2ed344",
-      "email": "thapaapi621@gmail.com",
-      "actor": "Api Thapa (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_2c93e19bac25",
+      "name": "Sujal Paudel",
+      "username": "sujal-37",
+      "email": "paudelsujal07@gmail.com",
+      "canonicalEmail": "paudelsujal07@gmail.com",
+      "grade": "IOE",
+      "classKey": "after-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T08:48:15.000Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$e124c9ac75d0d93dbed18e50e37b9881$58c0052e9cb9b80dcd44cf1ace2081a51c9de1476688c460df6b244558c47ddeffc3d8f32e1889fe793aa66e506535184bd9390a5ed21cc2c68aade19eefe054",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T08:48:15.000Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_5b85db71d4fe9c3507a998a3",
+      "lastLoginAt": "2026-11-29T08:48:15.000Z",
+      "lastActiveAt": "2026-11-29T08:48:15.000Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.65.210",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T08:48:15.061Z",
+      "lastModifiedBy": "Sujal Paudel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795942095061_8w2x",
+          "timestamp": "2026-11-29T08:48:15.061Z",
+          "actor": "Sujal Paudel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in IOE"
+        }
+      ]
+    },
     {
       "userId": "usr_be1c30ac737d",
       "name": "Biswas poudel",
