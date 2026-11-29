@@ -1,6 +1,6 @@
 {
-  "revision": 1222,
-  "lastUpdated": "2026-11-29T17:01:05.395Z",
+  "revision": 1223,
+  "lastUpdated": "2026-11-29T17:01:05.734Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6170,11 +6170,18 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T17:01:02.079Z",
-      "currentSection": "Viewing CLASS-12 Lesson",
+      "lastActiveAt": "2026-11-29T17:01:05.734Z",
+      "currentSection": "Grade XII Mathematics · notes",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:01:05.734Z",
+          "type": "heartbeat",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T17:01:02.079Z",
           "type": "view",
@@ -6305,13 +6312,6 @@
           "at": "2026-11-29T16:49:57.471Z",
           "type": "pdf_view",
           "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:49:57.464Z",
-          "type": "view",
-          "section": "Viewing CLASS-12 PDF",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
