@@ -1,6 +1,6 @@
 {
-  "revision": 973,
-  "lastUpdated": "2026-11-29T15:08:07.768Z",
+  "revision": 974,
+  "lastUpdated": "2026-11-29T15:08:10.578Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1077,11 +1077,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_f5cd85b262e2ff338b05dd35",
       "lastLoginAt": "2026-11-29T15:07:38.466Z",
-      "lastActiveAt": "2026-11-29T15:07:56.565Z",
-      "currentSection": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-11-29T15:08:10.578Z",
+      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
       "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.24",
       "activityLog": [
+        {
+          "at": "2026-11-29T15:08:10.578Z",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.24"
+        },
         {
           "at": "2026-11-29T15:07:56.565Z",
           "section": "Grade XII Mathematics · notes",
