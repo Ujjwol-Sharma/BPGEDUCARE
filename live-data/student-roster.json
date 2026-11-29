@@ -1,6 +1,6 @@
 {
-  "revision": 1205,
-  "lastUpdated": "2026-11-29T16:51:26.091Z",
+  "revision": 1206,
+  "lastUpdated": "2026-11-29T16:51:36.296Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6430,11 +6430,18 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T16:51:26.091Z",
-      "currentSection": "Viewing Unit 01 Algebra → 1.4 Sequence and Series (Concept PDF) · Page 1/2",
+      "lastActiveAt": "2026-11-29T16:51:36.296Z",
+      "currentSection": "Viewing Unit 01 Algebra → 1.4 Sequence and Series (Concept PDF) · Page 2/2",
       "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-11-29T16:51:36.296Z",
+          "type": "pdf_page",
+          "section": "Viewing Unit 01 Algebra → 1.4 Sequence and Series (Concept PDF) · Page 2/2",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T16:51:26.091Z",
           "type": "pdf_page",
@@ -6565,13 +6572,6 @@
           "at": "2026-11-29T16:50:43.819Z",
           "type": "view",
           "section": "Viewing CLASS-12 PDF",
-          "device": "Chrome on macOS",
-          "ip": "27.34.73.78"
-        },
-        {
-          "at": "2026-11-29T16:50:38.523Z",
-          "type": "view",
-          "section": "Viewing CLASS-12 Lesson",
           "device": "Chrome on macOS",
           "ip": "27.34.73.78"
         }
