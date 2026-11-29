@@ -1,6 +1,6 @@
 {
-  "revision": 919,
-  "lastUpdated": "2026-11-29T12:38:32.097Z",
+  "revision": 920,
+  "lastUpdated": "2026-11-29T12:38:39.618Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,11 +1021,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_3617ba300c667adee1998c10",
       "lastLoginAt": "2026-11-29T12:04:41.822Z",
-      "lastActiveAt": "2026-11-29T12:38:32.097Z",
-      "currentSection": "Viewing CLASS-12 Lesson",
+      "lastActiveAt": "2026-11-29T12:38:39.618Z",
+      "currentSection": "Viewing CLASS-12 PDF",
       "deviceInfo": "Safari on iPhone",
       "ipAddress": "203.9.211.217",
       "activityLog": [
+        {
+          "at": "2026-11-29T12:38:39.618Z",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Safari on iPhone",
+          "ip": "203.9.211.217"
+        },
         {
           "at": "2026-11-29T12:38:32.097Z",
           "section": "Viewing CLASS-12 Lesson",
