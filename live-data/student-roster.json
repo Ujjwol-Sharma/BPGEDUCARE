@@ -1,6 +1,6 @@
 {
-  "revision": 934,
-  "lastUpdated": "2026-11-29T13:30:43.939Z",
+  "revision": 935,
+  "lastUpdated": "2026-11-29T13:40:38.307Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795959638307_siqw",
+      "timestamp": "2026-11-29T13:40:38.307Z",
+      "userId": "usr_741f7d1e5a5b",
+      "email": "pratiksapkota1290p@gmail.com",
+      "actor": "Pratik Sapkota (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1795959013430_5tay",
       "timestamp": "2026-11-29T13:30:13.430Z",
@@ -979,18 +988,58 @@
       "actor": "owlxlite (Google Sign-In)",
       "action": "GOOGLE_SIGN_IN",
       "details": "Signed in with Google (Class 12 · FREE)"
-    },
-    {
-      "id": "raud_1795745822315_ixmc",
-      "timestamp": "2026-11-27T02:17:02.315Z",
-      "userId": "usr_adaee21c929a",
-      "email": "owlxlite@gmail.com",
-      "actor": "owlxlite (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_741f7d1e5a5b",
+      "name": "Pratik Sapkota",
+      "username": "pratiksapkota_1",
+      "email": "pratiksapkota1290p@gmail.com",
+      "canonicalEmail": "pratiksapkota1290p@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T13:40:38.251Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$3db4b3be6097346e81e9f78277a5dd59$5fb4af6a9cc91f7fddfe324980d9d8605caefb4e1685f53b772bafacd59e8cd02b737becb322cc8c80152bc7a58f4f7dbafd9e7873bb2b4ec2a8b9b33d9a4053",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T13:40:38.251Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_be65b4b6a6ab5a506e91ce67",
+      "lastLoginAt": "2026-11-29T13:40:38.251Z",
+      "lastActiveAt": "2026-11-29T13:40:38.251Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "160.250.255.159",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T13:40:38.307Z",
+      "lastModifiedBy": "Pratik Sapkota (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795959638307_ll4s",
+          "timestamp": "2026-11-29T13:40:38.307Z",
+          "actor": "Pratik Sapkota (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_32a4dee6c9e1",
       "name": "Aayush Lama",
