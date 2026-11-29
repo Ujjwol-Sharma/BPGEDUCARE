@@ -1,6 +1,6 @@
 {
-  "revision": 968,
-  "lastUpdated": "2026-11-29T15:07:53.062Z",
+  "revision": 970,
+  "lastUpdated": "2026-11-29T15:07:55.273Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,11 +1021,23 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_f5cd85b262e2ff338b05dd35",
       "lastLoginAt": "2026-11-29T15:07:38.466Z",
-      "lastActiveAt": "2026-11-29T15:07:53.062Z",
-      "currentSection": "Grade XII Mathematics · live",
+      "lastActiveAt": "2026-11-29T15:07:55.273Z",
+      "currentSection": "Grade XII Mathematics · mocktests",
       "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.24",
       "activityLog": [
+        {
+          "at": "2026-11-29T15:07:55.273Z",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.24"
+        },
+        {
+          "at": "2026-11-29T15:07:54.115Z",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.24"
+        },
         {
           "at": "2026-11-29T15:07:53.062Z",
           "section": "Grade XII Mathematics · live",
