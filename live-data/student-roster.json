@@ -1,6 +1,6 @@
 {
-  "revision": 1157,
-  "lastUpdated": "2026-11-29T16:47:43.986Z",
+  "revision": 1158,
+  "lastUpdated": "2026-11-29T16:47:45.681Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6170,11 +6170,18 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T16:45:22.508Z",
-      "currentSection": "Viewing Unit 03 Analytic Geometry → 1.1 Circle (Concept PDF) · Page 1/6",
+      "lastActiveAt": "2026-11-29T16:47:45.681Z",
+      "currentSection": "On Checkout (Topper)",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T16:47:45.681Z",
+          "type": "heartbeat",
+          "section": "On Checkout (Topper)",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T16:45:58.874Z",
           "type": "payment",
@@ -6305,13 +6312,6 @@
           "at": "2026-11-29T16:41:48.028Z",
           "type": "pdf_page",
           "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF) · Page 1/25",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:41:46.951Z",
-          "type": "pdf_page",
-          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF) · Page 2/25",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
