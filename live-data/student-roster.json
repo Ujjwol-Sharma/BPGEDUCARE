@@ -1,6 +1,6 @@
 {
-  "revision": 1151,
-  "lastUpdated": "2026-11-29T16:47:11.207Z",
+  "revision": 1152,
+  "lastUpdated": "2026-11-29T16:47:18.833Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795970838833_qx0z",
+      "timestamp": "2026-11-29T16:47:18.833Z",
+      "userId": "usr_25e888886ae4",
+      "email": "creativechessclub01@gmail.com",
+      "actor": "Admin Console",
+      "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+      "details": "Creative Chess Club: DIAMOND active via verified payment (12222020)"
+    },
     {
       "id": "raud_1795970517736_084s",
       "timestamp": "2026-11-29T16:41:57.736Z",
@@ -979,15 +988,6 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "safdfafadwd: payment ORD-1795666368386-B21480 marked FAILED"
-    },
-    {
-      "id": "raud_1795777855306_7r5j",
-      "timestamp": "2026-11-27T11:10:55.306Z",
-      "userId": "usr_10d588688c4c",
-      "email": "poudelaradhya@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "safdfafadwd: payment ORD-1795666502646-C65823 marked FAILED"
     }
   ],
   "accounts": [
@@ -6149,7 +6149,7 @@
       "grade": "Class 12",
       "classKey": "class-12",
       "plan": "diamond",
-      "planExpiresAt": "2027-11-27T16:28:01.522Z",
+      "planExpiresAt": "2027-11-29T16:47:18.833Z",
       "planExplicitlySet": true,
       "legacyAccess": false,
       "accountStatus": "active",
@@ -6318,9 +6318,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-11-29T16:45:58.902Z",
-      "lastModifiedBy": "Creative Chess Club (Student)",
+      "updatedAt": "2026-11-29T16:47:18.833Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1795970838833_u7ie",
+          "timestamp": "2026-11-29T16:47:18.833Z",
+          "actor": "Admin Console",
+          "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+          "details": "Order BPG-2026-00101 (Txn 12222020, NPR 2999) confirmed PAID. Plan DIAMOND -> DIAMOND (expires 2027-11-29)"
+        },
         {
           "id": "aud_1795970758902_42sa",
           "timestamp": "2026-11-29T16:45:58.902Z",
