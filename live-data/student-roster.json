@@ -1,6 +1,6 @@
 {
-  "revision": 1149,
-  "lastUpdated": "2026-11-29T16:47:04.431Z",
+  "revision": 1150,
+  "lastUpdated": "2026-11-29T16:47:07.295Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6416,11 +6416,18 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T16:47:04.431Z",
-      "currentSection": "Viewing Others · Olympiad Questions",
+      "lastActiveAt": "2026-11-29T16:47:07.295Z",
+      "currentSection": "Viewing Others · Question Bank",
       "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-11-29T16:47:07.295Z",
+          "type": "view",
+          "section": "Viewing Others · Question Bank",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T16:47:04.431Z",
           "type": "view",
@@ -6533,12 +6540,6 @@
         {
           "at": "2026-11-27T16:27:32.736Z",
           "section": "Grade XII Mathematics · notes",
-          "device": "Chrome on macOS",
-          "ip": "27.34.73.64"
-        },
-        {
-          "at": "2026-11-27T16:27:29.988Z",
-          "section": "Viewing Posts (achievements)",
           "device": "Chrome on macOS",
           "ip": "27.34.73.64"
         }
