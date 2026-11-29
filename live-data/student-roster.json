@@ -1,6 +1,6 @@
 {
-  "revision": 720,
-  "lastUpdated": "2026-11-29T03:24:21.158Z",
+  "revision": 721,
+  "lastUpdated": "2026-11-29T03:33:54.120Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795923234120_vqa1",
+      "timestamp": "2026-11-29T03:33:54.120Z",
+      "userId": "usr_b2d5b3785889",
+      "email": "adityabaral510@gmail.com",
+      "actor": "Aditya Baral (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795922460773_xnre",
       "timestamp": "2026-11-29T03:21:00.773Z",
@@ -979,18 +988,58 @@
       "actor": "prayash kafle (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795705933061_3bn8",
-      "timestamp": "2026-11-26T15:12:13.061Z",
-      "userId": "usr_1fa9eebb3e9b",
-      "email": "nikitapdl66@gmail.com",
-      "actor": "Nikita Poudel (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_b2d5b3785889",
+      "name": "Aditya Baral",
+      "username": "aditya",
+      "email": "adityabaral510@gmail.com",
+      "canonicalEmail": "adityabaral510@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T03:33:54.060Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$e5e2d04bd19f2b71b767a6da8f7c2ae3$9750aa53d4672d0e550a9950745a7961623fa07e83292bc9985087c52ff09ae31febf277cc61c29dcfad7941f4a9d74ffd080b59b6910aac3a4874421ddeeba6",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T03:33:54.060Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_5d2071676203681a3b5fce62",
+      "lastLoginAt": "2026-11-29T03:33:54.060Z",
+      "lastActiveAt": "2026-11-29T03:33:54.060Z",
+      "currentSection": "",
+      "deviceInfo": "Safari on macOS",
+      "ipAddress": "113.199.234.102",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T03:33:54.119Z",
+      "lastModifiedBy": "Aditya Baral (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795923234120_je4p",
+          "timestamp": "2026-11-29T03:33:54.119Z",
+          "actor": "Aditya Baral (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_71a0d72f3c6e",
       "name": "Purnika Shrestha",
