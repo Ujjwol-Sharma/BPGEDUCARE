@@ -1,6 +1,6 @@
 {
-  "revision": 929,
-  "lastUpdated": "2026-11-29T13:25:10.989Z",
+  "revision": 930,
+  "lastUpdated": "2026-11-29T13:30:13.430Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795959013430_5tay",
+      "timestamp": "2026-11-29T13:30:13.430Z",
+      "userId": "usr_32a4dee6c9e1",
+      "email": "aayush.lama2k67@gmail.com",
+      "actor": "Aayush Lama (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1795958679207_ho1h",
       "timestamp": "2026-11-29T13:24:39.207Z",
@@ -979,18 +988,58 @@
       "actor": "owlxlite (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795745617901_yi0v",
-      "timestamp": "2026-11-27T02:13:37.901Z",
-      "userId": "usr_131d502f669b",
-      "email": "shubhampoudel2010@gmail.com",
-      "actor": "Shubham (Google Sign-In)",
-      "action": "GOOGLE_SIGN_IN",
-      "details": "Signed in with Google (Class 11 · FREE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_32a4dee6c9e1",
+      "name": "Aayush Lama",
+      "username": "aayujjjj",
+      "email": "aayush.lama2k67@gmail.com",
+      "canonicalEmail": "aayushlama2k67@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T13:30:13.360Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$8e6c8bc015cd49c74bec42c2e0ee25c5$de456af1d8a98de7324035cc95c3d1bbf18291b0cceacbc35abd0609ddb6761807687c0f0fc0cfd7d4e5671da4ae37212c0374f141d1dca50619f1fd24a89af5",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T13:30:13.360Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_121837efdba531f85c542735",
+      "lastLoginAt": "2026-11-29T13:30:13.360Z",
+      "lastActiveAt": "2026-11-29T13:30:13.360Z",
+      "currentSection": "",
+      "deviceInfo": "Edge on Windows",
+      "ipAddress": "27.34.72.160",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T13:30:13.430Z",
+      "lastModifiedBy": "Aayush Lama (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795959013430_2vxl",
+          "timestamp": "2026-11-29T13:30:13.430Z",
+          "actor": "Aayush Lama (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_e48e0f386f06",
       "name": "Anup Lamichhane",
