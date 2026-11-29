@@ -1,6 +1,6 @@
 {
-  "revision": 1044,
-  "lastUpdated": "2026-11-29T15:37:07.742Z",
+  "revision": 1045,
+  "lastUpdated": "2026-11-29T15:40:35.727Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,7 +1021,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_24db3d36a2681d19171249e9",
       "lastLoginAt": "2026-11-29T15:36:04.573Z",
-      "lastActiveAt": "2026-11-29T15:37:07.742Z",
+      "lastActiveAt": "2026-11-29T15:40:35.727Z",
       "currentSection": "Viewing CLASS-12 PDF",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "49.244.45.244",
