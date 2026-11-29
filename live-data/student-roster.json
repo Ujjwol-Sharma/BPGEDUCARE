@@ -1,6 +1,6 @@
 {
-  "revision": 766,
-  "lastUpdated": "2026-11-29T05:00:54.771Z",
+  "revision": 767,
+  "lastUpdated": "2026-11-29T05:01:00.016Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,11 +1021,18 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_f119767237f8e15e8a0bfd08",
       "lastLoginAt": "2026-11-29T05:00:54.693Z",
-      "lastActiveAt": "2026-11-29T05:00:54.693Z",
-      "currentSection": "",
+      "lastActiveAt": "2026-11-29T05:01:00.016Z",
+      "currentSection": "Grade XI Mathematics · notes",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "27.34.73.65",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-11-29T05:01:00.016Z",
+          "section": "Grade XI Mathematics · notes",
+          "device": "Chrome on Windows",
+          "ip": "27.34.73.65"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T05:00:54.771Z",
