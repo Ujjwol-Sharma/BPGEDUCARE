@@ -1,6 +1,6 @@
 {
-  "revision": 657,
-  "lastUpdated": "2026-11-28T16:14:27.962Z",
+  "revision": 658,
+  "lastUpdated": "2026-11-29T01:50:58.190Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795917058189_xp8y",
+      "timestamp": "2026-11-29T01:50:58.189Z",
+      "userId": "usr_6d0db921e29f",
+      "email": "mysarthakadhikari@gmail.com",
+      "actor": "Sarthak Adhikari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1795881966972_4ypy",
       "timestamp": "2026-11-28T16:06:06.972Z",
@@ -979,18 +988,58 @@
       "actor": "Sambeg Sapakota (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795703529558_3jyg",
-      "timestamp": "2026-11-26T14:32:09.558Z",
-      "userId": "usr_042985271842",
-      "email": "sampurnashrm@gmail.com",
-      "actor": "Sampurna Sharma (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_6d0db921e29f",
+      "name": "Sarthak Adhikari",
+      "username": "sarthak",
+      "email": "mysarthakadhikari@gmail.com",
+      "canonicalEmail": "mysarthakadhikari@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T01:50:58.130Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$284db81ba29eeda390a5222d0c2182c5$7c0737a3a394f10d04ae1dee0f9c1fa8688623adacaa85e7d28e48bcbdbf648b27703123769471bcf55a05ba752a5659c19a7590b40b83683d1c2bf6dea27e71",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T01:50:58.130Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_a914ec0f4b737f080675597d",
+      "lastLoginAt": "2026-11-29T01:50:58.130Z",
+      "lastActiveAt": "2026-11-29T01:50:58.130Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "113.199.234.241",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T01:50:58.189Z",
+      "lastModifiedBy": "Sarthak Adhikari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795917058189_rd0g",
+          "timestamp": "2026-11-29T01:50:58.189Z",
+          "actor": "Sarthak Adhikari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_8deb53e87d3e",
       "name": "Gaurab Dhungana",
