@@ -1,6 +1,6 @@
 {
-  "revision": 945,
-  "lastUpdated": "2026-11-29T14:37:48.522Z",
+  "revision": 946,
+  "lastUpdated": "2026-11-29T14:42:34.362Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795963354362_rd7o",
+      "timestamp": "2026-11-29T14:42:34.362Z",
+      "userId": "usr_7e97c69cda43",
+      "email": "tiwaribinu2020@gmail.com",
+      "actor": "Bisheshta Tiwari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795962371470_wdo7",
       "timestamp": "2026-11-29T14:26:11.470Z",
@@ -979,18 +988,58 @@
       "actor": "Abhimanyu Poudel (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (After 12 Entrance)"
-    },
-    {
-      "id": "raud_1795746499126_g1lo",
-      "timestamp": "2026-11-27T02:28:19.126Z",
-      "userId": "usr_2e57cd27d3d8",
-      "email": "ganeshsharma0224@gmail.com",
-      "actor": "Ganesh Sharma (Google Sign-In)",
-      "action": "GOOGLE_SIGN_IN",
-      "details": "Signed in with Google (Class 12 · FREE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_7e97c69cda43",
+      "name": "Bisheshta Tiwari",
+      "username": "bbisheshtaa",
+      "email": "tiwaribinu2020@gmail.com",
+      "canonicalEmail": "tiwaribinu2020@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T14:42:34.296Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$e2f4682c534f386c8554fbd18b0e297f$bc01f011f1b1c14fc8a6d388b3b92b4cebfba1a09c144e9f597d60f86e9ab0e6b7138b2c10340529511a190727c93c552aa2ad1648ac78027dcb4e198b9b05c3",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T14:42:34.296Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_723603c0b31a40aea4f0e072",
+      "lastLoginAt": "2026-11-29T14:42:34.296Z",
+      "lastActiveAt": "2026-11-29T14:42:34.296Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.129.135.142",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T14:42:34.361Z",
+      "lastModifiedBy": "Bisheshta Tiwari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795963354361_98qv",
+          "timestamp": "2026-11-29T14:42:34.361Z",
+          "actor": "Bisheshta Tiwari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_e83041bba0cd",
       "name": "Riyaz Thapa Magar",
