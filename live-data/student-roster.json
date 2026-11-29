@@ -1,6 +1,6 @@
 {
-  "revision": 694,
-  "lastUpdated": "2026-11-29T02:59:21.399Z",
+  "revision": 695,
+  "lastUpdated": "2026-11-29T02:59:30.102Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,11 +1021,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_ae443ea45210701afe10b77c",
       "lastLoginAt": "2026-11-29T02:59:02.283Z",
-      "lastActiveAt": "2026-11-29T02:59:21.399Z",
-      "currentSection": "Grade XI Mathematics · live",
+      "lastActiveAt": "2026-11-29T02:59:30.102Z",
+      "currentSection": "Grade XI Mathematics · mocktests",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "113.199.234.74",
       "activityLog": [
+        {
+          "at": "2026-11-29T02:59:30.102Z",
+          "section": "Grade XI Mathematics · mocktests",
+          "device": "Chrome on Windows",
+          "ip": "113.199.234.74"
+        },
         {
           "at": "2026-11-29T02:59:21.399Z",
           "section": "Grade XI Mathematics · live",
