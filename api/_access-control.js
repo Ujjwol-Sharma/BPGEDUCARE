@@ -624,7 +624,7 @@ function isItemPublishedNow(item, nowMs = Date.now()) {
     return true;
 }
 
-function recordStudentActivity(user, req, currentSection = '', activityType = 'view') {
+function recordStudentActivity(user, req, currentSection = '', activityType = 'view', meta = {}) {
     if (!user || (!user.userId && !user.email)) return;
     try {
         const roster = readRoster();
@@ -634,34 +634,50 @@ function recordStudentActivity(user, req, currentSection = '', activityType = 'v
         const nowMs = Date.now();
         const nowIso = new Date(nowMs).toISOString();
         const ip = getClientIp(req);
-        const device = parseUserAgentDeviceInfo(req);
+        const device = String(meta?.deviceInfo || '').trim() || parseUserAgentDeviceInfo(req);
         const prevTs = Date.parse(acc.lastActiveAt || '') || 0;
-        const cleanSection = String(currentSection || '').trim().slice(0, 180);
-        const sectionChanged = Boolean(cleanSection && cleanSection !== acc.currentSection);
-        const stale = (nowMs - prevTs) > 25 * 1000;
-        if (!sectionChanged && !stale && acc.ipAddress === ip) return;
+        const cleanView = String(meta?.currentView || '').trim().slice(0, 100);
+        const cleanDetail = String(meta?.currentDetail || '').trim().slice(0, 140);
+        const combined = cleanView && cleanDetail
+            ? `${cleanView} · ${cleanDetail}`
+            : (String(currentSection || '').trim() || cleanView || cleanDetail);
+        const cleanSection = combined.slice(0, 200);
+        const hasTabFlag = meta && typeof meta.isActiveTab === 'boolean';
+        const nextIsActiveTab = hasTabFlag ? meta.isActiveTab : true;
 
-        // Track continuous online session start (reset if user was idle > 5 min)
-        if (!acc.onlineSinceAt || !prevTs || (nowMs - prevTs) > 5 * 60 * 1000) {
+        const sectionChanged = Boolean(cleanSection && cleanSection !== acc.currentSection);
+        const tabChanged = hasTabFlag && acc.isActiveTab !== nextIsActiveTab;
+        const isImportantEvent = activityType && !['heartbeat', 'view'].includes(String(activityType));
+        const stale = (nowMs - prevTs) > 15 * 1000;
+        if (!sectionChanged && !tabChanged && !isImportantEvent && !stale && acc.ipAddress === ip) return;
+
+        // Track continuous online session start (reset if user was idle > 2 min)
+        if (!acc.onlineSinceAt || !prevTs || (nowMs - prevTs) > 2 * 60 * 1000) {
             acc.onlineSinceAt = nowIso;
         }
         acc.lastActiveAt = nowIso;
+        acc.isActiveTab = nextIsActiveTab;
+        if (cleanView) acc.currentView = cleanView;
+        if (cleanDetail || cleanView) acc.currentDetail = cleanDetail;
         if (cleanSection) acc.currentSection = cleanSection;
         if (device && device !== 'Unknown Device') acc.deviceInfo = device;
         if (ip && ip !== 'unknown') acc.ipAddress = ip;
+
         if (!Array.isArray(acc.activityLog)) acc.activityLog = [];
-        if (sectionChanged || activityType !== 'heartbeat') {
+        if (sectionChanged || isImportantEvent) {
             const top = acc.activityLog[0];
-            const isDupRecent = top && top.section === (cleanSection || acc.currentSection) && (nowMs - (Date.parse(top.at || '') || 0)) < 20000;
+            const isDupRecent = top && top.section === (cleanSection || acc.currentSection) && (nowMs - (Date.parse(top.at || '') || 0)) < 15000;
             if (!isDupRecent && (cleanSection || acc.currentSection)) {
                 acc.activityLog.unshift({
                     at: nowIso,
                     type: String(activityType || 'view'),
+                    view: cleanView || acc.currentView || '',
+                    detail: cleanDetail || acc.currentDetail || '',
                     section: cleanSection || acc.currentSection || 'Active',
                     device: acc.deviceInfo || device,
                     ip: acc.ipAddress || ip
                 });
-                if (acc.activityLog.length > 40) acc.activityLog = acc.activityLog.slice(0, 40);
+                if (acc.activityLog.length > 60) acc.activityLog = acc.activityLog.slice(0, 60);
             }
         }
         writeRoster(roster);
@@ -952,10 +968,19 @@ function readRoster() {
             activeSessionId: String(rawAcc.activeSessionId || ''),
             lastLoginAt: String(rawAcc.lastLoginAt || ''),
             lastActiveAt: String(rawAcc.lastActiveAt || ''),
+            onlineSinceAt: String(rawAcc.onlineSinceAt || ''),
+            currentView: String(rawAcc.currentView || ''),
+            currentDetail: String(rawAcc.currentDetail || ''),
             currentSection: String(rawAcc.currentSection || ''),
+            isActiveTab: rawAcc.isActiveTab !== undefined ? Boolean(rawAcc.isActiveTab) : true,
+            suspensionReason: String(rawAcc.suspensionReason || ''),
+            pendingAlerts: Array.isArray(rawAcc.pendingAlerts) ? rawAcc.pendingAlerts.slice(0, 5) : [],
+            fakePaymentStrikes: Number(rawAcc.fakePaymentStrikes) || 0,
+            paymentBlocked: Boolean(rawAcc.paymentBlocked),
+            fraudFlagged: Boolean(rawAcc.fraudFlagged),
             deviceInfo: String(rawAcc.deviceInfo || ''),
             ipAddress: String(rawAcc.ipAddress || ''),
-            activityLog: Array.isArray(rawAcc.activityLog) ? rawAcc.activityLog.slice(0, 20) : [],
+            activityLog: Array.isArray(rawAcc.activityLog) ? rawAcc.activityLog.slice(0, 60) : [],
             readNotificationIds: Array.isArray(rawAcc.readNotificationIds) ? rawAcc.readNotificationIds.map(String) : [],
             joinedAt: rawAcc.joinedAt || new Date().toISOString().split('T')[0],
             updatedAt: rawAcc.updatedAt || rawAcc.verifiedAt || (rawAcc.joinedAt ? `${rawAcc.joinedAt}T00:00:00.000Z` : new Date().toISOString()),
@@ -1041,10 +1066,19 @@ function writeRoster(roster) {
             activeSessionId: String(acc.activeSessionId || ''),
             lastLoginAt: String(acc.lastLoginAt || ''),
             lastActiveAt: String(acc.lastActiveAt || ''),
+            onlineSinceAt: String(acc.onlineSinceAt || ''),
+            currentView: String(acc.currentView || ''),
+            currentDetail: String(acc.currentDetail || ''),
             currentSection: String(acc.currentSection || ''),
+            isActiveTab: acc.isActiveTab !== undefined ? Boolean(acc.isActiveTab) : true,
+            suspensionReason: String(acc.suspensionReason || ''),
+            pendingAlerts: Array.isArray(acc.pendingAlerts) ? acc.pendingAlerts.slice(0, 5) : [],
+            fakePaymentStrikes: Number(acc.fakePaymentStrikes) || 0,
+            paymentBlocked: Boolean(acc.paymentBlocked),
+            fraudFlagged: Boolean(acc.fraudFlagged),
             deviceInfo: String(acc.deviceInfo || ''),
             ipAddress: String(acc.ipAddress || ''),
-            activityLog: Array.isArray(acc.activityLog) ? acc.activityLog.slice(0, 20) : [],
+            activityLog: Array.isArray(acc.activityLog) ? acc.activityLog.slice(0, 60) : [],
             readNotificationIds: Array.isArray(acc.readNotificationIds) ? Array.from(new Set(acc.readNotificationIds.map(String))).slice(-250) : [],
             joinedAt: acc.joinedAt || nowIso.split('T')[0],
             updatedAt: acc.updatedAt || nowIso,

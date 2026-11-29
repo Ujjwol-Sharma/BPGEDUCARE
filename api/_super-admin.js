@@ -10,8 +10,12 @@
  * - Unified Scheduled Publishing Queue actions (Edit Schedule, Publish Now, Cancel)
  */
 
+const fs = require('fs');
+const path = require('path');
+const os = require('os');
 const crypto = require('crypto');
 const {
+    DATA_DIR,
     resolveAdminRole,
     readAcademyState,
     readRoster,
@@ -29,18 +33,57 @@ const {
 const { writeStateToDisk } = require('./academy-state');
 const sendEmailOtpHandler = require('./_send-email-otp');
 
+function readMockAttemptsSafe() {
+    const candidates = [path.join(os.tmpdir(), 'bpg-mock-attempts.json'), path.join(DATA_DIR, 'mock-attempts.json')];
+    for (const p of candidates) {
+        try {
+            if (fs.existsSync(p)) {
+                const parsed = JSON.parse(fs.readFileSync(p, 'utf8'));
+                if (parsed && Array.isArray(parsed.attempts)) return parsed.attempts;
+            }
+        } catch (e) {}
+    }
+    return [];
+}
+
+function appendImmutableAdminAudit(state, roster, { actor = 'Super Admin', action = 'ADMIN_ACTION', userId = '', email = '', details = '' } = {}) {
+    const nowIso = new Date().toISOString();
+    if (!Array.isArray(state.adminAuditLog)) state.adminAuditLog = [];
+    state.adminAuditLog.unshift({
+        id: 'saud_' + Date.now() + '_' + crypto.randomBytes(3).toString('hex'),
+        timestamp: nowIso,
+        actor: String(actor || 'Super Admin'),
+        action: String(action || 'ADMIN_ACTION'),
+        userId: String(userId || ''),
+        email: String(email || ''),
+        details: String(details || '')
+    });
+    if (state.adminAuditLog.length > 250) state.adminAuditLog = state.adminAuditLog.slice(0, 250);
+    if (roster) {
+        appendRosterAuditEntry(roster, { userId, email, actor, action, details });
+    }
+}
+
 function stripSensitive(acc) {
     const { passkey, ...safe } = acc;
     const lastActiveMs = Date.parse(safe.lastActiveAt || safe.lastLoginAt || '') || 0;
-    const isOnline = lastActiveMs > 0 && (Date.now() - lastActiveMs) <= 3 * 60 * 1000;
+    const isOnline = lastActiveMs > 0 && (Date.now() - lastActiveMs) <= 60 * 1000;
     const onlineSinceMs = Date.parse(safe.onlineSinceAt || safe.lastActiveAt || '') || lastActiveMs;
     const onlineDurationSeconds = isOnline && onlineSinceMs > 0 ? Math.max(1, Math.round((Date.now() - onlineSinceMs) / 1000)) : 0;
+    const tabStatus = safe.isActiveTab === false ? 'Idle' : 'Active';
+    const authProvider = safe.googleLinked ? (safe.hasPassword ? 'Gmail + Google' : 'Google') : 'Gmail';
     return {
         ...safe,
         isOnline,
+        tabStatus,
+        authProvider,
+        currentView: safe.currentView || '',
+        currentDetail: safe.currentDetail || '',
+        suspensionReason: safe.suspensionReason || '',
         onlineDurationSeconds,
         fakePaymentStrikes: Number(safe.fakePaymentStrikes) || 0,
-        paymentBlocked: Boolean(safe.paymentBlocked || (Number(safe.fakePaymentStrikes) || 0) >= 3)
+        paymentBlocked: Boolean(safe.paymentBlocked || (Number(safe.fakePaymentStrikes) || 0) >= 3),
+        pendingAlertsCount: Array.isArray(safe.pendingAlerts) ? safe.pendingAlerts.length : 0
     };
 }
 
@@ -274,12 +317,17 @@ module.exports = async function superAdminHandler(req, res) {
 
     if (req.method === 'GET') {
         const accounts = (roster.accounts || []).map(stripSensitive);
+        const onlineAccounts = accounts.filter(a => a.isOnline);
+        const matchesLive = (a, rx) => rx.test(`${a.currentView || ''} ${a.currentDetail || ''} ${a.currentSection || ''}`);
         const admins = (Array.isArray(state.adminUsers) ? state.adminUsers : []).map(({ passkeyHash, ...rest }) => rest);
         const payments = Array.isArray(state.payments) ? state.payments : [];
         const scheduledQueue = collectScheduledQueue(state);
         const stats = {
             totalUsers: accounts.length,
-            onlineNow: accounts.filter(a => a.isOnline).length,
+            onlineNow: onlineAccounts.length,
+            readingPdfsNow: onlineAccounts.filter(a => matchesLive(a, /pdf|concept|key points|practice questions/i)).length,
+            inMockTestsNow: onlineAccounts.filter(a => matchesLive(a, /mock\s*test/i)).length,
+            onCheckoutNow: onlineAccounts.filter(a => matchesLive(a, /checkout|payment|upgrade/i)).length,
             otpVerifiedCount: accounts.filter(a => a.otpVerified === true).length,
             termsAcceptedCount: accounts.filter(a => a.termsAccepted === true).length,
             noteCount: accounts.filter(a => a.plan === 'note').length,
@@ -290,6 +338,11 @@ module.exports = async function superAdminHandler(req, res) {
             adminCount: admins.filter(a => a.active !== false).length,
             scheduledCount: scheduledQueue.length
         };
+        const mergedAudit = [
+            ...(Array.isArray(state.adminAuditLog) ? state.adminAuditLog : []),
+            ...(Array.isArray(roster.auditLog) ? roster.auditLog : [])
+        ].sort((a, b) => Date.parse(b.timestamp || 0) - Date.parse(a.timestamp || 0)).slice(0, 80);
+
         res.statusCode = 200;
         res.end(JSON.stringify({
             ok: true,
@@ -305,7 +358,7 @@ module.exports = async function superAdminHandler(req, res) {
                 singleDeviceSession: state.siteSettings?.singleDeviceSession !== false,
                 promoCodes: Array.isArray(state.siteSettings?.promoCodes) ? state.siteSettings.promoCodes : []
             },
-            auditLog: Array.isArray(roster.auditLog) ? roster.auditLog.slice(0, 60) : []
+            auditLog: mergedAudit
         }));
         return;
     }
@@ -382,12 +435,86 @@ module.exports = async function superAdminHandler(req, res) {
             return;
         }
 
-        // 2. FULL USER CONTROLS
+        // 2. FULL USER CONTROLS & INSPECTOR
         const findTargetUser = () => {
             const uid = String(body.userId || '').trim();
             const em = canonicalizeEmail(body.email || '');
             return (roster.accounts || []).find(a => (uid && a.userId === uid) || (em && a.canonicalEmail === em)) || null;
         };
+
+        if (action === 'INSPECT_USER') {
+            const acc = findTargetUser();
+            if (!acc) {
+                res.statusCode = 404;
+                res.end(JSON.stringify({ ok: false, error: 'Student account not found.' }));
+                return;
+            }
+            const canonical = canonicalizeEmail(acc.email);
+            const userPayments = (state.payments || []).filter(
+                p => (acc.userId && p.userId === acc.userId) || canonicalizeEmail(p.email) === canonical
+            );
+            const allAttempts = readMockAttemptsSafe();
+            const testMap = new Map((state.mockTests || []).map(t => [t.id, t]));
+            const userAttempts = allAttempts
+                .filter(a => (acc.userId && a.userId === acc.userId) || canonicalizeEmail(a.email) === canonical)
+                .sort((a, b) => Number(b.startedAt || 0) - Number(a.startedAt || 0))
+                .slice(0, 30)
+                .map(a => {
+                    const t = testMap.get(a.testId);
+                    return {
+                        id: a.id,
+                        testId: a.testId,
+                        testTitle: t?.title || a.testTitle || 'Mock Test',
+                        submitted: Boolean(a.submitted),
+                        score: a.result?.score ?? 0,
+                        total: a.result?.total ?? (t?.questions?.length || 0),
+                        percentage: a.result?.percentage ?? 0,
+                        startedAt: a.startedAt ? new Date(Number(a.startedAt)).toISOString() : '',
+                        submittedAt: a.submittedAt || ''
+                    };
+                });
+
+            res.statusCode = 200;
+            res.end(JSON.stringify({
+                ok: true,
+                account: stripSensitive(acc),
+                payments: userPayments,
+                mockAttempts: userAttempts
+            }));
+            return;
+        }
+
+        if (action === 'SEND_LIVE_ALERT') {
+            const acc = findTargetUser();
+            if (!acc) {
+                res.statusCode = 404;
+                res.end(JSON.stringify({ ok: false, error: 'Student account not found.' }));
+                return;
+            }
+            const title = String(body.title || 'Message from BPG EDUCARE Admin').trim().slice(0, 120);
+            const message = String(body.message || '').trim().slice(0, 600);
+            if (!message) {
+                res.statusCode = 400;
+                res.end(JSON.stringify({ ok: false, error: 'Alert message is required.' }));
+                return;
+            }
+            if (!Array.isArray(acc.pendingAlerts)) acc.pendingAlerts = [];
+            acc.pendingAlerts.push({
+                id: 'alrt_' + Date.now() + '_' + crypto.randomBytes(2).toString('hex'),
+                title,
+                message,
+                from: 'BPG EDUCARE Super Admin',
+                createdAt: nowIso
+            });
+            if (acc.pendingAlerts.length > 5) acc.pendingAlerts = acc.pendingAlerts.slice(-5);
+            appendAccountAuditEntry(acc, { actor: 'Super Admin', action: 'SEND_LIVE_ALERT', details: `${title}: ${message}` });
+            appendImmutableAdminAudit(state, roster, { actor: 'Super Admin', action: 'SEND_LIVE_ALERT', userId: acc.userId, email: acc.email, details: `Live alert to @${acc.username}: "${title}" — ${message}` });
+            writeRoster(roster);
+            writeStateToDisk(state);
+            res.statusCode = 200;
+            res.end(JSON.stringify({ ok: true, message: `Live alert queued for @${acc.username} (delivers on next heartbeat).` }));
+            return;
+        }
 
         if (action === 'UPDATE_USER_FULL') {
             const acc = findTargetUser();
@@ -404,6 +531,10 @@ module.exports = async function superAdminHandler(req, res) {
                     acc.plan = nextPlan;
                     acc.planExplicitlySet = true;
                 }
+            }
+            if (body.planExpiresAt !== undefined) {
+                acc.planExpiresAt = String(body.planExpiresAt || '').trim();
+                changes.push(`Expiry: ${acc.planExpiresAt || 'Cleared'}`);
             }
             if (body.classKey || body.grade) {
                 const nextCk = gradeToClassKey(body.classKey || body.grade);
@@ -425,15 +556,20 @@ module.exports = async function superAdminHandler(req, res) {
             if (body.accountStatus === 'suspended' || body.accountStatus === 'active') {
                 acc.accountStatus = body.accountStatus;
                 if (body.accountStatus === 'suspended') {
+                    acc.suspensionReason = String(body.suspensionReason || 'Account suspended by Super Admin.').trim().slice(0, 240);
                     acc.activeSessionId = 'revoked_' + generateSessionId();
+                    changes.push(`Suspended (${acc.suspensionReason})`);
+                } else {
+                    acc.suspensionReason = '';
+                    changes.push('Unsuspended (Active)');
                 }
-                changes.push(`Status: ${body.accountStatus}`);
             }
             acc.updatedAt = nowIso;
             acc.lastModifiedBy = 'Super Admin';
             appendAccountAuditEntry(acc, { actor: 'Super Admin', action: 'SUPER_ADMIN_UPDATE', details: changes.join(', ') || 'Updated account' });
-            appendRosterAuditEntry(roster, { userId: acc.userId, email: acc.email, actor: 'Super Admin', action: 'SUPER_ADMIN_UPDATE', details: changes.join(', ') || 'Updated account' });
+            appendImmutableAdminAudit(state, roster, { userId: acc.userId, email: acc.email, actor: 'Super Admin', action: 'SUPER_ADMIN_UPDATE', details: `@${acc.username}: ${changes.join(', ') || 'Updated account'}` });
             writeRoster(roster);
+            writeStateToDisk(state);
             res.statusCode = 200;
             res.end(JSON.stringify({ ok: true, account: stripSensitive(acc), message: 'User updated.' }));
             return;

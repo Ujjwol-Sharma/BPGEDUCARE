@@ -629,11 +629,14 @@ function renderActiveMockTestRunner(container) {
 
     const maskedWm = typeof getMaskedStudentWatermarkId === 'function' ? escapeHtml(getMaskedStudentWatermarkId()) : '';
 
-    const dynamicWm = typeof buildDynamicTiledWatermarkHtml === 'function' ? buildDynamicTiledWatermarkHtml() : '';
+    const singleWm = typeof buildSingleCenteredWatermarkHtml === 'function' ? buildSingleCenteredWatermarkHtml() : '';
+    if (typeof sendStudentActivityHeartbeat === 'function') {
+        sendStudentActivityHeartbeat('Mock Test', 'mock_test', `${test.title || 'Mock Test'} (Q${idx + 1}/${total})`);
+    }
 
     container.innerHTML = `
         <div class="mock-runner-shell bpg-protected-content">
-            ${dynamicWm}
+            ${singleWm}
             <div class="bpg-protected-rule-bar" role="note" style="margin-bottom:12px;">
                 <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
                 <span>Screenshots and screen recordings are prohibited.</span>

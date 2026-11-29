@@ -22,34 +22,87 @@ function recordLastClassActivity(classShortKey, tabKey = 'notes') {
 }
 
 let lastHeartbeatSentAt = 0;
-let lastHeartbeatSection = '';
+let lastHeartbeatView = 'Home';
+let lastHeartbeatDetail = '';
 let bpgHeartbeatTimer = null;
 
-function sendStudentActivityHeartbeat(sectionLabel = '', activityType = 'heartbeat') {
+function getClientDeviceLabel() {
+    try {
+        const ua = navigator.userAgent || '';
+        const browser = /Edg\//.test(ua) ? 'Edge' : (/Chrome\//.test(ua) ? 'Chrome' : (/Safari\//.test(ua) ? 'Safari' : (/Firefox\//.test(ua) ? 'Firefox' : 'Browser')));
+        const os = /iPhone|iPad/i.test(ua) ? 'iOS' : (/Android/i.test(ua) ? 'Android' : (/Mac OS X/i.test(ua) ? 'macOS' : (/Windows/i.test(ua) ? 'Windows' : 'Desktop')));
+        return `${browser} · ${os}`;
+    } catch (e) { return ''; }
+}
+
+function showDirectSuperAdminAlert(alertObj) {
+    if (!alertObj || !alertObj.message) return;
+    const modal = document.getElementById('bpgLiveAdminAlertModal');
+    const title = document.getElementById('bpgLiveAdminAlertTitle');
+    const msg = document.getElementById('bpgLiveAdminAlertMsg');
+    if (title) title.textContent = alertObj.title || 'Message from BPG EDUCARE Admin';
+    if (msg) msg.textContent = alertObj.message;
+    if (modal) modal.classList.add('open');
+    else if (typeof showToast === 'function') showToast(`${alertObj.title || 'Admin'}: ${alertObj.message}`);
+}
+
+function sendStudentActivityHeartbeat(currentViewOrSection = '', activityType = 'heartbeat', currentDetail = '') {
     if (!isUserAuthenticated()) return;
     const now = Date.now();
-    const label = sectionLabel || lastHeartbeatSection || 'Active on BPG EDUCARE';
-    if (label === lastHeartbeatSection && activityType === 'heartbeat' && (now - lastHeartbeatSentAt) < 25000) return;
+    const view = String(currentViewOrSection || lastHeartbeatView || 'Home').trim();
+    const detail = String(currentDetail !== '' ? currentDetail : (currentViewOrSection ? '' : lastHeartbeatDetail)).trim();
+    const combined = detail ? `${view} · ${detail}` : view;
+    const isSame = view === lastHeartbeatView && detail === lastHeartbeatDetail;
+    if (isSame && activityType === 'heartbeat' && (now - lastHeartbeatSentAt) < 16000) return;
+
     lastHeartbeatSentAt = now;
-    lastHeartbeatSection = label;
+    lastHeartbeatView = view;
+    lastHeartbeatDetail = detail;
+
     try {
         const authHeaders = typeof getStudentAuthHeaders === 'function' ? getStudentAuthHeaders() : {};
         fetch('/api/activity/heartbeat', {
             method: 'POST',
             credentials: 'same-origin',
+            keepalive: true,
             headers: Object.assign({ 'Content-Type': 'application/json' }, authHeaders),
-            body: JSON.stringify({ action: 'HEARTBEAT', currentSection: label, activityType })
+            body: JSON.stringify({
+                action: 'HEARTBEAT',
+                currentView: view,
+                currentDetail: detail,
+                currentSection: combined,
+                isActiveTab: !document.hidden,
+                activityType,
+                deviceInfo: getClientDeviceLabel()
+            })
+        }).then(r => r.ok ? r.json() : null).then(data => {
+            if (!data) return;
+            if (data.forceLogout) {
+                if (typeof clearStoredStudentSession === 'function') clearStoredStudentSession();
+                if (typeof updateAuthUserPill === 'function') updateAuthUserPill();
+                if (typeof handleHomeClick === 'function') handleHomeClick();
+                if (typeof showToast === 'function') showToast(data.error || 'Signed out by administrator.');
+                return;
+            }
+            if (Array.isArray(data.alerts) && data.alerts.length > 0) {
+                showDirectSuperAdminAlert(data.alerts[0]);
+            }
         }).catch(() => {});
     } catch (e) {}
 }
 
 function ensureLiveActivityHeartbeatLoop() {
     if (bpgHeartbeatTimer) return;
-    bpgHeartbeatTimer = setInterval(() => {
-        if (document.visibilityState === 'visible' && isUserAuthenticated()) {
-            sendStudentActivityHeartbeat(lastHeartbeatSection || 'Active on BPG EDUCARE', 'heartbeat');
+    document.addEventListener('visibilitychange', () => {
+        if (isUserAuthenticated()) {
+            sendStudentActivityHeartbeat(lastHeartbeatView, 'tab_visibility', lastHeartbeatDetail);
         }
-    }, 30000);
+    });
+    bpgHeartbeatTimer = setInterval(() => {
+        if (isUserAuthenticated()) {
+            sendStudentActivityHeartbeat(lastHeartbeatView, 'heartbeat', lastHeartbeatDetail);
+        }
+    }, 20000);
 }
 
 function toggleOthersDropdown(e) {

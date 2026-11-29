@@ -285,37 +285,54 @@ async function openNotesLesson(classKey, subjectId, lessonId) {
     const localLesson = (subject.lessons || []).find(l => l.id === lessonId);
     if (!notesBox) return;
 
-    let verifiedLesson = localLesson;
+    // 1. INSTANT IN-MEMORY RENDER (< 10ms) — never block click on network!
+    if (localLesson) {
+        renderSelectedLessonContent(notesBox, classKey, subject, localLesson);
+        if (typeof sendStudentActivityHeartbeat === 'function') {
+            const clsLbl = CLASS_DISPLAY_PREFIX[classKey] || classKey;
+            sendStudentActivityHeartbeat(`${clsLbl} → ${localLesson.code || ''} ${localLesson.title || ''}`.trim(), 'view', 'Sub-Topics & PDFs');
+        }
+    }
+
+    // 2. Non-blocking background freshness check (only re-renders if server has newer PDFs/sub-topics)
     try {
         const authHeaders = typeof getStudentAuthHeaders === 'function' ? getStudentAuthHeaders() : {};
         const url = `/api/content-access?classKey=${encodeURIComponent(classKey)}&itemType=lesson&subjectId=${encodeURIComponent(subjectId)}&lessonId=${encodeURIComponent(lessonId)}&_t=${Date.now()}`;
-        const res = await fetch(url, { cache: 'no-store', headers: authHeaders });
-        const payload = await res.json();
+        fetch(url, { cache: 'no-store', credentials: 'same-origin', headers: authHeaders })
+            .then(res => res.json().then(payload => ({ status: res.status, ok: res.ok, payload })))
+            .then(({ status, ok, payload }) => {
+                if (selectedLessonByClass[classKey] !== lessonId) return; // User already navigated away
+                if (status === 403 && payload.code === 'SECTION_LOCKED') {
+                    if (typeof showSectionLockedModal === 'function') showSectionLockedModal(classKey);
+                    return;
+                }
+                if (ok && payload.ok && payload.lesson) {
+                    const remotePdfs = Array.isArray(payload.lesson.pdfs) ? payload.lesson.pdfs : [];
+                    const localPdfs = Array.isArray(localLesson?.pdfs) ? localLesson.pdfs : [];
+                    const remoteVids = Array.isArray(payload.lesson.videos) ? payload.lesson.videos : [];
+                    const localVids = Array.isArray(localLesson?.videos) ? localLesson.videos : [];
+                    const remoteSubTopics = Array.isArray(payload.lesson.subTopics) ? payload.lesson.subTopics : [];
+                    const localSubTopics = Array.isArray(localLesson?.subTopics) ? localLesson.subTopics : [];
 
-        if (res.status === 403 && payload.code === 'SECTION_LOCKED') {
-            if (typeof showSectionLockedModal === 'function') showSectionLockedModal(classKey);
-            return;
-        }
-        if (res.ok && payload.ok && payload.lesson) {
-            const remotePdfs = Array.isArray(payload.lesson.pdfs) ? payload.lesson.pdfs : [];
-            const localPdfs = Array.isArray(localLesson?.pdfs) ? localLesson.pdfs : [];
-            const remoteVids = Array.isArray(payload.lesson.videos) ? payload.lesson.videos : [];
-            const localVids = Array.isArray(localLesson?.videos) ? localLesson.videos : [];
-            const remoteSubTopics = Array.isArray(payload.lesson.subTopics) ? payload.lesson.subTopics : [];
-            const localSubTopics = Array.isArray(localLesson?.subTopics) ? localLesson.subTopics : [];
-            verifiedLesson = {
-                ...localLesson,
-                ...payload.lesson,
-                subTopics: remoteSubTopics.length >= localSubTopics.length ? remoteSubTopics : localSubTopics,
-                pdfs: remotePdfs.length >= localPdfs.length ? remotePdfs : localPdfs,
-                videos: remoteVids.length >= localVids.length ? remoteVids : localVids
-            };
-        }
+                    const sig = (arr) => arr.map(x => `${x.id}:${x.pdfSlot || ''}:${x.restricted ? 1 : 0}:${x.title || ''}`).join('|');
+                    const changed = !localLesson
+                        || sig(remoteSubTopics) !== sig(localSubTopics)
+                        || sig(remotePdfs) !== sig(localPdfs)
+                        || sig(remoteVids) !== sig(localVids);
+                    if (changed) {
+                        const merged = {
+                            ...localLesson,
+                            ...payload.lesson,
+                            subTopics: remoteSubTopics.length >= localSubTopics.length ? remoteSubTopics : localSubTopics,
+                            pdfs: remotePdfs.length >= localPdfs.length ? remotePdfs : localPdfs,
+                            videos: remoteVids.length >= localVids.length ? remoteVids : localVids
+                        };
+                        renderSelectedLessonContent(notesBox, classKey, subject, merged);
+                    }
+                }
+            })
+            .catch(() => {});
     } catch (e) {}
-
-    if (verifiedLesson) {
-        renderSelectedLessonContent(notesBox, classKey, subject, verifiedLesson);
-    }
 }
 
 function backToNotesLessonList(classKey) {
@@ -506,7 +523,6 @@ function renderSelectedLessonContent(notesBox, classKey, subject, lesson) {
 
     notesBox.innerHTML = `
         <div class="notes-lesson-detail bpg-protected-content">
-            ${buildDynamicTiledWatermarkHtml()}
             <div class="notes-lesson-detail-head">
                 <button type="button" class="btn-back" onclick="backToNotesLessonList('${escapeHtml(classKey)}')">
                     &larr; Back to All Units
@@ -521,7 +537,6 @@ function renderSelectedLessonContent(notesBox, classKey, subject, lesson) {
     `;
 
     hydrateFallbackPdfCovers(notesBox);
-    ensureDriftingWatermarkLoop();
 }
 
 async function hydrateFallbackPdfCovers(container) {
@@ -634,58 +649,58 @@ function getPdfWatermarkText() {
     return getFullDynamicWatermarkText();
 }
 
-function buildDynamicTiledWatermarkHtml() {
-    const text = escapeHtml(getFullDynamicWatermarkText());
-    const tiles = Array.from({ length: 18 }, () => `<span class="bpg-dynamic-wm-tile">${text}</span>`).join('');
+function getSingleWatermarkIdentityLine() {
+    const s = typeof getStoredStudentSession === 'function' ? getStoredStudentSession() : null;
+    if (s && s.email) {
+        const name = String(s.name || 'Student').trim();
+        const uname = String(s.username || s.email.split('@')[0] || 'student').trim();
+        return `${name} • @${uname} • ${s.email}`;
+    }
+    return 'Protected Study Copy';
+}
+
+function buildSingleCenteredWatermarkHtml() {
+    const line2 = escapeHtml(getSingleWatermarkIdentityLine());
     return `
-        <div class="bpg-dynamic-wm-grid" aria-hidden="true">${tiles}</div>
-        <div class="bpg-drifting-wm-badge" aria-hidden="true">${text}</div>
+        <div class="bpg-single-center-wm" aria-hidden="true">
+            <span class="bpg-single-wm-brand">BPG EDUCARE</span>
+            <span class="bpg-single-wm-user">${line2}</span>
+        </div>
     `;
 }
 
+function buildDynamicTiledWatermarkHtml() {
+    return buildSingleCenteredWatermarkHtml();
+}
+
 function ensureDriftingWatermarkLoop() {
-    if (window.__BPG_DRIFT_WM_TIMER__) return;
-    window.__BPG_DRIFT_WM_TIMER__ = setInterval(() => {
-        const badges = document.querySelectorAll('.bpg-drifting-wm-badge');
-        if (!badges.length) return;
-        const nextTop = 10 + Math.floor(Math.random() * 72);
-        const nextLeft = 8 + Math.floor(Math.random() * 58);
-        const freshText = getFullDynamicWatermarkText();
-        badges.forEach(b => {
-            b.style.top = `${nextTop}%`;
-            b.style.left = `${nextLeft}%`;
-            b.textContent = freshText;
-        });
-    }, 20000);
+    // Intentionally a no-op: floating drifting badges removed for zero visual clutter
 }
 
 function paintCanvasWatermark(canvas) {
     try {
         const ctx = canvas.getContext('2d');
         if (!ctx) return;
-        const wmText = getFullDynamicWatermarkText();
         const w = canvas.width;
         const h = canvas.height;
-        const scaleRef = Math.max(1, Math.min(2.5, w / 900));
+        const scaleRef = Math.max(0.9, Math.min(2.6, w / 860));
+        const userLine = getSingleWatermarkIdentityLine();
+
         ctx.save();
-        ctx.font = `600 ${Math.round(13 * scaleRef)}px Inter, sans-serif`;
-        // Always dark ink on white PDF pages (never switch to light gray in Dark Mode!)
-        ctx.fillStyle = 'rgba(17, 17, 20, 0.14)';
+        // Exactly 1 single clean, centered diagonal watermark (-28deg) in dark ink on white PDF pages
+        ctx.translate(w / 2, h / 2);
+        ctx.rotate((-28 * Math.PI) / 180);
+        ctx.fillStyle = 'rgba(17, 17, 20, 0.13)';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
 
-        const angle = (-30 * Math.PI) / 180;
-        const textWidth = Math.max(280 * scaleRef, ctx.measureText(wmText).width + 96 * scaleRef);
-        const rowGap = 155 * scaleRef;
-        ctx.translate(w / 2, h / 2);
-        ctx.rotate(angle);
-        const diag = Math.hypot(w, h);
-        for (let y = -diag; y <= diag; y += rowGap) {
-            const offset = ((Math.round(y / rowGap) % 2) * textWidth) / 2;
-            for (let x = -diag - textWidth; x <= diag + textWidth; x += textWidth) {
-                ctx.fillText(wmText, x + offset, y);
-            }
-        }
+        const brandSize = Math.round(34 * scaleRef);
+        const userSize = Math.round(15 * scaleRef);
+        ctx.font = `800 ${brandSize}px Inter, sans-serif`;
+        ctx.fillText('BPG EDUCARE', 0, -Math.round(14 * scaleRef));
+
+        ctx.font = `600 ${userSize}px Inter, sans-serif`;
+        ctx.fillText(userLine, 0, Math.round(18 * scaleRef));
         ctx.restore();
     } catch (e) {}
 }
@@ -762,18 +777,16 @@ function reportPdfReadingHeartbeat(pageNum) {
     if (!ctx || typeof sendStudentActivityHeartbeat !== 'function') return;
     const total = BPG_PDF_STATE.numPages || 1;
     const p = Math.max(1, Math.min(total, Number(pageNum) || 1));
-    let label = '';
     if (ctx.mode === 'olympiad') {
-        label = `Viewing Olympiad · ${ctx.pdf?.title || 'PDF'} · Page ${p}/${total}`;
+        sendStudentActivityHeartbeat('PDF Reader · Olympiad', 'pdf_page', `${ctx.pdf?.title || 'Olympiad PDF'} (Page ${p}/${total})`);
     } else if (ctx.mode === 'question-bank') {
-        label = `Viewing Question Bank · ${ctx.pdf?.title || 'PDF'} · Page ${p}/${total}`;
+        sendStudentActivityHeartbeat('PDF Reader · Question Bank', 'pdf_page', `${ctx.pdf?.title || 'Question Bank PDF'} (Page ${p}/${total})`);
     } else {
         const slotLbl = getPdfSlotLabel(ctx.activeSlot || 'concept');
-        const unitLbl = ctx.lessonTitle ? `${ctx.lessonTitle} → ` : '';
         const topicLbl = ctx.subTopicTitle || ctx.pdf?.title || 'Notes';
-        label = `Viewing ${unitLbl}${topicLbl} (${slotLbl} PDF) · Page ${p}/${total}`;
+        const viewLbl = ctx.lessonTitle ? `PDF Reader · ${ctx.lessonTitle}` : 'PDF Reader';
+        sendStudentActivityHeartbeat(viewLbl, 'pdf_page', `${topicLbl} · ${slotLbl} PDF (Page ${p}/${total})`);
     }
-    sendStudentActivityHeartbeat(label, 'pdf_page');
 }
 
 function cleanupPdfObservers() {
@@ -1206,9 +1219,55 @@ function dismissScreenshotBlurShield() {
     if (wsOv) wsOv.style.display = 'none';
 }
 
-function displayPdfInViewerModal(pdf, fileUrl, contextOverride = null) {
-    let pdfBytes = null;
-    if (fileUrl.startsWith('data:application/pdf;base64,')) {
+// In-memory LRU PDF Document Cache (max 5 recent PDFs) for instant tab switching & reopen
+const BPG_PDF_CACHE = new Map();
+const BPG_PDF_CACHE_MAX = 5;
+
+function getCachedPdfEntry(cacheKey) {
+    if (!cacheKey || !BPG_PDF_CACHE.has(cacheKey)) return null;
+    const entry = BPG_PDF_CACHE.get(cacheKey);
+    // Refresh LRU order
+    BPG_PDF_CACHE.delete(cacheKey);
+    BPG_PDF_CACHE.set(cacheKey, entry);
+    return entry;
+}
+
+function setCachedPdfEntry(cacheKey, entry) {
+    if (!cacheKey || !entry) return;
+    if (BPG_PDF_CACHE.has(cacheKey)) BPG_PDF_CACHE.delete(cacheKey);
+    BPG_PDF_CACHE.set(cacheKey, entry);
+    if (BPG_PDF_CACHE.size > BPG_PDF_CACHE_MAX) {
+        const oldestKey = BPG_PDF_CACHE.keys().next().value;
+        if (oldestKey) BPG_PDF_CACHE.delete(oldestKey);
+    }
+}
+
+function openPdfModalLoadingShell(titleText, ctx) {
+    dismissScreenshotBlurShield();
+    const badgeEl = document.getElementById('pdfModalBadge');
+    const titleEl = document.getElementById('pdfModalTitle');
+    const bodyEl = document.getElementById('pdfModalBody');
+    const wmChipEl = document.getElementById('pdfModalWatermarkId');
+    const ctrlEl = document.getElementById('pdfToolbarControls');
+
+    if (badgeEl) {
+        badgeEl.className = 'bpg-pdf-status-badge badge-readonly';
+        badgeEl.innerHTML = '<i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Read-Only';
+    }
+    if (titleEl) titleEl.textContent = titleText || 'Loading PDF...';
+    if (wmChipEl) wmChipEl.textContent = typeof getMaskedStudentWatermarkId === 'function' ? getMaskedStudentWatermarkId() : '';
+    if (ctrlEl) ctrlEl.style.visibility = 'visible';
+    BPG_PDF_STATE.context = ctx;
+    updatePdfSlotTabsUi();
+    if (bodyEl) {
+        bodyEl.innerHTML = `<div class="bpg-pdf-loading-state"><i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i><span>Loading protected math pages...</span></div>`;
+    }
+    document.getElementById('pdfViewerModal')?.classList.add('open');
+}
+
+function displayPdfInViewerModal(pdf, fileUrl, contextOverride = null, predecodedBytes = null) {
+    let pdfBytes = predecodedBytes || null;
+    if (!pdfBytes && fileUrl && fileUrl.startsWith('data:application/pdf;base64,')) {
         const b64 = fileUrl.slice('data:application/pdf;base64,'.length);
         const binary = atob(b64);
         pdfBytes = new Uint8Array(binary.length);
@@ -1219,7 +1278,6 @@ function displayPdfInViewerModal(pdf, fileUrl, contextOverride = null) {
     const titleEl = document.getElementById('pdfModalTitle');
     const bodyEl = document.getElementById('pdfModalBody');
     const wmChipEl = document.getElementById('pdfModalWatermarkId');
-    const driftEl = document.getElementById('pdfDriftingBadge');
     const ctrlEl = document.getElementById('pdfToolbarControls');
 
     dismissScreenshotBlurShield();
@@ -1245,15 +1303,15 @@ function displayPdfInViewerModal(pdf, fileUrl, contextOverride = null) {
         : (pdf.title || pdf.fileName || 'Lesson PDF');
     if (titleEl) titleEl.textContent = displayTitle;
     if (wmChipEl) wmChipEl.textContent = typeof getMaskedStudentWatermarkId === 'function' ? getMaskedStudentWatermarkId() : '';
-    if (driftEl) driftEl.textContent = getFullDynamicWatermarkText();
 
     updatePdfSlotTabsUi();
     updatePdfToolbarUi();
-    ensureDriftingWatermarkLoop();
     document.getElementById('pdfViewerModal')?.classList.add('open');
 
     if (bodyEl) {
-        renderPdfPagesIntoContainer(pdfBytes || fileUrl, bodyEl, () => displayPdfInViewerModal(pdf, fileUrl, BPG_PDF_STATE.context));
+        // Clone Uint8Array slice so PDF.js worker transfer never detaches our LRU cache buffer
+        const renderArg = pdfBytes ? new Uint8Array(pdfBytes) : fileUrl;
+        renderPdfPagesIntoContainer(renderArg, bodyEl, () => displayPdfInViewerModal(pdf, fileUrl, BPG_PDF_STATE.context, pdfBytes));
     }
 }
 
@@ -1283,6 +1341,17 @@ async function openLessonPdf(classKey, lessonId, pdfId, pdfTitle, subjectId = 'm
         };
     }
 
+    // 1. Instant LRU Cache Hit (0ms switching between Concept / Key Points / Practice Questions!)
+    const cacheKey = `lesson:${classKey}:${lessonId}:${pdfId}`;
+    const cached = getCachedPdfEntry(cacheKey);
+    if (cached && cached.pdf && (cached.pdfBytes || cached.fileUrl)) {
+        displayPdfInViewerModal(cached.pdf, cached.fileUrl, ctx, cached.pdfBytes);
+        return;
+    }
+
+    // 2. Open modal + spinner INSTANTLY (0ms perceived lag) while streaming PDF from server
+    openPdfModalLoadingShell(pdfTitle || 'Lesson PDF', ctx);
+
     const authHeaders = typeof getStudentAuthHeaders === 'function' ? getStudentAuthHeaders() : {};
     const url = `/api/content-access?classKey=${encodeURIComponent(classKey)}&itemType=lesson-pdf&subjectId=${encodeURIComponent(subjectId)}&lessonId=${encodeURIComponent(lessonId)}&pdfId=${encodeURIComponent(pdfId)}&_t=${Date.now()}`;
 
@@ -1291,12 +1360,14 @@ async function openLessonPdf(classKey, lessonId, pdfId, pdfTitle, subjectId = 'm
         const payload = await res.json();
 
         if (res.status === 401) {
+            closePdfViewerModal();
             showToast(payload.error || 'Please sign in to access this PDF.');
             if (typeof openAuthModal === 'function') openAuthModal('signin', classKey);
             return;
         }
 
         if (res.status === 403 && payload.code === 'SECTION_LOCKED') {
+            closePdfViewerModal();
             if (typeof showSectionLockedModal === 'function') showSectionLockedModal(classKey);
             return;
         }
@@ -1316,11 +1387,11 @@ async function openLessonPdf(classKey, lessonId, pdfId, pdfTitle, subjectId = 'm
             BPG_PDF_STATE.context = ctx;
             updatePdfSlotTabsUi();
             renderLevelUpCard(document.getElementById('pdfModalBody'), reqPlan, title);
-            document.getElementById('pdfViewerModal')?.classList.add('open');
             return;
         }
 
         if (!res.ok || !payload.ok || !payload.item) {
+            closePdfViewerModal();
             showToast(payload.error || 'Could not open PDF.');
             return;
         }
@@ -1328,12 +1399,22 @@ async function openLessonPdf(classKey, lessonId, pdfId, pdfTitle, subjectId = 'm
         const pdf = payload.item;
         const fileUrl = String(pdf.fileUrl || '');
         if (!fileUrl) {
+            closePdfViewerModal();
             showToast('Original PDF file is missing.');
             return;
         }
 
-        displayPdfInViewerModal(pdf, fileUrl, ctx);
+        let pdfBytes = null;
+        if (fileUrl.startsWith('data:application/pdf;base64,')) {
+            const b64 = fileUrl.slice('data:application/pdf;base64,'.length);
+            const binary = atob(b64);
+            pdfBytes = new Uint8Array(binary.length);
+            for (let i = 0; i < binary.length; i++) pdfBytes[i] = binary.charCodeAt(i);
+        }
+        setCachedPdfEntry(cacheKey, { pdf, fileUrl, pdfBytes });
+        displayPdfInViewerModal(pdf, fileUrl, ctx, pdfBytes);
     } catch (err) {
+        closePdfViewerModal();
         showToast('Unable to open PDF right now.');
     }
 }
@@ -1345,6 +1426,14 @@ async function openOthersPdf(kind, pdfId, title) {
     }
     const itemType = kind === 'olympiad' ? 'olympiad-pdf' : 'question-bank-pdf';
     const ctx = { mode: kind, slotMap: null };
+    const cacheKey = `others:${kind}:${pdfId}`;
+    const cached = getCachedPdfEntry(cacheKey);
+    if (cached && cached.pdf && (cached.pdfBytes || cached.fileUrl)) {
+        displayPdfInViewerModal(cached.pdf, cached.fileUrl, ctx, cached.pdfBytes);
+        return;
+    }
+
+    openPdfModalLoadingShell(title || 'Protected PDF', ctx);
     try {
         const authHeaders = typeof getStudentAuthHeaders === 'function' ? getStudentAuthHeaders() : {};
         const res = await fetch(`/api/content-access?itemType=${encodeURIComponent(itemType)}&pdfId=${encodeURIComponent(pdfId)}&_t=${Date.now()}`, {
@@ -1354,6 +1443,7 @@ async function openOthersPdf(kind, pdfId, title) {
         });
         const payload = await res.json();
         if (res.status === 401) {
+            closePdfViewerModal();
             showToast(payload.error || 'Please sign in to view this PDF.');
             if (typeof openAuthModal === 'function') openAuthModal('signin');
             return;
@@ -1372,15 +1462,25 @@ async function openOthersPdf(kind, pdfId, title) {
             BPG_PDF_STATE.context = ctx;
             updatePdfSlotTabsUi();
             renderLevelUpCard(document.getElementById('pdfModalBody'), reqPlan, title || 'Protected PDF');
-            document.getElementById('pdfViewerModal')?.classList.add('open');
             return;
         }
         if (!res.ok || !payload.ok || !payload.item?.fileUrl) {
+            closePdfViewerModal();
             showToast(payload.error || 'PDF is not available yet.');
             return;
         }
-        displayPdfInViewerModal(payload.item, String(payload.item.fileUrl), ctx);
+        const fileUrl = String(payload.item.fileUrl);
+        let pdfBytes = null;
+        if (fileUrl.startsWith('data:application/pdf;base64,')) {
+            const b64 = fileUrl.slice('data:application/pdf;base64,'.length);
+            const binary = atob(b64);
+            pdfBytes = new Uint8Array(binary.length);
+            for (let i = 0; i < binary.length; i++) pdfBytes[i] = binary.charCodeAt(i);
+        }
+        setCachedPdfEntry(cacheKey, { pdf: payload.item, fileUrl, pdfBytes });
+        displayPdfInViewerModal(payload.item, fileUrl, ctx, pdfBytes);
     } catch (e) {
+        closePdfViewerModal();
         showToast('Unable to open PDF right now.');
     }
 }
@@ -1504,6 +1604,9 @@ function triggerGlobalScreenshotPenalty(msg = 'Screenshots and screen capture ar
 
     document.body.classList.add('bpg-global-screenshot-shield');
     if (typeof showToast === 'function') showToast(msg);
+    if (typeof sendStudentActivityHeartbeat === 'function') {
+        sendStudentActivityHeartbeat('Protection Shield', 'protection', msg);
+    }
     setTimeout(() => {
         document.body.classList.remove('bpg-global-screenshot-shield');
     }, 2400);

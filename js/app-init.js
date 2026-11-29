@@ -253,11 +253,11 @@ document.addEventListener('DOMContentLoaded', () => {
         syncWithServerDatabase(true);
     });
 
-    // Lightweight Background Poll (BroadcastChannel & focus still sync instantly on save)
+    // Lightweight Background Poll (30s, completely paused when tab is hidden; BroadcastChannel & focus sync instantly)
     setInterval(() => {
-        if (document.visibilityState === 'hidden') return;
+        if (document.hidden || document.visibilityState === 'hidden') return;
         syncWithServerDatabase(true);
-    }, 5000);
+    }, 30000);
 });
 
 // Global API & Window Interop Bindings

@@ -904,7 +904,6 @@
 
             <!-- Protected Stage Container (Shield Overlay positioned inset:0 inside here so it never misaligns!) -->
             <div class="bpg-pdf-stage-wrap" id="pdfStageWrap">
-                <div id="pdfDriftingBadge" class="bpg-drifting-wm-badge" aria-hidden="true"></div>
                 <div id="pdfCaptureShieldOverlay" class="bpg-capture-shield-overlay" style="display:none;" onclick="dismissScreenshotBlurShield()">
                     <div class="bpg-capture-shield-box">
                         <i class="fa-solid fa-eye-slash" style="font-size:1.8rem; margin-bottom:8px;" aria-hidden="true"></i>
@@ -962,6 +961,18 @@
         <div class="modal-card" style="max-width: 520px; padding: 26px;">
             <button type="button" class="btn-modal-dismiss" onclick="closeReceiptModal()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
             <div id="receiptModalBody"></div>
+        </div>
+    </div>
+
+    <!-- Super Admin Direct Live Alert Modal -->
+    <div class="modal-backdrop" id="bpgLiveAdminAlertModal" role="dialog" aria-modal="true" aria-labelledby="bpgLiveAdminAlertTitle">
+        <div class="modal-card" style="max-width:440px; padding:24px; text-align:left;">
+            <span class="modal-head-tag" style="margin-bottom:8px; display:inline-block;"><i class="fa-solid fa-bell" aria-hidden="true"></i> Live Message from BPG EDUCARE</span>
+            <h3 id="bpgLiveAdminAlertTitle" style="font-size:1.15rem; font-weight:700; margin:0 0 8px;">Notice</h3>
+            <p id="bpgLiveAdminAlertMsg" style="font-size:0.9rem; line-height:1.6; color:var(--text-secondary); margin:0 0 16px; white-space:pre-line;"></p>
+            <div style="display:flex; justify-content:flex-end;">
+                <button type="button" class="btn btn-primary" onclick="document.getElementById('bpgLiveAdminAlertModal')?.classList.remove('open')" style="padding:8px 18px; font-size:0.86rem;">Got It</button>
+            </div>
         </div>
     </div>
 

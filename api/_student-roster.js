@@ -298,18 +298,54 @@ module.exports = async function studentRosterHandler(req, res) {
         try {
             const roster = readRoster();
 
-            // 0-HEARTBEAT. LIVE STUDENT ACTIVITY TRACKING (POST /api/activity/heartbeat or action: 'HEARTBEAT')
+            // 0-HEARTBEAT. LIVE STUDENT ACTIVITY TRACKING + LIVE ALERT DELIVERY (POST /api/activity/heartbeat)
             const reqUrlObj = new URL(req.url || '/', `http://${req.headers.host || 'localhost'}`);
             const inferredRosterAction = String(payload.action || reqUrlObj.searchParams.get('__action') || '').trim().toUpperCase();
             if (inferredRosterAction === 'HEARTBEAT') {
-                const user = resolveRequestUser(req);
+                const { resolveRequestUserStatus } = require('./_access-control');
+                const st = resolveRequestUserStatus(req);
+                if (st.revoked) {
+                    res.statusCode = 200;
+                    res.end(JSON.stringify({
+                        success: false,
+                        ok: false,
+                        forceLogout: true,
+                        code: st.code || 'SESSION_REVOKED',
+                        error: st.error || 'Your session has been signed out by an administrator.'
+                    }));
+                    return;
+                }
+                const user = st.user;
+                let deliveredAlerts = [];
                 if (user && user.email) {
+                    const currentView = String(payload.currentView || '').trim();
+                    const currentDetail = String(payload.currentDetail || '').trim();
                     const section = String(payload.currentSection || payload.actionLabel || payload.location || '').trim();
                     const actType = String(payload.activityType || 'heartbeat').trim();
-                    recordStudentActivity(user, req, section, actType);
+                    const isActiveTab = payload.isActiveTab !== false;
+                    const deviceInfo = String(payload.deviceInfo || '').trim();
+                    recordStudentActivity(user, req, section, actType, {
+                        currentView,
+                        currentDetail,
+                        isActiveTab,
+                        deviceInfo
+                    });
+                    // Deliver any queued live alerts from Super Admin
+                    const freshRoster = readRoster();
+                    const acc = (freshRoster.accounts || []).find(a => a.userId === user.userId || a.canonicalEmail === user.canonicalEmail);
+                    if (acc && Array.isArray(acc.pendingAlerts) && acc.pendingAlerts.length > 0) {
+                        deliveredAlerts = acc.pendingAlerts.slice(0, 5);
+                        acc.pendingAlerts = [];
+                        writeRoster(freshRoster);
+                    }
                 }
                 res.statusCode = 200;
-                res.end(JSON.stringify({ success: true, ok: true, timestamp: new Date().toISOString() }));
+                res.end(JSON.stringify({
+                    success: true,
+                    ok: true,
+                    alerts: deliveredAlerts,
+                    timestamp: new Date().toISOString()
+                }));
                 return;
             }
 
@@ -832,11 +868,15 @@ module.exports = async function studentRosterHandler(req, res) {
                 }
                 if (account.accountStatus === 'suspended') {
                     console.info('[BPG Auth SIGN_IN] rejected', { reason: 'account_suspended', userId: account.userId });
+                    const reasonText = String(account.suspensionReason || '').trim();
                     res.statusCode = 403;
                     res.end(JSON.stringify({
                         success: false,
                         code: 'ACCOUNT_SUSPENDED',
-                        error: 'Your account has been suspended by an administrator. Please contact BPG EDUCARE support.'
+                        suspensionReason: reasonText,
+                        error: reasonText
+                            ? `Your account has been suspended: ${reasonText}`
+                            : 'Your account has been suspended by an administrator. Please contact BPG EDUCARE support.'
                     }));
                     return;
                 }

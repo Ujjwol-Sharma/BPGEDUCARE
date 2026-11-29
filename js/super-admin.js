@@ -130,21 +130,46 @@ function renderAllSaViews() {
     renderSaSystemControls();
 }
 
+function formatSaPlanBadge(plan) {
+    const p = String(plan || 'free').toLowerCase();
+    const label = p === 'diamond' ? 'Topper' : (p === 'gold' ? 'Padandas' : (p === 'note' ? 'Note' : 'Free'));
+    return `<span class="sa-plan-badge ${p}">${label}</span>`;
+}
+
 function renderSaLiveOnline() {
     const mount = document.getElementById('saLiveOnlineMount');
     if (!mount || !SA_DATA) return;
     const online = (SA_DATA.accounts || []).filter(a => a.isOnline);
     if (online.length === 0) {
-        mount.innerHTML = '<div style="padding:14px; font-size:0.84rem; color:var(--adm-text-muted);">No students currently active in the last 3 minutes.</div>';
+        mount.innerHTML = '<div style="padding:14px; font-size:0.84rem; color:var(--adm-text-muted);">No students currently active in the last 60 seconds. Active students appear here automatically within seconds.</div>';
         return;
     }
-    mount.innerHTML = `<div class="adm-table-wrap"><table class="adm-table"><thead><tr><th>Student</th><th>Live Location / Action</th><th>Online Duration</th><th>Device &amp; IP</th></tr></thead><tbody>
-        ${online.map(a => `<tr>
-            <td><span class="sa-online-dot"></span><strong>${saEsc(a.name)}</strong> <small>@${saEsc(a.username)}</small><br><small style="color:var(--adm-text-muted);">${saEsc(a.grade || a.classKey)} · ${saEsc(a.plan || 'free')}</small></td>
-            <td><strong>${saEsc(a.currentSection || 'Active on Portal')}</strong></td>
-            <td><span class="adm-status-pill open">${formatSaDuration(a.onlineDurationSeconds)}</span></td>
-            <td style="font-size:0.76rem;">${saEsc(a.deviceInfo || 'Unknown')}<br><code>${saEsc(a.ipAddress || '—')}</code></td>
-        </tr>`).join('')}
+    mount.innerHTML = `<div class="adm-table-wrap"><table class="adm-table"><thead><tr><th>Student &amp; Plan</th><th>Live Activity</th><th>Status</th><th>Device &amp; IP</th><th>Online For</th><th>Quick Actions</th></tr></thead><tbody>
+        ${online.map(a => {
+            const uid = saEsc(a.userId);
+            const liveText = a.currentView && a.currentDetail
+                ? `${a.currentView} → ${a.currentDetail}`
+                : (a.currentSection || a.currentView || 'Active on Portal');
+            const isIdle = a.tabStatus === 'Idle';
+            return `<tr>
+                <td>
+                    <div><span class="sa-pulse-dot"></span><strong>${saEsc(a.name)}</strong> <small>@${saEsc(a.username)}</small></div>
+                    <small style="color:var(--adm-text-muted);">${saEsc(a.email)}</small><br>
+                    <small>${saEsc(a.grade || a.classKey)}</small> ${formatSaPlanBadge(a.plan)}
+                </td>
+                <td><span class="sa-live-pill"><i class="fa-solid fa-bolt" aria-hidden="true"></i> ${saEsc(liveText)}</span></td>
+                <td><span class="sa-status-badge ${isIdle ? 'idle' : 'active'}">${isIdle ? 'Idle' : 'Active'}</span></td>
+                <td style="font-size:0.76rem;">${saEsc(a.deviceInfo || 'Unknown')}<br><code>${saEsc(a.ipAddress || '—')}</code></td>
+                <td><span class="adm-status-pill open">${formatSaDuration(a.onlineDurationSeconds)}</span></td>
+                <td>
+                    <div class="sa-action-bar">
+                        <button type="button" class="sa-btn-mini primary" onclick="openSaInspector('${uid}')">Inspect</button>
+                        <button type="button" class="sa-btn-mini" onclick="saSendLiveAlertPrompt('${uid}', '${saEsc(a.username)}')">Send Live Alert</button>
+                        <button type="button" class="sa-btn-mini danger" onclick="saPostAction('FORCE_LOGOUT_USER', { userId: '${uid}' })">Force Logout</button>
+                    </div>
+                </td>
+            </tr>`;
+        }).join('')}
     </tbody></table></div>`;
 }
 
@@ -153,13 +178,13 @@ function renderSaKpis() {
     if (!mount || !SA_DATA?.stats) return;
     const s = SA_DATA.stats;
     mount.innerHTML = `
-        <div class="sa-kpi-card"><div class="sa-kpi-label">Total Users</div><div class="sa-kpi-val">${s.totalUsers}</div></div>
-        <div class="sa-kpi-card"><div class="sa-kpi-label">Online Now</div><div class="sa-kpi-val" style="color:#16a34a;">${s.onlineNow}</div></div>
-        <div class="sa-kpi-card"><div class="sa-kpi-label">OTP Verified</div><div class="sa-kpi-val">${s.otpVerifiedCount} / ${s.totalUsers}</div></div>
-        <div class="sa-kpi-card"><div class="sa-kpi-label">Terms Accepted</div><div class="sa-kpi-val">${s.termsAcceptedCount} / ${s.totalUsers}</div></div>
-        <div class="sa-kpi-card"><div class="sa-kpi-label">Note / Padandas / Topper</div><div class="sa-kpi-val">${s.noteCount || 0} / ${s.padandasCount} / ${s.topperCount}</div></div>
+        <div class="sa-kpi-card"><div class="sa-kpi-label"><span class="sa-pulse-dot"></span>Online Right Now</div><div class="sa-kpi-val" style="color:#16a34a;">${s.onlineNow || 0}</div></div>
+        <div class="sa-kpi-card"><div class="sa-kpi-label">Reading PDFs Now</div><div class="sa-kpi-val" style="color:#4f46e5;">${s.readingPdfsNow || 0}</div></div>
+        <div class="sa-kpi-card"><div class="sa-kpi-label">In Mock Tests Now</div><div class="sa-kpi-val" style="color:#0284c7;">${s.inMockTestsNow || 0}</div></div>
+        <div class="sa-kpi-card"><div class="sa-kpi-label">On Checkout Now</div><div class="sa-kpi-val" style="color:#d97706;">${s.onCheckoutNow || 0}</div></div>
+        <div class="sa-kpi-card"><div class="sa-kpi-label">Total Students</div><div class="sa-kpi-val">${s.totalUsers || 0}</div></div>
+        <div class="sa-kpi-card"><div class="sa-kpi-label">Note / Padandas / Topper</div><div class="sa-kpi-val">${s.noteCount || 0} / ${s.padandasCount || 0} / ${s.topperCount || 0}</div></div>
         <div class="sa-kpi-card"><div class="sa-kpi-label">Fraud Flagged</div><div class="sa-kpi-val" style="color:${(s.fraudFlaggedCount || 0) > 0 ? '#dc2626' : 'inherit'};">${s.fraudFlaggedCount || 0}</div></div>
-        <div class="sa-kpi-card"><div class="sa-kpi-label">Scheduled Queue</div><div class="sa-kpi-val">${s.scheduledCount}</div></div>
     `;
 }
 
@@ -243,11 +268,11 @@ function renderSaUsersTable() {
                 </td>
                 <td>
                     <div class="sa-action-bar">
+                        <button type="button" class="sa-btn-mini primary" onclick="openSaInspector('${uid}')">Inspect</button>
+                        <button type="button" class="sa-btn-mini" onclick="saSendLiveAlertPrompt('${uid}', '${saEsc(a.username)}')">Live Alert</button>
                         <button type="button" class="sa-btn-mini" onclick="saPostAction('FORCE_LOGOUT_USER', { userId: '${uid}' })">Force Logout</button>
-                        <button type="button" class="sa-btn-mini primary" onclick="saSetTempPassword('${uid}', '${saEsc(a.username)}')">Temp Password</button>
-                        <button type="button" class="sa-btn-mini" onclick="saPostAction('FORCE_PASSWORD_RESET', { userId: '${uid}' })">Force Reset</button>
-                        <button type="button" class="sa-btn-mini" onclick="saPostAction('SEND_RESET_OTP', { userId: '${uid}' })">Send Reset OTP</button>
-                        <button type="button" class="sa-btn-mini ${isSusp ? '' : 'danger'}" onclick="saUpdateUser('${uid}', { accountStatus: '${isSusp ? 'active' : 'suspended'}' })">${isSusp ? 'Unsuspend' : 'Suspend'}</button>
+                        <button type="button" class="sa-btn-mini" onclick="saSetTempPassword('${uid}', '${saEsc(a.username)}')">Temp Pwd</button>
+                        <button type="button" class="sa-btn-mini ${isSusp ? '' : 'danger'}" onclick="saToggleSuspend('${uid}', '${saEsc(a.username)}', ${isSusp})">${isSusp ? 'Unsuspend' : 'Suspend'}</button>
                         <button type="button" class="sa-btn-mini danger" onclick="saDeleteUser('${uid}', '${saEsc(a.username)}')">Delete</button>
                     </div>
                 </td>
@@ -288,8 +313,248 @@ async function saSetTempPassword(userId, username) {
 }
 
 async function saDeleteUser(userId, username) {
-    if (!confirm(`Permanently DELETE @${username}? This cannot be undone.`)) return;
-    return saPostAction('DELETE_USER', { userId });
+    const typed = prompt(`SAFEGUARD: Type "${username}" to permanently DELETE @${username}. This cannot be undone:`, '');
+    if (typed === null) return;
+    if (typed.trim().toLowerCase() !== String(username || '').trim().toLowerCase()) {
+        saToast('Username did not match — deletion cancelled.', 'error');
+        return;
+    }
+    const res = await saPostAction('DELETE_USER', { userId });
+    if (res && res.ok) closeSaInspector();
+}
+
+async function saToggleSuspend(userId, username, currentlySuspended) {
+    if (currentlySuspended) {
+        await saUpdateUser(userId, { accountStatus: 'active', suspensionReason: '' });
+    } else {
+        const reason = prompt(`Suspend @${username}. Enter reason shown if they try to log in:`, 'Violation of BPG EDUCARE Terms & Conditions');
+        if (reason === null) return;
+        await saUpdateUser(userId, { accountStatus: 'suspended', suspensionReason: reason.trim() });
+    }
+    if (saInspectorUserId === userId) openSaInspector(userId);
+}
+
+async function saSendLiveAlertPrompt(userId, username) {
+    const title = prompt(`Live Pop-Up Title for @${username}:`, 'Notice from BPG EDUCARE Admin');
+    if (title === null) return;
+    const message = prompt(`Message to show live on @${username}'s screen:`, '');
+    if (!message || !message.trim()) return;
+    await saPostAction('SEND_LIVE_ALERT', { userId, title: title.trim(), message: message.trim() });
+}
+
+let saInspectorUserId = '';
+let saInspectorData = null;
+
+function closeSaInspector() {
+    saInspectorUserId = '';
+    document.getElementById('saInspectorDrawer')?.classList.remove('open');
+}
+
+async function openSaInspector(userId) {
+    saInspectorUserId = userId;
+    const drawer = document.getElementById('saInspectorDrawer');
+    const body = document.getElementById('saInspectorBody');
+    const title = document.getElementById('saInspectorTitle');
+    const sub = document.getElementById('saInspectorSubtitle');
+    if (!drawer || !body) return;
+    drawer.classList.add('open');
+    body.innerHTML = '<div style="padding:28px; text-align:center; color:var(--adm-text-muted);"><i class="fa-solid fa-spinner fa-spin"></i> Loading complete user telemetry...</div>';
+    try {
+        const res = await fetch('/api/super-admin', {
+            method: 'POST',
+            headers: saHeaders(),
+            body: JSON.stringify({ action: 'INSPECT_USER', userId })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok || !data.account) throw new Error(data.error || 'Could not inspect user.');
+        saInspectorData = data;
+        if (title) title.textContent = `${data.account.name} (@${data.account.username})`;
+        if (sub) sub.textContent = `${data.account.email} · ${data.account.userId}`;
+        renderSaInspectorBody();
+    } catch (err) {
+        body.innerHTML = `<div style="padding:20px; color:#dc2626;">${saEsc(err.message)}</div>`;
+    }
+}
+
+function renderSaInspectorBody() {
+    const body = document.getElementById('saInspectorBody');
+    if (!body || !saInspectorData?.account) return;
+    const a = saInspectorData.account;
+    const pays = Array.isArray(saInspectorData.payments) ? saInspectorData.payments : [];
+    const attempts = Array.isArray(saInspectorData.mockAttempts) ? saInspectorData.mockAttempts : [];
+    const uid = saEsc(a.userId);
+    const isSusp = a.accountStatus === 'suspended';
+    const expiryDateVal = a.planExpiresAt ? String(a.planExpiresAt).slice(0, 10) : '';
+
+    body.innerHTML = `
+        <div class="sa-drawer-section">
+            <h4>Account Overview</h4>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:8px; font-size:0.8rem;">
+                <div><strong>Status:</strong> <span style="color:${isSusp ? '#dc2626' : '#16a34a'}; font-weight:700;">${isSusp ? 'Suspended' : 'Active'}</span>${a.isOnline ? ` · <span style="color:#16a34a;">Online (${formatSaDuration(a.onlineDurationSeconds)})</span>` : ''}</div>
+                <div><strong>Auth Provider:</strong> ${saEsc(a.authProvider || 'Gmail')}</div>
+                <div><strong>OTP Verified:</strong> ${a.otpVerified ? 'Yes' : 'No'}</div>
+                <div><strong>Terms:</strong> ${a.termsAccepted ? `Accepted (${saEsc(a.termsVersion || 'v1')})` : 'Pending'}</div>
+                <div><strong>Last Login:</strong> ${a.lastLoginAt ? new Date(a.lastLoginAt).toLocaleString() : '—'}</div>
+                <div><strong>Device &amp; IP:</strong> ${saEsc(a.deviceInfo || 'Unknown')} · <code>${saEsc(a.ipAddress || '—')}</code></div>
+                <div><strong>Fake Strikes:</strong> <strong style="color:${a.fakePaymentStrikes > 0 ? '#dc2626' : 'inherit'};">${a.fakePaymentStrikes || 0}/3</strong>${a.paymentBlocked ? ' (BLOCKED)' : ''}</div>
+                <div><strong>Live Now:</strong> ${saEsc(a.currentSection || 'Idle')}</div>
+            </div>
+            ${a.suspensionReason ? `<div style="margin-top:8px; padding:8px 10px; border-radius:8px; background:rgba(220,38,38,0.1); color:#dc2626; font-size:0.8rem;"><strong>Suspension Reason:</strong> ${saEsc(a.suspensionReason)}</div>` : ''}
+        </div>
+
+        <div class="sa-drawer-section">
+            <h4>Instant Plan, Expiry &amp; Access Controls</h4>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(145px, 1fr)); gap:8px; margin-bottom:10px;">
+                <div>
+                    <label class="adm-label">Plan</label>
+                    <select id="saInspPlan" class="adm-select">
+                        <option value="free" ${a.plan === 'free' ? 'selected' : ''}>Free</option>
+                        <option value="note" ${a.plan === 'note' ? 'selected' : ''}>Note (Rs. 500)</option>
+                        <option value="gold" ${a.plan === 'gold' ? 'selected' : ''}>Padandas (Rs. 1,999)</option>
+                        <option value="diamond" ${a.plan === 'diamond' ? 'selected' : ''}>Topper (Rs. 2,999)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="adm-label">Class</label>
+                    <select id="saInspClass" class="adm-select">
+                        <option value="class-12" ${a.classKey === 'class-12' ? 'selected' : ''}>Class 12</option>
+                        <option value="class-11" ${a.classKey === 'class-11' ? 'selected' : ''}>Class 11</option>
+                        <option value="after-12" ${a.classKey === 'after-12' ? 'selected' : ''}>IOE</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="adm-label">Plan Expiry Date</label>
+                    <input type="date" id="saInspExpiry" class="adm-input" value="${saEsc(expiryDateVal)}">
+                </div>
+            </div>
+            <div style="display:flex; gap:14px; flex-wrap:wrap; align-items:center; margin-bottom:12px; font-size:0.82rem;">
+                <label style="cursor:pointer;"><input type="checkbox" id="saInspIoe" ${a.ioeAccess || a.plan === 'diamond' ? 'checked' : ''}> IOE Access</label>
+                <label style="cursor:pointer;"><input type="checkbox" id="saInspOtp" ${a.otpVerified ? 'checked' : ''}> OTP Verified</label>
+                <button type="button" class="btn-adm-dark" style="padding:6px 14px; font-size:0.8rem;" onclick="saveSaInspectorProfile('${uid}')">Save Changes</button>
+            </div>
+            <div class="sa-action-bar">
+                <button type="button" class="sa-btn-mini primary" onclick="saSendLiveAlertPrompt('${uid}', '${saEsc(a.username)}')">Send Live Alert / Pop-Up</button>
+                <button type="button" class="sa-btn-mini" onclick="saSetTempPassword('${uid}', '${saEsc(a.username)}')">Set Temp One-Time Password</button>
+                <button type="button" class="sa-btn-mini" onclick="saPostAction('SEND_RESET_OTP', { userId: '${uid}' })">Send Reset OTP</button>
+                <button type="button" class="sa-btn-mini" onclick="saPostAction('FORCE_PASSWORD_RESET', { userId: '${uid}' })">Force Password Reset</button>
+                <button type="button" class="sa-btn-mini" onclick="saPostAction('FORCE_LOGOUT_USER', { userId: '${uid}' })">Force Logout</button>
+                <button type="button" class="sa-btn-mini" onclick="saPostAction('RESET_PAYMENT_STRIKES', { userId: '${uid}' }).then(() => openSaInspector('${uid}'))">Reset Strikes</button>
+                <button type="button" class="sa-btn-mini ${isSusp ? '' : 'danger'}" onclick="saToggleSuspend('${uid}', '${saEsc(a.username)}', ${isSusp})">${isSusp ? 'Unsuspend' : 'Suspend / Ban'}</button>
+                <button type="button" class="sa-btn-mini danger" onclick="saDeleteUser('${uid}', '${saEsc(a.username)}')">Delete Account</button>
+            </div>
+        </div>
+
+        <div class="sa-drawer-section">
+            <h4>Complete Activity &amp; Audit Timeline</h4>
+            <div style="display:flex; gap:8px; margin-bottom:10px; flex-wrap:wrap;">
+                <input type="search" id="saTimelineSearch" class="adm-input" style="flex:1; min-width:160px; padding:6px 10px; font-size:0.8rem;" placeholder="Search timeline..." oninput="renderSaInspectorTimeline()">
+                <select id="saTimelineCat" class="adm-select" style="width:auto; padding:6px 10px; font-size:0.8rem;" onchange="renderSaInspectorTimeline()">
+                    <option value="all">All Events</option>
+                    <option value="pdf">PDFs</option>
+                    <option value="mock">Mock Tests</option>
+                    <option value="payment">Payments</option>
+                    <option value="protection">Protection Shields</option>
+                    <option value="audit">Admin / Auth Audit</option>
+                </select>
+            </div>
+            <div id="saInspectorTimelineMount" style="max-height:240px; overflow-y:auto;"></div>
+        </div>
+
+        <div class="sa-drawer-section">
+            <h4>Mock Test Attempts (${attempts.length})</h4>
+            ${attempts.length === 0 ? '<div style="font-size:0.8rem; color:var(--adm-text-muted);">No mock test attempts recorded.</div>' : `
+                <div class="adm-table-wrap"><table class="adm-table"><thead><tr><th>Test</th><th>Score</th><th>Status</th><th>Date</th></tr></thead><tbody>
+                    ${attempts.map(m => `<tr><td>${saEsc(m.testTitle)}</td><td><strong>${m.score}/${m.total} (${m.percentage}%)</strong></td><td>${m.submitted ? 'Submitted' : 'In Progress'}</td><td><small>${m.submittedAt ? new Date(m.submittedAt).toLocaleString() : '—'}</small></td></tr>`).join('')}
+                </tbody></table></div>
+            `}
+        </div>
+
+        <div class="sa-drawer-section">
+            <h4>Payment &amp; Receipt History (${pays.length})</h4>
+            ${pays.length === 0 ? '<div style="font-size:0.8rem; color:var(--adm-text-muted);">No payment orders on record for this user.</div>' : `
+                <div class="adm-table-wrap"><table class="adm-table"><thead><tr><th>Order / Token</th><th>Plan &amp; Amt</th><th>Tx Code</th><th>Status</th><th>Receipt</th></tr></thead><tbody>
+                    ${pays.map(p => `<tr>
+                        <td><code>${saEsc(p.orderId || p.id)}</code>${p.verifyToken ? `<br><code style="color:#4f46e5;">${saEsc(p.verifyToken)}</code>` : ''}</td>
+                        <td>${saEsc(p.planLabel || p.planName)} · <strong>${saEsc(p.amount)}</strong></td>
+                        <td><code>${saEsc(p.txCode || p.transactionId || '—')}</code></td>
+                        <td>${saEsc(p.status)}${p.flaggedFake ? ' <strong style="color:#dc2626;">(FAKE)</strong>' : ''}</td>
+                        <td>${p.receiptImage ? `<a href="${p.receiptImage}" target="_blank" rel="noopener" class="sa-btn-mini">View Receipt</a>` : '—'}</td>
+                    </tr>`).join('')}
+                </tbody></table></div>
+            `}
+        </div>
+    `;
+    renderSaInspectorTimeline();
+}
+
+function renderSaInspectorTimeline() {
+    const mount = document.getElementById('saInspectorTimelineMount');
+    if (!mount || !saInspectorData?.account) return;
+    const a = saInspectorData.account;
+    const q = (document.getElementById('saTimelineSearch')?.value || '').trim().toLowerCase();
+    const cat = document.getElementById('saTimelineCat')?.value || 'all';
+    const combined = [
+        ...(Array.isArray(a.activityLog) ? a.activityLog.map(x => ({ at: x.at, cat: x.type || 'view', title: x.section || x.view || 'Activity', meta: `${x.device || ''} · ${x.ip || ''}` })) : []),
+        ...(Array.isArray(a.auditLog) ? a.auditLog.map(x => ({ at: x.timestamp, cat: 'audit', title: `[${x.action}] ${x.details}`, meta: x.actor || 'System' })) : [])
+    ].sort((x, y) => Date.parse(y.at || 0) - Date.parse(x.at || 0));
+
+    const filtered = combined.filter(ev => {
+        if (cat !== 'all') {
+            const hay = `${ev.cat} ${ev.title}`.toLowerCase();
+            if (cat === 'pdf' && !/pdf|concept|key points|practice/.test(hay)) return false;
+            if (cat === 'mock' && !/mock/.test(hay)) return false;
+            if (cat === 'payment' && !/pay|order|strike/.test(hay)) return false;
+            if (cat === 'protection' && !/shield|screenshot|capture|protection/.test(hay)) return false;
+            if (cat === 'audit' && ev.cat !== 'audit') return false;
+        }
+        if (q && !`${ev.title} ${ev.meta}`.toLowerCase().includes(q)) return false;
+        return true;
+    });
+
+    if (filtered.length === 0) {
+        mount.innerHTML = '<div style="font-size:0.8rem; color:var(--adm-text-muted); padding:8px 0;">No matching timeline events.</div>';
+        return;
+    }
+    mount.innerHTML = filtered.slice(0, 50).map(ev => `
+        <div style="padding:7px 0; border-bottom:1px dashed var(--adm-border); font-size:0.78rem;">
+            <div><strong>${saEsc(ev.title)}</strong></div>
+            <div style="color:var(--adm-text-muted); font-size:0.72rem;">${ev.at ? new Date(ev.at).toLocaleString() : ''} &middot; ${saEsc(ev.meta)}</div>
+        </div>
+    `).join('');
+}
+
+async function saveSaInspectorProfile(userId) {
+    const plan = document.getElementById('saInspPlan')?.value;
+    const classKey = document.getElementById('saInspClass')?.value;
+    const rawExp = document.getElementById('saInspExpiry')?.value || '';
+    const planExpiresAt = rawExp ? new Date(rawExp + 'T23:59:59+05:45').toISOString() : '';
+    const ioeAccess = Boolean(document.getElementById('saInspIoe')?.checked);
+    const otpVerified = Boolean(document.getElementById('saInspOtp')?.checked);
+    await saUpdateUser(userId, { plan, classKey, planExpiresAt, ioeAccess, otpVerified });
+    await openSaInspector(userId);
+}
+
+function exportSaUsersCsv() {
+    const list = Array.isArray(SA_DATA?.accounts) ? SA_DATA.accounts : [];
+    if (!list.length) { saToast('No users to export.', 'error'); return; }
+    const headers = ['UserId', 'Name', 'Username', 'Email', 'Class', 'Plan', 'IOEAccess', 'OTPVerified', 'TermsAccepted', 'Status', 'FakeStrikes', 'OnlineNow', 'CurrentSection', 'Device', 'IP', 'LastActiveAt'];
+    const escCsv = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
+    const rows = list.map(a => [
+        a.userId, a.name, a.username, a.email, a.grade || a.classKey, a.plan,
+        a.ioeAccess ? 'YES' : 'NO', a.otpVerified ? 'YES' : 'NO', a.termsAccepted ? 'YES' : 'NO',
+        a.accountStatus || 'active', a.fakePaymentStrikes || 0, a.isOnline ? 'ONLINE' : 'OFFLINE',
+        a.currentSection || '', a.deviceInfo || '', a.ipAddress || '', a.lastActiveAt || ''
+    ].map(escCsv).join(','));
+    const blob = new Blob([[headers.join(','), ...rows].join('\n')], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `bpg-superadmin-users-${new Date().toISOString().slice(0, 10)}.csv`;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    URL.revokeObjectURL(url);
+    saToast('Exported Users & Activity CSV.');
 }
 
 function renderSaAdmins() {
