@@ -1,6 +1,6 @@
 {
-  "revision": 1288,
-  "lastUpdated": "2026-11-29T17:39:58.662Z",
+  "revision": 1292,
+  "lastUpdated": "2026-11-29T17:40:06.489Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6656,20 +6656,56 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T17:39:58.662Z",
+      "lastActiveAt": "2026-11-29T17:40:06.489Z",
       "onlineSinceAt": "2026-11-29T17:34:00.188Z",
       "currentView": "Grade XII → Unit 01 Algebra",
       "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
+      "currentSection": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Windows",
+      "deviceInfo": "Chrome on Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:40:06.489Z",
+          "type": "pdf_view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
+        {
+          "at": "2026-11-29T17:40:06.480Z",
+          "type": "view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
+        {
+          "at": "2026-11-29T17:39:59.556Z",
+          "type": "pdf_view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
+        {
+          "at": "2026-11-29T17:39:59.544Z",
+          "type": "view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T17:39:58.662Z",
           "type": "view",
@@ -7133,13 +7169,6 @@
           "at": "2026-11-29T16:50:07.442Z",
           "type": "view",
           "section": "Viewing CLASS-12 Lesson",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:50:06.206Z",
-          "type": "heartbeat",
-          "section": "Grade XII Mathematics · notes",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
