@@ -1,6 +1,6 @@
 {
-  "revision": 1310,
-  "lastUpdated": "2026-11-29T17:49:38.426Z",
+  "revision": 1311,
+  "lastUpdated": "2026-11-29T17:49:39.814Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -7403,20 +7403,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T17:49:38.426Z",
+      "lastActiveAt": "2026-11-29T17:49:39.813Z",
       "onlineSinceAt": "2026-11-29T17:49:24.002Z",
       "currentView": "IOE (Entrance Prep) Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
+      "currentSection": "Viewing AFTER-12 Lesson",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · macOS",
+      "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:49:39.813Z",
+          "type": "view",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "Viewing AFTER-12 Lesson",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T17:49:38.426Z",
           "type": "heartbeat",
