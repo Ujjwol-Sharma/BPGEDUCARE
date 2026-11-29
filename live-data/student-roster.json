@@ -1,6 +1,6 @@
 {
-  "revision": 1249,
-  "lastUpdated": "2026-11-29T17:35:21.336Z",
+  "revision": 1250,
+  "lastUpdated": "2026-11-29T17:35:28.790Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6656,11 +6656,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T17:35:20.194Z",
+      "lastActiveAt": "2026-11-29T17:35:28.790Z",
       "onlineSinceAt": "2026-11-29T17:34:00.188Z",
-      "currentView": "Grade XII → Unit 01 Algebra",
-      "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
+      "currentView": "IOE (Entrance Prep) Mathematics · notes",
+      "currentDetail": "",
+      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -6670,6 +6670,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:35:28.790Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T17:35:20.194Z",
           "type": "heartbeat",
