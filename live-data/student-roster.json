@@ -1,6 +1,6 @@
 {
-  "revision": 1156,
-  "lastUpdated": "2026-11-29T16:47:38.273Z",
+  "revision": 1157,
+  "lastUpdated": "2026-11-29T16:47:43.986Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6430,11 +6430,18 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T16:47:38.273Z",
-      "currentSection": "Viewing CLASS-12 Lesson",
+      "lastActiveAt": "2026-11-29T16:47:43.986Z",
+      "currentSection": "Viewing CLASS-12 PDF",
       "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-11-29T16:47:43.986Z",
+          "type": "view",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T16:47:38.273Z",
           "type": "view",
@@ -6552,12 +6559,6 @@
         {
           "at": "2026-11-27T16:31:18.341Z",
           "section": "Grade XII Mathematics · mocktests",
-          "device": "Chrome on iPhone",
-          "ip": "27.34.73.64"
-        },
-        {
-          "at": "2026-11-27T16:30:24.361Z",
-          "section": "Viewing CLASS-12 PDF",
           "device": "Chrome on iPhone",
           "ip": "27.34.73.64"
         }
