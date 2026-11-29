@@ -1,6 +1,6 @@
 {
-  "revision": 979,
-  "lastUpdated": "2026-11-29T15:08:50.351Z",
+  "revision": 981,
+  "lastUpdated": "2026-11-29T15:08:57.713Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795964932304_oeng",
+      "timestamp": "2026-11-29T15:08:52.304Z",
+      "userId": "usr_f68f2b73b1ca",
+      "email": "swastikasapkota2009@gmail.com",
+      "actor": "Swastika Sapkota (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795964924403_xzrz",
       "timestamp": "2026-11-29T15:08:44.403Z",
@@ -979,18 +988,58 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Sahara Chhetri: payment ORD-1795736888565-EDFB9A marked FAILED"
-    },
-    {
-      "id": "raud_1795777329780_sqci",
-      "timestamp": "2026-11-27T11:02:09.780Z",
-      "userId": "usr_dd922bb65199",
-      "email": "suryanshkc123@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Suryansh: payment ORD-1795743681387-DD3319 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_f68f2b73b1ca",
+      "name": "Swastika Sapkota",
+      "username": "swastika",
+      "email": "swastikasapkota2009@gmail.com",
+      "canonicalEmail": "swastikasapkota2009@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T15:08:52.249Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$f9a910baa901e563b327b6d16039c6b9$83cf638e267ec0470b5aeaceeb8fdd99756cc6f76c69612771d32c179ac932828b4c8dc29bc3fa47e6e88a00be8456c1b3d6adbc9ff2c649d275e025f9ffeb1c",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T15:08:52.249Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_daf7a92d3a11f173459b7915",
+      "lastLoginAt": "2026-11-29T15:08:52.249Z",
+      "lastActiveAt": "2026-11-29T15:08:52.249Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "203.9.211.225",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T15:08:52.304Z",
+      "lastModifiedBy": "Swastika Sapkota (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795964932304_xrnl",
+          "timestamp": "2026-11-29T15:08:52.304Z",
+          "actor": "Swastika Sapkota (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_8b53205a2ff4",
       "name": "Sneha Jaisi",
@@ -1021,11 +1070,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_3d64a5e55fa37fe3d3e610f1",
       "lastLoginAt": "2026-11-29T15:08:44.339Z",
-      "lastActiveAt": "2026-11-29T15:08:50.351Z",
-      "currentSection": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-11-29T15:08:57.713Z",
+      "currentSection": "Viewing Posts (news)",
       "deviceInfo": "Chrome on Android",
       "ipAddress": "27.34.72.168",
       "activityLog": [
+        {
+          "at": "2026-11-29T15:08:57.713Z",
+          "section": "Viewing Posts (news)",
+          "device": "Chrome on Android",
+          "ip": "27.34.72.168"
+        },
         {
           "at": "2026-11-29T15:08:50.351Z",
           "section": "Grade XII Mathematics · notes",
