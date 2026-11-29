@@ -1,6 +1,6 @@
 {
-  "revision": 1147,
-  "lastUpdated": "2026-11-29T16:45:22.508Z",
+  "revision": 1148,
+  "lastUpdated": "2026-11-29T16:45:58.902Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6176,6 +6176,13 @@
       "ipAddress": "27.34.72.165",
       "activityLog": [
         {
+          "at": "2026-11-29T16:45:58.874Z",
+          "type": "payment",
+          "section": "Submitted Payment BPG-2026-00101 (Topper · Rs. 2,999)",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
+        {
           "at": "2026-11-29T16:44:07.571Z",
           "type": "pdf_page",
           "section": "Viewing Unit 03 Analytic Geometry → 1.1 Circle (Concept PDF) · Page 1/6",
@@ -6307,20 +6314,20 @@
           "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF) · Page 2/25",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:41:38.359Z",
-          "type": "pdf_page",
-          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF) · Page 1/25",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
         }
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-11-29T12:18:42.455Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-11-29T16:45:58.902Z",
+      "lastModifiedBy": "Creative Chess Club (Student)",
       "auditLog": [
+        {
+          "id": "aud_1795970758902_42sa",
+          "timestamp": "2026-11-29T16:45:58.902Z",
+          "actor": "Creative Chess Club (Student)",
+          "action": "PAYMENT_PROOF_SUBMITTED",
+          "details": "Order BPG-2026-00101 [VRF-WWVS7C] (Topper, Rs. 2,999, eSewa, TxCode 12222020) submitted with receipt"
+        },
         {
           "id": "aud_1795954722455_noto",
           "timestamp": "2026-11-29T12:18:42.455Z",
