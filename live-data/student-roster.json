@@ -1,6 +1,6 @@
 {
-  "revision": 1187,
-  "lastUpdated": "2026-11-29T16:50:48.012Z",
+  "revision": 1189,
+  "lastUpdated": "2026-11-29T16:50:56.286Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6430,11 +6430,25 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T16:50:48.012Z",
-      "currentSection": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF) · Page 1/25",
+      "lastActiveAt": "2026-11-29T16:50:56.286Z",
+      "currentSection": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
       "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-11-29T16:50:56.286Z",
+          "type": "pdf_view",
+          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
+        {
+          "at": "2026-11-29T16:50:56.280Z",
+          "type": "view",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T16:50:48.012Z",
           "type": "pdf_page",
@@ -6556,18 +6570,6 @@
           "section": "Grade XII Mathematics · mocktests",
           "device": "Chrome on macOS",
           "ip": "27.34.73.78"
-        },
-        {
-          "at": "2026-11-29T12:17:47.754Z",
-          "section": "Grade XII Mathematics · notes",
-          "device": "Chrome on macOS",
-          "ip": "27.34.73.78"
-        },
-        {
-          "at": "2026-11-28T03:29:49.441Z",
-          "section": "Grade XII Mathematics · notes",
-          "device": "Chrome on iPhone",
-          "ip": "27.34.73.17"
         }
       ],
       "readNotificationIds": [
