@@ -1,6 +1,6 @@
 {
-  "revision": 1094,
-  "lastUpdated": "2026-11-29T15:56:55.891Z",
+  "revision": 1095,
+  "lastUpdated": "2026-11-29T16:04:27.644Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795968267644_dyeu",
+      "timestamp": "2026-11-29T16:04:27.644Z",
+      "userId": "usr_00deae4b514c",
+      "email": "thapasonakshi77@gmail.com",
+      "actor": "Sonakshi Thapa (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795967528088_i04n",
       "timestamp": "2026-11-29T15:52:08.088Z",
@@ -979,18 +988,58 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Sonish Diyali: payment ORD-1795698975189-827F77 marked FAILED"
-    },
-    {
-      "id": "raud_1795777358058_lmhd",
-      "timestamp": "2026-11-27T11:02:38.058Z",
-      "userId": "usr_9850039770ec",
-      "email": "rupeshbhandari071@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Rupesh Bhandari: payment ORD-1795699830157-910540 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_00deae4b514c",
+      "name": "Sonakshi Thapa",
+      "username": "sonakshith",
+      "email": "thapasonakshi77@gmail.com",
+      "canonicalEmail": "thapasonakshi77@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T16:04:27.581Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$a3540fa18cb79e4efaf8516e36873e24$978592b1cee6fb60c5473045b86f67c19fd5cccf6b618489e18b0c7b309adb6a326b6767605df1a6f1f18c895e49d44476ad994301e9d3fcc0a5ab269da6b304",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T16:04:27.581Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_8590678e66da220228fafe3a",
+      "lastLoginAt": "2026-11-29T16:04:27.581Z",
+      "lastActiveAt": "2026-11-29T16:04:27.581Z",
+      "currentSection": "",
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "45.123.223.194",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T16:04:27.644Z",
+      "lastModifiedBy": "Sonakshi Thapa (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795968267644_8jm2",
+          "timestamp": "2026-11-29T16:04:27.644Z",
+          "actor": "Sonakshi Thapa (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_64140f0f0780",
       "name": "Jahaan Upadhya",
