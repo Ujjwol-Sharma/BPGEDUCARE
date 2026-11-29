@@ -1,6 +1,6 @@
 {
-  "revision": 684,
-  "lastUpdated": "2026-11-29T02:26:17.407Z",
+  "revision": 685,
+  "lastUpdated": "2026-11-29T02:58:14.451Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795921094451_doa3",
+      "timestamp": "2026-11-29T02:58:14.451Z",
+      "userId": "usr_94f865f30dbb",
+      "email": "clodmanish@gmail.com",
+      "actor": "Manish Adhikari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795918055664_dvyc",
       "timestamp": "2026-11-29T02:07:35.664Z",
@@ -979,18 +988,58 @@
       "actor": "Yashnil (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795703611635_vu8b",
-      "timestamp": "2026-11-26T14:33:31.635Z",
-      "userId": "usr_131d502f669b",
-      "email": "shubhampoudel2010@gmail.com",
-      "actor": "Shubham (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_94f865f30dbb",
+      "name": "Manish Adhikari",
+      "username": "manu",
+      "email": "clodmanish@gmail.com",
+      "canonicalEmail": "clodmanish@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T02:58:14.392Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$03c5c7ea9c346f84f67438e568244594$e9ac6e3aa7955ae78ba4a56646680a776477c9cc9c4695888a30f12f7531212ea86b7b8cd1ebac6cd155aab57dd95b0024e579868a6c72000ca737a89205861f",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T02:58:14.392Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_b70b42d8d27d68bd93ff384f",
+      "lastLoginAt": "2026-11-29T02:58:14.392Z",
+      "lastActiveAt": "2026-11-29T02:58:14.392Z",
+      "currentSection": "",
+      "deviceInfo": "Browser on iPhone",
+      "ipAddress": "103.10.28.166",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T02:58:14.451Z",
+      "lastModifiedBy": "Manish Adhikari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795921094451_hfm0",
+          "timestamp": "2026-11-29T02:58:14.451Z",
+          "actor": "Manish Adhikari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_7987ae0f4edd",
       "name": "ayushma ojha",
