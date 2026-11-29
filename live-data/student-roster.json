@@ -1,6 +1,6 @@
 {
-  "revision": 669,
-  "lastUpdated": "2026-11-29T01:52:53.109Z",
+  "revision": 670,
+  "lastUpdated": "2026-11-29T02:07:35.664Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795918055664_dvyc",
+      "timestamp": "2026-11-29T02:07:35.664Z",
+      "userId": "usr_7987ae0f4edd",
+      "email": "ayushma.o622@gmail.com",
+      "actor": "ayushma ojha (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795917058189_xp8y",
       "timestamp": "2026-11-29T01:50:58.189Z",
@@ -979,18 +988,58 @@
       "actor": "Shubham (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 11)"
-    },
-    {
-      "id": "raud_1795703567349_r8m6",
-      "timestamp": "2026-11-26T14:32:47.349Z",
-      "userId": "usr_5a4912d722d0",
-      "email": "sambegsapakota11@gmail.com",
-      "actor": "Sambeg Sapakota (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_7987ae0f4edd",
+      "name": "ayushma ojha",
+      "username": "aaishu",
+      "email": "ayushma.o622@gmail.com",
+      "canonicalEmail": "ayushmao622@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T02:07:35.604Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$dc4bfa574858c1689dc0bd2d420e774b$70eea1f558d3bf0d3095029eb537d15769241d052d449afa11c6a480fc434cb51503809f8c009052c7538662ccb7781f16255995bde8bc5cf2521ffb09fc3219",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T02:07:35.604Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_8fc682f56fb4298942d5a82e",
+      "lastLoginAt": "2026-11-29T02:07:35.604Z",
+      "lastActiveAt": "2026-11-29T02:07:35.604Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.72.145",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T02:07:35.664Z",
+      "lastModifiedBy": "ayushma ojha (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795918055664_7a74",
+          "timestamp": "2026-11-29T02:07:35.664Z",
+          "actor": "ayushma ojha (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_6d0db921e29f",
       "name": "Sarthak Adhikari",
