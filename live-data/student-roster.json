@@ -1,6 +1,6 @@
 {
-  "revision": 1025,
-  "lastUpdated": "2026-11-29T15:18:38.391Z",
+  "revision": 1026,
+  "lastUpdated": "2026-11-29T15:26:39.794Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795965999794_o3l8",
+      "timestamp": "2026-11-29T15:26:39.794Z",
+      "userId": "usr_8166013926ed",
+      "email": "suprimpariyar426@gmail.com",
+      "actor": "Suprim Pariyar (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795965414078_twzg",
       "timestamp": "2026-11-29T15:16:54.078Z",
@@ -979,18 +988,58 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Rupesh Bhandari: payment ORD-1795702128245-20E221 marked FAILED"
-    },
-    {
-      "id": "raud_1795777344618_0mjh",
-      "timestamp": "2026-11-27T11:02:24.618Z",
-      "userId": "usr_9850039770ec",
-      "email": "rupeshbhandari071@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Rupesh Bhandari: payment ORD-1795703259902-597F85 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_8166013926ed",
+      "name": "Suprim Pariyar",
+      "username": "suprimdona0316",
+      "email": "suprimpariyar426@gmail.com",
+      "canonicalEmail": "suprimpariyar426@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T15:26:39.738Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$3bfe13db05a497afc987a87dbb60c6a3$f7a49ae290f12b23e012fca631bdc5fbfd2044e7deb1789a520854513c8c738108eb0f4c5982c9c4523a168154e050ed4b5e5c53de789321694e7f593719b826",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T15:26:39.738Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_cc8de45a5a595080858cca4a",
+      "lastLoginAt": "2026-11-29T15:26:39.738Z",
+      "lastActiveAt": "2026-11-29T15:26:39.738Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.166.100.46",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T15:26:39.794Z",
+      "lastModifiedBy": "Suprim Pariyar (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795965999794_t8p0",
+          "timestamp": "2026-11-29T15:26:39.794Z",
+          "actor": "Suprim Pariyar (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_34b4cd03314e",
       "name": "Sachin Adhikari",
