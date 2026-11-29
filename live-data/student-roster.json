@@ -1,6 +1,6 @@
 {
-  "revision": 984,
-  "lastUpdated": "2026-11-29T15:09:21.855Z",
+  "revision": 985,
+  "lastUpdated": "2026-11-29T15:10:15.861Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1070,11 +1070,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_3d64a5e55fa37fe3d3e610f1",
       "lastLoginAt": "2026-11-29T15:08:44.339Z",
-      "lastActiveAt": "2026-11-29T15:09:21.855Z",
-      "currentSection": "Viewing CLASS-12 PDF",
+      "lastActiveAt": "2026-11-29T15:10:15.861Z",
+      "currentSection": "Grade XII Mathematics · notes",
       "deviceInfo": "Chrome on Android",
       "ipAddress": "27.34.72.168",
       "activityLog": [
+        {
+          "at": "2026-11-29T15:10:15.861Z",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome on Android",
+          "ip": "27.34.72.168"
+        },
         {
           "at": "2026-11-29T15:09:21.855Z",
           "section": "Viewing CLASS-12 PDF",
