@@ -1,6 +1,6 @@
 {
-  "revision": 659,
-  "lastUpdated": "2026-11-29T01:51:03.619Z",
+  "revision": 660,
+  "lastUpdated": "2026-11-29T01:51:09.802Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1033,7 +1033,9 @@
           "ip": "113.199.234.241"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1795797749481"
+      ],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T01:50:58.189Z",
       "lastModifiedBy": "Sarthak Adhikari (Email OTP Sign-Up)",
