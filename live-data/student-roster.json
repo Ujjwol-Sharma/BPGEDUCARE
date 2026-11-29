@@ -1,6 +1,6 @@
 {
-  "revision": 799,
-  "lastUpdated": "2026-11-29T07:37:19.753Z",
+  "revision": 800,
+  "lastUpdated": "2026-11-29T07:37:31.777Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -5340,11 +5340,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_88e98837c77a30d874c3cdac",
       "lastLoginAt": "2026-11-29T07:20:54.051Z",
-      "lastActiveAt": "2026-11-29T07:37:19.753Z",
-      "currentSection": "Viewing Posts (achievements)",
+      "lastActiveAt": "2026-11-29T07:37:31.777Z",
+      "currentSection": "Viewing Posts (news)",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "113.199.232.22",
       "activityLog": [
+        {
+          "at": "2026-11-29T07:37:31.777Z",
+          "section": "Viewing Posts (news)",
+          "device": "Chrome on Windows",
+          "ip": "113.199.232.22"
+        },
         {
           "at": "2026-11-29T07:37:19.753Z",
           "section": "Viewing Posts (achievements)",
