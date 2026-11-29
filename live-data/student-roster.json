@@ -1,6 +1,6 @@
 {
-  "revision": 1172,
-  "lastUpdated": "2026-11-29T16:50:10.172Z",
+  "revision": 1176,
+  "lastUpdated": "2026-11-29T16:50:14.478Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6170,11 +6170,39 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T16:50:10.172Z",
+      "lastActiveAt": "2026-11-29T16:50:14.478Z",
       "currentSection": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T16:50:14.478Z",
+          "type": "pdf_view",
+          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
+        {
+          "at": "2026-11-29T16:50:14.472Z",
+          "type": "view",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
+        {
+          "at": "2026-11-29T16:50:12.949Z",
+          "type": "pdf_view",
+          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
+        {
+          "at": "2026-11-29T16:50:12.939Z",
+          "type": "view",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T16:50:10.172Z",
           "type": "pdf_view",
@@ -6284,34 +6312,6 @@
           "at": "2026-11-29T16:44:03.623Z",
           "type": "pdf_view",
           "section": "Viewing Unit 03 Analytic Geometry → 1.1 Circle (Concept PDF)",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:44:03.614Z",
-          "type": "view",
-          "section": "Viewing CLASS-12 PDF",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:43:57.673Z",
-          "type": "view",
-          "section": "Viewing CLASS-12 Lesson",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:43:47.589Z",
-          "type": "heartbeat",
-          "section": "Grade XII Mathematics · notes",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:43:46.277Z",
-          "type": "heartbeat",
-          "section": "Grade XII Mathematics · mocktests",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
