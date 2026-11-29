@@ -1,6 +1,6 @@
 {
-  "revision": 1301,
-  "lastUpdated": "2026-11-29T17:40:47.912Z",
+  "revision": 1302,
+  "lastUpdated": "2026-11-29T17:40:51.140Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6724,12 +6724,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T17:40:47.651Z",
+      "lastActiveAt": "2026-11-29T17:40:51.140Z",
       "onlineSinceAt": "2026-11-29T17:34:00.188Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
-      "isActiveTab": false,
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -6738,6 +6738,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:40:51.140Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T17:40:19.066Z",
           "type": "pdf_page",
@@ -7238,13 +7247,6 @@
           "at": "2026-11-29T16:50:14.472Z",
           "type": "view",
           "section": "Viewing CLASS-12 PDF",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:50:12.949Z",
-          "type": "pdf_view",
-          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
