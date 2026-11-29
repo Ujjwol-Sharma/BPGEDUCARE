@@ -1,6 +1,6 @@
 {
-  "revision": 881,
-  "lastUpdated": "2026-11-29T11:12:13.061Z",
+  "revision": 882,
+  "lastUpdated": "2026-11-29T11:12:23.039Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,11 +1021,18 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_2e928b0547d1fcb5be090a98",
       "lastLoginAt": "2026-11-29T11:12:12.992Z",
-      "lastActiveAt": "2026-11-29T11:12:12.992Z",
-      "currentSection": "",
+      "lastActiveAt": "2026-11-29T11:12:23.038Z",
+      "currentSection": "Grade XII Mathematics · notes",
       "deviceInfo": "Safari on iPhone",
       "ipAddress": "120.89.105.122",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-11-29T11:12:23.038Z",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Safari on iPhone",
+          "ip": "120.89.105.122"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T11:12:13.061Z",
