@@ -1,6 +1,6 @@
 {
-  "revision": 1140,
-  "lastUpdated": "2026-11-29T16:43:42.556Z",
+  "revision": 1141,
+  "lastUpdated": "2026-11-29T16:43:46.277Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6170,11 +6170,18 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T16:43:42.556Z",
-      "currentSection": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-11-29T16:43:46.277Z",
+      "currentSection": "Grade XII Mathematics · mocktests",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T16:43:46.277Z",
+          "type": "heartbeat",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T16:43:42.556Z",
           "type": "heartbeat",
@@ -6305,12 +6312,6 @@
           "at": "2026-11-29T16:41:26.007Z",
           "type": "view",
           "section": "Viewing CLASS-12 Lesson",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:30:58.743Z",
-          "section": "Grade XII Mathematics · notes",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
