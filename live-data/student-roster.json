@@ -1,6 +1,6 @@
 {
-  "revision": 1248,
-  "lastUpdated": "2026-11-29T17:35:20.194Z",
+  "revision": 1249,
+  "lastUpdated": "2026-11-29T17:35:21.336Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6946,7 +6946,9 @@
           "ip": "27.34.72.165"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1795797749481"
+      ],
       "joinedAt": "2026-11-27",
       "updatedAt": "2026-11-29T16:47:32.670Z",
       "lastModifiedBy": "Admin Console",
