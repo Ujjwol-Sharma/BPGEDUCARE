@@ -1,6 +1,6 @@
 {
-  "revision": 1014,
-  "lastUpdated": "2026-11-29T15:16:57.179Z",
+  "revision": 1015,
+  "lastUpdated": "2026-11-29T15:17:20.980Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1510,7 +1510,9 @@
           "ip": "27.34.73.24"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1795797749481"
+      ],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T15:07:38.523Z",
       "lastModifiedBy": "pragya (Email OTP Sign-Up)",
