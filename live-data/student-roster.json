@@ -1,6 +1,6 @@
 {
-  "revision": 1296,
-  "lastUpdated": "2026-11-29T17:40:19.066Z",
+  "revision": 1297,
+  "lastUpdated": "2026-11-29T17:40:24.052Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6656,12 +6656,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T17:40:19.066Z",
+      "lastActiveAt": "2026-11-29T17:40:24.052Z",
       "onlineSinceAt": "2026-11-29T17:34:00.188Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
