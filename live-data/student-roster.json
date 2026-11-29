@@ -1,6 +1,6 @@
 {
-  "revision": 932,
-  "lastUpdated": "2026-11-29T13:30:35.596Z",
+  "revision": 933,
+  "lastUpdated": "2026-11-29T13:30:42.689Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,11 +1021,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_121837efdba531f85c542735",
       "lastLoginAt": "2026-11-29T13:30:13.360Z",
-      "lastActiveAt": "2026-11-29T13:30:35.596Z",
-      "currentSection": "Viewing CLASS-11 Lesson",
+      "lastActiveAt": "2026-11-29T13:30:42.689Z",
+      "currentSection": "Grade XI Mathematics · mocktests",
       "deviceInfo": "Edge on Windows",
       "ipAddress": "27.34.72.160",
       "activityLog": [
+        {
+          "at": "2026-11-29T13:30:42.689Z",
+          "section": "Grade XI Mathematics · mocktests",
+          "device": "Edge on Windows",
+          "ip": "27.34.72.160"
+        },
         {
           "at": "2026-11-29T13:30:35.596Z",
           "section": "Viewing CLASS-11 Lesson",
