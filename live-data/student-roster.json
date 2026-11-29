@@ -1,6 +1,6 @@
 {
-  "revision": 1069,
-  "lastUpdated": "2026-11-29T15:49:15.532Z",
+  "revision": 1070,
+  "lastUpdated": "2026-11-29T15:49:30.880Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1089,11 +1089,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9da233f7ea506363d3c8ded6",
       "lastLoginAt": "2026-11-29T15:47:46.664Z",
-      "lastActiveAt": "2026-11-29T15:49:04.559Z",
-      "currentSection": "Viewing CLASS-11 Lesson",
+      "lastActiveAt": "2026-11-29T15:49:30.880Z",
+      "currentSection": "Grade XI Mathematics · notes",
       "deviceInfo": "Edge on Windows",
       "ipAddress": "27.34.73.29",
       "activityLog": [
+        {
+          "at": "2026-11-29T15:49:30.880Z",
+          "section": "Grade XI Mathematics · notes",
+          "device": "Edge on Windows",
+          "ip": "27.34.73.29"
+        },
         {
           "at": "2026-11-29T15:49:04.559Z",
           "section": "Viewing CLASS-11 Lesson",
