@@ -1,6 +1,6 @@
 {
-  "revision": 879,
-  "lastUpdated": "2026-11-29T09:51:27.529Z",
+  "revision": 880,
+  "lastUpdated": "2026-11-29T10:03:37.689Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1075,7 +1075,9 @@
           "ip": "27.34.73.117"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1795797749481"
+      ],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T09:48:41.924Z",
       "lastModifiedBy": "GUNU DHAKAL (Email OTP Sign-Up)",
