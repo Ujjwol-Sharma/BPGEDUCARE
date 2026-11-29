@@ -1,6 +1,6 @@
 {
-  "revision": 1305,
-  "lastUpdated": "2026-11-29T17:40:59.331Z",
+  "revision": 1307,
+  "lastUpdated": "2026-11-29T17:41:14.780Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,12 +1021,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_244fb8fb5c1ece1620bb517f",
       "lastLoginAt": "2026-11-29T17:40:34.238Z",
-      "lastActiveAt": "2026-11-29T17:40:59.331Z",
+      "lastActiveAt": "2026-11-29T17:41:14.780Z",
       "onlineSinceAt": "2026-11-29T17:40:38.023Z",
       "currentView": "Grade XII → Unit 06 Computational Methods",
       "currentDetail": "Sub-Topics & PDFs",
       "currentSection": "Grade XII → Unit 06 Computational Methods · Sub-Topics & PDFs",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -1035,6 +1035,24 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.72.241",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:41:14.780Z",
+          "type": "tab_visibility",
+          "view": "Grade XII → Unit 06 Computational Methods",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 06 Computational Methods · Sub-Topics & PDFs",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.241"
+        },
+        {
+          "at": "2026-11-29T17:41:01.945Z",
+          "type": "view",
+          "view": "Grade XII → Unit 06 Computational Methods",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on Android",
+          "ip": "27.34.72.241"
+        },
         {
           "at": "2026-11-29T17:40:59.331Z",
           "type": "view",
