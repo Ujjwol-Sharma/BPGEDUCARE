@@ -1,6 +1,6 @@
 {
-  "revision": 1159,
-  "lastUpdated": "2026-11-29T16:48:03.162Z",
+  "revision": 1160,
+  "lastUpdated": "2026-11-29T16:48:45.737Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795970925737_cpm0",
+      "timestamp": "2026-11-29T16:48:45.737Z",
+      "userId": "usr_974c713f29dd",
+      "email": "intumintuchintu76@gmail.com",
+      "actor": "Admin Console",
+      "action": "ADMIN_PLAN_CHANGE",
+      "details": "UJJWOL SHARMA: plan changed from FREE to DIAMOND"
+    },
     {
       "id": "raud_1795970852670_bwxn",
       "timestamp": "2026-11-29T16:47:32.670Z",
@@ -979,15 +988,6 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Aradhya Paudel: payment ORD-1795627153199-6EECC3 marked FAILED"
-    },
-    {
-      "id": "raud_1795777884252_99d5",
-      "timestamp": "2026-11-27T11:11:24.252Z",
-      "userId": "usr_3fb71be3b31a",
-      "email": "deepsonpaudel9@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Dipson Poudel: payment ORD-1795660269244-26E9B8 marked FAILED"
     }
   ],
   "accounts": [
@@ -6408,12 +6408,12 @@
       "canonicalEmail": "intumintuchintu76@gmail.com",
       "grade": "Class 12",
       "classKey": "class-12",
-      "plan": "free",
+      "plan": "diamond",
       "planExpiresAt": "",
-      "planExplicitlySet": false,
+      "planExplicitlySet": true,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "none",
+      "paymentStatus": "paid",
       "emailVerified": true,
       "verifiedAt": "2026-11-27T15:36:37.729Z",
       "verificationMethod": "email_otp",
@@ -6567,9 +6567,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-11-27T15:38:26.959Z",
+      "updatedAt": "2026-11-29T16:48:45.737Z",
       "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1795970925737_gvzk",
+          "timestamp": "2026-11-29T16:48:45.737Z",
+          "actor": "Admin Console",
+          "action": "ADMIN_PLAN_CHANGE",
+          "details": "Changed plan from FREE to DIAMOND"
+        },
         {
           "id": "aud_1795793906959_pcsh",
           "timestamp": "2026-11-27T15:38:26.959Z",
