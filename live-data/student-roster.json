@@ -1,6 +1,6 @@
 {
-  "revision": 880,
-  "lastUpdated": "2026-11-29T10:03:37.689Z",
+  "revision": 881,
+  "lastUpdated": "2026-11-29T11:12:13.061Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795950733061_8ztd",
+      "timestamp": "2026-11-29T11:12:13.061Z",
+      "userId": "usr_358b294bfb3b",
+      "email": "bishnupdgautam2@gmail.com",
+      "actor": "Binisa Gautam (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795945721924_lka7",
       "timestamp": "2026-11-29T09:48:41.924Z",
@@ -979,18 +988,58 @@
       "actor": "Sahima gurung (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795736867635_0bki",
-      "timestamp": "2026-11-26T23:47:47.635Z",
-      "userId": "usr_8560191f6da3",
-      "email": "saharachhetri70@gmail.com",
-      "actor": "Sahara Chhetri (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_358b294bfb3b",
+      "name": "Binisa Gautam",
+      "username": "binisa",
+      "email": "bishnupdgautam2@gmail.com",
+      "canonicalEmail": "bishnupdgautam2@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T11:12:12.992Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$8e71b80c5393872b05dd0855b6bbcdb7$4b6fb21e7af52ac4248e4bfd4f29259463e13dd23f46b3596588f375462786db64f72ea605852e47b4e2360107cc59e07d89570f76325d538d81ff42b5f16f7d",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T11:12:12.992Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_2e928b0547d1fcb5be090a98",
+      "lastLoginAt": "2026-11-29T11:12:12.992Z",
+      "lastActiveAt": "2026-11-29T11:12:12.992Z",
+      "currentSection": "",
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "120.89.105.122",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T11:12:13.061Z",
+      "lastModifiedBy": "Binisa Gautam (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795950733061_wbj1",
+          "timestamp": "2026-11-29T11:12:13.061Z",
+          "actor": "Binisa Gautam (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_cd98a6eb0ac2",
       "name": "GUNU DHAKAL",
