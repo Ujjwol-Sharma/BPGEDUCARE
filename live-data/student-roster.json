@@ -1,6 +1,6 @@
 {
-  "revision": 704,
-  "lastUpdated": "2026-11-29T03:12:23.420Z",
+  "revision": 705,
+  "lastUpdated": "2026-11-29T03:21:00.773Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795922460773_xnre",
+      "timestamp": "2026-11-29T03:21:00.773Z",
+      "userId": "usr_71a0d72f3c6e",
+      "email": "purnikasr@gmail.com",
+      "actor": "Purnika Shrestha (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795921142352_qkaw",
       "timestamp": "2026-11-29T02:59:02.352Z",
@@ -979,18 +988,58 @@
       "actor": "Nikita Poudel (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795704915870_gaup",
-      "timestamp": "2026-11-26T14:55:15.870Z",
-      "userId": "usr_501e3f720bc7",
-      "email": "roshaniaryal66@gmail.com",
-      "actor": "Roshani Aryal (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_71a0d72f3c6e",
+      "name": "Purnika Shrestha",
+      "username": "purnikasr",
+      "email": "purnikasr@gmail.com",
+      "canonicalEmail": "purnikasr@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T03:21:00.709Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$034dba27b80ea0255c7d5da7ba187100$247a14f508c95d15df7fb823ac6538e23cac6d000fc96a4739aafb356e34c891cbe4487ad46a3107af82480fcaf583b39030263224f694a43b46623d8922be51",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T03:21:00.709Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_fd34c81bb0ee2bc8e6333d64",
+      "lastLoginAt": "2026-11-29T03:21:00.709Z",
+      "lastActiveAt": "2026-11-29T03:21:00.709Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on iPhone",
+      "ipAddress": "27.34.73.115",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T03:21:00.773Z",
+      "lastModifiedBy": "Purnika Shrestha (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795922460773_bxb7",
+          "timestamp": "2026-11-29T03:21:00.773Z",
+          "actor": "Purnika Shrestha (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_969da449a7c9",
       "name": "Sushil",
