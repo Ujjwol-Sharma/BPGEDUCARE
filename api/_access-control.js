@@ -6,7 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const os = require('os');
 const crypto = require('crypto');
-const { queueDurableWrite } = require('./_durable-storage');
+const { queueDurableWrite, saveLivePresenceEntry } = require('./_durable-storage');
 
 const ROOT_DIR = path.join(__dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'data');
@@ -680,7 +680,20 @@ function recordStudentActivity(user, req, currentSection = '', activityType = 'v
                 if (acc.activityLog.length > 60) acc.activityLog = acc.activityLog.slice(0, 60);
             }
         }
-        writeRoster(roster);
+        // IMPORTANT: Update in-memory roster + isolated live-presence.json (NEVER call writeRoster() on heartbeats or GETs,
+        // so background heartbeats NEVER trigger Git commits on student-roster.json or cause concurrent write conflicts!)
+        const isPost = String(req?.method || '').toUpperCase() === 'POST';
+        saveLivePresenceEntry(acc.userId, {
+            lastActiveAt: acc.lastActiveAt,
+            onlineSinceAt: acc.onlineSinceAt,
+            currentView: acc.currentView || '',
+            currentDetail: acc.currentDetail || '',
+            currentSection: acc.currentSection || '',
+            isActiveTab: acc.isActiveTab !== false,
+            deviceInfo: acc.deviceInfo || '',
+            ipAddress: acc.ipAddress || '',
+            activityLog: Array.isArray(acc.activityLog) ? acc.activityLog.slice(0, 25) : []
+        }, { persistToCloud: isPost });
     } catch (e) {}
 }
 

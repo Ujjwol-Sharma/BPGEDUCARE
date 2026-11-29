@@ -232,7 +232,7 @@ const SUB_ROUTE_HANDLERS = {
     'ai-tutor': aiTutorHandler
 };
 
-function ensureResHelpers(res) {
+function ensureResHelpers(res, reqMethod = 'GET') {
     if (!res.__bpgDurableWrapped) {
         res.__bpgDurableWrapped = true;
         const origEnd = res.end.bind(res);
@@ -250,6 +250,10 @@ function ensureResHelpers(res) {
                 })
                 .catch(err => {
                     console.error('[DurableStore] Failed to persist mutation:', err);
+                    // NEVER turn a successful GET read (e.g. viewing a PDF or dashboard) into a 500 error!
+                    if (String(reqMethod || '').toUpperCase() === 'GET') {
+                        return origEnd(chunk, encoding, cb);
+                    }
                     res.statusCode = 500;
                     res.setHeader('Content-Type', 'application/json; charset=utf-8');
                     origEnd(JSON.stringify({
@@ -281,7 +285,7 @@ function ensureResHelpers(res) {
 }
 
 async function academyStateHandler(req, res) {
-    ensureResHelpers(res);
+    ensureResHelpers(res, req.method);
 
     if (req.method !== 'OPTIONS') {
         await ensureDurableStoreHydrated({

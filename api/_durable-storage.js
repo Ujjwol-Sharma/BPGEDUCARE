@@ -50,27 +50,75 @@ function getGithubHeaders(token, raw = false) {
 }
 
 // Pending durable file writes queued during the current request
-const pendingDurableFiles = new Map(); // relativePath (under prefix) -> { contentBuffer, encoding }
+const pendingDurableFiles = new Map(); // relativePath -> { buf: Buffer, bestEffort: boolean }
 let lastHydratedCommitSha = '';
 let lastRefEtag = '';
 let lastRefCheckAt = 0;
 let lastHydrationAuthoritative = false;
+let lastPresenceCommitAt = 0;
 const REF_CHECK_TTL_MS = 15000;
+const TMP_PRESENCE_PATH = path.join(os.tmpdir(), 'bpg-live-presence.json');
+
+function getLivePresenceMap() {
+    if (global.__BPG_LIVE_PRESENCE__ && typeof global.__BPG_LIVE_PRESENCE__ === 'object') {
+        return global.__BPG_LIVE_PRESENCE__;
+    }
+    try {
+        if (fs.existsSync(TMP_PRESENCE_PATH)) {
+            const parsed = JSON.parse(fs.readFileSync(TMP_PRESENCE_PATH, 'utf8'));
+            if (parsed && typeof parsed === 'object') {
+                global.__BPG_LIVE_PRESENCE__ = parsed;
+                return parsed;
+            }
+        }
+    } catch (e) {}
+    global.__BPG_LIVE_PRESENCE__ = {};
+    return global.__BPG_LIVE_PRESENCE__;
+}
+
+function saveLivePresenceEntry(userId, entry, { persistToCloud = false } = {}) {
+    if (!userId || !entry) return;
+    const map = getLivePresenceMap();
+    map[userId] = entry;
+    // Prune entries older than 7 days to keep live-presence.json tiny
+    const cutoff = Date.now() - 7 * 24 * 60 * 60 * 1000;
+    for (const [k, v] of Object.entries(map)) {
+        if (!v || (Date.parse(v.lastActiveAt || '') || 0) < cutoff) delete map[k];
+    }
+    const serialized = JSON.stringify(map);
+    try { fs.writeFileSync(TMP_PRESENCE_PATH, serialized, 'utf8'); } catch (e) {}
+    if (persistToCloud) {
+        const now = Date.now();
+        if ((now - lastPresenceCommitAt) >= 45000) {
+            lastPresenceCommitAt = now;
+            queueDurableWrite('live-presence.json', serialized, { bestEffort: true });
+        }
+    }
+}
 
 function isDurableHydrationAuthoritative() {
     const cfg = getDurableConfig();
     return !cfg.enabled || Boolean(lastHydrationAuthoritative && lastHydratedCommitSha);
 }
 
-function queueDurableWrite(relPath, contentBufferOrStr) {
+function queueDurableWrite(relPath, contentBufferOrStr, opts = {}) {
     const buf = Buffer.isBuffer(contentBufferOrStr)
         ? contentBufferOrStr
         : Buffer.from(String(contentBufferOrStr), 'utf8');
-    pendingDurableFiles.set(relPath, buf);
+    const prev = pendingDurableFiles.get(relPath);
+    const bestEffort = Boolean(opts && opts.bestEffort) && (!prev || prev.bestEffort);
+    pendingDurableFiles.set(relPath, { buf, bestEffort });
 }
 
 function hasPendingDurableWrites() {
     return pendingDurableFiles.size > 0;
+}
+
+function hasRequiredPendingDurableWrites() {
+    for (const item of pendingDurableFiles.values()) {
+        if (!item.bestEffort) return true;
+    }
+    return false;
 }
 
 /**
@@ -225,140 +273,269 @@ async function getDurableBranchRef(cfg, useConditionalEtag = false) {
     return data?.object?.sha || null;
 }
 
+function mergeRosterConflictSafe(remoteRoster, localRoster) {
+    if (!remoteRoster || !Array.isArray(remoteRoster.accounts)) return localRoster;
+    if (!localRoster || !Array.isArray(localRoster.accounts)) return remoteRoster;
+
+    const deletedSet = new Set(Array.isArray(localRoster.__deletedUserIds) ? localRoster.__deletedUserIds : []);
+    const byKey = new Map();
+    const keyOf = (a) => String(a?.canonicalEmail || a?.email || a?.userId || '').trim().toLowerCase();
+
+    for (const rAcc of remoteRoster.accounts) {
+        if (!rAcc || deletedSet.has(rAcc.userId)) continue;
+        const k = keyOf(rAcc);
+        if (k) byKey.set(k, rAcc);
+    }
+
+    for (const lAcc of localRoster.accounts) {
+        if (!lAcc || deletedSet.has(lAcc.userId)) continue;
+        const k = keyOf(lAcc);
+        if (!k) continue;
+        const rAcc = byKey.get(k);
+        if (!rAcc) {
+            byKey.set(k, lAcc);
+        } else {
+            const lUpd = Date.parse(lAcc.updatedAt || lAcc.lastLoginAt || 0) || 0;
+            const rUpd = Date.parse(rAcc.updatedAt || rAcc.lastLoginAt || 0) || 0;
+            const winner = lUpd >= rUpd ? { ...rAcc, ...lAcc } : { ...lAcc, ...rAcc };
+            // Always keep the fresher lastActiveAt
+            const lAct = Date.parse(lAcc.lastActiveAt || 0) || 0;
+            const rAct = Date.parse(rAcc.lastActiveAt || 0) || 0;
+            if (rAct > lAct) {
+                winner.lastActiveAt = rAcc.lastActiveAt;
+                if (rAcc.currentSection) winner.currentSection = rAcc.currentSection;
+                if (rAcc.currentView) winner.currentView = rAcc.currentView;
+                if (rAcc.currentDetail) winner.currentDetail = rAcc.currentDetail;
+            }
+            byKey.set(k, winner);
+        }
+    }
+
+    const merged = {
+        ...remoteRoster,
+        ...localRoster,
+        revision: Math.max(Number(remoteRoster.revision) || 1, Number(localRoster.revision) || 1) + 1,
+        lastUpdated: new Date().toISOString(),
+        accounts: Array.from(byKey.values())
+    };
+    delete merged.__deletedUserIds;
+    return merged;
+}
+
+function mergeLivePresenceSafe(remoteMap, localMap) {
+    const out = { ...(remoteMap && typeof remoteMap === 'object' ? remoteMap : {}) };
+    for (const [uid, lVal] of Object.entries(localMap && typeof localMap === 'object' ? localMap : {})) {
+        if (!lVal) continue;
+        const rVal = out[uid];
+        const lTs = Date.parse(lVal.lastActiveAt || 0) || 0;
+        const rTs = Date.parse(rVal?.lastActiveAt || 0) || 0;
+        if (!rVal || lTs >= rTs) out[uid] = lVal;
+    }
+    return out;
+}
+
 /**
  * Flushes all queued durable writes in a single atomic Git commit on `bpg-live-db`.
- * Retries once on fast-forward conflict so concurrent writes never get lost.
+ * Automatically rebases & safely merges on concurrent updates so users NEVER see conflict errors.
  */
 async function flushPendingDurableCommits() {
     if (pendingDurableFiles.size === 0) return { committed: false };
     const cfg = getDurableConfig();
-    const filesToCommit = Array.from(pendingDurableFiles.entries());
+    let filesToCommit = Array.from(pendingDurableFiles.entries()).map(([relPath, entry]) => ({
+        relPath,
+        buf: entry.buf,
+        bestEffort: Boolean(entry.bestEffort)
+    }));
     pendingDurableFiles.clear();
+
+    const allBestEffort = filesToCommit.every(f => f.bestEffort);
 
     if (!cfg.enabled) {
         return { committed: false, localOnly: true };
     }
 
     // HARD ANTI-OVERWRITE GUARD: Never commit from a container that failed to hydrate from bpg-live-db!
-    // Prevents stale bundled data/student-roster.json or data/academy-state.json from ever wiping live production records.
     if (!lastHydrationAuthoritative || !lastHydratedCommitSha) {
-        throw new Error('Production cloud store was not hydrated before saving — refusing to overwrite live data with stale cache. Please retry.');
+        if (allBestEffort) return { committed: false, skippedBestEffort: true };
+        throw new Error('Production cloud store was not hydrated before saving — please retry.');
     }
 
-    for (let attempt = 0; attempt < 3; attempt++) {
-        const headCommitSha = await getDurableBranchRef(cfg, false);
-        // Protect against blind stale overwrites if another container updated bpg-live-db since we hydrated
-        if (headCommitSha && lastHydratedCommitSha && headCommitSha !== lastHydratedCommitSha) {
-            throw new Error('Live data changed on another server instance while saving. Please retry so no records are overwritten.');
-        }
-        let baseTreeSha = null;
+    for (let attempt = 0; attempt < 4; attempt++) {
+        try {
+            const headCommitSha = await getDurableBranchRef(cfg, false);
 
-        if (headCommitSha) {
-            const commitResp = await fetch(`https://api.github.com/repos/${cfg.repo}/git/commits/${headCommitSha}`, {
-                method: 'GET',
-                headers: getGithubHeaders(cfg.token, false)
-            });
-            if (commitResp.ok) {
-                const commitJson = await commitResp.json();
-                baseTreeSha = commitJson?.tree?.sha || null;
+            // If another server instance updated bpg-live-db since we hydrated, automatically merge safely instead of failing!
+            if (headCommitSha && lastHydratedCommitSha && headCommitSha !== lastHydratedCommitSha) {
+                if (allBestEffort) {
+                    // For best-effort live presence, merge with latest remote presence map and proceed cleanly
+                    const remotePresBuf = await fetchDurableRawFile('live-presence.json', headCommitSha).catch(() => null);
+                    const remotePres = remotePresBuf ? JSON.parse(remotePresBuf.toString('utf8')) : {};
+                    filesToCommit = filesToCommit.map(f => {
+                        if (f.relPath === 'live-presence.json') {
+                            const localPres = JSON.parse(f.buf.toString('utf8'));
+                            const mergedPres = mergeLivePresenceSafe(remotePres, localPres);
+                            global.__BPG_LIVE_PRESENCE__ = mergedPres;
+                            return { ...f, buf: Buffer.from(JSON.stringify(mergedPres), 'utf8') };
+                        }
+                        return f;
+                    });
+                } else {
+                    const mergedList = [];
+                    for (const f of filesToCommit) {
+                        if (f.relPath === 'student-roster.json') {
+                            const remoteBuf = await fetchDurableRawFile('student-roster.json', headCommitSha).catch(() => null);
+                            if (remoteBuf) {
+                                const remoteJson = JSON.parse(remoteBuf.toString('utf8'));
+                                const localJson = JSON.parse(f.buf.toString('utf8'));
+                                const mergedRoster = mergeRosterConflictSafe(remoteJson, localJson);
+                                global.__BPG_STUDENT_ROSTER__ = mergedRoster;
+                                mergedList.push({ ...f, buf: Buffer.from(JSON.stringify(mergedRoster, null, 2), 'utf8') });
+                                continue;
+                            }
+                        } else if (f.relPath === 'live-presence.json') {
+                            const remoteBuf = await fetchDurableRawFile('live-presence.json', headCommitSha).catch(() => null);
+                            if (remoteBuf) {
+                                const mergedPres = mergeLivePresenceSafe(JSON.parse(remoteBuf.toString('utf8')), JSON.parse(f.buf.toString('utf8')));
+                                global.__BPG_LIVE_PRESENCE__ = mergedPres;
+                                mergedList.push({ ...f, buf: Buffer.from(JSON.stringify(mergedPres), 'utf8') });
+                                continue;
+                            }
+                        } else if (f.relPath === 'academy-state.json') {
+                            const remoteBuf = await fetchDurableRawFile('academy-state.json', headCommitSha).catch(() => null);
+                            if (remoteBuf) {
+                                const remoteSt = JSON.parse(remoteBuf.toString('utf8'));
+                                const localSt = JSON.parse(f.buf.toString('utf8'));
+                                // Keep our local mutation authoritative, but bump revision above remote so no stale rev
+                                localSt.revision = Math.max(Number(remoteSt.revision) || 1, Number(localSt.revision) || 1) + 1;
+                                global.__BPG_ACADEMY_STATE__ = localSt;
+                                mergedList.push({ ...f, buf: Buffer.from(JSON.stringify(localSt, null, 2), 'utf8') });
+                                continue;
+                            }
+                        }
+                        mergedList.push(f);
+                    }
+                    filesToCommit = mergedList;
+                }
+                lastHydratedCommitSha = headCommitSha;
             }
-        }
 
-        // 1. Create Git Blobs in parallel for all modified files
-        const treeEntries = await Promise.all(filesToCommit.map(async ([relPath, buf]) => {
-            const blobResp = await fetch(`https://api.github.com/repos/${cfg.repo}/git/blobs`, {
+            let baseTreeSha = null;
+            if (headCommitSha) {
+                const commitResp = await fetch(`https://api.github.com/repos/${cfg.repo}/git/commits/${headCommitSha}`, {
+                    method: 'GET',
+                    headers: getGithubHeaders(cfg.token, false)
+                });
+                if (commitResp.ok) {
+                    const commitJson = await commitResp.json();
+                    baseTreeSha = commitJson?.tree?.sha || null;
+                }
+            }
+
+            // 1. Create Git Blobs in parallel for all modified files
+            const treeEntries = await Promise.all(filesToCommit.map(async ({ relPath, buf }) => {
+                const blobResp = await fetch(`https://api.github.com/repos/${cfg.repo}/git/blobs`, {
+                    method: 'POST',
+                    headers: getGithubHeaders(cfg.token, false),
+                    body: JSON.stringify({
+                        content: buf.toString('base64'),
+                        encoding: 'base64'
+                    })
+                });
+                if (!blobResp.ok) {
+                    const errTxt = await blobResp.text().catch(() => '');
+                    throw new Error(`Blob creation failed (${blobResp.status}) for ${relPath}: ${errTxt}`);
+                }
+                const blobJson = await blobResp.json();
+                return {
+                    path: `${cfg.prefix}/${relPath}`,
+                    mode: '100644',
+                    type: 'blob',
+                    sha: blobJson.sha
+                };
+            }));
+
+            // 2. Create Git Tree
+            const treeBody = { tree: treeEntries };
+            if (baseTreeSha) treeBody.base_tree = baseTreeSha;
+            const treeResp = await fetch(`https://api.github.com/repos/${cfg.repo}/git/trees`, {
                 method: 'POST',
                 headers: getGithubHeaders(cfg.token, false),
-                body: JSON.stringify({
-                    content: buf.toString('base64'),
-                    encoding: 'base64'
-                })
+                body: JSON.stringify(treeBody)
             });
-            if (!blobResp.ok) {
-                const errTxt = await blobResp.text().catch(() => '');
-                throw new Error(`Blob creation failed (${blobResp.status}) for ${relPath}: ${errTxt}`);
+            if (!treeResp.ok) {
+                const errTxt = await treeResp.text().catch(() => '');
+                throw new Error(`Tree creation failed (${treeResp.status}): ${errTxt}`);
             }
-            const blobJson = await blobResp.json();
-            return {
-                path: `${cfg.prefix}/${relPath}`,
-                mode: '100644',
-                type: 'blob',
-                sha: blobJson.sha
+            const treeJson = await treeResp.json();
+
+            // 3. Create Git Commit ([skip ci] prevents Vercel from queueing preview builds on the data branch)
+            const commitBody = {
+                message: `chore(live-db): persist ${filesToCommit.map(f => f.relPath).join(', ')} [${cfg.vercelEnv}] [skip ci]`,
+                tree: treeJson.sha,
+                parents: headCommitSha ? [headCommitSha] : []
             };
-        }));
-
-        // 2. Create Git Tree
-        const treeBody = { tree: treeEntries };
-        if (baseTreeSha) treeBody.base_tree = baseTreeSha;
-        const treeResp = await fetch(`https://api.github.com/repos/${cfg.repo}/git/trees`, {
-            method: 'POST',
-            headers: getGithubHeaders(cfg.token, false),
-            body: JSON.stringify(treeBody)
-        });
-        if (!treeResp.ok) {
-            const errTxt = await treeResp.text().catch(() => '');
-            throw new Error(`Tree creation failed (${treeResp.status}): ${errTxt}`);
-        }
-        const treeJson = await treeResp.json();
-
-        // 3. Create Git Commit ([skip ci] prevents Vercel from queueing preview builds on the data branch)
-        const commitBody = {
-            message: `chore(live-db): persist ${filesToCommit.map(([k]) => k).join(', ')} [${cfg.vercelEnv}] [skip ci]`,
-            tree: treeJson.sha,
-            parents: headCommitSha ? [headCommitSha] : []
-        };
-        const newCommitResp = await fetch(`https://api.github.com/repos/${cfg.repo}/git/commits`, {
-            method: 'POST',
-            headers: getGithubHeaders(cfg.token, false),
-            body: JSON.stringify(commitBody)
-        });
-        if (!newCommitResp.ok) {
-            const errTxt = await newCommitResp.text().catch(() => '');
-            throw new Error(`Commit creation failed (${newCommitResp.status}): ${errTxt}`);
-        }
-        const newCommitJson = await newCommitResp.json();
-
-        // 4. Update or Create Branch Ref
-        if (headCommitSha) {
-            const refResp = await fetch(`https://api.github.com/repos/${cfg.repo}/git/refs/heads/${encodeURIComponent(cfg.branch)}`, {
-                method: 'PATCH',
-                headers: getGithubHeaders(cfg.token, false),
-                body: JSON.stringify({
-                    sha: newCommitJson.sha,
-                    force: false
-                })
-            });
-            if (refResp.ok) {
-                lastHydratedCommitSha = newCommitJson.sha;
-                lastRefEtag = '';
-                lastRefCheckAt = Date.now();
-                return { committed: true, sha: newCommitJson.sha };
-            }
-            if (refResp.status === 422 && attempt < 2) {
-                // Concurrent update on branch ref; retry against new head
-                continue;
-            }
-            const errTxt = await refResp.text().catch(() => '');
-            throw new Error(`Ref update failed (${refResp.status}): ${errTxt}`);
-        } else {
-            const createRefResp = await fetch(`https://api.github.com/repos/${cfg.repo}/git/refs`, {
+            const newCommitResp = await fetch(`https://api.github.com/repos/${cfg.repo}/git/commits`, {
                 method: 'POST',
                 headers: getGithubHeaders(cfg.token, false),
-                body: JSON.stringify({
-                    ref: `refs/heads/${cfg.branch}`,
-                    sha: newCommitJson.sha
-                })
+                body: JSON.stringify(commitBody)
             });
-            if (createRefResp.ok) {
-                lastHydratedCommitSha = newCommitJson.sha;
-                lastRefCheckAt = Date.now();
-                return { committed: true, sha: newCommitJson.sha };
+            if (!newCommitResp.ok) {
+                const errTxt = await newCommitResp.text().catch(() => '');
+                throw new Error(`Commit creation failed (${newCommitResp.status}): ${errTxt}`);
             }
-            const errTxt = await createRefResp.text().catch(() => '');
-            throw new Error(`Ref creation failed (${createRefResp.status}): ${errTxt}`);
+            const newCommitJson = await newCommitResp.json();
+
+            // 4. Update or Create Branch Ref
+            if (headCommitSha) {
+                const refResp = await fetch(`https://api.github.com/repos/${cfg.repo}/git/refs/heads/${encodeURIComponent(cfg.branch)}`, {
+                    method: 'PATCH',
+                    headers: getGithubHeaders(cfg.token, false),
+                    body: JSON.stringify({
+                        sha: newCommitJson.sha,
+                        force: false
+                    })
+                });
+                if (refResp.ok) {
+                    lastHydratedCommitSha = newCommitJson.sha;
+                    lastRefEtag = '';
+                    lastRefCheckAt = Date.now();
+                    return { committed: true, sha: newCommitJson.sha };
+                }
+                if (refResp.status === 422 && attempt < 3) {
+                    // Concurrent update on branch ref; loop will fetch new head, merge, and retry!
+                    await new Promise(r => setTimeout(r, 120 + attempt * 150));
+                    continue;
+                }
+                const errTxt = await refResp.text().catch(() => '');
+                throw new Error(`Ref update failed (${refResp.status}): ${errTxt}`);
+            } else {
+                const createRefResp = await fetch(`https://api.github.com/repos/${cfg.repo}/git/refs`, {
+                    method: 'POST',
+                    headers: getGithubHeaders(cfg.token, false),
+                    body: JSON.stringify({
+                        ref: `refs/heads/${cfg.branch}`,
+                        sha: newCommitJson.sha
+                    })
+                });
+                if (createRefResp.ok) {
+                    lastHydratedCommitSha = newCommitJson.sha;
+                    lastRefCheckAt = Date.now();
+                    return { committed: true, sha: newCommitJson.sha };
+                }
+                const errTxt = await createRefResp.text().catch(() => '');
+                throw new Error(`Ref creation failed (${createRefResp.status}): ${errTxt}`);
+            }
+        } catch (err) {
+            if (allBestEffort) {
+                console.warn('[DurableStore] Best-effort write skipped:', err.message);
+                return { committed: false, skippedBestEffort: true };
+            }
+            if (attempt >= 3) throw err;
+            await new Promise(r => setTimeout(r, 150 + attempt * 150));
         }
     }
 
+    if (allBestEffort) return { committed: false, skippedBestEffort: true };
     throw new Error('Could not commit to durable storage after retries.');
 }
 
@@ -415,11 +592,21 @@ async function ensureDurableStoreHydrated({ TMP_DB_PATH, TMP_ROSTER_PATH, TMP_AT
             return false;
         }
 
-        const [stateBuf, rosterBuf, attemptsBuf] = await Promise.all([
+        const [stateBuf, rosterBuf, attemptsBuf, presenceBuf] = await Promise.all([
             fetchDurableRawFile('academy-state.json', remoteSha).catch(() => null),
             fetchDurableRawFile('student-roster.json', remoteSha).catch(() => null),
-            fetchDurableRawFile('mock-attempts.json', remoteSha).catch(() => null)
+            fetchDurableRawFile('mock-attempts.json', remoteSha).catch(() => null),
+            fetchDurableRawFile('live-presence.json', remoteSha).catch(() => null)
         ]);
+
+        if (presenceBuf) {
+            try {
+                const cloudPres = JSON.parse(presenceBuf.toString('utf8'));
+                const mergedPres = mergeLivePresenceSafe(cloudPres, getLivePresenceMap());
+                global.__BPG_LIVE_PRESENCE__ = mergedPres;
+                try { fs.writeFileSync(TMP_PRESENCE_PATH, JSON.stringify(mergedPres), 'utf8'); } catch (e) {}
+            } catch (e) {}
+        }
 
         if (stateBuf) {
             const cloudState = JSON.parse(stateBuf.toString('utf8'));
@@ -494,6 +681,9 @@ module.exports = {
     isDurableHydrationAuthoritative,
     queueDurableWrite,
     hasPendingDurableWrites,
+    hasRequiredPendingDurableWrites,
+    getLivePresenceMap,
+    saveLivePresenceEntry,
     extractAndQueueDurablePdfFiles,
     readDurablePdfBuffer,
     readDurableCoverBuffer,

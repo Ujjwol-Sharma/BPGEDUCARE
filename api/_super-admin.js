@@ -31,6 +31,7 @@ const {
     formatNepalTime
 } = require('./_access-control');
 const { writeStateToDisk } = require('./academy-state');
+const { getLivePresenceMap } = require('./_durable-storage');
 const sendEmailOtpHandler = require('./_send-email-otp');
 
 function readMockAttemptsSafe() {
@@ -65,7 +66,33 @@ function appendImmutableAdminAudit(state, roster, { actor = 'Super Admin', actio
 }
 
 function stripSensitive(acc) {
-    const { passkey, ...safe } = acc;
+    const { passkey, ...base } = acc;
+    const presMap = getLivePresenceMap();
+    const pres = base.userId ? presMap[base.userId] : null;
+    const safe = { ...base };
+    if (pres && (Date.parse(pres.lastActiveAt || 0) || 0) >= (Date.parse(safe.lastActiveAt || 0) || 0)) {
+        safe.lastActiveAt = pres.lastActiveAt || safe.lastActiveAt;
+        if (pres.onlineSinceAt) safe.onlineSinceAt = pres.onlineSinceAt;
+        if (pres.currentView) safe.currentView = pres.currentView;
+        if (pres.currentDetail !== undefined) safe.currentDetail = pres.currentDetail;
+        if (pres.currentSection) safe.currentSection = pres.currentSection;
+        if (pres.isActiveTab !== undefined) safe.isActiveTab = pres.isActiveTab;
+        if (pres.deviceInfo) safe.deviceInfo = pres.deviceInfo;
+        if (pres.ipAddress) safe.ipAddress = pres.ipAddress;
+        if (Array.isArray(pres.activityLog) && pres.activityLog.length > 0) {
+            const seen = new Set();
+            const mergedLog = [...pres.activityLog, ...(Array.isArray(safe.activityLog) ? safe.activityLog : [])]
+                .filter(it => {
+                    const key = `${it?.at || ''}|${it?.section || ''}`;
+                    if (seen.has(key)) return false;
+                    seen.add(key);
+                    return true;
+                })
+                .sort((a, b) => Date.parse(b.at || 0) - Date.parse(a.at || 0))
+                .slice(0, 60);
+            safe.activityLog = mergedLog;
+        }
+    }
     const lastActiveMs = Date.parse(safe.lastActiveAt || safe.lastLoginAt || '') || 0;
     const isOnline = lastActiveMs > 0 && (Date.now() - lastActiveMs) <= 60 * 1000;
     const onlineSinceMs = Date.parse(safe.onlineSinceAt || safe.lastActiveAt || '') || lastActiveMs;
@@ -598,6 +625,7 @@ module.exports = async function superAdminHandler(req, res) {
                 return;
             }
             roster.accounts = roster.accounts.filter(a => a.userId !== acc.userId);
+            roster.__deletedUserIds = [acc.userId];
             appendRosterAuditEntry(roster, { userId: acc.userId, email: acc.email, actor: 'Super Admin', action: 'DELETE_USER', details: `Deleted user @${acc.username}` });
             writeRoster(roster);
             res.statusCode = 200;
