@@ -1,6 +1,6 @@
 {
-  "revision": 1000,
-  "lastUpdated": "2026-11-29T15:14:43.996Z",
+  "revision": 1001,
+  "lastUpdated": "2026-11-29T15:15:23.252Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795965323252_5cqt",
+      "timestamp": "2026-11-29T15:15:23.252Z",
+      "userId": "usr_892e6f01eb58",
+      "email": "sonamtashi1101126@gmail.com",
+      "actor": "Sonam (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795964932304_oeng",
       "timestamp": "2026-11-29T15:08:52.304Z",
@@ -979,18 +988,58 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Sambeg Sapakota: payment ORD-1795703963326-E48D20 marked FAILED"
-    },
-    {
-      "id": "raud_1795777340387_ihym",
-      "timestamp": "2026-11-27T11:02:20.387Z",
-      "userId": "usr_8560191f6da3",
-      "email": "saharachhetri70@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Sahara Chhetri: payment ORD-1795736888565-EDFB9A marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_892e6f01eb58",
+      "name": "Sonam",
+      "username": "stashi",
+      "email": "sonamtashi1101126@gmail.com",
+      "canonicalEmail": "sonamtashi1101126@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T15:15:23.195Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$5757a7db2ca7565ed6bbee4f2a24595a$95b46ac50813c541fa42dc6d21fd43c09bb2220cd5da1714a6bfcf3cd34d652429dfdc50c7af7715e3a3efbddc9e9860157f3fe6c9ba62ccf5c7f717e5451aef",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T15:15:23.195Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_10ae447b6eec3dceebbdffab",
+      "lastLoginAt": "2026-11-29T15:15:23.195Z",
+      "lastActiveAt": "2026-11-29T15:15:23.195Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.32",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T15:15:23.252Z",
+      "lastModifiedBy": "Sonam (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795965323252_2t6w",
+          "timestamp": "2026-11-29T15:15:23.252Z",
+          "actor": "Sonam (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_f68f2b73b1ca",
       "name": "Swastika Sapkota",
