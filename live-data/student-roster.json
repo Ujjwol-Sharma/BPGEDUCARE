@@ -1,6 +1,6 @@
 {
-  "revision": 1292,
-  "lastUpdated": "2026-11-29T17:40:06.489Z",
+  "revision": 1293,
+  "lastUpdated": "2026-11-29T17:40:10.516Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6656,20 +6656,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T17:40:06.489Z",
+      "lastActiveAt": "2026-11-29T17:40:10.516Z",
       "onlineSinceAt": "2026-11-29T17:34:00.188Z",
-      "currentView": "Grade XII → Unit 01 Algebra",
-      "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
+      "currentView": "PDF Reader · Unit 01 Algebra",
+      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:40:10.516Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T17:40:06.489Z",
           "type": "pdf_view",
@@ -7162,13 +7171,6 @@
           "at": "2026-11-29T16:50:10.159Z",
           "type": "view",
           "section": "Viewing CLASS-12 PDF",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:50:07.442Z",
-          "type": "view",
-          "section": "Viewing CLASS-12 Lesson",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
