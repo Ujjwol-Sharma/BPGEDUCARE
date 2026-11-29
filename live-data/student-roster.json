@@ -1,6 +1,6 @@
 {
-  "revision": 789,
-  "lastUpdated": "2026-11-29T07:21:13.768Z",
+  "revision": 790,
+  "lastUpdated": "2026-11-29T07:30:30.071Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -5128,18 +5128,18 @@
       "avatarUrl": "",
       "hasPassword": false,
       "passkey": "scrypt$7ae0f5f4c6733acb912100c249ced08d$06b6d9d2389a39a5a3e604bd3acfcb956a07be369ca36f131600a9369a81df9622c8b8b6147bbdcaa81d80698915b479f05015103c71c8e6f86645fd122c6fdf",
-      "otpVerified": false,
-      "termsAccepted": false,
-      "termsVersion": "",
-      "termsAcceptedAt": "",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T07:30:30.071Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "",
-      "lastLoginAt": "",
-      "lastActiveAt": "",
+      "activeSessionId": "sid_7bac4484fb256365ecce8877",
+      "lastLoginAt": "2026-11-29T07:30:30.071Z",
+      "lastActiveAt": "2026-11-29T07:30:30.071Z",
       "currentSection": "",
-      "deviceInfo": "",
-      "ipAddress": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "120.89.104.237",
       "activityLog": [],
       "readNotificationIds": [
         "notif_1795630727465"
