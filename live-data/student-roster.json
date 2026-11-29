@@ -1,6 +1,6 @@
 {
-  "revision": 1037,
-  "lastUpdated": "2026-11-29T15:30:43.616Z",
+  "revision": 1038,
+  "lastUpdated": "2026-11-29T15:34:46.588Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -12336,11 +12336,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_f30079ddcb4853d3817b2795",
       "lastLoginAt": "2026-11-29T14:35:24.881Z",
-      "lastActiveAt": "2026-11-29T14:37:48.522Z",
-      "currentSection": "Grade XII Mathematics · live",
+      "lastActiveAt": "2026-11-29T15:34:46.588Z",
+      "currentSection": "Grade XII Mathematics · notes",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "27.34.73.19",
       "activityLog": [
+        {
+          "at": "2026-11-29T15:34:46.588Z",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome on Windows",
+          "ip": "27.34.73.19"
+        },
         {
           "at": "2026-11-29T14:37:48.522Z",
           "section": "Grade XII Mathematics · live",
