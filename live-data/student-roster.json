@@ -1,6 +1,6 @@
 {
-  "revision": 992,
-  "lastUpdated": "2026-11-29T15:13:29.031Z",
+  "revision": 993,
+  "lastUpdated": "2026-11-29T15:13:30.529Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,11 +1021,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_fc48269aa901ce5273d0e0e6",
       "lastLoginAt": "2026-11-29T15:12:09.921Z",
-      "lastActiveAt": "2026-11-29T15:13:29.031Z",
-      "currentSection": "Grade XII Mathematics · mocktests",
+      "lastActiveAt": "2026-11-29T15:13:30.529Z",
+      "currentSection": "Grade XII Mathematics · notes",
       "deviceInfo": "Chrome on Android",
       "ipAddress": "203.9.211.225",
       "activityLog": [
+        {
+          "at": "2026-11-29T15:13:30.529Z",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome on Android",
+          "ip": "203.9.211.225"
+        },
         {
           "at": "2026-11-29T15:13:29.031Z",
           "section": "Grade XII Mathematics · mocktests",
