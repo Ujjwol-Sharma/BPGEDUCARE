@@ -1,6 +1,6 @@
 {
-  "revision": 1322,
-  "lastUpdated": "2026-11-29T17:50:31.811Z",
+  "revision": 1323,
+  "lastUpdated": "2026-11-29T17:50:38.639Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -7403,11 +7403,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T17:50:31.811Z",
+      "lastActiveAt": "2026-11-29T17:50:38.639Z",
       "onlineSinceAt": "2026-11-29T17:49:24.002Z",
-      "currentView": "Grade XII → Unit 02 Trigonometry",
+      "currentView": "Grade XII → Unit 03 Analytic Geometry",
       "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 03 Analytic Geometry · Sub-Topics & PDFs",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -7417,6 +7417,15 @@
       "deviceInfo": "Chrome · macOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:50:38.639Z",
+          "type": "view",
+          "view": "Grade XII → Unit 03 Analytic Geometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 03 Analytic Geometry · Sub-Topics & PDFs",
+          "device": "Chrome · macOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T17:50:31.811Z",
           "type": "view",
