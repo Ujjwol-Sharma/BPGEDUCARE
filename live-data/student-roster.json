@@ -1,6 +1,6 @@
 {
-  "revision": 1326,
-  "lastUpdated": "2026-11-29T17:50:42.762Z",
+  "revision": 1327,
+  "lastUpdated": "2026-11-29T17:50:48.425Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -7403,20 +7403,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T17:50:42.761Z",
+      "lastActiveAt": "2026-11-29T17:50:48.425Z",
       "onlineSinceAt": "2026-11-29T17:49:24.002Z",
-      "currentView": "Grade XII → Unit 04 Vectors",
-      "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "Viewing Unit 04 Vectors → Product of vectors key points and practice questions (Concept PDF)",
+      "currentView": "PDF Reader · Unit 04 Vectors",
+      "currentDetail": "Product of vectors key points and practice questions · Concept PDF (Page 1/5)",
+      "currentSection": "PDF Reader · Unit 04 Vectors · Product of vectors key points and practice questions · Concept PDF (Page 1/5)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on macOS",
+      "deviceInfo": "Chrome · macOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:50:48.425Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 04 Vectors",
+          "detail": "Product of vectors key points and practice questions · Concept PDF (Page 1/5)",
+          "section": "PDF Reader · Unit 04 Vectors · Product of vectors key points and practice questions · Concept PDF (Page 1/5)",
+          "device": "Chrome · macOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T17:50:42.761Z",
           "type": "pdf_view",
