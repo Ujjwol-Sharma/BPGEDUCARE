@@ -1,6 +1,6 @@
 {
-  "revision": 1152,
-  "lastUpdated": "2026-11-29T16:47:18.833Z",
+  "revision": 1153,
+  "lastUpdated": "2026-11-29T16:47:32.670Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795970852670_bwxn",
+      "timestamp": "2026-11-29T16:47:32.670Z",
+      "userId": "usr_25e888886ae4",
+      "email": "creativechessclub01@gmail.com",
+      "actor": "Admin Console",
+      "action": "PAYMENT_REFUNDED",
+      "details": "Creative Chess Club: payment refunded; plan set to FREE"
+    },
     {
       "id": "raud_1795970838833_qx0z",
       "timestamp": "2026-11-29T16:47:18.833Z",
@@ -979,15 +988,6 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Dipson Poudel: payment ORD-1795660269244-26E9B8 marked FAILED"
-    },
-    {
-      "id": "raud_1795777857658_rhm6",
-      "timestamp": "2026-11-27T11:10:57.658Z",
-      "userId": "usr_10d588688c4c",
-      "email": "poudelaradhya@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "safdfafadwd: payment ORD-1795666368386-B21480 marked FAILED"
     }
   ],
   "accounts": [
@@ -6148,12 +6148,12 @@
       "canonicalEmail": "creativechessclub01@gmail.com",
       "grade": "Class 12",
       "classKey": "class-12",
-      "plan": "diamond",
+      "plan": "free",
       "planExpiresAt": "2027-11-29T16:47:18.833Z",
-      "planExplicitlySet": true,
+      "planExplicitlySet": false,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "paid",
+      "paymentStatus": "refunded",
       "emailVerified": true,
       "verifiedAt": "2026-11-27T15:40:01.109Z",
       "verificationMethod": "email_otp",
@@ -6318,9 +6318,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-11-29T16:47:18.833Z",
+      "updatedAt": "2026-11-29T16:47:32.670Z",
       "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1795970852670_n84q",
+          "timestamp": "2026-11-29T16:47:32.670Z",
+          "actor": "Admin Console",
+          "action": "PAYMENT_REFUNDED",
+          "details": "Order BPG-2026-00101 (Txn 12222020) refunded. Plan DIAMOND -> FREE"
+        },
         {
           "id": "aud_1795970838833_u7ie",
           "timestamp": "2026-11-29T16:47:18.833Z",
