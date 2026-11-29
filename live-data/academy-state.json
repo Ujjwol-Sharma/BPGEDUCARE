@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T12:18:39.662Z",
+  "lastUpdated": "2026-11-29T12:18:42.455Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -3656,8 +3656,8 @@
       "verifiedAt": "",
       "adminNote": "Payment verification failed or transaction code not found.",
       "createdAt": "2026-11-29T07:45:15.619Z",
-      "updatedAt": "2026-11-29T12:18:39.662Z",
-      "reviewedAt": "2026-11-29T12:18:39.662Z"
+      "updatedAt": "2026-11-29T12:18:42.455Z",
+      "reviewedAt": "2026-11-29T12:18:42.455Z"
     },
     {
       "id": "pay_1795923306441_0qhk",
@@ -5211,7 +5211,7 @@
       "verifiedBy": "Admin Console"
     }
   ],
-  "revision": 292,
+  "revision": 294,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [],
   "adminUsers": []

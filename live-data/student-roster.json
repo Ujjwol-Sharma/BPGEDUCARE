@@ -1,6 +1,6 @@
 {
-  "revision": 910,
-  "lastUpdated": "2026-11-29T12:18:39.663Z",
+  "revision": 911,
+  "lastUpdated": "2026-11-29T12:18:42.455Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795954722455_6jry",
+      "timestamp": "2026-11-29T12:18:42.455Z",
+      "userId": "usr_25e888886ae4",
+      "email": "creativechessclub01@gmail.com",
+      "actor": "Admin Console",
+      "action": "PAYMENT_FAILED",
+      "details": "Creative Chess Club: payment BPG-2026-00115 marked FAILED"
+    },
     {
       "id": "raud_1795954719663_7niw",
       "timestamp": "2026-11-29T12:18:39.663Z",
@@ -979,15 +988,6 @@
       "actor": "SUBRAT GAUTAM (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 11)"
-    },
-    {
-      "id": "raud_1795745010199_f4n5",
-      "timestamp": "2026-11-27T02:03:30.199Z",
-      "userId": "usr_e404ccf56231",
-      "email": "himanshikarki07@gmail.com",
-      "actor": "Himanshi Karki (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
@@ -4282,9 +4282,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-11-29T12:18:39.663Z",
+      "updatedAt": "2026-11-29T12:18:42.455Z",
       "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1795954722455_noto",
+          "timestamp": "2026-11-29T12:18:42.455Z",
+          "actor": "Admin Console",
+          "action": "PAYMENT_FAILED",
+          "details": "Order BPG-2026-00115 marked FAILED (Payment verification failed or transaction code not found.)"
+        },
         {
           "id": "aud_1795954719663_ir88",
           "timestamp": "2026-11-29T12:18:39.663Z",
