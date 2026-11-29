@@ -1,6 +1,6 @@
 {
-  "revision": 1012,
-  "lastUpdated": "2026-11-29T15:16:47.554Z",
+  "revision": 1013,
+  "lastUpdated": "2026-11-29T15:16:54.078Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795965414078_twzg",
+      "timestamp": "2026-11-29T15:16:54.078Z",
+      "userId": "usr_34b4cd03314e",
+      "email": "adhikarichandra88@gmail.com",
+      "actor": "Sachin Adhikari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795965323252_5cqt",
       "timestamp": "2026-11-29T15:15:23.252Z",
@@ -979,18 +988,58 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Rupesh Bhandari: payment ORD-1795703259902-597F85 marked FAILED"
-    },
-    {
-      "id": "raud_1795777343225_mw75",
-      "timestamp": "2026-11-27T11:02:23.225Z",
-      "userId": "usr_5a4912d722d0",
-      "email": "sambegsapakota11@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Sambeg Sapakota: payment ORD-1795703963326-E48D20 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_34b4cd03314e",
+      "name": "Sachin Adhikari",
+      "username": "samir_26",
+      "email": "adhikarichandra88@gmail.com",
+      "canonicalEmail": "adhikarichandra88@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T15:16:54.019Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$3220c7033e56b95f194ba94b61c1c272$e9e46d8fef29ddbda2407d90b554e267798fdfaf5d78fe598d950cd615db59179b1f41cced3888dac7f68aaf88b4ee5592ac25b4b4385a6e6ccb823aaa6f64fd",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T15:16:54.019Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_2cbe63b8ac68d5432508e30e",
+      "lastLoginAt": "2026-11-29T15:16:54.019Z",
+      "lastActiveAt": "2026-11-29T15:16:54.019Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.166.100.37",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T15:16:54.077Z",
+      "lastModifiedBy": "Sachin Adhikari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795965414078_dbo0",
+          "timestamp": "2026-11-29T15:16:54.077Z",
+          "actor": "Sachin Adhikari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_892e6f01eb58",
       "name": "Sonam",
