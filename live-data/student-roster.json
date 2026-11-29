@@ -1,6 +1,6 @@
 {
-  "revision": 892,
-  "lastUpdated": "2026-11-29T11:47:24.990Z",
+  "revision": 893,
+  "lastUpdated": "2026-11-29T12:04:41.899Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795953881898_b6px",
+      "timestamp": "2026-11-29T12:04:41.898Z",
+      "userId": "usr_1bec555c36a4",
+      "email": "godarlesly@gmail.com",
+      "actor": "Lesly (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795951724195_b5zs",
       "timestamp": "2026-11-29T11:28:44.195Z",
@@ -979,18 +988,58 @@
       "actor": "Suryansh (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 11)"
-    },
-    {
-      "id": "raud_1795742571566_bzhx",
-      "timestamp": "2026-11-27T01:22:51.566Z",
-      "userId": "usr_29247965f07e",
-      "email": "suraj0paudel20@gmail.com",
-      "actor": "Suraj Paudel (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_1bec555c36a4",
+      "name": "Lesly",
+      "username": "__.leslyyyy.sg",
+      "email": "godarlesly@gmail.com",
+      "canonicalEmail": "godarlesly@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T12:04:41.822Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$5c33c463e25ce245a97fd7f356b7616d$3a5b6ddb3729ccda3c9aea9fe64215f26dfb9961b20fe06e22bdc6692877bebfaaaacf0de32047ec4abad1b881ef50d6185dd52d9e94541d39a329c399ad2997",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T12:04:41.822Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_3617ba300c667adee1998c10",
+      "lastLoginAt": "2026-11-29T12:04:41.822Z",
+      "lastActiveAt": "2026-11-29T12:04:41.822Z",
+      "currentSection": "",
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "203.9.211.217",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T12:04:41.898Z",
+      "lastModifiedBy": "Lesly (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795953881898_wkci",
+          "timestamp": "2026-11-29T12:04:41.898Z",
+          "actor": "Lesly (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_29ec8bc96277",
       "name": "Sampanna Adhikari",
