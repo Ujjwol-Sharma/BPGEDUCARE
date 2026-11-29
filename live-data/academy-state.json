@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:56:47.232Z",
+  "lastUpdated": "2026-11-29T15:07:12.558Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -3483,6 +3483,44 @@
   ],
   "payments": [
     {
+      "id": "pay_1795964832558_c25e",
+      "orderId": "BPG-2026-00116",
+      "userId": "usr_2e57cd27d3d8",
+      "studentName": "Ganesh Sharma",
+      "fullName": "Ganesh Sharma",
+      "username": "ganeshsharma0224",
+      "email": "ganeshsharma0224@gmail.com",
+      "canonicalEmail": "ganeshsharma0224@gmail.com",
+      "classKey": "class-12",
+      "className": "Class 12",
+      "planKey": "diamond",
+      "planId": "diamond",
+      "planLabel": "Topper",
+      "planName": "Topper",
+      "isUpgrade": false,
+      "baseAmount": 2999,
+      "discountAmount": 0,
+      "promoCode": "",
+      "finalAmount": 2999,
+      "expectedAmount": 2999,
+      "amount": "Rs. 2,999",
+      "currency": "NPR",
+      "wallet": "eSewa",
+      "method": "eSewa",
+      "txCode": "",
+      "transactionId": "",
+      "senderInfo": "",
+      "orderSignature": "32baf8e2d8dc2abf550f8798c8949bc2f233d5362433ae11006333ee541e2ef4",
+      "status": "created",
+      "rejectionReason": "",
+      "verifiedBy": "",
+      "verifiedAt": "",
+      "adminNote": "Order created on server; awaiting QR payment and transaction code.",
+      "createdAt": "2026-11-29T15:07:12.558Z",
+      "updatedAt": "2026-11-29T15:07:12.558Z",
+      "reviewedAt": ""
+    },
+    {
       "id": "pay_1795938315619_icfk",
       "orderId": "BPG-2026-00115",
       "userId": "usr_25e888886ae4",
@@ -5072,7 +5110,7 @@
       "verifiedBy": "Admin Console"
     }
   ],
-  "revision": 301,
+  "revision": 302,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
