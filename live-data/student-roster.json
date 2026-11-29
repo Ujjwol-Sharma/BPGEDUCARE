@@ -1,6 +1,6 @@
 {
-  "revision": 860,
-  "lastUpdated": "2026-11-29T08:48:35.692Z",
+  "revision": 862,
+  "lastUpdated": "2026-11-29T08:48:40.137Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,11 +1021,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5b85db71d4fe9c3507a998a3",
       "lastLoginAt": "2026-11-29T08:48:15.000Z",
-      "lastActiveAt": "2026-11-29T08:48:35.692Z",
-      "currentSection": "IOE (Entrance Prep) Mathematics · syllabus",
+      "lastActiveAt": "2026-11-29T08:48:38.713Z",
+      "currentSection": "IOE (Entrance Prep) Mathematics · live",
       "deviceInfo": "Chrome on Android",
       "ipAddress": "27.34.65.210",
       "activityLog": [
+        {
+          "at": "2026-11-29T08:48:38.713Z",
+          "section": "IOE (Entrance Prep) Mathematics · live",
+          "device": "Chrome on Android",
+          "ip": "27.34.65.210"
+        },
         {
           "at": "2026-11-29T08:48:35.692Z",
           "section": "IOE (Entrance Prep) Mathematics · syllabus",
@@ -1095,11 +1101,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_aeb73377e50fa267c05a6281",
       "lastLoginAt": "2026-11-29T08:47:28.425Z",
-      "lastActiveAt": "2026-11-29T08:48:23.980Z",
-      "currentSection": "Viewing CLASS-12 Lesson",
+      "lastActiveAt": "2026-11-29T08:48:40.137Z",
+      "currentSection": "Viewing CLASS-12 PDF",
       "deviceInfo": "Chrome on Android",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T08:48:40.137Z",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on Android",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T08:48:23.980Z",
           "section": "Viewing CLASS-12 Lesson",
