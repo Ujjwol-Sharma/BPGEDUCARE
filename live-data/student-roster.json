@@ -1,6 +1,6 @@
 {
-  "revision": 835,
-  "lastUpdated": "2026-11-29T08:18:34.003Z",
+  "revision": 836,
+  "lastUpdated": "2026-11-29T08:18:56.842Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,11 +1021,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_793a4e8183ffaf11c7531bb6",
       "lastLoginAt": "2026-11-29T08:18:26.782Z",
-      "lastActiveAt": "2026-11-29T08:18:34.003Z",
-      "currentSection": "Viewing CLASS-12 Lesson",
+      "lastActiveAt": "2026-11-29T08:18:56.842Z",
+      "currentSection": "Viewing CLASS-12 PDF",
       "deviceInfo": "Chrome on Android",
       "ipAddress": "49.244.7.176",
       "activityLog": [
+        {
+          "at": "2026-11-29T08:18:56.842Z",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on Android",
+          "ip": "49.244.7.176"
+        },
         {
           "at": "2026-11-29T08:18:34.003Z",
           "section": "Viewing CLASS-12 Lesson",
