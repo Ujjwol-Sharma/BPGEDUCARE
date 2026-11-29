@@ -1,6 +1,6 @@
 {
-  "revision": 1271,
-  "lastUpdated": "2026-11-29T17:37:07.168Z",
+  "revision": 1273,
+  "lastUpdated": "2026-11-29T17:37:10.928Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6656,20 +6656,38 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T17:37:07.168Z",
+      "lastActiveAt": "2026-11-29T17:37:10.928Z",
       "onlineSinceAt": "2026-11-29T17:34:00.188Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "currentView": "IOE (Entrance Prep) Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
-      "isActiveTab": false,
+      "currentSection": "Viewing AFTER-12 Lesson",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Windows",
+      "deviceInfo": "Chrome on Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:37:10.928Z",
+          "type": "view",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "Viewing AFTER-12 Lesson",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
+        {
+          "at": "2026-11-29T17:37:09.435Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T17:37:03.762Z",
           "type": "tab_visibility",
