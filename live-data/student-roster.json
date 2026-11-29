@@ -1,6 +1,6 @@
 {
-  "revision": 938,
-  "lastUpdated": "2026-11-29T13:51:54.748Z",
+  "revision": 939,
+  "lastUpdated": "2026-11-29T14:26:11.470Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795962371470_wdo7",
+      "timestamp": "2026-11-29T14:26:11.470Z",
+      "userId": "usr_e83041bba0cd",
+      "email": "burjamagarriyaz@gmail.com",
+      "actor": "Riyaz Thapa Magar (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795959638307_siqw",
       "timestamp": "2026-11-29T13:40:38.307Z",
@@ -979,18 +988,58 @@
       "actor": "Ganesh Sharma (Google Sign-In)",
       "action": "GOOGLE_SIGN_IN",
       "details": "Signed in with Google (Class 12 · FREE)"
-    },
-    {
-      "id": "raud_1795746281424_b0an",
-      "timestamp": "2026-11-27T02:24:41.424Z",
-      "userId": "usr_adaee21c929a",
-      "email": "owlxlite@gmail.com",
-      "actor": "owlxlite (Google Sign-In)",
-      "action": "GOOGLE_SIGN_IN",
-      "details": "Signed in with Google (Class 12 · FREE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_e83041bba0cd",
+      "name": "Riyaz Thapa Magar",
+      "username": "riyaz",
+      "email": "burjamagarriyaz@gmail.com",
+      "canonicalEmail": "burjamagarriyaz@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T14:26:11.410Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$a7e35fe1c662527410df82c528969b0f$9dd4cc2deaf7ab4b71f389b98b1d71eb46860f937aa5223ce9fd050a9bccbc5bff1fb93c2fea36a4d4900f4b64dcf6a3f984f57260543f74cccb58c57f211d82",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T14:26:11.410Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_d1b8b806f620c776d851cd99",
+      "lastLoginAt": "2026-11-29T14:26:11.410Z",
+      "lastActiveAt": "2026-11-29T14:26:11.410Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "49.244.59.236",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T14:26:11.469Z",
+      "lastModifiedBy": "Riyaz Thapa Magar (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795962371469_xite",
+          "timestamp": "2026-11-29T14:26:11.469Z",
+          "actor": "Riyaz Thapa Magar (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_741f7d1e5a5b",
       "name": "Pratik Sapkota",
