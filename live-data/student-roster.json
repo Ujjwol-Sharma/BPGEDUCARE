@@ -1,6 +1,6 @@
 {
-  "revision": 775,
-  "lastUpdated": "2026-11-29T06:10:46.077Z",
+  "revision": 776,
+  "lastUpdated": "2026-11-29T06:10:56.932Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1901,9 +1901,9 @@
       "termsAcceptedAt": "2026-11-29T02:07:35.604Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_80a2da61250461da163dd313",
-      "lastLoginAt": "2026-11-29T06:10:46.076Z",
-      "lastActiveAt": "2026-11-29T06:10:46.076Z",
+      "activeSessionId": "sid_353559b3d47ab95c4f4ed95c",
+      "lastLoginAt": "2026-11-29T06:10:56.932Z",
+      "lastActiveAt": "2026-11-29T06:10:56.932Z",
       "currentSection": "Signed in (Class 12)",
       "deviceInfo": "Safari on iPhone",
       "ipAddress": "27.34.72.145",
