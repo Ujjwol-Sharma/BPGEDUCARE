@@ -1,6 +1,6 @@
 {
-  "revision": 1218,
-  "lastUpdated": "2026-11-29T17:00:38.335Z",
+  "revision": 1220,
+  "lastUpdated": "2026-11-29T17:00:44.271Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6430,11 +6430,25 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T17:00:38.335Z",
-      "currentSection": "Grade XII Mathematics · syllabus",
+      "lastActiveAt": "2026-11-29T17:00:44.271Z",
+      "currentSection": "Viewing CLASS-12 Lesson",
       "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:00:44.271Z",
+          "type": "view",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
+        {
+          "at": "2026-11-29T17:00:39.646Z",
+          "type": "heartbeat",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T17:00:38.335Z",
           "type": "heartbeat",
@@ -6558,20 +6572,6 @@
           "at": "2026-11-29T16:51:06.544Z",
           "type": "pdf_page",
           "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Practice Questions PDF) · Page 1/25",
-          "device": "Chrome on macOS",
-          "ip": "27.34.73.78"
-        },
-        {
-          "at": "2026-11-29T16:51:02.984Z",
-          "type": "pdf_view",
-          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
-          "device": "Chrome on macOS",
-          "ip": "27.34.73.78"
-        },
-        {
-          "at": "2026-11-29T16:51:02.978Z",
-          "type": "view",
-          "section": "Viewing CLASS-12 PDF",
           "device": "Chrome on macOS",
           "ip": "27.34.73.78"
         }
