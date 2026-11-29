@@ -1,6 +1,6 @@
 {
-  "revision": 683,
-  "lastUpdated": "2026-11-29T02:24:52.512Z",
+  "revision": 684,
+  "lastUpdated": "2026-11-29T02:26:17.407Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -8453,7 +8453,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0c4b006ee905b470264ca685",
       "lastLoginAt": "2026-11-29T02:22:36.399Z",
-      "lastActiveAt": "2026-11-29T02:24:52.512Z",
+      "lastActiveAt": "2026-11-29T02:26:17.407Z",
       "currentSection": "Viewing CLASS-12 PDF",
       "deviceInfo": "Chrome on Android",
       "ipAddress": "203.9.211.160",
