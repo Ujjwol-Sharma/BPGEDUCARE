@@ -1,6 +1,6 @@
 {
-  "revision": 688,
-  "lastUpdated": "2026-11-29T02:58:49.340Z",
+  "revision": 689,
+  "lastUpdated": "2026-11-29T02:59:02.352Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795921142352_qkaw",
+      "timestamp": "2026-11-29T02:59:02.352Z",
+      "userId": "usr_969da449a7c9",
+      "email": "acharyasushil444@gmail.com",
+      "actor": "Sushil (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1795921094451_doa3",
       "timestamp": "2026-11-29T02:58:14.451Z",
@@ -979,18 +988,58 @@
       "actor": "Roshani Aryal (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795704006804_pk7w",
-      "timestamp": "2026-11-26T14:40:06.804Z",
-      "userId": "usr_c3f7aff20efc",
-      "email": "yashnilkc74@gmail.com",
-      "actor": "Yashnil (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_969da449a7c9",
+      "name": "Sushil",
+      "username": "sushil_7",
+      "email": "acharyasushil444@gmail.com",
+      "canonicalEmail": "acharyasushil444@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T02:59:02.283Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$6320231fe93eda7dc297e4e62eb3d2ff$169b329152bf67aa4f02870a2fb1c9b44ad83bc5877eebfdfdc9dcff3f864f914ad6d4b2a0892b65b42682d5a643c3eda566d362ee0ecbfab638f9bc6b29457e",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T02:59:02.283Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_ae443ea45210701afe10b77c",
+      "lastLoginAt": "2026-11-29T02:59:02.283Z",
+      "lastActiveAt": "2026-11-29T02:59:02.283Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "113.199.234.74",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T02:59:02.352Z",
+      "lastModifiedBy": "Sushil (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795921142352_ghqe",
+          "timestamp": "2026-11-29T02:59:02.352Z",
+          "actor": "Sushil (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_94f865f30dbb",
       "name": "Manish Adhikari",
