@@ -1,6 +1,6 @@
 {
-  "revision": 1245,
-  "lastUpdated": "2026-11-29T17:34:47.606Z",
+  "revision": 1244,
+  "lastUpdated": "2026-11-29T17:34:46.554Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6656,11 +6656,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T17:34:47.606Z",
+      "lastActiveAt": "2026-11-29T17:34:46.554Z",
       "onlineSinceAt": "2026-11-29T17:34:00.188Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -6670,15 +6670,6 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
-        {
-          "at": "2026-11-29T17:34:47.606Z",
-          "type": "heartbeat",
-          "view": "Grade XII Mathematics · notes",
-          "detail": "",
-          "section": "Grade XII Mathematics · notes",
-          "device": "Chrome · Windows",
-          "ip": "27.34.72.165"
-        },
         {
           "at": "2026-11-29T17:34:46.554Z",
           "type": "heartbeat",
