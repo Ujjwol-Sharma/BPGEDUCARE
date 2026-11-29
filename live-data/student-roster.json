@@ -1,6 +1,6 @@
 {
-  "revision": 963,
-  "lastUpdated": "2026-11-29T15:07:00.969Z",
+  "revision": 964,
+  "lastUpdated": "2026-11-29T15:07:38.523Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795964858523_vphw",
+      "timestamp": "2026-11-29T15:07:38.523Z",
+      "userId": "usr_db24e89da5fa",
+      "email": "pragyarijal52@gmail.com",
+      "actor": "pragya (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795964792426_zexj",
       "timestamp": "2026-11-29T15:06:32.426Z",
@@ -979,18 +988,58 @@
       "actor": "Paribesh Thapa (Google Sign-In)",
       "action": "GOOGLE_SIGN_IN",
       "details": "Signed in with Google (Class 12 · FREE)"
-    },
-    {
-      "id": "raud_1795775003657_duce",
-      "timestamp": "2026-11-27T10:23:23.657Z",
-      "userId": "usr_cfe03652d5e2",
-      "email": "neerjbhattarai625@gmail.com",
-      "actor": "NIraj Bhattarai (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_db24e89da5fa",
+      "name": "pragya",
+      "username": "prxgya",
+      "email": "pragyarijal52@gmail.com",
+      "canonicalEmail": "pragyarijal52@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T15:07:38.466Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$581d5b4896191ef68f224f15e579c600$76e1c8a548eab278e82513c82e9ad5f3628b7aa5365936ca030c067bee4b34e645aef896dd1ebb22ad4a87006df4ee7842540b7e87fdd0b1fdad7eaa64b69f61",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T15:07:38.466Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_f5cd85b262e2ff338b05dd35",
+      "lastLoginAt": "2026-11-29T15:07:38.466Z",
+      "lastActiveAt": "2026-11-29T15:07:38.466Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on macOS",
+      "ipAddress": "27.34.73.24",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T15:07:38.523Z",
+      "lastModifiedBy": "pragya (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795964858523_v4wp",
+          "timestamp": "2026-11-29T15:07:38.523Z",
+          "actor": "pragya (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_229f997e25e9",
       "name": "Basanta Chapagain",
