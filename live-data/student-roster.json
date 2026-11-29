@@ -1,6 +1,6 @@
 {
-  "revision": 1207,
-  "lastUpdated": "2026-11-29T16:55:05.787Z",
+  "revision": 1208,
+  "lastUpdated": "2026-11-29T17:00:15.192Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6430,7 +6430,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T16:51:36.296Z",
+      "lastActiveAt": "2026-11-29T17:00:15.192Z",
       "currentSection": "Viewing Unit 01 Algebra → 1.4 Sequence and Series (Concept PDF) · Page 2/2",
       "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.78",
