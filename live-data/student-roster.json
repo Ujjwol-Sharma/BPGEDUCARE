@@ -1,6 +1,6 @@
 {
-  "revision": 936,
-  "lastUpdated": "2026-11-29T13:40:45.193Z",
+  "revision": 938,
+  "lastUpdated": "2026-11-29T13:51:54.748Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,11 +1021,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_be65b4b6a6ab5a506e91ce67",
       "lastLoginAt": "2026-11-29T13:40:38.251Z",
-      "lastActiveAt": "2026-11-29T13:40:45.193Z",
-      "currentSection": "Grade XI Mathematics · notes",
+      "lastActiveAt": "2026-11-29T13:40:46.972Z",
+      "currentSection": "Viewing CLASS-11 Lesson",
       "deviceInfo": "Chrome on Android",
       "ipAddress": "160.250.255.159",
       "activityLog": [
+        {
+          "at": "2026-11-29T13:40:46.972Z",
+          "section": "Viewing CLASS-11 Lesson",
+          "device": "Chrome on Android",
+          "ip": "160.250.255.159"
+        },
         {
           "at": "2026-11-29T13:40:45.193Z",
           "section": "Grade XI Mathematics · notes",
@@ -1077,11 +1083,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_121837efdba531f85c542735",
       "lastLoginAt": "2026-11-29T13:30:13.360Z",
-      "lastActiveAt": "2026-11-29T13:30:43.939Z",
-      "currentSection": "Grade XI Mathematics · syllabus",
+      "lastActiveAt": "2026-11-29T13:51:54.748Z",
+      "currentSection": "Grade XI Mathematics · notes",
       "deviceInfo": "Edge on Windows",
       "ipAddress": "27.34.72.160",
       "activityLog": [
+        {
+          "at": "2026-11-29T13:51:54.748Z",
+          "section": "Grade XI Mathematics · notes",
+          "device": "Edge on Windows",
+          "ip": "27.34.72.160"
+        },
         {
           "at": "2026-11-29T13:30:43.939Z",
           "section": "Grade XI Mathematics · syllabus",
