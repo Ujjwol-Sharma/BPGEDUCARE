@@ -1,6 +1,6 @@
 {
-  "revision": 1330,
-  "lastUpdated": "2026-11-29T17:51:22.720Z",
+  "revision": 1331,
+  "lastUpdated": "2026-11-29T17:51:25.462Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -7403,12 +7403,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T17:51:22.720Z",
+      "lastActiveAt": "2026-11-29T17:51:25.462Z",
       "onlineSinceAt": "2026-11-29T17:49:24.002Z",
       "currentView": "Grade XII → Unit 01 Algebra",
       "currentDetail": "Sub-Topics & PDFs",
       "currentSection": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
