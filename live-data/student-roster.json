@@ -1,6 +1,6 @@
 {
-  "revision": 921,
-  "lastUpdated": "2026-11-29T12:39:56.211Z",
+  "revision": 922,
+  "lastUpdated": "2026-11-29T13:24:39.208Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795958679207_ho1h",
+      "timestamp": "2026-11-29T13:24:39.207Z",
+      "userId": "usr_e48e0f386f06",
+      "email": "lamichhaneanup83@gmail.com",
+      "actor": "Anup Lamichhane (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1795954722455_6jry",
       "timestamp": "2026-11-29T12:18:42.455Z",
@@ -979,18 +988,58 @@
       "actor": "Shubham (Google Sign-In)",
       "action": "GOOGLE_SIGN_IN",
       "details": "Signed in with Google (Class 11 · FREE)"
-    },
-    {
-      "id": "raud_1795745036605_cz5q",
-      "timestamp": "2026-11-27T02:03:56.605Z",
-      "userId": "usr_7a2bd34269c2",
-      "email": "gautamsubrat1@gmail.com",
-      "actor": "SUBRAT GAUTAM (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_e48e0f386f06",
+      "name": "Anup Lamichhane",
+      "username": "lanup",
+      "email": "lamichhaneanup83@gmail.com",
+      "canonicalEmail": "lamichhaneanup83@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T13:24:39.148Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$a654fed1fdefc103f3180a2dad914c84$a6d7dbd473ff7ac57939d15a0136645577649ade7df6c36d28da68b9e5d8bfbcac168c65c3ec9e6f9cf435fbcce49a16b3eb535ea06d17c7fd9e49bebdbbcf41",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T13:24:39.148Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_f170b1df6213dd48b9fab805",
+      "lastLoginAt": "2026-11-29T13:24:39.148Z",
+      "lastActiveAt": "2026-11-29T13:24:39.148Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "49.244.21.113",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T13:24:39.207Z",
+      "lastModifiedBy": "Anup Lamichhane (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795958679207_dx7i",
+          "timestamp": "2026-11-29T13:24:39.207Z",
+          "actor": "Anup Lamichhane (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_1bec555c36a4",
       "name": "Lesly",
