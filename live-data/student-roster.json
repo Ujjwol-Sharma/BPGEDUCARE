@@ -1,6 +1,6 @@
 {
-  "revision": 1177,
-  "lastUpdated": "2026-11-29T16:50:15.949Z",
+  "revision": 1179,
+  "lastUpdated": "2026-11-29T16:50:22.586Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6170,11 +6170,25 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T16:50:15.949Z",
-      "currentSection": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF) · Page 1/25",
+      "lastActiveAt": "2026-11-29T16:50:22.586Z",
+      "currentSection": "Viewing Unit 01 Algebra → 1.2 Binomial Theorem (Concept PDF)",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-11-29T16:50:22.586Z",
+          "type": "pdf_view",
+          "section": "Viewing Unit 01 Algebra → 1.2 Binomial Theorem (Concept PDF)",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
+        {
+          "at": "2026-11-29T16:50:22.579Z",
+          "type": "view",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on Windows",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-11-29T16:50:15.949Z",
           "type": "pdf_page",
@@ -6298,20 +6312,6 @@
           "at": "2026-11-29T16:47:45.681Z",
           "type": "heartbeat",
           "section": "On Checkout (Topper)",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:45:58.874Z",
-          "type": "payment",
-          "section": "Submitted Payment BPG-2026-00101 (Topper · Rs. 2,999)",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:44:07.571Z",
-          "type": "pdf_page",
-          "section": "Viewing Unit 03 Analytic Geometry → 1.1 Circle (Concept PDF) · Page 1/6",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
