@@ -1,6 +1,6 @@
 {
-  "revision": 956,
-  "lastUpdated": "2026-11-29T15:06:10.821Z",
+  "revision": 957,
+  "lastUpdated": "2026-11-29T15:06:31.806Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -5839,19 +5839,19 @@
       "googleSub": "gsub_2e57cd27d3d8df5c",
       "avatarUrl": "",
       "hasPassword": true,
-      "passkey": "scrypt$6b60c94b2c0ad1eb852f48e07ac391b7$ca6b1cb51460b11ab666f2ccb63d8df634a605a41870e4bce7099e03d2dfea9545902db0aeea614e0f393e55057373ee7bdf312c5ce4963912ee2c607b603f68",
+      "passkey": "scrypt$c20963ab5c4318fac91868e8a2ce746a$b47a061131ceb6f0cd4e063dd34bcdff0473b98e07c29996d6c7870a4ed77fa3c826601786b153f58375af58c78a60c91eb30969652d51150eb040990ef07e47",
       "otpVerified": true,
       "termsAccepted": true,
       "termsVersion": "2026-11-27",
       "termsAcceptedAt": "2026-11-28T12:18:45.081Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_480e920caeb235d6379cfe21",
-      "lastLoginAt": "2026-11-28T12:18:45.081Z",
-      "lastActiveAt": "2026-11-28T12:20:26.007Z",
+      "activeSessionId": "sid_1364eddfcfdad72edcfc35f4",
+      "lastLoginAt": "2026-11-29T15:06:31.806Z",
+      "lastActiveAt": "2026-11-29T15:06:31.806Z",
       "currentSection": "Grade XII Mathematics · live",
-      "deviceInfo": "Chrome on Windows",
-      "ipAddress": "160.250.254.83",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "160.250.255.36",
       "activityLog": [
         {
           "at": "2026-11-28T12:20:26.007Z",
@@ -5908,9 +5908,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-26",
-      "updatedAt": "2026-11-28T12:18:45.081Z",
+      "updatedAt": "2026-11-29T15:06:31.805Z",
       "lastModifiedBy": "Ganesh Sharma (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1795964791805_9a99",
+          "timestamp": "2026-11-29T15:06:31.805Z",
+          "actor": "Ganesh Sharma (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1795868325081_lmm3",
           "timestamp": "2026-11-28T12:18:45.081Z",
