@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T07:45:15.619Z",
+  "lastUpdated": "2026-11-29T07:45:25.091Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -3646,17 +3646,17 @@
       "currency": "NPR",
       "wallet": "eSewa",
       "method": "eSewa",
-      "txCode": "",
-      "transactionId": "",
+      "txCode": "SDSFSDF",
+      "transactionId": "SDSFSDF",
       "senderInfo": "",
       "orderSignature": "df6420649d919b9181f52548f64cff02fe5ce572fcc520ad5bc8611886cb02e8",
-      "status": "created",
+      "status": "pending",
       "rejectionReason": "",
       "verifiedBy": "",
       "verifiedAt": "",
-      "adminNote": "Order created on server; awaiting QR payment and transaction code.",
+      "adminNote": "Submitted eSewa TxCode SDSFSDF; pending admin verification.",
       "createdAt": "2026-11-29T07:45:15.619Z",
-      "updatedAt": "2026-11-29T07:45:15.619Z",
+      "updatedAt": "2026-11-29T07:45:25.091Z",
       "reviewedAt": ""
     },
     {
@@ -5211,7 +5211,7 @@
       "verifiedBy": "Admin Console"
     }
   ],
-  "revision": 289,
+  "revision": 290,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [],
   "adminUsers": []
