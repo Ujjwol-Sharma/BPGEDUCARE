@@ -1,6 +1,6 @@
 {
-  "revision": 790,
-  "lastUpdated": "2026-11-29T07:30:30.071Z",
+  "revision": 792,
+  "lastUpdated": "2026-11-29T07:30:44.353Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -5136,11 +5136,24 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_7bac4484fb256365ecce8877",
       "lastLoginAt": "2026-11-29T07:30:30.071Z",
-      "lastActiveAt": "2026-11-29T07:30:30.071Z",
-      "currentSection": "",
+      "lastActiveAt": "2026-11-29T07:30:44.352Z",
+      "currentSection": "Grade XI Mathematics · mocktests",
       "deviceInfo": "Chrome on Android",
       "ipAddress": "120.89.104.237",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-11-29T07:30:44.352Z",
+          "section": "Grade XI Mathematics · mocktests",
+          "device": "Chrome on Android",
+          "ip": "120.89.104.237"
+        },
+        {
+          "at": "2026-11-29T07:30:44.342Z",
+          "section": "Grade XI Mathematics · notes",
+          "device": "Chrome on Android",
+          "ip": "120.89.104.237"
+        }
+      ],
       "readNotificationIds": [
         "notif_1795630727465"
       ],
