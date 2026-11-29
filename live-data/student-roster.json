@@ -1,6 +1,6 @@
 {
-  "revision": 1104,
-  "lastUpdated": "2026-11-29T16:07:38.667Z",
+  "revision": 1105,
+  "lastUpdated": "2026-11-29T16:11:17.679Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795968677679_qpju",
+      "timestamp": "2026-11-29T16:11:17.679Z",
+      "userId": "usr_350c3efab5ef",
+      "email": "bhandariiaayushh@gmail.com",
+      "actor": "Aayush Bhandari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1795968453449_516o",
       "timestamp": "2026-11-29T16:07:33.449Z",
@@ -979,18 +988,58 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Bishal chhetri: payment ORD-1795692273368-6E8BC5 marked FAILED"
-    },
-    {
-      "id": "raud_1795777375158_0gna",
-      "timestamp": "2026-11-27T11:02:55.158Z",
-      "userId": "usr_6b739595b4d1",
-      "email": "gautamashim123410@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Ashim Gautam: payment ORD-1795696143949-68829E marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_350c3efab5ef",
+      "name": "Aayush Bhandari",
+      "username": "aayush.halzz",
+      "email": "bhandariiaayushh@gmail.com",
+      "canonicalEmail": "bhandariiaayushh@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T16:11:17.625Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$cb0f036b8f2762696363f8441b89f7b9$7a0975c6d0d71845950e5dd4a78bd55cd1c8a50d8021ee1ae731a0792f693eecce90f64665fd9af612bb094575448a6dfba2976fca7dce99f26a1933794ca9ed",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T16:11:17.625Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_cf8c4422d65fe4710b6a6cb5",
+      "lastLoginAt": "2026-11-29T16:11:17.625Z",
+      "lastActiveAt": "2026-11-29T16:11:17.625Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.194",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T16:11:17.679Z",
+      "lastModifiedBy": "Aayush Bhandari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795968677679_5jtr",
+          "timestamp": "2026-11-29T16:11:17.679Z",
+          "actor": "Aayush Bhandari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_e2a4e23c0df6",
       "name": "Dipasha Bhattarai",
