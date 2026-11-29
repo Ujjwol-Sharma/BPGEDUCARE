@@ -1,6 +1,6 @@
 {
-  "revision": 1215,
-  "lastUpdated": "2026-11-29T17:00:32.544Z",
+  "revision": 1216,
+  "lastUpdated": "2026-11-29T17:00:33.328Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -6430,11 +6430,18 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-11-29T17:00:32.544Z",
-      "currentSection": "Grade XII Mathematics · mocktests",
+      "lastActiveAt": "2026-11-29T17:00:33.328Z",
+      "currentSection": "Viewing Unit 01 Algebra → 1.3 Complex Number (Concept PDF) · Page 1/3",
       "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-11-29T17:00:33.328Z",
+          "type": "pdf_page",
+          "section": "Viewing Unit 01 Algebra → 1.3 Complex Number (Concept PDF) · Page 1/3",
+          "device": "Chrome on macOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T17:00:32.544Z",
           "type": "heartbeat",
@@ -6565,13 +6572,6 @@
           "at": "2026-11-29T16:51:00.303Z",
           "type": "view",
           "section": "Viewing CLASS-12 PDF",
-          "device": "Chrome on macOS",
-          "ip": "27.34.73.78"
-        },
-        {
-          "at": "2026-11-29T16:51:00.065Z",
-          "type": "pdf_page",
-          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Key Points PDF) · Page 1/25",
           "device": "Chrome on macOS",
           "ip": "27.34.73.78"
         }
