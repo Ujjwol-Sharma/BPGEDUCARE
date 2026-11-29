@@ -1,6 +1,6 @@
 {
-  "revision": 1065,
-  "lastUpdated": "2026-11-29T15:48:40.760Z",
+  "revision": 1066,
+  "lastUpdated": "2026-11-29T15:48:58.092Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1125,7 +1125,9 @@
           "ip": "27.34.73.29"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1795797749481"
+      ],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T15:47:46.719Z",
       "lastModifiedBy": "Abhiskar Acharya (Email OTP Sign-Up)",
