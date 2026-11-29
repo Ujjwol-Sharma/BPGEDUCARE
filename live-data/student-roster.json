@@ -1,6 +1,6 @@
 {
-  "revision": 730,
-  "lastUpdated": "2026-11-29T03:37:24.593Z",
+  "revision": 731,
+  "lastUpdated": "2026-11-29T03:54:05.952Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795924445952_5c1m",
+      "timestamp": "2026-11-29T03:54:05.952Z",
+      "userId": "usr_4b3385bc3869",
+      "email": "prajalsubedi76@gmail.com",
+      "actor": "Prajal Subedi (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1795923234120_vqa1",
       "timestamp": "2026-11-29T03:33:54.120Z",
@@ -979,18 +988,58 @@
       "actor": "Swonupa Gc (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795706264165_hjoq",
-      "timestamp": "2026-11-26T15:17:44.165Z",
-      "userId": "usr_7541b6e8e674",
-      "email": "kafleprayash0@gmail.com",
-      "actor": "prayash kafle (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_4b3385bc3869",
+      "name": "Prajal Subedi",
+      "username": "prajal76",
+      "email": "prajalsubedi76@gmail.com",
+      "canonicalEmail": "prajalsubedi76@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T03:54:05.892Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$3cbd87692de7a426bd95078508e9e6a2$ab48b40e09bca136a5ac333b192155b1f8130d69f10b5aca30be1376e18f27f26d127c5b8d7e9eb7f26c68908760f11882243471b6b15d4bdc89554e843fdd02",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T03:54:05.892Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_a0a387e30b21e5ce03d82407",
+      "lastLoginAt": "2026-11-29T03:54:05.892Z",
+      "lastActiveAt": "2026-11-29T03:54:05.892Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.67",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T03:54:05.952Z",
+      "lastModifiedBy": "Prajal Subedi (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795924445952_i9hg",
+          "timestamp": "2026-11-29T03:54:05.952Z",
+          "actor": "Prajal Subedi (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_b2d5b3785889",
       "name": "Aditya Baral",
