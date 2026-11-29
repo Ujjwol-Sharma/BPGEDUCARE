@@ -1,6 +1,6 @@
 {
-  "revision": 769,
-  "lastUpdated": "2026-11-29T05:01:23.785Z",
+  "revision": 770,
+  "lastUpdated": "2026-11-29T05:12:09.828Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795929129828_0m79",
+      "timestamp": "2026-11-29T05:12:09.828Z",
+      "userId": "usr_aac8c3bf4122",
+      "email": "smahato0810@gmail.com",
+      "actor": "Supriya Mahato (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795928454771_vike",
       "timestamp": "2026-11-29T05:00:54.771Z",
@@ -979,18 +988,58 @@
       "actor": "Smith Kandel (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 11)"
-    },
-    {
-      "id": "raud_1795708428636_ifdc",
-      "timestamp": "2026-11-26T15:53:48.636Z",
-      "userId": "usr_042985271842",
-      "email": "sampurnashrm@gmail.com",
-      "actor": "Sampurna Sharma (Google Sign-In)",
-      "action": "GOOGLE_SIGN_IN",
-      "details": "Signed in with Google (Class 12 · FREE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_aac8c3bf4122",
+      "name": "Supriya Mahato",
+      "username": "supri.yaa",
+      "email": "smahato0810@gmail.com",
+      "canonicalEmail": "smahato0810@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T05:12:09.773Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$9e5ed51f85ae4b09920be269e1d42b4c$a4c5cb483d0493bfdae407f7ddd760dce24c67367b2e99ae4715ea64022de36b25988ddf5c44a684e0564faffcc65cc6296470903f7ca94afe536b3323f8b261",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T05:12:09.773Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_fb7259d788394b8b78ea98b6",
+      "lastLoginAt": "2026-11-29T05:12:09.773Z",
+      "lastActiveAt": "2026-11-29T05:12:09.773Z",
+      "currentSection": "",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "202.51.92.95",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T05:12:09.828Z",
+      "lastModifiedBy": "Supriya Mahato (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795929129828_2t0v",
+          "timestamp": "2026-11-29T05:12:09.828Z",
+          "actor": "Supriya Mahato (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_7b3e5877d58f",
       "name": "Sangam Chhetri",
