@@ -1,6 +1,6 @@
 {
-  "revision": 1051,
-  "lastUpdated": "2026-11-29T15:44:05.421Z",
+  "revision": 1052,
+  "lastUpdated": "2026-11-29T15:44:31.378Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -1021,11 +1021,17 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_24db3d36a2681d19171249e9",
       "lastLoginAt": "2026-11-29T15:36:04.573Z",
-      "lastActiveAt": "2026-11-29T15:44:05.421Z",
-      "currentSection": "Viewing CLASS-12 Lesson",
+      "lastActiveAt": "2026-11-29T15:44:31.378Z",
+      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "49.244.45.244",
       "activityLog": [
+        {
+          "at": "2026-11-29T15:44:31.378Z",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome on Windows",
+          "ip": "49.244.45.244"
+        },
         {
           "at": "2026-11-29T15:44:05.421Z",
           "section": "Viewing CLASS-12 Lesson",
