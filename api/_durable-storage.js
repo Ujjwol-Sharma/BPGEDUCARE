@@ -20,6 +20,8 @@ const os = require('os');
 
 const TMP_PDF_DIR = path.join(os.tmpdir(), 'bpg-pdfs');
 const LOCAL_PDF_DIR = path.join(path.resolve(__dirname, '..'), 'data', 'pdfs');
+const TMP_COVER_DIR = path.join(os.tmpdir(), 'bpg-covers');
+const LOCAL_COVER_DIR = path.join(path.resolve(__dirname, '..'), 'data', 'covers');
 
 function getDurableConfig() {
     const token = String(process.env.GITHUB_PERSIST_TOKEN || process.env.GH_PERSIST_TOKEN || '').trim();
@@ -76,15 +78,14 @@ function hasPendingDurableWrites() {
  * while keeping metadata and fast local/memory access intact.
  */
 function extractAndQueueDurablePdfFiles(state) {
-    if (!state || !state.portals || typeof state.portals !== 'object') return;
-    try {
-        if (!fs.existsSync(TMP_PDF_DIR)) fs.mkdirSync(TMP_PDF_DIR, { recursive: true });
-    } catch (e) {}
-    try {
-        if (!fs.existsSync(LOCAL_PDF_DIR)) fs.mkdirSync(LOCAL_PDF_DIR, { recursive: true });
-    } catch (e) {}
+    if (!state || typeof state !== 'object') return;
+    try { if (!fs.existsSync(TMP_PDF_DIR)) fs.mkdirSync(TMP_PDF_DIR, { recursive: true }); } catch (e) {}
+    try { if (!fs.existsSync(LOCAL_PDF_DIR)) fs.mkdirSync(LOCAL_PDF_DIR, { recursive: true }); } catch (e) {}
+    try { if (!fs.existsSync(TMP_COVER_DIR)) fs.mkdirSync(TMP_COVER_DIR, { recursive: true }); } catch (e) {}
+    try { if (!fs.existsSync(LOCAL_COVER_DIR)) fs.mkdirSync(LOCAL_COVER_DIR, { recursive: true }); } catch (e) {}
 
     const persistedIds = global.__BPG_PERSISTED_PDF_IDS__ || (global.__BPG_PERSISTED_PDF_IDS__ = new Set());
+    const persistedCovers = global.__BPG_PERSISTED_COVER_IDS__ || (global.__BPG_PERSISTED_COVER_IDS__ = new Set());
 
     const processPdfObj = (pdf) => {
         if (!pdf || typeof pdf !== 'object' || !pdf.id) return;
@@ -98,36 +99,56 @@ function extractAndQueueDurablePdfFiles(state) {
             const buf = Buffer.from(b64, 'base64');
             pdf.fileSizeBytes = buf.length;
             pdf.hasFile = true;
-            try {
-                fs.writeFileSync(path.join(TMP_PDF_DIR, `${safeId}.pdf`), buf);
-            } catch (e) {}
-            try {
-                fs.writeFileSync(path.join(LOCAL_PDF_DIR, `${safeId}.pdf`), buf);
-            } catch (e) {}
+            try { fs.writeFileSync(path.join(TMP_PDF_DIR, `${safeId}.pdf`), buf); } catch (e) {}
+            try { fs.writeFileSync(path.join(LOCAL_PDF_DIR, `${safeId}.pdf`), buf); } catch (e) {}
             if (!persistedIds.has(safeId)) {
                 queueDurableWrite(relPdfPath, buf);
                 persistedIds.add(safeId);
             }
-            // Strip multi-MB inline Base64 from academy-state.json so state stays <200KB (well below Vercel's 4.5MB limit)
             pdf.fileUrl = '';
         } else if (pdf.storageKey || pdf.hasFile) {
             pdf.hasFile = true;
         }
+
+        // Offload base64 cover images out of academy-state.json into durable covers/ storage for fast initial loads
+        const cover = String(pdf.coverImage || '');
+        const imgMatch = cover.match(/^data:(image\/(jpeg|jpg|png|webp));base64,(.+)$/i);
+        if (imgMatch) {
+            const ext = imgMatch[2].toLowerCase() === 'png' ? 'png' : (imgMatch[2].toLowerCase() === 'webp' ? 'webp' : 'jpg');
+            const imgBuf = Buffer.from(imgMatch[3], 'base64');
+            const relCoverPath = `covers/${safeId}.${ext}`;
+            pdf.coverStorageKey = relCoverPath;
+            try { fs.writeFileSync(path.join(TMP_COVER_DIR, `${safeId}.${ext}`), imgBuf); } catch (e) {}
+            try { fs.writeFileSync(path.join(LOCAL_COVER_DIR, `${safeId}.${ext}`), imgBuf); } catch (e) {}
+            if (!persistedCovers.has(safeId)) {
+                queueDurableWrite(relCoverPath, imgBuf);
+                persistedCovers.add(safeId);
+            }
+            pdf.coverImage = `/api/content-access?itemType=pdf-cover&pdfId=${encodeURIComponent(safeId)}`;
+        }
     };
 
-    for (const classKey of Object.keys(state.portals)) {
-        const portal = state.portals[classKey];
-        if (!portal) continue;
-        for (const subj of (portal.subjects || [])) {
-            for (const lesson of (subj.lessons || [])) {
-                for (const pdf of (lesson.pdfs || [])) {
-                    processPdfObj(pdf);
+    if (state.portals && typeof state.portals === 'object') {
+        for (const classKey of Object.keys(state.portals)) {
+            const portal = state.portals[classKey];
+            if (!portal) continue;
+            for (const subj of (portal.subjects || [])) {
+                for (const lesson of (subj.lessons || [])) {
+                    for (const pdf of (lesson.pdfs || [])) {
+                        processPdfObj(pdf);
+                    }
                 }
             }
+            for (const note of (portal.notesPdfs || portal.notes || [])) {
+                processPdfObj(note);
+            }
         }
-        for (const note of (portal.notesPdfs || portal.notes || [])) {
-            processPdfObj(note);
-        }
+    }
+    for (const o of (Array.isArray(state.olympiadQuestions) ? state.olympiadQuestions : [])) {
+        processPdfObj(o);
+    }
+    for (const q of (Array.isArray(state.questionBank) ? state.questionBank : [])) {
+        processPdfObj(q);
     }
 }
 
@@ -435,6 +456,37 @@ async function ensureDurableStoreHydrated({ TMP_DB_PATH, TMP_ROSTER_PATH, TMP_AT
     }
 }
 
+async function readDurableCoverBuffer(pdfId) {
+    const safeId = String(pdfId || '').replace(/[^a-zA-Z0-9._-]/g, '_');
+    if (!safeId) return null;
+    const exts = [
+        { ext: 'jpg', mime: 'image/jpeg' },
+        { ext: 'png', mime: 'image/png' },
+        { ext: 'webp', mime: 'image/webp' }
+    ];
+    for (const { ext, mime } of exts) {
+        for (const dir of [TMP_COVER_DIR, LOCAL_COVER_DIR]) {
+            const p = path.join(dir, `${safeId}.${ext}`);
+            try {
+                if (fs.existsSync(p)) return { buffer: fs.readFileSync(p), mime };
+            } catch (e) {}
+        }
+    }
+    for (const { ext, mime } of exts) {
+        try {
+            const buf = await fetchDurableRawFile(`covers/${safeId}.${ext}`);
+            if (buf && buf.length > 0) {
+                try {
+                    if (!fs.existsSync(TMP_COVER_DIR)) fs.mkdirSync(TMP_COVER_DIR, { recursive: true });
+                    fs.writeFileSync(path.join(TMP_COVER_DIR, `${safeId}.${ext}`), buf);
+                } catch (e) {}
+                return { buffer: buf, mime };
+            }
+        } catch (e) {}
+    }
+    return null;
+}
+
 module.exports = {
     TMP_PDF_DIR,
     LOCAL_PDF_DIR,
@@ -444,6 +496,7 @@ module.exports = {
     hasPendingDurableWrites,
     extractAndQueueDurablePdfFiles,
     readDurablePdfBuffer,
+    readDurableCoverBuffer,
     flushPendingDurableCommits,
     ensureDurableStoreHydrated
 };

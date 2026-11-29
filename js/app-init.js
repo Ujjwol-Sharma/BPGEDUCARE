@@ -171,8 +171,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (typeof initRoamingWidgets === 'function') initRoamingWidgets();
 
     // Boot & Refresh routing: keep signed-in session active across Home, navigation, and page refreshes
+    if (typeof ensureLiveActivityHeartbeatLoop === 'function') ensureLiveActivityHeartbeatLoop();
     const hash = (window.location.hash || '').replace('#', '').toLowerCase();
-    if (hash === 'posts' || hash === 'news' || hash === 'achievements') {
+    if (hash === 'olympiad') {
+        if (typeof openOlympiadView === 'function') openOlympiadView();
+    } else if (hash === 'question-bank' || hash === 'questionbank') {
+        if (typeof openQuestionBankView === 'function') openQuestionBankView();
+    } else if (hash === 'posts' || hash === 'news' || hash === 'achievements') {
         if (typeof openPostsView === 'function') {
             openPostsView(hash === 'news' ? 'news' : (hash === 'achievements' ? 'achievements' : 'all'));
         }
@@ -335,5 +340,13 @@ window.closeStudentProfileModal = closeStudentProfileModal;
 window.handleStudentProfileSave = handleStudentProfileSave;
 window.renderStudentDashboardPaymentBanner = renderStudentDashboardPaymentBanner;
 if (typeof openPostsView === 'function') window.openPostsView = openPostsView;
+if (typeof openOlympiadView === 'function') window.openOlympiadView = openOlympiadView;
+if (typeof openQuestionBankView === 'function') window.openQuestionBankView = openQuestionBankView;
+if (typeof toggleOthersDropdown === 'function') window.toggleOthersDropdown = toggleOthersDropdown;
+if (typeof closeOthersDropdown === 'function') window.closeOthersDropdown = closeOthersDropdown;
+if (typeof openSubTopicSlotPdf === 'function') window.openSubTopicSlotPdf = openSubTopicSlotPdf;
+if (typeof switchPdfViewerSlot === 'function') window.switchPdfViewerSlot = switchPdfViewerSlot;
+if (typeof openOthersPdf === 'function') window.openOthersPdf = openOthersPdf;
+if (typeof handleCheckoutReceiptFileChange === 'function') window.handleCheckoutReceiptFileChange = handleCheckoutReceiptFileChange;
 if (typeof openTermsPrivacyModal === 'function') window.openTermsPrivacyModal = openTermsPrivacyModal;
 if (typeof closeTermsPrivacyModal === 'function') window.closeTermsPrivacyModal = closeTermsPrivacyModal;

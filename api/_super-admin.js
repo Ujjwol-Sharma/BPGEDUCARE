@@ -32,8 +32,16 @@ const sendEmailOtpHandler = require('./_send-email-otp');
 function stripSensitive(acc) {
     const { passkey, ...safe } = acc;
     const lastActiveMs = Date.parse(safe.lastActiveAt || safe.lastLoginAt || '') || 0;
-    const isOnline = lastActiveMs > 0 && (Date.now() - lastActiveMs) <= 5 * 60 * 1000;
-    return { ...safe, isOnline };
+    const isOnline = lastActiveMs > 0 && (Date.now() - lastActiveMs) <= 3 * 60 * 1000;
+    const onlineSinceMs = Date.parse(safe.onlineSinceAt || safe.lastActiveAt || '') || lastActiveMs;
+    const onlineDurationSeconds = isOnline && onlineSinceMs > 0 ? Math.max(1, Math.round((Date.now() - onlineSinceMs) / 1000)) : 0;
+    return {
+        ...safe,
+        isOnline,
+        onlineDurationSeconds,
+        fakePaymentStrikes: Number(safe.fakePaymentStrikes) || 0,
+        paymentBlocked: Boolean(safe.paymentBlocked || (Number(safe.fakePaymentStrikes) || 0) >= 3)
+    };
 }
 
 function collectScheduledQueue(state) {
@@ -136,6 +144,34 @@ function collectScheduledQueue(state) {
         });
     });
 
+    // 6. Olympiad Questions & Question Bank (Others)
+    (Array.isArray(state.olympiadQuestions) ? state.olympiadQuestions : []).forEach(o => {
+        if (o && o.publishStatus === 'scheduled') {
+            items.push({
+                kind: 'olympiad',
+                id: o.id,
+                title: o.title || 'Olympiad PDF',
+                category: 'Olympiad',
+                scope: o.topic || 'Mathematics',
+                publishAt: o.publishAt || '',
+                publishAtNpt: o.publishAt ? formatNepalTime(o.publishAt) : 'Not set'
+            });
+        }
+    });
+    (Array.isArray(state.questionBank) ? state.questionBank : []).forEach(q => {
+        if (q && q.publishStatus === 'scheduled') {
+            items.push({
+                kind: 'question_bank',
+                id: q.id,
+                title: q.title || 'Question Bank PDF',
+                category: 'Question Bank',
+                scope: `${q.classKey === 'all' ? 'All' : normalizeGradeName(q.classKey || 'class-12')} · ${q.year || ''}`,
+                publishAt: q.publishAt || '',
+                publishAtNpt: q.publishAt ? formatNepalTime(q.publishAt) : 'Not set'
+            });
+        }
+    });
+
     items.sort((a, b) => (Date.parse(a.publishAt || '') || 0) - (Date.parse(b.publishAt || '') || 0));
     return items;
 }
@@ -191,6 +227,12 @@ function mutateScheduledItem(state, { kind, id, classKey, subjectId, lessonId, m
     if (kind === 'zoom') {
         return applyAction((state.zoomClasses || []).find(z => z && z.id === id));
     }
+    if (kind === 'olympiad') {
+        return applyAction((state.olympiadQuestions || []).find(o => o && o.id === id));
+    }
+    if (kind === 'question_bank') {
+        return applyAction((state.questionBank || []).find(q => q && q.id === id));
+    }
     if (kind === 'pdf' || kind === 'video') {
         const portal = state.portals?.[classKey];
         const subj = (portal?.subjects || []).find(s => s.id === subjectId);
@@ -240,8 +282,10 @@ module.exports = async function superAdminHandler(req, res) {
             onlineNow: accounts.filter(a => a.isOnline).length,
             otpVerifiedCount: accounts.filter(a => a.otpVerified === true).length,
             termsAcceptedCount: accounts.filter(a => a.termsAccepted === true).length,
+            noteCount: accounts.filter(a => a.plan === 'note').length,
             padandasCount: accounts.filter(a => a.plan === 'gold').length,
             topperCount: accounts.filter(a => a.plan === 'diamond').length,
+            fraudFlaggedCount: accounts.filter(a => a.paymentBlocked || (a.fakePaymentStrikes || 0) > 0).length,
             suspendedCount: accounts.filter(a => a.accountStatus === 'suspended').length,
             adminCount: admins.filter(a => a.active !== false).length,
             scheduledCount: scheduledQueue.length
@@ -536,6 +580,54 @@ module.exports = async function superAdminHandler(req, res) {
             writeStateToDisk(state);
             res.statusCode = 200;
             res.end(JSON.stringify({ ok: true, message: 'Global system controls updated.' }));
+            return;
+        }
+
+        // 4B. CLEAN SLATE PAYMENT PURGE & STRIKE MANAGEMENT
+        if (action === 'PURGE_ALL_PAYMENTS') {
+            const removedCount = Array.isArray(state.payments) ? state.payments.length : 0;
+            state.payments = [];
+            state.lastUpdated = nowIso;
+            // Clear stale pending/failed paymentStatus on free accounts while preserving ALL student accounts & active paid plans!
+            let clearedStatuses = 0;
+            (roster.accounts || []).forEach(acc => {
+                if (acc && acc.plan === 'free' && (acc.paymentStatus === 'pending' || acc.paymentStatus === 'awaiting_confirmation' || acc.paymentStatus === 'failed')) {
+                    acc.paymentStatus = 'none';
+                    clearedStatuses++;
+                }
+            });
+            appendRosterAuditEntry(roster, {
+                actor: 'Super Admin',
+                action: 'PURGE_ALL_PAYMENTS',
+                details: `Purged ${removedCount} historical payment request(s) for a clean slate (student accounts & active plans untouched).`
+            });
+            writeStateToDisk(state);
+            writeRoster(roster);
+            res.statusCode = 200;
+            res.end(JSON.stringify({
+                ok: true,
+                removedCount,
+                clearedStatuses,
+                payments: [],
+                message: `Clean slate complete: purged ${removedCount} old payment request(s). All student accounts and active plans remain intact.`
+            }));
+            return;
+        }
+
+        if (action === 'RESET_PAYMENT_STRIKES') {
+            const acc = findTargetUser();
+            if (!acc) {
+                res.statusCode = 404;
+                res.end(JSON.stringify({ ok: false, error: 'Student account not found.' }));
+                return;
+            }
+            acc.fakePaymentStrikes = 0;
+            acc.paymentBlocked = false;
+            acc.fraudFlagged = false;
+            appendAccountAuditEntry(acc, { actor: 'Super Admin', action: 'RESET_PAYMENT_STRIKES', details: 'Cleared fake payment strikes and unblocked payment submissions' });
+            writeRoster(roster);
+            res.statusCode = 200;
+            res.end(JSON.stringify({ ok: true, message: `Cleared payment strikes for @${acc.username}.` }));
             return;
         }
 

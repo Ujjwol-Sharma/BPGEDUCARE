@@ -23,43 +23,102 @@ function recordLastClassActivity(classShortKey, tabKey = 'notes') {
 
 let lastHeartbeatSentAt = 0;
 let lastHeartbeatSection = '';
-function sendStudentActivityHeartbeat(sectionLabel = '') {
+let bpgHeartbeatTimer = null;
+
+function sendStudentActivityHeartbeat(sectionLabel = '', activityType = 'heartbeat') {
     if (!isUserAuthenticated()) return;
     const now = Date.now();
-    if (sectionLabel === lastHeartbeatSection && (now - lastHeartbeatSentAt) < 40000) return;
+    const label = sectionLabel || lastHeartbeatSection || 'Active on BPG EDUCARE';
+    if (label === lastHeartbeatSection && activityType === 'heartbeat' && (now - lastHeartbeatSentAt) < 25000) return;
     lastHeartbeatSentAt = now;
-    lastHeartbeatSection = sectionLabel;
+    lastHeartbeatSection = label;
     try {
         const authHeaders = typeof getStudentAuthHeaders === 'function' ? getStudentAuthHeaders() : {};
-        fetch('/api/student-roster', {
+        fetch('/api/activity/heartbeat', {
             method: 'POST',
             credentials: 'same-origin',
             headers: Object.assign({ 'Content-Type': 'application/json' }, authHeaders),
-            body: JSON.stringify({ action: 'HEARTBEAT', currentSection: sectionLabel })
+            body: JSON.stringify({ action: 'HEARTBEAT', currentSection: label, activityType })
         }).catch(() => {});
     } catch (e) {}
 }
 
-function togglePostsDropdown(e) {
+function ensureLiveActivityHeartbeatLoop() {
+    if (bpgHeartbeatTimer) return;
+    bpgHeartbeatTimer = setInterval(() => {
+        if (document.visibilityState === 'visible' && isUserAuthenticated()) {
+            sendStudentActivityHeartbeat(lastHeartbeatSection || 'Active on BPG EDUCARE', 'heartbeat');
+        }
+    }, 30000);
+}
+
+function toggleOthersDropdown(e) {
     if (e) e.stopPropagation();
     closeClassesDropdown();
     closeUserDropdown();
-    const wrap = document.getElementById('navPostsWrap');
-    const menu = document.getElementById('navPostsMenu');
-    const btn = document.getElementById('navPostsBtn');
+    const wrap = document.getElementById('navOthersWrap');
+    const menu = document.getElementById('navOthersMenu');
+    const btn = document.getElementById('navOthersBtn');
     if (!menu) return;
     const isOpen = menu.classList.toggle('open');
     if (wrap) wrap.classList.toggle('open', isOpen);
     if (btn) btn.setAttribute('aria-expanded', String(isOpen));
 }
 
-function closePostsDropdown() {
-    const wrap = document.getElementById('navPostsWrap');
-    const menu = document.getElementById('navPostsMenu');
-    const btn = document.getElementById('navPostsBtn');
+function closeOthersDropdown() {
+    const wrap = document.getElementById('navOthersWrap');
+    const menu = document.getElementById('navOthersMenu');
+    const btn = document.getElementById('navOthersBtn');
     if (menu) menu.classList.remove('open');
     if (wrap) wrap.classList.remove('open');
     if (btn) btn.setAttribute('aria-expanded', 'false');
+}
+
+function togglePostsDropdown(e) { return toggleOthersDropdown(e); }
+function closePostsDropdown() { return closeOthersDropdown(); }
+
+function openOlympiadView() {
+    document.querySelectorAll('.portal-view, .view-container').forEach(v => {
+        v.style.display = 'none';
+        v.classList.remove('active');
+    });
+    const view = document.getElementById('view-olympiad');
+    if (view) {
+        view.style.display = 'block';
+        view.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    document.body.classList.remove('in-notes-tab');
+    setActiveNavLink('others');
+    closeOthersDropdown();
+    closeClassesDropdown();
+    closeMobileNav();
+    closeUserDropdown();
+    if (typeof renderOlympiadView === 'function') renderOlympiadView();
+    try { history.replaceState(null, '', '#olympiad'); } catch (e) {}
+    sendStudentActivityHeartbeat('Viewing Others · Olympiad Questions', 'view');
+}
+
+function openQuestionBankView() {
+    document.querySelectorAll('.portal-view, .view-container').forEach(v => {
+        v.style.display = 'none';
+        v.classList.remove('active');
+    });
+    const view = document.getElementById('view-question-bank');
+    if (view) {
+        view.style.display = 'block';
+        view.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    document.body.classList.remove('in-notes-tab');
+    setActiveNavLink('others');
+    closeOthersDropdown();
+    closeClassesDropdown();
+    closeMobileNav();
+    closeUserDropdown();
+    if (typeof renderQuestionBankView === 'function') renderQuestionBankView();
+    try { history.replaceState(null, '', '#question-bank'); } catch (e) {}
+    sendStudentActivityHeartbeat('Viewing Others · Question Bank', 'view');
 }
 
 function openPostsView(category = 'all') {
@@ -74,14 +133,14 @@ function openPostsView(category = 'all') {
         window.scrollTo({ top: 0, behavior: 'smooth' });
     }
     document.body.classList.remove('in-notes-tab');
-    setActiveNavLink('posts');
-    closePostsDropdown();
+    setActiveNavLink('others');
+    closeOthersDropdown();
     closeClassesDropdown();
     closeMobileNav();
     closeUserDropdown();
     if (typeof setPostsFilter === 'function') setPostsFilter(category);
     try { history.replaceState(null, '', category === 'all' ? '#posts' : `#${category}`); } catch (e) {}
-    sendStudentActivityHeartbeat(`Viewing Posts (${category})`);
+    sendStudentActivityHeartbeat(`Viewing Others · Posts (${category})`, 'view');
 }
 
 function openTermsPrivacyModal() {
@@ -330,7 +389,7 @@ function shortKeyToPortalKey(key) {
 function getStudentPlan() {
     const session = getStoredStudentSession();
     const p = String(session?.plan || 'free').toLowerCase();
-    return (p === 'diamond' || p === 'gold' || p === 'free') ? p : 'free';
+    return (p === 'diamond' || p === 'gold' || p === 'note' || p === 'free') ? p : 'free';
 }
 
 function formatPlanLabel(plan) {
@@ -400,22 +459,27 @@ let selectedComparisonPlan = 'gold';
 
 function updatePlanSelectionUI(planId) {
     const plans = typeof getPlansConfig === 'function' ? getPlansConfig() : {};
-    const normalized = (planId === 'diamond' || planId === 'gold') ? planId : 'gold';
+    const normalized = (planId === 'diamond' || planId === 'gold' || planId === 'note') ? planId : 'gold';
     selectedComparisonPlan = normalized;
+    const currentPlan = getStudentPlan();
 
     const grid = document.getElementById('planComparisonGrid');
     if (grid) {
         grid.querySelectorAll('.plan-compare-col[data-plan]').forEach(col => {
             const pid = col.getAttribute('data-plan');
             const isSelected = pid === normalized;
-            const planName = plans[pid]?.name || pid;
+            const planName = plans[pid]?.name || (pid === 'note' ? 'Note' : (pid === 'diamond' ? 'Topper' : 'Padandas'));
             col.classList.toggle('is-selected', isSelected);
             col.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
 
             const btn = col.querySelector('.plan-select-btn');
             if (btn) {
                 btn.classList.toggle('is-selected', isSelected);
-                btn.innerHTML = `<i class="fa-solid fa-bag-shopping"></i> Buy ${escapeHtml ? escapeHtml(planName) : planName}`;
+                let label = `Buy ${escapeHtml ? escapeHtml(planName) : planName}`;
+                if (currentPlan === 'note' && pid === 'gold') label = 'Upgrade to Padandas (Rs. 1,499)';
+                else if (currentPlan === 'note' && pid === 'diamond') label = 'Upgrade to Topper (Rs. 2,499)';
+                else if (currentPlan === 'gold' && pid === 'diamond') label = 'Upgrade to Topper (Rs. 1,000)';
+                btn.innerHTML = `<i class="fa-solid fa-bag-shopping"></i> ${label}`;
             }
         });
     }
@@ -423,8 +487,11 @@ function updatePlanSelectionUI(planId) {
     const buyBtn = document.getElementById('planBuySelectedBtn');
     if (buyBtn) {
         const planName = plans[normalized]?.name || normalized;
-        const planPrice = plans[normalized]?.price ? ` (${plans[normalized].price})` : '';
-        buyBtn.textContent = `Buy ${planName}${planPrice}`;
+        let priceHint = plans[normalized]?.price ? ` (${plans[normalized].price})` : '';
+        if (currentPlan === 'note' && normalized === 'gold') priceHint = ' (Pay Rs. 1,499 diff)';
+        else if (currentPlan === 'note' && normalized === 'diamond') priceHint = ' (Pay Rs. 2,499 diff)';
+        else if (currentPlan === 'gold' && normalized === 'diamond') priceHint = ' (Pay Rs. 1,000 diff)';
+        buyBtn.textContent = `Buy ${planName}${priceHint}`;
     }
 }
 
@@ -445,63 +512,65 @@ function openPlanComparisonModal(requiredPlan = 'gold', itemTitle = '') {
     const plans = typeof getPlansConfig === 'function' ? getPlansConfig() : {};
     const currentPlan = getStudentPlan();
     const reqNorm = String(requiredPlan || '').toLowerCase();
-    const targetPlan = (reqNorm === 'gold' || reqNorm === 'diamond')
+    const targetPlan = (reqNorm === 'note' || reqNorm === 'gold' || reqNorm === 'diamond')
         ? reqNorm
-        : (currentPlan === 'gold' ? 'diamond' : 'gold');
+        : (currentPlan === 'gold' ? 'diamond' : (currentPlan === 'note' ? 'gold' : 'gold'));
 
+    const noteName = plans.note?.name || 'Note';
     const goldName = plans.gold?.name || 'Padandas';
     const diamondName = plans.diamond?.name || 'Topper';
 
     if (sub) {
         sub.innerHTML = itemTitle
             ? `Unlock <strong>${escapeHtml ? escapeHtml(itemTitle) : itemTitle}</strong> by upgrading to <strong>${formatPlanLabel(targetPlan)}</strong> or higher.`
-            : `Hover and choose between <strong>${escapeHtml ? escapeHtml(goldName) : goldName}</strong> and <strong>${escapeHtml ? escapeHtml(diamondName) : diamondName}</strong> across all open sections.`;
+            : `Choose between <strong>${escapeHtml ? escapeHtml(noteName) : noteName}</strong> (Notes only), <strong>${escapeHtml ? escapeHtml(goldName) : goldName}</strong> (Full Class 11/12), and <strong>${escapeHtml ? escapeHtml(diamondName) : diamondName}</strong> (Full Class + IOE).`;
     }
 
-    // Count items unlocked by each plan across open sections (PDFs, Videos, Zoom Classes)
-    const counts = {
-        free: { p: 0, v: 0, z: 0 },
-        gold: { p: 0, v: 0, z: 0 },
-        diamond: { p: 0, v: 0, z: 0 }
+    const tiers = ['note', 'gold', 'diamond'];
+    const tierDefaults = {
+        note: { name: 'Note', price: 'Rs. 500', period: 'Until NEB Final Exam', description: 'Notes & Sub-Topic PDFs ONLY (Concept, Key Points, Practice Questions for your Class 11 or 12).' },
+        gold: { name: 'Padandas', price: 'Rs. 1,999', period: 'Until NEB Final Exam', description: 'Full Class 11 or Class 12 Notes, Sub-Topic PDFs, Mock Tests & Live Zoom Classes.' },
+        diamond: { name: 'Topper', price: 'Rs. 2,999', period: 'Until NEB Final Exam', description: 'Everything in Padandas PLUS full IOE (Entrance Prep) access included.' }
     };
-    const rank = { free: 0, gold: 1, diamond: 2 };
-    Object.keys(ACADEMY_STATE.portals || {}).forEach(ck => {
-        if (typeof isSectionLocked === 'function' && isSectionLocked(ck)) return;
-        const portal = ACADEMY_STATE.portals[ck];
-        (portal.subjects || []).forEach(subj => {
-            (subj.lessons || []).forEach(l => {
-                (l.pdfs || []).forEach(pdf => {
-                    const mp = (pdf.minPlan || 'free').toLowerCase();
-                    ['free', 'gold', 'diamond'].forEach(pl => {
-                        if (rank[pl] >= rank[mp]) counts[pl].p++;
-                    });
-                });
-                (l.videos || []).forEach(vid => {
-                    const mp = (vid.minPlan || 'free').toLowerCase();
-                    ['free', 'gold', 'diamond'].forEach(pl => {
-                        if (rank[pl] >= rank[mp]) counts[pl].v++;
-                    });
-                });
-            });
-        });
-    });
-    (ACADEMY_STATE.zoomClasses || []).forEach(zc => {
-        if (zc.status === 'cancelled') return;
-        if (zc.classKey && zc.classKey !== 'all' && typeof isSectionLocked === 'function' && isSectionLocked(zc.classKey)) return;
-        const mp = (zc.minPlan || 'free').toLowerCase();
-        ['free', 'gold', 'diamond'].forEach(pl => {
-            if (rank[pl] >= rank[mp]) counts[pl].z++;
-        });
-    });
 
-    const tiers = ['gold', 'diamond'];
     grid.innerHTML = tiers.map(pid => {
-        const cfg = plans[pid] || { name: pid, price: 'Rs. 0', period: '', description: '' };
+        const cfg = Object.assign({}, tierDefaults[pid], plans[pid] || {});
         const isHighlighted = Boolean(reqNorm) && pid === targetPlan;
         const isSelected = pid === targetPlan;
         const isCurrent = pid === currentPlan && isUserAuthenticated();
-        const c = counts[pid];
         const safeName = escapeHtml ? escapeHtml(cfg.name) : cfg.name;
+
+        let bulletsHtml = '';
+        if (pid === 'note') {
+            bulletsHtml = `
+                <li><strong>All Notes &amp; Sub-Topic PDFs</strong> (Concept, Key Points, Practice Questions)</li>
+                <li>Covers your enrolled Class 11 or Class 12</li>
+                <li style="color:var(--text-secondary);">Mock Tests, Live Zoom Classes &amp; IOE not included</li>
+                <li style="color:#16a34a; font-weight:600;">Upgrade anytime by paying only the difference!</li>
+            `;
+        } else if (pid === 'gold') {
+            bulletsHtml = `
+                <li><strong>All Notes, Sub-Topic PDFs &amp; Videos</strong> (Class 11 or 12)</li>
+                <li><strong>All Timed Mock Tests</strong> &amp; instant score analytics</li>
+                <li><strong>All Live Zoom Classes</strong> &amp; exam clinics</li>
+                <li style="color:var(--text-secondary);">IOE Entrance Prep not included</li>
+                ${currentPlan === 'note' ? '<li style="color:#16a34a; font-weight:600;">Note Upgrade: Pay only Rs. 1,499 difference!</li>' : ''}
+            `;
+        } else {
+            bulletsHtml = `
+                <li><strong>Everything in Padandas</strong> (Notes, Mock Tests &amp; Live Classes)</li>
+                <li><strong>Full IOE (Entrance Prep)</strong> side-by-side included</li>
+                <li>Olympiad Questions &amp; Question Bank full access</li>
+                ${currentPlan === 'gold' ? '<li style="color:#16a34a; font-weight:600;">Padandas Upgrade: Pay only Rs. 1,000 difference!</li>' : ''}
+                ${currentPlan === 'note' ? '<li style="color:#16a34a; font-weight:600;">Note Upgrade: Pay only Rs. 2,499 difference!</li>' : ''}
+            `;
+        }
+
+        let ctaLabel = `Buy ${safeName}`;
+        if (currentPlan === 'note' && pid === 'gold') ctaLabel = 'Upgrade to Padandas (Rs. 1,499)';
+        else if (currentPlan === 'note' && pid === 'diamond') ctaLabel = 'Upgrade to Topper (Rs. 2,499)';
+        else if (currentPlan === 'gold' && pid === 'diamond') ctaLabel = 'Upgrade to Topper (Rs. 1,000)';
+
         return `
             <div class="plan-compare-col ${isHighlighted ? 'is-recommended' : ''} ${isSelected ? 'is-selected' : ''}"
                  data-plan="${pid}"
@@ -512,25 +581,16 @@ function openPlanComparisonModal(requiredPlan = 'gold', itemTitle = '') {
                  onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectComparisonPlan('${pid}');}">
                 <div class="plan-compare-head">
                     <span class="plan-tier-name">${safeName}</span>
-                    ${isHighlighted ? '<span class="plan-highlight-tag">Unlocks this item</span>' : (isCurrent ? '<span class="plan-current-tag">Your plan</span>' : '')}
+                    ${isHighlighted ? '<span class="plan-highlight-tag">Recommended</span>' : (isCurrent ? '<span class="plan-current-tag">Your plan</span>' : '')}
                 </div>
                 <div class="plan-price-row">
                     <strong>${cfg.price}</strong>
                     <span>${cfg.period || ''}</span>
                 </div>
                 <p class="plan-desc">${cfg.description || ''}</p>
-                <ul class="plan-counts-list">
-                    <li>${c.p} Lesson PDFs &amp; ${c.v} Videos (open sections)</li>
-                    <li>${c.z} Live Zoom Classes (open sections)</li>
-                    <li>${pid === 'diamond'
-                        ? '<strong>Full Class 11 / 12 + Full IOE (Entrance Prep) included</strong>'
-                        : 'Full Class 11 or Class 12 access (IOE Entrance Prep not included)'}</li>
-                    ${pid === 'diamond' && currentPlan === 'gold'
-                        ? '<li style="color:#16a34a; font-weight:600;">Padandas Upgrade: Pay only Rs. 1,000 difference!</li>'
-                        : ''}
-                </ul>
+                <ul class="plan-counts-list">${bulletsHtml}</ul>
                 <button type="button" class="plan-select-btn ${isSelected ? 'is-selected' : ''}" onclick="event.stopPropagation(); openCheckoutModal('${pid}')">
-                    <i class="fa-solid fa-bag-shopping"></i> ${pid === 'diamond' && currentPlan === 'gold' ? 'Upgrade to Topper (Rs. 1,000)' : `Buy ${safeName}`}
+                    <i class="fa-solid fa-bag-shopping"></i> ${ctaLabel}
                 </button>
             </div>
         `;
@@ -666,6 +726,50 @@ function copyCheckoutWhatsappMessage() {
     copyTextWithFallback(msg, 'WhatsApp message copied!');
 }
 
+let activeCheckoutReceiptDataUrl = '';
+
+function handleCheckoutReceiptFileChange(event) {
+    const file = event?.target?.files?.[0];
+    const previewWrap = document.getElementById('checkoutReceiptPreviewWrap');
+    const previewImg = document.getElementById('checkoutReceiptPreview');
+    const statusEl = document.getElementById('checkoutReceiptStatus');
+    activeCheckoutReceiptDataUrl = '';
+    if (!file) {
+        if (previewWrap) previewWrap.style.display = 'none';
+        return;
+    }
+    if (!/^image\/(jpeg|jpg|png|webp)$/i.test(file.type)) {
+        showToast('Please upload a JPG, PNG, or WEBP image.');
+        event.target.value = '';
+        return;
+    }
+    const reader = new FileReader();
+    reader.onload = () => {
+        const img = new Image();
+        img.onload = () => {
+            const maxDim = 960;
+            let w = img.naturalWidth || img.width;
+            let h = img.naturalHeight || img.height;
+            if (w > maxDim || h > maxDim) {
+                const ratio = Math.min(maxDim / w, maxDim / h);
+                w = Math.round(w * ratio);
+                h = Math.round(h * ratio);
+            }
+            const canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, w, h);
+            activeCheckoutReceiptDataUrl = canvas.toDataURL('image/jpeg', 0.78);
+            if (previewImg) previewImg.src = activeCheckoutReceiptDataUrl;
+            if (previewWrap) previewWrap.style.display = 'flex';
+            if (statusEl) statusEl.textContent = `Receipt attached (${Math.round((activeCheckoutReceiptDataUrl.length * 0.75) / 1024)} KB)`;
+        };
+        img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+}
+
 function updateCheckoutPricingDisplay(order) {
     if (!order) return;
     const priceEl = document.getElementById('checkoutPlanPriceLine');
@@ -681,8 +785,10 @@ function updateCheckoutPricingDisplay(order) {
 
     if (upgEl) {
         if (order.isUpgrade) {
+            const fromLbl = order.upgradeFromLabel || 'Current Plan';
+            const toLbl = order.planLabel || order.planName || 'Upgrade';
             upgEl.style.display = 'block';
-            upgEl.innerHTML = `<i class="fa-solid fa-sparkles" aria-hidden="true"></i> Padandas &rarr; Topper Upgrade: paying only the Rs. ${Number(order.baseAmount || finalAmt).toLocaleString()} difference!`;
+            upgEl.innerHTML = `<i class="fa-solid fa-sparkles" aria-hidden="true"></i> ${fromLbl} &rarr; ${toLbl} Upgrade: paying only the Rs. ${Number(order.baseAmount || finalAmt).toLocaleString()} difference!`;
         } else {
             upgEl.style.display = 'none';
         }
@@ -702,7 +808,7 @@ async function openCheckoutModal(planId = 'gold') {
         showMaintenanceLockNotice();
         return;
     }
-    const normalized = (planId === 'diamond' || planId === 'gold') ? planId : 'gold';
+    const normalized = (planId === 'diamond' || planId === 'gold' || planId === 'note') ? planId : 'gold';
     if (!isUserAuthenticated()) {
         window.pendingCheckoutPlan = normalized;
         window.pendingAuthIntent = { type: 'checkout', planId: normalized };
@@ -714,20 +820,36 @@ async function openCheckoutModal(planId = 'gold') {
 
     activeCheckoutPlanId = normalized;
     activeCheckoutOrder = null;
+    activeCheckoutReceiptDataUrl = '';
     closePlanComparisonModal();
     closeStudentProfileModal();
+    sendStudentActivityHeartbeat(`On Checkout (${formatPlanLabel(normalized)})`, 'checkout');
 
     const plans = typeof getPlansConfig === 'function' ? getPlansConfig() : {};
-    const cfg = plans[normalized] || { name: normalized === 'diamond' ? 'Topper' : 'Padandas', price: normalized === 'diamond' ? 'Rs. 2,999' : 'Rs. 1,999', period: 'Until NEB Final Exam' };
+    const defaultPlanMeta = {
+        note: { name: 'Note', price: 'Rs. 500', period: 'Until NEB Final Exam' },
+        gold: { name: 'Padandas', price: 'Rs. 1,999', period: 'Until NEB Final Exam' },
+        diamond: { name: 'Topper', price: 'Rs. 2,999', period: 'Until NEB Final Exam' }
+    };
+    const cfg = Object.assign({}, defaultPlanMeta[normalized], plans[normalized] || {});
     const currentPlan = getStudentPlan();
-    const isUpgPreview = currentPlan === 'gold' && normalized === 'diamond';
+    const isUpgPreview = (currentPlan === 'gold' && normalized === 'diamond')
+        || (currentPlan === 'note' && (normalized === 'gold' || normalized === 'diamond'));
+    const diffPreview = currentPlan === 'gold' && normalized === 'diamond'
+        ? 'Rs. 1,000'
+        : (currentPlan === 'note' && normalized === 'gold' ? 'Rs. 1,499' : (currentPlan === 'note' && normalized === 'diamond' ? 'Rs. 2,499' : cfg.price));
 
     const titleEl = document.getElementById('checkoutPlanTitle');
     if (titleEl) titleEl.textContent = isUpgPreview ? `Upgrade to ${cfg.name}` : `Buy ${cfg.name} Plan`;
     const priceEl = document.getElementById('checkoutPlanPriceLine');
-    if (priceEl) priceEl.textContent = isUpgPreview ? 'Rs. 1,000 (Upgrade Difference)' : `${cfg.price || '—'} (NPR)`;
+    if (priceEl) priceEl.textContent = isUpgPreview ? `${diffPreview} (Upgrade Difference)` : `${cfg.price || '—'} (NPR)`;
     const durationEl = document.getElementById('checkoutPlanDurationLine');
     if (durationEl) durationEl.textContent = cfg.period || 'Until NEB Final Exam';
+
+    const receiptInput = document.getElementById('checkoutReceiptFile');
+    if (receiptInput) receiptInput.value = '';
+    const receiptWrap = document.getElementById('checkoutReceiptPreviewWrap');
+    if (receiptWrap) receiptWrap.style.display = 'none';
 
     const siteCfg = (typeof ACADEMY_STATE !== 'undefined' && ACADEMY_STATE?.siteSettings) ? ACADEMY_STATE.siteSettings : {};
     activeCheckoutQrUrls = {
@@ -868,10 +990,22 @@ async function submitCheckoutPaymentProof(e) {
     const errBox = document.getElementById('checkoutStep2Error');
     if (errBox) errBox.style.display = 'none';
 
-    if (!txCode || txCode.length < 4 || txCode.length > 50) {
-        const msg = 'Transaction Code must be between 4 and 50 characters.';
+    if (!txCode || txCode.length < 6 || txCode.length > 50) {
+        const msg = 'Transaction Code must be at least 6 alphanumeric characters from your payment receipt.';
         if (errBox) { errBox.textContent = msg; errBox.style.display = 'block'; }
         txInput?.focus();
+        return;
+    }
+    if (!senderInfo || senderInfo.length < 2) {
+        const msg = 'Please enter the Sender Full Name (the account holder who made the payment).';
+        if (errBox) { errBox.textContent = msg; errBox.style.display = 'block'; }
+        document.getElementById('checkoutSenderInfo')?.focus();
+        return;
+    }
+    if (!activeCheckoutReceiptDataUrl) {
+        const msg = 'Please upload your Payment Receipt Screenshot before continuing.';
+        if (errBox) { errBox.textContent = msg; errBox.style.display = 'block'; }
+        document.getElementById('checkoutReceiptFile')?.focus();
         return;
     }
 
@@ -879,7 +1013,7 @@ async function submitCheckoutPaymentProof(e) {
     const btn = document.getElementById('btnCheckoutSubmitProof');
     if (btn) {
         btn.disabled = true;
-        btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> Saving order...';
+        btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> Verifying &amp; Saving...';
     }
 
     try {
@@ -895,6 +1029,7 @@ async function submitCheckoutPaymentProof(e) {
                 txCode,
                 wallet,
                 senderInfo,
+                receiptImage: activeCheckoutReceiptDataUrl,
                 promoCode
             })
         });
@@ -913,6 +1048,8 @@ async function submitCheckoutPaymentProof(e) {
             else window.MY_PAYMENTS = [data.payment, ...(window.MY_PAYMENTS || [])];
         }
 
+        const vrfBadge = document.getElementById('checkoutVerifyTokenBadge');
+        if (vrfBadge) vrfBadge.textContent = data.verifyToken || data.payment?.verifyToken || '—';
         const waPreview = document.getElementById('checkoutWaMessagePreview');
         if (waPreview) waPreview.value = data.whatsappMessage || '';
         const waBtn = document.getElementById('btnOpenWhatsappSend');
@@ -923,7 +1060,7 @@ async function submitCheckoutPaymentProof(e) {
             broadcastStudentMutation('PAYMENT_UPDATED', { orderId: data.payment?.orderId || '', status: 'pending' });
         }
         goToCheckoutStep(3);
-        showToast('Order saved! Tap Open WhatsApp & Send Message.');
+        showToast('Order & Verify Token saved! Send the WhatsApp message now.');
     } catch (err) {
         const msg = 'Network error saving payment proof. Please try again.';
         if (errBox) { errBox.textContent = msg; errBox.style.display = 'block'; }
@@ -2291,6 +2428,7 @@ document.addEventListener('click', e => {
     if (!e.target.closest('#primaryNav') && !e.target.closest('#mobileMenuToggle')) closeMobileNav();
     if (!e.target.closest('#userDropdownWrap')) closeUserDropdown();
     if (!e.target.closest('#navClassesWrap')) closeClassesDropdown();
+    if (!e.target.closest('#navOthersWrap')) closeOthersDropdown();
     if (!e.target.closest('#notifWrapper')) {
         document.getElementById('notifDrawer')?.classList.remove('open');
         document.getElementById('headerNotifBtn')?.setAttribute('aria-expanded', 'false');
@@ -2301,8 +2439,12 @@ document.addEventListener('keydown', e => {
     if (e.key === 'Escape') {
         closeMobileNav();
         closeClassesDropdown();
+        closeOthersDropdown();
         closeUserDropdown();
         closeRestrictedAccessModal();
+        if (typeof closePdfViewerModal === 'function' && document.getElementById('pdfViewerModal')?.classList.contains('open')) {
+            closePdfViewerModal();
+        }
     }
 });
 

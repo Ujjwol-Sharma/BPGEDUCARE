@@ -23,8 +23,9 @@ const TERMS_CURRENT_VERSION = '2026-11-27';
 
 const PLAN_RANK = {
     free: 0,
-    gold: 1,
-    diamond: 2
+    note: 1,
+    gold: 2,
+    diamond: 3
 };
 
 const DEFAULT_SECTION_LOCKS = {
@@ -41,19 +42,26 @@ const DEFAULT_PLANS_CONFIG = {
         period: 'Forever free',
         description: 'Access admin-selected sample lessons, notes, and PDFs across open sections.'
     },
+    note: {
+        id: 'note',
+        name: 'Note',
+        price: 'Rs. 500',
+        period: 'Until NEB Final Exam',
+        description: 'Notes & Sub-Topic PDFs ONLY (Concept, Key Points, Practice Questions for your Class 11 or Class 12). Mock Tests, Live Zoom Classes, and IOE are not included.'
+    },
     gold: {
         id: 'gold',
         name: 'Padandas',
         price: 'Rs. 1,999',
         period: 'Until NEB Final Exam',
-        description: 'Full Class 11 or Class 12 lessons, notes, mock tests, live Zoom classes, and study PDFs. (IOE Entrance Prep not included.)'
+        description: 'Full Class 11 or Class 12 Notes, Sub-Topic PDFs, Mock Tests, and Live Zoom Classes. (IOE Entrance Prep not included.)'
     },
     diamond: {
         id: 'diamond',
         name: 'Topper',
         price: 'Rs. 2,999',
         period: 'Until NEB Final Exam',
-        description: 'Full Class 11/12 access PLUS full IOE (Entrance Prep) access, all mock tests, live classes, and PDFs included.'
+        description: 'Everything in Padandas PLUS full IOE (Entrance Prep) access, all mock tests, live classes, and PDFs included.'
     }
 };
 
@@ -529,7 +537,9 @@ function checkRateLimit(bucketKey, maxHits, windowMs) {
 
 function normalizePlan(plan) {
     const p = String(plan || 'free').trim().toLowerCase();
-    if (p === 'diamond' || p === 'gold' || p === 'free') return p;
+    if (p === 'diamond' || p === 'topper') return 'diamond';
+    if (p === 'gold' || p === 'padandas') return 'gold';
+    if (p === 'note' || p === 'notes' || p === 'notes-only' || p === 'rs500') return 'note';
     return 'free';
 }
 
@@ -614,33 +624,45 @@ function isItemPublishedNow(item, nowMs = Date.now()) {
     return true;
 }
 
-function recordStudentActivity(user, req, currentSection = '') {
+function recordStudentActivity(user, req, currentSection = '', activityType = 'view') {
     if (!user || (!user.userId && !user.email)) return;
     try {
         const roster = readRoster();
         const canonical = canonicalizeEmail(user.email || '');
         const acc = (roster.accounts || []).find(a => (user.userId && a.userId === user.userId) || (canonical && a.canonicalEmail === canonical));
         if (!acc) return;
-        const nowIso = new Date().toISOString();
+        const nowMs = Date.now();
+        const nowIso = new Date(nowMs).toISOString();
         const ip = getClientIp(req);
         const device = parseUserAgentDeviceInfo(req);
         const prevTs = Date.parse(acc.lastActiveAt || '') || 0;
-        const sectionChanged = Boolean(currentSection && currentSection !== acc.currentSection);
-        const stale = (Date.now() - prevTs) > 45 * 1000;
+        const cleanSection = String(currentSection || '').trim().slice(0, 180);
+        const sectionChanged = Boolean(cleanSection && cleanSection !== acc.currentSection);
+        const stale = (nowMs - prevTs) > 25 * 1000;
         if (!sectionChanged && !stale && acc.ipAddress === ip) return;
+
+        // Track continuous online session start (reset if user was idle > 5 min)
+        if (!acc.onlineSinceAt || !prevTs || (nowMs - prevTs) > 5 * 60 * 1000) {
+            acc.onlineSinceAt = nowIso;
+        }
         acc.lastActiveAt = nowIso;
-        if (currentSection) acc.currentSection = String(currentSection).slice(0, 140);
+        if (cleanSection) acc.currentSection = cleanSection;
         if (device && device !== 'Unknown Device') acc.deviceInfo = device;
         if (ip && ip !== 'unknown') acc.ipAddress = ip;
         if (!Array.isArray(acc.activityLog)) acc.activityLog = [];
-        if (sectionChanged) {
-            acc.activityLog.unshift({
-                at: nowIso,
-                section: acc.currentSection,
-                device: acc.deviceInfo || device,
-                ip: acc.ipAddress || ip
-            });
-            if (acc.activityLog.length > 20) acc.activityLog = acc.activityLog.slice(0, 20);
+        if (sectionChanged || activityType !== 'heartbeat') {
+            const top = acc.activityLog[0];
+            const isDupRecent = top && top.section === (cleanSection || acc.currentSection) && (nowMs - (Date.parse(top.at || '') || 0)) < 20000;
+            if (!isDupRecent && (cleanSection || acc.currentSection)) {
+                acc.activityLog.unshift({
+                    at: nowIso,
+                    type: String(activityType || 'view'),
+                    section: cleanSection || acc.currentSection || 'Active',
+                    device: acc.deviceInfo || device,
+                    ip: acc.ipAddress || ip
+                });
+                if (acc.activityLog.length > 40) acc.activityLog = acc.activityLog.slice(0, 40);
+            }
         }
         writeRoster(roster);
     } catch (e) {}
@@ -1096,11 +1118,11 @@ function ensureAccessModelDefaults(state) {
         });
     }
 
-    // 2. Configurable Free / Gold / Diamond Plans
+    // 2. Configurable Free / Note / Padandas (Gold) / Topper (Diamond) Plans
     if (!state.plansConfig || typeof state.plansConfig !== 'object') {
         state.plansConfig = JSON.parse(JSON.stringify(DEFAULT_PLANS_CONFIG));
     } else {
-        ['free', 'gold', 'diamond'].forEach(pid => {
+        ['free', 'note', 'gold', 'diamond'].forEach(pid => {
             state.plansConfig[pid] = Object.assign(
                 {},
                 DEFAULT_PLANS_CONFIG[pid],
@@ -1206,6 +1228,9 @@ function ensureAccessModelDefaults(state) {
                             id: p.id || `${l.id || 'l'}-pdf-${pIdx + 1}`,
                             subTopicId: p.subTopicId || '',
                             subTopicTitle: p.subTopicTitle || '',
+                            pdfSlot: ['concept', 'key_points', 'practice_questions'].includes(String(p.pdfSlot || '').toLowerCase())
+                                ? String(p.pdfSlot).toLowerCase()
+                                : (p.pdfSlot ? String(p.pdfSlot).toLowerCase() : 'concept'),
                             minPlan: normalizePlan(p.minPlan || 'free')
                         })),
                         videos: (Array.isArray(l.videos) ? l.videos : []).map((v, vIdx) => ({
@@ -1338,6 +1363,61 @@ function ensureAccessModelDefaults(state) {
             createdAt: p.createdAt || new Date().toISOString(),
             updatedAt: p.updatedAt || p.createdAt || new Date().toISOString(),
             author: String(p.author || 'BPG EDUCARE')
+        }));
+    }
+
+    // 8B-2. Olympiad Questions (Others -> Olympiad Questions)
+    if (!Array.isArray(state.olympiadQuestions)) {
+        state.olympiadQuestions = [];
+    } else {
+        state.olympiadQuestions = state.olympiadQuestions.map((o, idx) => ({
+            id: o.id || `olym_${idx + 1}`,
+            title: String(o.title || 'Olympiad Problem Set').trim(),
+            topic: String(o.topic || 'Algebra').trim(),
+            difficulty: ['Easy', 'Medium', 'Hard', 'IMO / National'].includes(String(o.difficulty || ''))
+                ? String(o.difficulty)
+                : (String(o.difficulty || 'Medium').trim() || 'Medium'),
+            description: String(o.description || '').trim(),
+            minPlan: normalizePlan(o.minPlan || 'free'),
+            fileName: String(o.fileName || '').trim(),
+            fileUrl: String(o.fileUrl || ''),
+            storageKey: String(o.storageKey || ''),
+            hasFile: Boolean(o.fileUrl || o.storageKey || o.hasFile),
+            coverImage: String(o.coverImage || ''),
+            publishStatus: ['published', 'scheduled', 'draft'].includes(String(o.publishStatus || '').toLowerCase())
+                ? String(o.publishStatus).toLowerCase()
+                : 'published',
+            publishAt: String(o.publishAt || ''),
+            createdAt: o.createdAt || new Date().toISOString(),
+            updatedAt: o.updatedAt || o.createdAt || new Date().toISOString()
+        }));
+    }
+
+    // 8B-3. Question Bank (Others -> Past NEB Board Papers & Model Question Banks)
+    if (!Array.isArray(state.questionBank)) {
+        state.questionBank = [];
+    } else {
+        state.questionBank = state.questionBank.map((q, idx) => ({
+            id: q.id || `qbank_${idx + 1}`,
+            title: String(q.title || 'Model Question Paper').trim(),
+            classKey: ['class-11', 'class-12', 'after-12', 'all'].includes(String(q.classKey || ''))
+                ? String(q.classKey)
+                : gradeToClassKey(q.classKey || 'class-12'),
+            year: String(q.year || '2082').trim(),
+            examType: String(q.examType || 'NEB Board Paper').trim(),
+            description: String(q.description || '').trim(),
+            minPlan: normalizePlan(q.minPlan || 'free'),
+            fileName: String(q.fileName || '').trim(),
+            fileUrl: String(q.fileUrl || ''),
+            storageKey: String(q.storageKey || ''),
+            hasFile: Boolean(q.fileUrl || q.storageKey || q.hasFile),
+            coverImage: String(q.coverImage || ''),
+            publishStatus: ['published', 'scheduled', 'draft'].includes(String(q.publishStatus || '').toLowerCase())
+                ? String(q.publishStatus).toLowerCase()
+                : 'published',
+            publishAt: String(q.publishAt || ''),
+            createdAt: q.createdAt || new Date().toISOString(),
+            updatedAt: q.updatedAt || q.createdAt || new Date().toISOString()
         }));
     }
 
@@ -1533,7 +1613,7 @@ function resolveRequestUser(req) {
     return resolveRequestUserStatus(req).user;
 }
 
-function evaluateItemAccess(user, classKey, item, state) {
+function evaluateItemAccess(user, classKey, item, state, options = {}) {
     // 0. Maintenance Mode blocks all non-admin content access
     if (state?.maintenanceMode?.enabled) {
         return {
@@ -1544,7 +1624,9 @@ function evaluateItemAccess(user, classKey, item, state) {
         };
     }
 
-    const normClass = gradeToClassKey(classKey);
+    const itemKind = String(options?.itemKind || item?.itemKind || '').toLowerCase();
+    const isGlobalOthers = classKey === 'others' || classKey === 'all' || itemKind === 'olympiad' || itemKind === 'question-bank';
+    const normClass = isGlobalOthers ? String(classKey || 'others') : gradeToClassKey(classKey);
 
     // 0b. Enforce strict OTP verification & mandatory Terms acceptance for signed-in users
     if (user && user.email) {
@@ -1567,7 +1649,7 @@ function evaluateItemAccess(user, classKey, item, state) {
     }
 
     // 1. Class access rule: Class 11 & Class 12 students can ALSO open IOE ('after-12') side-by-side!
-    if (user && user.email && user.classKey) {
+    if (!isGlobalOthers && user && user.email && user.classKey) {
         const userClass = gradeToClassKey(user.classKey || user.grade);
         const isSideBySideIoe = normClass === 'after-12' && (userClass === 'class-11' || userClass === 'class-12' || userClass === 'after-12');
         if (normClass !== userClass && !isSideBySideIoe) {
@@ -1582,7 +1664,7 @@ function evaluateItemAccess(user, classKey, item, state) {
         }
     }
 
-    const lock = state?.sectionLocks?.[normClass] || DEFAULT_SECTION_LOCKS[normClass] || { locked: false };
+    const lock = !isGlobalOthers ? (state?.sectionLocks?.[normClass] || DEFAULT_SECTION_LOCKS[normClass] || { locked: false }) : { locked: false };
 
     // 2. Section locks ALWAYS apply to every plan, including Diamond & legacy
     if (lock.locked) {
@@ -1620,7 +1702,7 @@ function evaluateItemAccess(user, classKey, item, state) {
 
     // 2c. IOE (after-12) Plan Entitlement Rule:
     // Topper ('diamond') or explicit Super-Admin ioeAccess unlocks all IOE content.
-    // Padandas ('gold') does NOT include IOE -> clean upgrade prompt to Topper (Pay Rs. 1,000).
+    // Note ('note') and Padandas ('gold') do NOT include IOE -> clean upgrade prompt to Topper.
     if (normClass === 'after-12') {
         if (userPlan === 'diamond' || Boolean(user?.ioeAccess)) {
             return {
@@ -1630,7 +1712,7 @@ function evaluateItemAccess(user, classKey, item, state) {
                 userPlan
             };
         }
-        if (userPlan === 'gold' || requiredPlan !== 'free') {
+        if (userPlan === 'gold' || userPlan === 'note' || requiredPlan !== 'free') {
             return {
                 allowed: false,
                 status: 403,
@@ -1648,6 +1730,34 @@ function evaluateItemAccess(user, classKey, item, state) {
         };
     }
 
+    // 2c-ii. Note Plan (Rs. 500) Entitlement Rule:
+    // - Unlocks ALL Notes & Sub-Topic PDFs (Concept, Key Points, Practice Questions) for Class 11 / 12.
+    // - Does NOT include Mock Tests or Live Zoom Classes (unless explicitly marked Free).
+    if (userPlan === 'note') {
+        if (itemKind === 'mock-test' || itemKind === 'zoom-class') {
+            if (requiredPlan === 'free') {
+                return { allowed: true, status: 200, requiredPlan: 'free', userPlan };
+            }
+            const nextPlan = requiredPlan === 'diamond' ? 'diamond' : 'gold';
+            return {
+                allowed: false,
+                status: 403,
+                code: 'PLAN_REQUIRED',
+                requiredPlan: nextPlan,
+                userPlan,
+                error: 'Your Note plan covers Notes & Sub-Topic PDFs only. Upgrade to Padandas (pay only Rs. 1,499 difference) or Topper (Rs. 2,499 difference) to unlock Mock Tests and Live Zoom Classes.'
+            };
+        }
+        if ((itemKind === 'lesson-pdf' || itemKind === 'notes') && (normClass === 'class-11' || normClass === 'class-12')) {
+            return {
+                allowed: true,
+                status: 200,
+                requiredPlan: 'note',
+                userPlan
+            };
+        }
+    }
+
     // 2d. Preserve existing students' legacy access until an admin assigns the item or user plan
     if (user && user.legacyAccess && !user.planExplicitlySet && !item.adminAssignedPlan) {
         return {
@@ -1659,7 +1769,7 @@ function evaluateItemAccess(user, classKey, item, state) {
         };
     }
 
-    // 3. Hierarchical Plan Access: Free < Gold (Padandas) < Diamond (Topper)
+    // 3. Hierarchical Plan Access: Free < Note < Gold (Padandas) < Diamond (Topper)
     if (PLAN_RANK[userPlan] >= PLAN_RANK[requiredPlan]) {
         return {
             allowed: true,
@@ -1705,6 +1815,69 @@ function sanitizeStateForStudent(rawState, user) {
             .sort((a, b) => new Date(b.publishAt || b.createdAt || 0).getTime() - new Date(a.publishAt || a.createdAt || 0).getTime());
     } else {
         clone.posts = [];
+    }
+
+    // Sanitize Others -> Olympiad Questions & Question Bank (strip base64 PDFs & base64 covers for fast initial load)
+    const toCachedCoverUrl = (itemId, rawCover) => {
+        const c = String(rawCover || '');
+        if (!c) return '';
+        if (c.startsWith('data:image/')) {
+            return `/api/content-access?itemType=pdf-cover&pdfId=${encodeURIComponent(String(itemId || ''))}`;
+        }
+        return c;
+    };
+
+    if (Array.isArray(clone.olympiadQuestions)) {
+        clone.olympiadQuestions = clone.olympiadQuestions
+            .filter(o => isItemPublishedNow(o, nowMs))
+            .sort((a, b) => new Date(b.publishAt || b.createdAt || 0).getTime() - new Date(a.publishAt || a.createdAt || 0).getTime())
+            .map(o => {
+                const check = evaluateItemAccess(user, 'others', o, clone, { itemKind: 'olympiad' });
+                return {
+                    id: o.id,
+                    title: o.title || 'Olympiad Problem Set',
+                    topic: o.topic || 'Algebra',
+                    difficulty: o.difficulty || 'Medium',
+                    description: o.description || '',
+                    minPlan: normalizePlan(o.minPlan || 'free'),
+                    fileName: o.fileName || '',
+                    coverImage: toCachedCoverUrl(o.id, o.coverImage),
+                    hasFile: Boolean(o.fileUrl || o.storageKey || o.hasFile),
+                    restricted: !check.allowed,
+                    restrictCode: check.code || '',
+                    createdAt: o.createdAt || '',
+                    fileUrl: ''
+                };
+            });
+    } else {
+        clone.olympiadQuestions = [];
+    }
+
+    if (Array.isArray(clone.questionBank)) {
+        clone.questionBank = clone.questionBank
+            .filter(q => isItemPublishedNow(q, nowMs))
+            .sort((a, b) => new Date(b.publishAt || b.createdAt || 0).getTime() - new Date(a.publishAt || a.createdAt || 0).getTime())
+            .map(q => {
+                const check = evaluateItemAccess(user, 'others', q, clone, { itemKind: 'question-bank' });
+                return {
+                    id: q.id,
+                    title: q.title || 'Model Question Paper',
+                    classKey: q.classKey || 'class-12',
+                    year: q.year || '2082',
+                    examType: q.examType || 'NEB Board Paper',
+                    description: q.description || '',
+                    minPlan: normalizePlan(q.minPlan || 'free'),
+                    fileName: q.fileName || '',
+                    coverImage: toCachedCoverUrl(q.id, q.coverImage),
+                    hasFile: Boolean(q.fileUrl || q.storageKey || q.hasFile),
+                    restricted: !check.allowed,
+                    restrictCode: check.code || '',
+                    createdAt: q.createdAt || '',
+                    fileUrl: ''
+                };
+            });
+    } else {
+        clone.questionBank = [];
     }
 
     // Filter Notifications: only published & publishAt <= NOW, sitewide OR matching user's active class/IOE, newest first
@@ -1779,27 +1952,29 @@ function sanitizeStateForStudent(rawState, user) {
                     title: st.title || ''
                 })),
                 pdfs: (Array.isArray(l.pdfs) ? l.pdfs : []).filter(pdf => isItemPublishedNow(pdf, nowMs)).map(pdf => {
-                    const check = evaluateItemAccess(user, classKey, pdf, clone);
+                    const check = evaluateItemAccess(user, classKey, pdf, clone, { itemKind: 'lesson-pdf' });
                     const rawUrl = String(pdf.fileUrl || '');
-                    const isInlineBase64 = rawUrl.startsWith('data:application/pdf;base64,');
                     return {
                         id: pdf.id,
                         title: pdf.title || pdf.fileName || 'PDF Document',
                         fileName: pdf.fileName || '',
-                        coverImage: pdf.coverImage || '',
+                        coverImage: toCachedCoverUrl(pdf.id, pdf.coverImage),
                         subTopicId: pdf.subTopicId || '',
                         subTopicTitle: pdf.subTopicTitle || '',
+                        pdfSlot: ['concept', 'key_points', 'practice_questions'].includes(String(pdf.pdfSlot || '').toLowerCase())
+                            ? String(pdf.pdfSlot).toLowerCase()
+                            : 'concept',
                         minPlan: normalizePlan(pdf.minPlan || 'free'),
                         uploadedAt: pdf.uploadedAt || '',
                         storageKey: pdf.storageKey || '',
                         restricted: !check.allowed,
                         restrictCode: check.code || '',
                         hasFile: Boolean(rawUrl || pdf.storageKey || pdf.hasFile),
-                        fileUrl: (check.allowed && !isInlineBase64) ? rawUrl : ''
+                        fileUrl: ''
                     };
                 }),
                 videos: (Array.isArray(l.videos) ? l.videos : []).filter(vid => isItemPublishedNow(vid, nowMs)).map(vid => {
-                    const check = evaluateItemAccess(user, classKey, vid, clone);
+                    const check = evaluateItemAccess(user, classKey, vid, clone, { itemKind: 'lesson-video' });
                     return {
                         id: vid.id,
                         title: vid.title || 'Lesson Video',
@@ -1927,7 +2102,8 @@ function sanitizeStateForStudent(rawState, user) {
                     user,
                     copy.classKey === 'all' ? userClassKey : copy.classKey,
                     copy,
-                    clone
+                    clone,
+                    { itemKind: 'zoom-class' }
                 );
 
                 if (!check.allowed) {

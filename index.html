@@ -44,7 +44,7 @@
     <link rel="stylesheet" href="./css/03-modern-extensions.css?v=20261122v6">
     <link rel="stylesheet" href="./css/04-canonical-theme.css?v=20261122v6">
     <link rel="stylesheet" href="./css/05-brand-guide-darkmode.css?v=20261122v6">
-    <link rel="stylesheet" href="./css/06-black-minimal.css?v=20261127v2">
+    <link rel="stylesheet" href="./css/06-black-minimal.css?v=20261129v1">
 </head>
 
 <body class="bpg-premium">
@@ -97,22 +97,27 @@
                     </div>
                 </div>
 
-                <div class="nav-dropdown-wrap bpg-nav-dropdown" id="navPostsWrap">
-                    <button type="button" class="bpg-nav-link dropdown-trigger" id="navPostsBtn" data-nav="posts"
-                        onclick="togglePostsDropdown(event)" aria-haspopup="true" aria-expanded="false"
-                        aria-controls="navPostsMenu">
-                        Posts <i class="fa-solid fa-chevron-down nav-chevron-icon" aria-hidden="true"></i>
+                <div class="nav-dropdown-wrap bpg-nav-dropdown" id="navOthersWrap">
+                    <button type="button" class="bpg-nav-link dropdown-trigger" id="navOthersBtn" data-nav="others"
+                        onclick="toggleOthersDropdown(event)" aria-haspopup="true" aria-expanded="false"
+                        aria-controls="navOthersMenu">
+                        Others <i class="fa-solid fa-chevron-down nav-chevron-icon" aria-hidden="true"></i>
                     </button>
-                    <div class="classes-dropdown-menu bpg-dropdown" id="navPostsMenu" role="menu">
+                    <div class="classes-dropdown-menu bpg-dropdown" id="navOthersMenu" role="menu">
                         <button type="button" role="menuitem" class="classes-dropdown-item"
-                            onclick="openPostsView('news'); closePostsDropdown(); closeMobileNav();">
-                            <div class="dropdown-item-head"><strong>1. News</strong></div>
-                            <small>Official academy notices, schedules &amp; updates</small>
+                            onclick="openOlympiadView(); closeOthersDropdown(); closeMobileNav();">
+                            <div class="dropdown-item-head"><strong>Olympiad Questions</strong></div>
+                            <small>Olympiad math problems &amp; solution PDFs</small>
                         </button>
                         <button type="button" role="menuitem" class="classes-dropdown-item"
-                            onclick="openPostsView('achievements'); closePostsDropdown(); closeMobileNav();">
-                            <div class="dropdown-item-head"><strong>2. Achievements</strong></div>
-                            <small>Student toppers, IOE ranks &amp; milestones</small>
+                            onclick="openQuestionBankView(); closeOthersDropdown(); closeMobileNav();">
+                            <div class="dropdown-item-head"><strong>Question Bank</strong></div>
+                            <small>Past NEB board papers &amp; model question banks</small>
+                        </button>
+                        <button type="button" role="menuitem" class="classes-dropdown-item"
+                            onclick="openPostsView('all'); closeOthersDropdown(); closeMobileNav();">
+                            <div class="dropdown-item-head"><strong>Posts</strong></div>
+                            <small>1. News &middot; 2. Achievements (photos &amp; videos)</small>
                         </button>
                     </div>
                 </div>
@@ -120,12 +125,16 @@
                 <!-- Mobile Drawer Quick Links & Auth Actions -->
                 <div class="mobile-nav-extras">
                     <button type="button" class="bpg-nav-link mobile-extra-link"
-                        onclick="openPostsView('news'); closeMobileNav();">
-                        <span><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Posts &middot; News</span>
+                        onclick="openOlympiadView(); closeMobileNav();">
+                        <span><i class="fa-solid fa-medal" aria-hidden="true"></i> Others &middot; Olympiad Questions</span>
                     </button>
                     <button type="button" class="bpg-nav-link mobile-extra-link"
-                        onclick="openPostsView('achievements'); closeMobileNav();">
-                        <span><i class="fa-solid fa-trophy" aria-hidden="true"></i> Posts &middot; Achievements</span>
+                        onclick="openQuestionBankView(); closeMobileNav();">
+                        <span><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Others &middot; Question Bank</span>
+                    </button>
+                    <button type="button" class="bpg-nav-link mobile-extra-link"
+                        onclick="openPostsView('all'); closeMobileNav();">
+                        <span><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Others &middot; Posts (News &amp; Achievements)</span>
                     </button>
                     <button type="button" class="bpg-nav-link mobile-extra-link"
                         onclick="openMyLessonsView(); closeMobileNav();">
@@ -518,7 +527,60 @@
         </div>
     </main>
 
-    <!-- Posts View (1. News & 2. Achievements with Photos & Videos) -->
+    <!-- Others -> Olympiad Questions View -->
+    <main class="view-container portal-view student-clean-home" id="view-olympiad" style="display:none;" tabindex="-1">
+        <div class="container">
+            <div class="workspace-top-bar" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:18px;">
+                <button type="button" class="btn-back" onclick="handleHomeClick()">&larr; Home</button>
+                <div class="others-filter-bar">
+                    <select id="olympiadTopicFilter" class="modal-input others-filter-select" onchange="renderOlympiadView()" aria-label="Filter by topic">
+                        <option value="all">All Topics</option>
+                    </select>
+                    <select id="olympiadDiffFilter" class="modal-input others-filter-select" onchange="renderOlympiadView()" aria-label="Filter by difficulty">
+                        <option value="all">All Difficulties</option>
+                        <option value="Easy">Easy</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Hard">Hard</option>
+                        <option value="IMO / National">IMO / National</option>
+                    </select>
+                </div>
+            </div>
+            <div class="home-section-head" style="text-align:left; margin:0 0 20px;">
+                <span class="minimal-section-label">Others &middot; Mathematical Excellence</span>
+                <h1 class="student-home-title" style="margin:2px 0 4px;">Olympiad Questions</h1>
+                <p style="color:var(--text-secondary); margin:0; font-size:0.9rem;">Curated Olympiad mathematics problem sets and step-by-step solution PDFs.</p>
+            </div>
+            <div id="olympiadGridMount" class="others-pdf-grid"></div>
+        </div>
+    </main>
+
+    <!-- Others -> Question Bank View -->
+    <main class="view-container portal-view student-clean-home" id="view-question-bank" style="display:none;" tabindex="-1">
+        <div class="container">
+            <div class="workspace-top-bar" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:18px;">
+                <button type="button" class="btn-back" onclick="handleHomeClick()">&larr; Home</button>
+                <div class="others-filter-bar">
+                    <select id="qbankClassFilter" class="modal-input others-filter-select" onchange="renderQuestionBankView()" aria-label="Filter by class">
+                        <option value="all">All Classes</option>
+                        <option value="class-12">Class 12</option>
+                        <option value="class-11">Class 11</option>
+                        <option value="after-12">IOE</option>
+                    </select>
+                    <select id="qbankYearFilter" class="modal-input others-filter-select" onchange="renderQuestionBankView()" aria-label="Filter by year">
+                        <option value="all">All Years</option>
+                    </select>
+                </div>
+            </div>
+            <div class="home-section-head" style="text-align:left; margin:0 0 20px;">
+                <span class="minimal-section-label">Others &middot; Board &amp; Entrance Archives</span>
+                <h1 class="student-home-title" style="margin:2px 0 4px;">Question Bank</h1>
+                <p style="color:var(--text-secondary); margin:0; font-size:0.9rem;">Past NEB board papers, IOE archives, and official model question banks.</p>
+            </div>
+            <div id="questionBankGridMount" class="others-pdf-grid"></div>
+        </div>
+    </main>
+
+    <!-- Others -> Posts View (1. News & 2. Achievements with Photos & Videos) -->
     <main class="view-container portal-view student-clean-home" id="view-posts" style="display:none;" tabindex="-1">
         <div class="container">
             <div class="workspace-top-bar" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:18px;">
@@ -530,7 +592,7 @@
                 </div>
             </div>
             <div class="home-section-head" style="text-align:left; margin:0 0 20px;">
-                <span class="minimal-section-label">BPG EDUCARE Updates</span>
+                <span class="minimal-section-label">Others &middot; BPG EDUCARE Updates</span>
                 <h1 class="student-home-title" id="postsViewHeading" style="margin:2px 0 4px;">News &amp; Achievements</h1>
                 <p style="color:var(--text-secondary); margin:0; font-size:0.9rem;">Latest academy news, exam announcements, student toppers, photos, and videos.</p>
             </div>
@@ -573,14 +635,14 @@
     <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
 
     <!-- Application Scripts (Durable Cloud Storage Active) -->
-    <script src="./js/ui-templates.js?v=20261127v2"></script>
-    <script src="./js/state-sync.js?v=20261127v2"></script>
-    <script src="./js/portal-renderer.js?v=20261127v2"></script>
-    <script src="./js/mock-tests-student.js?v=20261127v2"></script>
-    <script src="./js/router-access.js?v=20261127v2"></script>
-    <script src="./js/widgets-ai.js?v=20261127v2"></script>
-    <script src="./js/auth-otp.js?v=20261127v2"></script>
-    <script src="./js/app-init.js?v=20261127v2"></script>
+    <script src="./js/ui-templates.js?v=20261129v1"></script>
+    <script src="./js/state-sync.js?v=20261129v1"></script>
+    <script src="./js/portal-renderer.js?v=20261129v1"></script>
+    <script src="./js/mock-tests-student.js?v=20261129v1"></script>
+    <script src="./js/router-access.js?v=20261129v1"></script>
+    <script src="./js/widgets-ai.js?v=20261129v1"></script>
+    <script src="./js/auth-otp.js?v=20261129v1"></script>
+    <script src="./js/app-init.js?v=20261129v1"></script>
 </body>
 
 </html>

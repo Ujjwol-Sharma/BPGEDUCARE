@@ -81,6 +81,7 @@ function parsePlanNumericPrice(priceStr, planId = 'gold') {
         const val = parseFloat(m[0]);
         if (Number.isFinite(val) && val > 0) return val;
     }
+    if (planId === 'note') return 500;
     return planId === 'diamond' ? 2999 : 1999;
 }
 
@@ -90,7 +91,58 @@ function getPlanFriendlyLabel(state, planId) {
     if (cfgName && cfgName.toLowerCase() !== 'gold' && cfgName.toLowerCase() !== 'diamond') return cfgName;
     if (pid === 'diamond') return 'Topper';
     if (pid === 'gold') return 'Padandas';
+    if (pid === 'note') return 'Note';
     return 'Free';
+}
+
+function generateVerifyToken() {
+    const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    const bytes = crypto.randomBytes(6);
+    let out = 'VRF-';
+    for (let i = 0; i < 6; i++) {
+        out += chars[bytes[i] % chars.length];
+    }
+    return out;
+}
+
+const DUMMY_TX_BLACKLIST = new Set([
+    '123456', '1234567', '12345678', '123456789', '1234567890', '654321', '987654', '012345', '0123456',
+    '000000', '111111', '222222', '333333', '444444', '555555', '666666', '777777', '888888', '999999',
+    'ABCDEF', 'ABCDEFG', 'ABCDEFGH', 'QWERTY', 'QWERTY1', 'QWERTY12', 'ASDFGH', 'ZXCVBN',
+    'TEST12', 'TEST123', 'TEST1234', 'TESTING', 'TESTTX', 'TESTTXN', 'FAKE12', 'FAKE123', 'FAKE1234',
+    'DUMMY1', 'DUMMY12', 'DUMMY123', 'SAMPLE', 'SAMPLE1', 'SAMPLE123', 'ADMIN1', 'ADMIN123',
+    'ESEWA1', 'ESEWA123', 'PAY123', 'PAY1234', 'PAYMENT', 'UNKNOWN', 'NOTAPPLICABLE', 'NONE12', 'TXCODE', 'TX1234'
+]);
+
+function isDummyTransactionCode(rawTx) {
+    const clean = String(rawTx || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
+    if (!clean || clean.length < 6) return true;
+    if (DUMMY_TX_BLACKLIST.has(clean)) return true;
+    if (/^(TEST|FAKE|DUMMY|SAMPLE|ABCD|QWERT|ASDF|NONE|NULL|PAID|ESEWA)/i.test(clean) && clean.length <= 10) return true;
+    if (new Set(clean.split('')).size <= 2) return true;
+    return false;
+}
+
+function checkUserPaymentEligibility(user, state) {
+    if (!user || !user.email) {
+        return { ok: false, status: 401, code: 'SIGN_IN_REQUIRED', error: 'Please sign in first.' };
+    }
+    if (user.otpVerified !== true) {
+        return { ok: false, status: 403, code: 'OTP_VERIFICATION_REQUIRED', error: 'Please complete 6-digit Email OTP verification before making a payment.' };
+    }
+    if (user.termsAccepted !== true) {
+        return { ok: false, status: 403, code: 'TERMS_NOT_ACCEPTED', error: 'Please accept the Terms & Conditions and Privacy Policy before making a payment.' };
+    }
+    const strikes = Number(user.fakePaymentStrikes) || 0;
+    if (user.paymentBlocked === true || strikes >= 3) {
+        return {
+            ok: false,
+            status: 403,
+            code: 'PAYMENT_BLOCKED_FRAUD',
+            error: 'Your account has been blocked from submitting payment requests due to repeated fake/fraudulent submissions. Please contact BPG Sir directly.'
+        };
+    }
+    return { ok: true };
 }
 
 function generateReadableOrderId(existingPayments = []) {
@@ -150,23 +202,44 @@ function validatePromoCodeServer(state, rawCode, planId, baseAmount) {
 
 function computeServerOrderPricing(state, user, planId, promoCode = '') {
     const targetPlan = normalizePlan(planId || 'gold');
+    const noteCfg = state.plansConfig?.note || { name: 'Note', price: 'Rs. 500', period: 'Until NEB Final Exam' };
     const goldCfg = state.plansConfig?.gold || { name: 'Padandas', price: 'Rs. 1,999', period: 'Until NEB Final Exam' };
     const diamondCfg = state.plansConfig?.diamond || { name: 'Topper', price: 'Rs. 2,999', period: 'Until NEB Final Exam' };
+    const notePrice = parsePlanNumericPrice(noteCfg.price, 'note');
     const goldPrice = parsePlanNumericPrice(goldCfg.price, 'gold');
     const diamondPrice = parsePlanNumericPrice(diamondCfg.price, 'diamond');
     const currentPlan = normalizePlan(user?.plan || 'free');
-    const isUpgrade = currentPlan === 'gold' && targetPlan === 'diamond';
-    const fullPrice = targetPlan === 'diamond' ? diamondPrice : goldPrice;
-    const baseAmount = isUpgrade ? Math.max(0, diamondPrice - goldPrice) : fullPrice;
+
+    let isUpgrade = false;
+    let upgradeFromLabel = '';
+    const fullPrice = targetPlan === 'diamond' ? diamondPrice : (targetPlan === 'note' ? notePrice : goldPrice);
+    let baseAmount = fullPrice;
+
+    if (currentPlan === 'gold' && targetPlan === 'diamond') {
+        isUpgrade = true;
+        upgradeFromLabel = getPlanFriendlyLabel(state, 'gold');
+        baseAmount = Math.max(0, diamondPrice - goldPrice);
+    } else if (currentPlan === 'note' && targetPlan === 'gold') {
+        isUpgrade = true;
+        upgradeFromLabel = getPlanFriendlyLabel(state, 'note');
+        baseAmount = Math.max(0, goldPrice - notePrice);
+    } else if (currentPlan === 'note' && targetPlan === 'diamond') {
+        isUpgrade = true;
+        upgradeFromLabel = getPlanFriendlyLabel(state, 'note');
+        baseAmount = Math.max(0, diamondPrice - notePrice);
+    }
+
     const promo = validatePromoCodeServer(state, promoCode, targetPlan, baseAmount);
     const planLabel = getPlanFriendlyLabel(state, targetPlan);
-    const planPeriod = String((targetPlan === 'diamond' ? diamondCfg.period : goldCfg.period) || 'Until NEB Final Exam');
+    const activeCfg = targetPlan === 'diamond' ? diamondCfg : (targetPlan === 'note' ? noteCfg : goldCfg);
+    const planPeriod = String(activeCfg.period || 'Until NEB Final Exam');
     return {
         planKey: targetPlan,
         planLabel,
         planPeriod,
         currentPlan,
         isUpgrade,
+        upgradeFromLabel,
         fullPrice,
         baseAmount,
         discountAmount: promo.applied ? promo.discountAmount : 0,
@@ -219,15 +292,16 @@ function verifyEsewaV2EncodedData(encodedData, secretKey) {
     }
 }
 
-function buildWhatsappConfirmMessage({ fullName, className, username, email, planName, amount, orderId, transactionId, wallet, senderInfo }) {
+function buildWhatsappConfirmMessage({ fullName, className, username, email, planName, amount, orderId, verifyToken, transactionId, wallet, senderInfo }) {
     const cleanAmt = String(amount || '').replace(/^Rs\.?\s*/i, '').trim() || '0';
     const lines = [
         'Namaste BPG Sir,',
         'I have completed my membership payment on BPG EDUCARE.',
         '',
         `Order ID: ${orderId || ''}`,
+        `Verify Token: ${verifyToken || ''}`,
         `Student Name: ${fullName || 'Student'}`,
-        `Username: ${username || 'student'}`,
+        `Username: @${String(username || 'student').replace(/^@/, '')}`,
         `Email: ${email || ''}`,
         `Class: ${className || 'Class 12'}`,
         `Plan: ${planName || 'Padandas'}`,
@@ -238,7 +312,7 @@ function buildWhatsappConfirmMessage({ fullName, className, username, email, pla
     if (senderInfo && String(senderInfo).trim()) {
         lines.push(`Paid From: ${String(senderInfo).trim()}`);
     }
-    lines.push('', 'Please verify and activate my account. Thank you!');
+    lines.push('', 'Receipt screenshot has also been uploaded on BPG EDUCARE. Please verify and activate my account. Thank you!');
     return lines.join('\n');
 }
 
@@ -675,20 +749,40 @@ module.exports = async function paymentsHandler(req, res) {
     }
 
     // -------------------------------------------------------------------------
-    // 1. CREATE_ORDER / CREATE_PAYMENT (Server-authoritative pricing, upgrade diff & BPG-YYYY-XXXXX)
+    // 1. CREATE_ORDER / CREATE_PAYMENT (OTP + Terms + Anti-Fraud + Verify Token)
     // -------------------------------------------------------------------------
     if (action === 'CREATE_ORDER' || action === 'CREATE_PAYMENT') {
         const user = resolveRequestUser(req);
-        if (!user || !user.email) {
-            res.statusCode = 401;
-            res.end(JSON.stringify({ ok: false, error: 'Please sign in before purchasing a plan.' }));
+        const elig = checkUserPaymentEligibility(user, state);
+        if (!elig.ok) {
+            res.statusCode = elig.status;
+            res.end(JSON.stringify({ ok: false, code: elig.code, error: elig.error }));
             return;
         }
 
         const planId = normalizePlan(body.planId || body.planKey || 'gold');
         if (planId === 'free') {
             res.statusCode = 400;
-            res.end(JSON.stringify({ ok: false, error: 'Please select Padandas or Topper plan to purchase.' }));
+            res.end(JSON.stringify({ ok: false, error: 'Please select Note, Padandas, or Topper plan to purchase.' }));
+            return;
+        }
+
+        // Enforce max 2 pending payment requests per user
+        const userCanonCheck = canonicalizeEmail(user.email);
+        const pendingCount = (state.payments || []).filter(p => {
+            if (!p) return false;
+            const owns = (p.userId && p.userId === user.userId) || p.canonicalEmail === userCanonCheck;
+            if (!owns) return false;
+            const st = String(p.status || '').toLowerCase();
+            return st === 'pending' || st === 'awaiting_confirmation';
+        }).length;
+        if (pendingCount >= 2) {
+            res.statusCode = 429;
+            res.end(JSON.stringify({
+                ok: false,
+                code: 'TOO_MANY_PENDING_PAYMENTS',
+                error: 'You already have 2 pending payment requests awaiting verification. Please wait for admin review before submitting another.'
+            }));
             return;
         }
 
@@ -805,6 +899,7 @@ module.exports = async function paymentsHandler(req, res) {
         }
 
         const orderId = generateReadableOrderId(state.payments);
+        const verifyToken = generateVerifyToken();
         const orderSignature = signServerOrder({ orderId, userId, planId, expectedAmount, currency });
         const initialStatus = (action === 'CREATE_PAYMENT' && transactionId) ? 'pending' : 'created';
         const nowIso = new Date().toISOString();
@@ -812,6 +907,7 @@ module.exports = async function paymentsHandler(req, res) {
         const payment = {
             id: 'pay_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
             orderId,
+            verifyToken,
             userId,
             studentName: fullName,
             fullName,
@@ -825,6 +921,7 @@ module.exports = async function paymentsHandler(req, res) {
             planLabel: planName,
             planName,
             isUpgrade: pricing.isUpgrade,
+            upgradeFromLabel: pricing.upgradeFromLabel || '',
             baseAmount: pricing.baseAmount,
             discountAmount: pricing.discountAmount,
             promoCode: pricing.promoCode,
@@ -837,6 +934,8 @@ module.exports = async function paymentsHandler(req, res) {
             txCode: transactionId,
             transactionId,
             senderInfo,
+            receiptImage: '',
+            flaggedFake: false,
             orderSignature,
             status: initialStatus,
             rejectionReason: '',
@@ -874,6 +973,7 @@ module.exports = async function paymentsHandler(req, res) {
             planName,
             amount: formattedAmount,
             orderId,
+            verifyToken,
             transactionId,
             wallet: payment.wallet,
             senderInfo
@@ -886,6 +986,7 @@ module.exports = async function paymentsHandler(req, res) {
             payment,
             order: {
                 orderId,
+                verifyToken,
                 paymentId: payment.id,
                 userId,
                 planId,
@@ -894,6 +995,7 @@ module.exports = async function paymentsHandler(req, res) {
                 planLabel: planName,
                 planPeriod: pricing.planPeriod,
                 isUpgrade: pricing.isUpgrade,
+                upgradeFromLabel: pricing.upgradeFromLabel || '',
                 baseAmount: pricing.baseAmount,
                 discountAmount: pricing.discountAmount,
                 promoCode: pricing.promoCode,
@@ -914,28 +1016,78 @@ module.exports = async function paymentsHandler(req, res) {
     }
 
     // -------------------------------------------------------------------------
-    // 1B. SUBMIT_PROOF (Step 2 -> Step 3: Validate TxCode, block duplicates, save pending, prepare WhatsApp)
+    // 1B. SUBMIT_PROOF (Step 2 -> Step 3: Strict Anti-Fake Validation, Receipt Screenshot, Verify Token)
     // -------------------------------------------------------------------------
     if (action === 'SUBMIT_PROOF') {
         const user = resolveRequestUser(req);
-        if (!user || !user.email) {
-            res.statusCode = 401;
-            res.end(JSON.stringify({ ok: false, error: 'Please sign in before submitting payment proof.' }));
+        const elig = checkUserPaymentEligibility(user, state);
+        if (!elig.ok) {
+            res.statusCode = elig.status;
+            res.end(JSON.stringify({ ok: false, code: elig.code, error: elig.error }));
             return;
         }
         const canonical = canonicalizeEmail(user.email);
         const orderId = String(body.orderId || body.paymentId || '').trim();
         const rawTx = String(body.txCode || body.transactionId || '').trim().toUpperCase().replace(/\s+/g, '');
         const wallet = String(body.wallet || body.paymentMethod || 'eSewa').trim().slice(0, 60);
-        const senderInfo = String(body.senderInfo || '').trim().slice(0, 100);
+        const senderInfo = String(body.senderInfo || body.senderName || '').trim().slice(0, 100);
+        const receiptImage = String(body.receiptImage || '').trim();
         const promoCode = String(body.promoCode || '').trim().toUpperCase();
 
-        if (!rawTx || rawTx.length < 4 || rawTx.length > 50 || !/^[A-Z0-9._\-/]+$/.test(rawTx)) {
+        // Enforce max 2 pending payment requests per user (excluding this orderId if updating created)
+        const pendingOrders = (state.payments || []).filter(p => {
+            if (!p) return false;
+            if (orderId && (p.orderId === orderId || p.id === orderId)) return false;
+            const owns = (p.userId && p.userId === user.userId) || p.canonicalEmail === canonical;
+            if (!owns) return false;
+            const st = String(p.status || '').toLowerCase();
+            return st === 'pending' || st === 'awaiting_confirmation';
+        });
+        if (pendingOrders.length >= 2) {
+            res.statusCode = 429;
+            res.end(JSON.stringify({
+                ok: false,
+                code: 'TOO_MANY_PENDING_PAYMENTS',
+                error: 'Maximum 2 pending payment requests allowed at a time. Please wait for your existing order to be verified.'
+            }));
+            return;
+        }
+
+        if (!rawTx || rawTx.length < 6 || rawTx.length > 50 || !/^[A-Z0-9._\-/]+$/.test(rawTx) || isDummyTransactionCode(rawTx)) {
             res.statusCode = 400;
             res.end(JSON.stringify({
                 ok: false,
                 code: 'INVALID_TX_CODE',
-                error: 'Please enter a valid Transaction Code (4–50 characters, letters and numbers only).'
+                error: 'Please enter a genuine Transaction Code (minimum 6 alphanumeric characters from your eSewa / Fonepay / Bank receipt; dummy values like 123456 or test are rejected).'
+            }));
+            return;
+        }
+
+        if (!senderInfo || senderInfo.length < 2) {
+            res.statusCode = 400;
+            res.end(JSON.stringify({
+                ok: false,
+                code: 'SENDER_REQUIRED',
+                error: 'Please enter the Sender Name (the name on the eSewa / Bank account used to pay).'
+            }));
+            return;
+        }
+
+        if (!receiptImage || !/^data:image\/(jpeg|jpg|png|webp);base64,/i.test(receiptImage)) {
+            res.statusCode = 400;
+            res.end(JSON.stringify({
+                ok: false,
+                code: 'RECEIPT_REQUIRED',
+                error: 'Please upload your Payment Receipt Screenshot (JPG, PNG, or WEBP) before generating the WhatsApp message.'
+            }));
+            return;
+        }
+        if (receiptImage.length > 1600000) {
+            res.statusCode = 413;
+            res.end(JSON.stringify({
+                ok: false,
+                code: 'RECEIPT_TOO_LARGE',
+                error: 'Receipt screenshot is too large. Please upload a smaller image (under 1 MB).'
             }));
             return;
         }
@@ -978,9 +1130,11 @@ module.exports = async function paymentsHandler(req, res) {
 
         if (!payment) {
             const newOrderId = generateReadableOrderId(state.payments);
+            const newVerifyToken = generateVerifyToken();
             payment = {
                 id: 'pay_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
                 orderId: newOrderId,
+                verifyToken: newVerifyToken,
                 userId: deriveStableUserId(canonical, user.userId),
                 studentName: fullName,
                 fullName,
@@ -994,6 +1148,7 @@ module.exports = async function paymentsHandler(req, res) {
                 planLabel: pricing.planLabel,
                 planName: pricing.planLabel,
                 isUpgrade: pricing.isUpgrade,
+                upgradeFromLabel: pricing.upgradeFromLabel || '',
                 baseAmount: pricing.baseAmount,
                 discountAmount: pricing.discountAmount,
                 promoCode: pricing.promoCode,
@@ -1006,12 +1161,14 @@ module.exports = async function paymentsHandler(req, res) {
                 txCode: rawTx,
                 transactionId: rawTx,
                 senderInfo,
+                receiptImage,
+                flaggedFake: false,
                 orderSignature: signServerOrder({ orderId: newOrderId, userId: deriveStableUserId(canonical, user.userId), planId, expectedAmount: pricing.finalAmount, currency: 'NPR' }),
                 status: 'pending',
                 rejectionReason: '',
                 verifiedBy: '',
                 verifiedAt: '',
-                adminNote: `Submitted ${cleanWallet} TxCode ${rawTx}; pending admin verification.`,
+                adminNote: `Submitted ${cleanWallet} TxCode ${rawTx} (Token ${newVerifyToken}); pending admin verification.`,
                 createdAt: nowIso,
                 updatedAt: nowIso,
                 reviewedAt: ''
@@ -1023,11 +1180,13 @@ module.exports = async function paymentsHandler(req, res) {
                 res.end(JSON.stringify({ ok: false, error: 'This order is already verified.' }));
                 return;
             }
+            if (!payment.verifyToken) payment.verifyToken = generateVerifyToken();
             payment.txCode = rawTx;
             payment.transactionId = rawTx;
             payment.wallet = cleanWallet;
             payment.method = cleanWallet;
             payment.senderInfo = senderInfo;
+            payment.receiptImage = receiptImage;
             payment.studentName = fullName;
             payment.fullName = fullName;
             payment.username = username;
@@ -1038,6 +1197,7 @@ module.exports = async function paymentsHandler(req, res) {
             payment.planLabel = pricing.planLabel;
             payment.planName = pricing.planLabel;
             payment.isUpgrade = pricing.isUpgrade;
+            payment.upgradeFromLabel = pricing.upgradeFromLabel || '';
             payment.baseAmount = pricing.baseAmount;
             payment.discountAmount = pricing.discountAmount;
             payment.promoCode = pricing.promoCode;
@@ -1047,7 +1207,7 @@ module.exports = async function paymentsHandler(req, res) {
             payment.status = 'pending';
             payment.rejectionReason = '';
             payment.updatedAt = nowIso;
-            payment.adminNote = `Submitted ${cleanWallet} TxCode ${rawTx}; pending admin verification.`;
+            payment.adminNote = `Submitted ${cleanWallet} TxCode ${rawTx} (Token ${payment.verifyToken}); pending admin verification.`;
         }
 
         const acc = roster.accounts.find(a => (payment.userId && a.userId === payment.userId) || a.canonicalEmail === canonical);
@@ -1059,7 +1219,15 @@ module.exports = async function paymentsHandler(req, res) {
             appendAccountAuditEntry(acc, {
                 actor: `${fullName} (Student)`,
                 action: 'PAYMENT_PROOF_SUBMITTED',
-                details: `Order ${payment.orderId} (${payment.planLabel}, ${payment.amount}, ${cleanWallet}, TxCode ${rawTx}) submitted for verification`
+                details: `Order ${payment.orderId} [${payment.verifyToken}] (${payment.planLabel}, ${payment.amount}, ${cleanWallet}, TxCode ${rawTx}) submitted with receipt`
+            });
+            if (!Array.isArray(acc.activityLog)) acc.activityLog = [];
+            acc.activityLog.unshift({
+                at: nowIso,
+                type: 'payment',
+                section: `Submitted Payment ${payment.orderId} (${payment.planLabel} · ${payment.amount})`,
+                device: acc.deviceInfo || '',
+                ip: acc.ipAddress || ''
             });
             writeRoster(roster);
         }
@@ -1074,6 +1242,7 @@ module.exports = async function paymentsHandler(req, res) {
             planName: payment.planLabel || payment.planName,
             amount: payment.amount,
             orderId: payment.orderId,
+            verifyToken: payment.verifyToken,
             transactionId: payment.txCode,
             wallet: payment.wallet,
             senderInfo: payment.senderInfo
@@ -1083,10 +1252,11 @@ module.exports = async function paymentsHandler(req, res) {
         res.end(JSON.stringify({
             ok: true,
             payment,
+            verifyToken: payment.verifyToken,
             whatsappNumber,
             whatsappMessage: waMessage,
             whatsappUrl: buildWhatsappUrl(whatsappNumber, waMessage),
-            message: 'Order saved! Send the ready-made WhatsApp message for fast verification.'
+            message: 'Order & receipt saved! Send the ready-made WhatsApp message with your Verify Token for fast activation.'
         }));
         return;
     }
@@ -1518,8 +1688,14 @@ module.exports = async function paymentsHandler(req, res) {
     }
 
     if (action === 'ADMIN_REJECT_PAYMENT' || action === 'ADMIN_REJECT_ORDER' || action === 'ADMIN_FAIL_PAYMENT') {
-        const reason = String(body.rejectionReason || body.reason || body.adminNote || 'Payment verification failed or transaction code not found.').trim();
+        const isFake = Boolean(body.isFake || body.flagFake || String(body.rejectMode || '').toLowerCase() === 'fake');
+        const reason = String(
+            body.rejectionReason || body.reason || body.adminNote ||
+            (isFake ? 'Fake / Fraudulent payment submission.' : 'Payment verification failed or transaction code not found.')
+        ).trim();
         payment.rejectionReason = reason;
+        const alreadyFlaggedFake = Boolean(payment.flaggedFake);
+        if (isFake) payment.flaggedFake = true;
         const roster = readRoster();
         const transition = applyPaymentLifecycleTransition({
             state,
@@ -1527,16 +1703,59 @@ module.exports = async function paymentsHandler(req, res) {
             payment,
             nextStatus: 'failed',
             actor: adminActor,
-            note: reason,
+            note: isFake ? `[FAKE/FRAUDULENT] ${reason}` : reason,
             transactionId: body.transactionId || payment.txCode || payment.transactionId
         });
         transition.payment.rejectionReason = reason;
+        transition.payment.flaggedFake = Boolean(payment.flaggedFake);
+
+        let strikesAfter = 0;
+        let blockedAfter = false;
+        if (isFake && !alreadyFlaggedFake) {
+            const canonical = canonicalizeEmail(payment.email);
+            const acc = roster.accounts.find(a => (payment.userId && a.userId === payment.userId) || a.canonicalEmail === canonical);
+            if (acc) {
+                acc.fakePaymentStrikes = (Number(acc.fakePaymentStrikes) || 0) + 1;
+                strikesAfter = acc.fakePaymentStrikes;
+                if (acc.fakePaymentStrikes >= 3) {
+                    acc.paymentBlocked = true;
+                    acc.fraudFlagged = true;
+                    blockedAfter = true;
+                }
+                appendAccountAuditEntry(acc, {
+                    actor: adminActor,
+                    action: 'FAKE_PAYMENT_STRIKE',
+                    details: `Fake payment strike #${acc.fakePaymentStrikes} on order ${payment.orderId || payment.id}${blockedAfter ? ' (ACCOUNT PAYMENT-BLOCKED)' : ''}: ${reason}`
+                });
+                appendRosterAuditEntry(roster, {
+                    userId: acc.userId,
+                    email: acc.email,
+                    actor: adminActor,
+                    action: 'FAKE_PAYMENT_STRIKE',
+                    details: `${acc.name}: Strike ${acc.fakePaymentStrikes}/3 on ${payment.orderId || payment.id}${blockedAfter ? ' — BLOCKED FROM PAYMENTS' : ''}`
+                });
+                if (!Array.isArray(acc.activityLog)) acc.activityLog = [];
+                acc.activityLog.unshift({
+                    at: new Date().toISOString(),
+                    type: 'fraud_strike',
+                    section: `Fake Payment Strike ${acc.fakePaymentStrikes}/3 (${payment.orderId || payment.id})`,
+                    device: acc.deviceInfo || '',
+                    ip: acc.ipAddress || ''
+                });
+                writeRoster(roster);
+            }
+        }
         writeStateToDisk(state);
 
         res.statusCode = 200;
         res.end(JSON.stringify({
             ok: true,
-            message: `Order ${payment.orderId || payment.id} rejected: ${reason}`,
+            flaggedFake: isFake,
+            fakePaymentStrikes: strikesAfter,
+            paymentBlocked: blockedAfter,
+            message: isFake
+                ? `Order ${payment.orderId || payment.id} rejected as FAKE (Strike ${strikesAfter}/3${blockedAfter ? ' — user blocked from future submissions' : ''}).`
+                : `Order ${payment.orderId || payment.id} rejected: ${reason}`,
             payment: transition.payment,
             payments: state.payments
         }));

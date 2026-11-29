@@ -15,7 +15,7 @@ const {
     recordStudentActivity,
     normalizePlan
 } = require('./_access-control');
-const { readDurablePdfBuffer } = require('./_durable-storage');
+const { readDurablePdfBuffer, readDurableCoverBuffer } = require('./_durable-storage');
 
 module.exports = async function contentAccessHandler(req, res) {
     res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, private, max-age=0');
@@ -41,6 +41,54 @@ module.exports = async function contentAccessHandler(req, res) {
     const classKey = gradeToClassKey(rawClass);
     const state = readAcademyState();
     const isAdmin = isAdminPasskeyValid(req.headers['x-admin-passkey'] || body.adminPasskey);
+
+    // 0-COVER. Fast cached PDF cover thumbnail endpoint (keeps base64 images out of /api/academy-state)
+    if (itemType === 'pdf-cover') {
+        const coverId = String(body.pdfId || parsedUrl.searchParams.get('pdfId') || itemId || '').trim();
+        if (!coverId) {
+            res.statusCode = 404;
+            res.end();
+            return;
+        }
+        const durableCover = await readDurableCoverBuffer(coverId);
+        if (durableCover && durableCover.buffer) {
+            res.statusCode = 200;
+            res.setHeader('Content-Type', durableCover.mime || 'image/jpeg');
+            res.setHeader('Cache-Control', 'public, max-age=86400, stale-while-revalidate=604800');
+            res.end(durableCover.buffer);
+            return;
+        }
+        // Fallback: look for inline base64 coverImage still in state
+        let inlineCover = '';
+        for (const ck of Object.keys(state.portals || {})) {
+            const p = state.portals[ck];
+            for (const s of (p?.subjects || [])) {
+                for (const l of (s.lessons || [])) {
+                    const hit = (l.pdfs || []).find(x => String(x.id) === coverId && String(x.coverImage || '').startsWith('data:image/'));
+                    if (hit) { inlineCover = hit.coverImage; break; }
+                }
+                if (inlineCover) break;
+            }
+            if (inlineCover) break;
+        }
+        if (!inlineCover) {
+            const oHit = (state.olympiadQuestions || []).find(x => String(x.id) === coverId && String(x.coverImage || '').startsWith('data:image/'));
+            const qHit = (state.questionBank || []).find(x => String(x.id) === coverId && String(x.coverImage || '').startsWith('data:image/'));
+            inlineCover = oHit?.coverImage || qHit?.coverImage || '';
+        }
+        const m = inlineCover.match(/^data:(image\/[a-zA-Z0-9+.-]+);base64,(.+)$/);
+        if (m) {
+            res.statusCode = 200;
+            res.setHeader('Content-Type', m[1]);
+            res.setHeader('Cache-Control', 'public, max-age=86400');
+            res.end(Buffer.from(m[2], 'base64'));
+            return;
+        }
+        res.statusCode = 404;
+        res.end();
+        return;
+    }
+
     const userStatus = resolveRequestUserStatus(req);
     if (!isAdmin && (userStatus.reason === 'session_replaced' || userStatus.reason === 'relogin_required')) {
         res.statusCode = 401;
@@ -78,6 +126,64 @@ module.exports = async function contentAccessHandler(req, res) {
             : (itemType === 'lesson' ? `Viewing ${classKey.toUpperCase()} Lesson` : `Viewing ${classKey.toUpperCase()}`);
         recordStudentActivity(user, req, sectionLabel);
     }
+    // 0-OTHERS. Protected Olympiad Questions & Question Bank PDF endpoints (require authenticated OTP-verified user)
+    if (itemType === 'olympiad-pdf' || itemType === 'question-bank-pdf') {
+        if (!isAdmin && (!user || !user.email)) {
+            res.statusCode = 401;
+            res.end(JSON.stringify({ ok: false, code: 'SIGN_IN_REQUIRED', error: 'Please sign in to read protected PDFs.' }));
+            return;
+        }
+        if (!isAdmin && state.maintenanceMode?.enabled) {
+            res.statusCode = 503;
+            res.end(JSON.stringify({ ok: false, code: 'MAINTENANCE_MODE', error: state.maintenanceMode.message || 'Site is currently under maintenance.' }));
+            return;
+        }
+        const list = itemType === 'olympiad-pdf' ? (state.olympiadQuestions || []) : (state.questionBank || []);
+        const targetId = String(body.pdfId || parsedUrl.searchParams.get('pdfId') || itemId || '').trim();
+        const found = list.find(x => String(x.id) === targetId);
+        if (!found) {
+            res.statusCode = 404;
+            res.end(JSON.stringify({ ok: false, code: 'NOT_FOUND', error: 'Requested PDF was not found.' }));
+            return;
+        }
+        if (!isAdmin) {
+            const check = evaluateItemAccess(user, 'others', found, state, {
+                itemKind: itemType === 'olympiad-pdf' ? 'olympiad' : 'question-bank'
+            });
+            if (!check.allowed) {
+                res.statusCode = check.status || 403;
+                res.end(JSON.stringify({
+                    ok: false,
+                    code: check.code,
+                    requiredPlan: check.requiredPlan,
+                    userPlan: check.userPlan,
+                    itemTitle: found.title || 'PDF',
+                    plansConfig: state.plansConfig,
+                    error: check.error
+                }));
+                return;
+            }
+            const label = itemType === 'olympiad-pdf'
+                ? `Viewing Olympiad PDF · ${found.title || 'Problem Set'}`
+                : `Viewing Question Bank · ${found.title || 'Past Paper'}`;
+            recordStudentActivity(user, req, label, 'pdf_view');
+        }
+        let fileUrl = String(found.fileUrl || '');
+        if (!fileUrl.startsWith('data:application/pdf;base64,')) {
+            const durableBuf = await readDurablePdfBuffer(found.id);
+            if (durableBuf) {
+                fileUrl = `data:application/pdf;base64,${durableBuf.toString('base64')}`;
+            }
+        }
+        res.statusCode = 200;
+        res.end(JSON.stringify({
+            ok: true,
+            itemType,
+            item: Object.assign({}, found, { fileUrl })
+        }));
+        return;
+    }
+
     const portal = state.portals?.[classKey];
 
     // 0. Enforce Maintenance Mode for non-admin requests
@@ -177,15 +283,22 @@ module.exports = async function contentAccessHandler(req, res) {
         const pdfs = (Array.isArray(lesson.pdfs) ? lesson.pdfs : [])
             .filter(pdf => isAdmin || isItemPublishedNow(pdf))
             .map(pdf => {
-            const check = isAdmin ? { allowed: true } : evaluateItemAccess(user, classKey, pdf, state);
+            const check = isAdmin ? { allowed: true } : evaluateItemAccess(user, classKey, pdf, state, { itemKind: 'lesson-pdf' });
             const rawUrl = String(pdf.fileUrl || '');
+            const rawCover = String(pdf.coverImage || '');
+            const safeCover = rawCover.startsWith('data:image/')
+                ? `/api/content-access?itemType=pdf-cover&pdfId=${encodeURIComponent(pdf.id)}`
+                : rawCover;
             return {
                 id: pdf.id,
                 title: pdf.title || pdf.fileName || 'PDF Document',
                 fileName: pdf.fileName || '',
-                coverImage: pdf.coverImage || '',
+                coverImage: safeCover,
                 subTopicId: pdf.subTopicId || '',
                 subTopicTitle: pdf.subTopicTitle || '',
+                pdfSlot: ['concept', 'key_points', 'practice_questions'].includes(String(pdf.pdfSlot || '').toLowerCase())
+                    ? String(pdf.pdfSlot).toLowerCase()
+                    : 'concept',
                 minPlan: normalizePlan(pdf.minPlan || 'free'),
                 storageKey: pdf.storageKey || '',
                 restricted: !check.allowed,
@@ -197,7 +310,7 @@ module.exports = async function contentAccessHandler(req, res) {
         const videos = (Array.isArray(lesson.videos) ? lesson.videos : [])
             .filter(vid => isAdmin || isItemPublishedNow(vid))
             .map(vid => {
-            const check = isAdmin ? { allowed: true } : evaluateItemAccess(user, classKey, vid, state);
+            const check = isAdmin ? { allowed: true } : evaluateItemAccess(user, classKey, vid, state, { itemKind: 'lesson-video' });
             return {
                 id: vid.id,
                 title: vid.title || 'Lesson Video',
@@ -252,8 +365,18 @@ module.exports = async function contentAccessHandler(req, res) {
             return;
         }
 
+        if (!isAdmin && (!user || !user.email)) {
+            res.statusCode = 401;
+            res.end(JSON.stringify({
+                ok: false,
+                code: 'SIGN_IN_REQUIRED',
+                error: 'Please sign in to read protected PDFs.'
+            }));
+            return;
+        }
+
         if (!isAdmin) {
-            const check = evaluateItemAccess(user, classKey, foundPdf, state);
+            const check = evaluateItemAccess(user, classKey, foundPdf, state, { itemKind: 'lesson-pdf' });
             if (!check.allowed) {
                 res.statusCode = check.status || 403;
                 res.end(JSON.stringify({
@@ -267,6 +390,9 @@ module.exports = async function contentAccessHandler(req, res) {
                 }));
                 return;
             }
+            const slotLabel = foundPdf.pdfSlot === 'key_points' ? 'Key Points' : (foundPdf.pdfSlot === 'practice_questions' ? 'Practice Questions' : 'Concept');
+            const richLoc = `Viewing ${foundTopic.code || ''} ${foundTopic.title || ''} → ${foundPdf.subTopicTitle || foundPdf.title || 'PDF'} (${slotLabel} PDF)`.trim();
+            recordStudentActivity(user, req, richLoc, 'pdf_view');
         }
 
         let fileUrl = String(foundPdf.fileUrl || '');

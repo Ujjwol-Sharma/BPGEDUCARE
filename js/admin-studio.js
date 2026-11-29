@@ -419,7 +419,7 @@ async function persistAcademyState(partialPayload, successMsg = 'Saved') {
 }
 
 function switchAdminTab(tabName) {
-    ['users', 'switches', 'payments', 'content', 'mocktests', 'zoom', 'notifications', 'posts', 'scheduled', 'homepage', 'team', 'faqs', 'sections', 'plans'].forEach(t => {
+    ['users', 'switches', 'payments', 'content', 'mocktests', 'zoom', 'notifications', 'posts', 'others', 'scheduled', 'homepage', 'team', 'faqs', 'sections', 'plans'].forEach(t => {
         document.getElementById(`tabBtn-${t}`)?.classList.toggle('active', t === tabName);
         document.getElementById(`pane-${t}`)?.classList.toggle('active', t === tabName);
     });
@@ -431,6 +431,7 @@ function switchAdminTab(tabName) {
     if (tabName === 'zoom') renderZoomClassesTab();
     if (tabName === 'notifications') renderNotificationsTab();
     if (tabName === 'posts') renderPostsAdminTab();
+    if (tabName === 'others') renderOthersAdminTab();
     if (tabName === 'scheduled') renderScheduledQueueTab();
     if (tabName === 'homepage') renderHomepageEditorTab();
     if (tabName === 'team') renderTeamTab();
@@ -448,6 +449,7 @@ function renderAllAdminTabs() {
     renderZoomClassesTab();
     renderNotificationsTab();
     renderPostsAdminTab();
+    renderOthersAdminTab();
     renderScheduledQueueTab();
     renderHomepageEditorTab();
     renderTeamTab();
@@ -1588,12 +1590,33 @@ function renderInlinePdfForm(classKey, subjectId, lesson) {
                         </select>
                     </div>
                     <div>
+                        <label class="adm-label" for="pdfSlot_${prefix}">Sub-Topic PDF Slot</label>
+                        <select id="pdfSlot_${prefix}" class="adm-select">
+                            <option value="concept" selected>1. Concept</option>
+                            <option value="key_points">2. Key Points</option>
+                            <option value="practice_questions">3. Practice Questions</option>
+                        </select>
+                    </div>
+                    <div>
                         <label class="adm-label" for="pdfPlan_${prefix}">Minimum Plan</label>
                         <select id="pdfPlan_${prefix}" class="adm-select">
                             <option value="free" selected>Free</option>
-                            <option value="gold">Gold</option>
-                            <option value="diamond">Diamond</option>
+                            <option value="note">Note (Rs. 500)</option>
+                            <option value="gold">Padandas (Rs. 1,999)</option>
+                            <option value="diamond">Topper (Rs. 2,999)</option>
                         </select>
+                    </div>
+                    <div>
+                        <label class="adm-label" for="pdfPubStatus_${prefix}">Publish Mode</label>
+                        <select id="pdfPubStatus_${prefix}" class="adm-select" onchange="document.getElementById('pdfPubAtWrap_${prefix}').style.display=this.value==='scheduled'?'block':'none'">
+                            <option value="published" selected>Publish Immediately</option>
+                            <option value="scheduled">Schedule (Nepal Time)</option>
+                            <option value="draft">Save as Draft</option>
+                        </select>
+                    </div>
+                    <div id="pdfPubAtWrap_${prefix}" style="display:none;">
+                        <label class="adm-label" for="pdfPubAt_${prefix}">Publish At (NPT)</label>
+                        <input type="datetime-local" id="pdfPubAt_${prefix}" class="adm-input">
                     </div>
                 </div>
                 <div style="margin-top:10px; display:flex; justify-content:flex-end;">
@@ -1696,10 +1719,16 @@ function renderExistingLessonUploads(classKey, subjectId, lesson, pdfs, videos) 
                                     ${subTopics.map(st => `<option value="${escapeHtml(st.id)}" ${st.id === curStId ? 'selected' : ''}>${escapeHtml(st.title)}</option>`).join('')}
                                 </select>
                             ` : ''}
+                            <select class="adm-select compact" title="Sub-Topic PDF Slot" onchange="updateLessonPdfSlot('${classKey}', '${safeSubjId}', '${safeLessonId}', '${pid}', this.value)">
+                                <option value="concept" ${(pdf.pdfSlot || 'concept') === 'concept' ? 'selected' : ''}>Concept</option>
+                                <option value="key_points" ${pdf.pdfSlot === 'key_points' ? 'selected' : ''}>Key Points</option>
+                                <option value="practice_questions" ${pdf.pdfSlot === 'practice_questions' ? 'selected' : ''}>Practice Qs</option>
+                            </select>
                             <select class="adm-select compact" onchange="updateLessonItemPlan('${classKey}', '${safeSubjId}', '${safeLessonId}', 'pdf', '${pid}', this.value)">
                                 <option value="free" ${mp === 'free' ? 'selected' : ''}>Free</option>
-                                <option value="gold" ${mp === 'gold' ? 'selected' : ''}>Gold</option>
-                                <option value="diamond" ${mp === 'diamond' ? 'selected' : ''}>Diamond</option>
+                                <option value="note" ${mp === 'note' ? 'selected' : ''}>Note (Rs. 500)</option>
+                                <option value="gold" ${mp === 'gold' ? 'selected' : ''}>Padandas</option>
+                                <option value="diamond" ${mp === 'diamond' ? 'selected' : ''}>Topper</option>
                             </select>
                             <button type="button" class="btn-topbar" style="padding:5px 10px; font-size:0.76rem;" onclick="previewAdminLessonPdf('${classKey}', '${safeSubjId}', '${safeLessonId}', '${pid}')">Open</button>
                             <button type="button" class="btn-topbar danger" style="padding:5px 10px; font-size:0.76rem;" onclick="deleteLessonUpload('${classKey}', '${safeSubjId}', '${safeLessonId}', 'pdf', '${pid}')">Delete</button>
@@ -1833,6 +1862,10 @@ async function handleUploadLessonPdfs(e, classKey, subjectId, lessonId, prefix) 
 
     const customTitle = (titleInput?.value || '').trim();
     const minPlan = planSelect?.value || 'free';
+    const pdfSlot = document.getElementById(`pdfSlot_${prefix}`)?.value || 'concept';
+    const publishStatus = document.getElementById(`pdfPubStatus_${prefix}`)?.value || 'published';
+    const rawPubAt = document.getElementById(`pdfPubAt_${prefix}`)?.value || '';
+    const publishAt = publishStatus === 'scheduled' && rawPubAt ? `${rawPubAt}:00+05:45` : '';
     const subTopicId = document.getElementById(`pdfSubTopic_${prefix}`)?.value || '';
     const subTopicObj = (lesson.subTopics || []).find(st => st.id === subTopicId);
     const subTopicTitle = subTopicObj ? subTopicObj.title : '';
@@ -1854,6 +1887,9 @@ async function handleUploadLessonPdfs(e, classKey, subjectId, lessonId, prefix) 
                 coverImage,
                 subTopicId,
                 subTopicTitle,
+                pdfSlot,
+                publishStatus,
+                publishAt,
                 minPlan,
                 adminAssignedPlan: true,
                 uploadedAt: new Date().toISOString().split('T')[0]
@@ -4444,13 +4480,13 @@ function renderPlanSettingsEditor() {
     if (!mount || !ADMIN_STATE) return;
 
     const plans = ADMIN_STATE.plansConfig || {};
-    const tiers = ['free', 'gold', 'diamond'];
+    const tiers = ['free', 'note', 'gold', 'diamond'];
 
     mount.innerHTML = tiers.map(pid => {
-        const p = plans[pid] || { name: pid, price: '', period: '', description: '' };
+        const p = plans[pid] || { name: pid === 'note' ? 'Note' : pid, price: pid === 'note' ? 'Rs. 500' : '', period: 'Until NEB Final Exam', description: '' };
         return `
             <div class="adm-plan-editor-card">
-                <div class="adm-box-label" style="text-transform:uppercase;">${pid} tier</div>
+                <div class="adm-box-label" style="text-transform:uppercase;">${pid === 'note' ? 'Note (Rs. 500)' : (pid === 'gold' ? 'Padandas (gold)' : (pid === 'diamond' ? 'Topper (diamond)' : 'Free'))}</div>
                 <div style="margin-bottom:10px;">
                     <label class="adm-label">Plan Name</label>
                     <input type="text" class="adm-input" id="planName-${pid}" value="${escapeHtml(p.name || pid)}">
@@ -4476,7 +4512,7 @@ function renderPlanSettingsEditor() {
 
 async function savePlanSettings() {
     const plansConfig = {};
-    ['free', 'gold', 'diamond'].forEach(pid => {
+    ['free', 'note', 'gold', 'diamond'].forEach(pid => {
         plansConfig[pid] = {
             id: pid,
             name: (document.getElementById(`planName-${pid}`)?.value || pid).trim(),
@@ -4938,6 +4974,7 @@ function renderPaymentsTab() {
         .filter(p => String(p.verifiedAt || p.reviewedAt || p.updatedAt || p.createdAt || '').slice(0, 10) === todayStr)
         .reduce((sum, p) => sum + (Number(p.finalAmount ?? p.expectedAmount) || 0), 0);
     const accounts = ADMIN_ROSTER?.accounts || [];
+    const noteCount = accounts.filter(a => String(a.plan || '').toLowerCase() === 'note').length;
     const padandasCount = accounts.filter(a => String(a.plan || '').toLowerCase() === 'gold').length;
     const topperCount = accounts.filter(a => String(a.plan || '').toLowerCase() === 'diamond').length;
 
@@ -4957,7 +4994,7 @@ function renderPaymentsTab() {
         if (clFilter !== 'all' && String(p.classKey || '').toLowerCase() !== clFilter) return false;
         if (mtFilter !== 'all' && !String(p.wallet || p.method || '').toLowerCase().includes(mtFilter)) return false;
         if (!q) return true;
-        const hay = `${p.studentName || p.fullName || ''} ${p.username || ''} ${p.email || ''} ${p.userId || ''} ${p.orderId || ''} ${p.id || ''} ${p.txCode || p.transactionId || ''} ${p.planLabel || p.planName || ''} ${p.senderInfo || ''}`.toLowerCase();
+        const hay = `${p.studentName || p.fullName || ''} ${p.username || ''} ${p.email || ''} ${p.userId || ''} ${p.orderId || ''} ${p.verifyToken || ''} ${p.id || ''} ${p.txCode || p.transactionId || ''} ${p.planLabel || p.planName || ''} ${p.senderInfo || ''}`.toLowerCase();
         return hay.includes(q);
     };
 
@@ -4969,10 +5006,12 @@ function renderPaymentsTab() {
         const normSt = normalizeAdminPayStatus(p.status);
         const isPendingOrAwaiting = normSt === 'pending' || normSt === 'awaiting_confirmation';
         const oid = p.orderId || p.id;
+        const vrf = p.verifyToken || '';
         const tx = p.txCode || p.transactionId || '';
         const planLbl = p.planLabel || getFriendlyAdminPlanName(p.planKey || p.planId);
         const expLabel = p.expiresAt ? new Date(p.expiresAt).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }) : '';
         const amtLabel = p.amount || `Rs. ${Number(p.finalAmount ?? p.expectedAmount ?? 0).toLocaleString()}`;
+        const hasReceipt = Boolean(p.receiptImage);
         return `
             <tr>
                 <td>
@@ -4984,6 +5023,7 @@ function renderPaymentsTab() {
                     <strong>${escapeHtml(planLbl)}</strong>${p.isUpgrade ? ' <span class="adm-status-pill open" style="font-size:0.65rem;">Upgrade</span>' : ''}<br>
                     <strong>${escapeHtml(amtLabel)}</strong>${p.promoCode ? ` <small style="color:#16a34a;">(${escapeHtml(p.promoCode)})</small>` : ''}<br>
                     <code style="font-size:0.72rem;">${escapeHtml(oid)}</code>
+                    ${vrf ? `<br><code style="font-size:0.72rem; font-weight:800; color:#4f46e5;">${escapeHtml(vrf)}</code>` : ''}
                     ${expLabel ? `<div style="font-size:0.71rem; color:#16a34a;">Exp: ${escapeHtml(expLabel)}</div>` : ''}
                 </td>
                 <td>
@@ -4992,12 +5032,14 @@ function renderPaymentsTab() {
                         ${tx ? `<button type="button" class="btn-topbar" style="padding:2px 6px; font-size:0.7rem;" onclick="adminCopyText('${escapeHtml(tx)}', 'Tx Code')" title="Copy Transaction Code">Copy</button>` : ''}
                     </div>
                     <small style="color:var(--adm-text-muted);">${escapeHtml(p.wallet || p.method || 'eSewa')}</small>
+                    ${hasReceipt ? `<div style="margin-top:5px;"><button type="button" class="btn-topbar" style="padding:3px 8px; font-size:0.72rem;" onclick="openAdminReceiptPreview('${escapeHtml(oid)}')"><i class="fa-regular fa-image"></i> Inspect Receipt</button></div>` : '<div style="font-size:0.7rem; color:#d97706;">No receipt attached</div>'}
                 </td>
                 <td>
                     <small>${p.createdAt ? escapeHtml(new Date(p.createdAt).toLocaleString()) : '—'}</small>
                 </td>
                 <td>
                     ${formatAdminPayStatusPill(normSt)}
+                    ${p.flaggedFake ? '<div style="font-size:0.7rem; font-weight:700; color:#dc2626; margin-top:2px;">FLAGGED FAKE (+1 Strike)</div>' : ''}
                     ${p.rejectionReason ? `<div style="font-size:0.72rem; color:#dc2626; margin-top:3px;">${escapeHtml(p.rejectionReason)}</div>` : ''}
                 </td>
                 <td>
@@ -5006,7 +5048,8 @@ function renderPaymentsTab() {
                             <button type="button" class="btn-adm-dark" style="padding:5px 9px; font-size:0.75rem;" onclick="handleAdminApproveOrder('${escapeHtml(oid)}')">Approve &amp; Unlock</button>
                         ` : ''}
                         ${isPendingOrAwaiting ? `
-                            <button type="button" class="btn-topbar" style="padding:5px 9px; font-size:0.75rem; color:#dc2626;" onclick="handleAdminRejectOrder('${escapeHtml(oid)}')">Reject</button>
+                            <button type="button" class="btn-topbar" style="padding:5px 9px; font-size:0.75rem; color:#dc2626;" onclick="handleAdminRejectOrder('${escapeHtml(oid)}', false)">Reject</button>
+                            <button type="button" class="btn-topbar" style="padding:5px 9px; font-size:0.75rem; background:rgba(220,38,38,0.12); color:#dc2626; border-color:#dc2626;" onclick="handleAdminRejectOrder('${escapeHtml(oid)}', true)" title="Reject as Fake/Fraudulent and add +1 strike (auto-blocks at 3 strikes)">Reject Fake (+1 Strike)</button>
                         ` : ''}
                         <button type="button" class="btn-topbar" style="padding:5px 8px; font-size:0.75rem;" onclick="openAdminWhatsappReply('${escapeHtml(oid)}')" title="WhatsApp reply or copy confirmation"><i class="fa-brands fa-whatsapp"></i></button>
                         ${normSt === 'paid' ? `
@@ -5029,8 +5072,8 @@ function renderPaymentsTab() {
             </div>
             <div style="padding:14px 16px; border-radius:12px; background:var(--adm-bg-subtle); border:1px solid var(--adm-border);">
                 <div style="font-size:0.72rem; text-transform:uppercase; color:var(--adm-text-muted); font-weight:600;">Verified Paid Students</div>
-                <div style="font-size:1.3rem; font-weight:700; margin-top:4px;">${padandasCount + topperCount}</div>
-                <div style="font-size:0.75rem; color:var(--adm-text-muted);">Padandas: <strong>${padandasCount}</strong> &middot; Topper: <strong>${topperCount}</strong></div>
+                <div style="font-size:1.3rem; font-weight:700; margin-top:4px;">${noteCount + padandasCount + topperCount}</div>
+                <div style="font-size:0.75rem; color:var(--adm-text-muted);">Note: <strong>${noteCount}</strong> &middot; Padandas: <strong>${padandasCount}</strong> &middot; Topper: <strong>${topperCount}</strong></div>
             </div>
             <div style="padding:14px 16px; border-radius:12px; background:${pendingQueue.length > 0 ? 'rgba(217,119,6,0.1)' : 'var(--adm-bg-subtle)'}; border:1px solid ${pendingQueue.length > 0 ? '#d97706' : 'var(--adm-border)'};">
                 <div style="font-size:0.72rem; text-transform:uppercase; color:var(--adm-text-muted); font-weight:600;">Pending Verification</div>
@@ -5053,8 +5096,8 @@ function renderPaymentsTab() {
                         <thead>
                             <tr>
                                 <th>Student &amp; Class</th>
-                                <th>Order &amp; Plan</th>
-                                <th>Transaction Code &amp; Wallet</th>
+                                <th>Order, Verify Token &amp; Plan</th>
+                                <th>Transaction Code &amp; Receipt</th>
                                 <th>Submitted</th>
                                 <th>Status</th>
                                 <th>Actions</th>
@@ -5069,7 +5112,7 @@ function renderPaymentsTab() {
         <!-- Search & Filters -->
         <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:12px;">
             <input type="search" id="paymentSearchInput" class="adm-input" style="flex:1; min-width:210px;"
-                placeholder="Search Tx Code, Order ID, Name, Username, or Email..."
+                placeholder="Search Order ID, Verify Token (VRF-...), Tx Code, Username, or Email..."
                 value="${escapeHtml(adminPaymentSearchQuery)}"
                 oninput="adminPaymentSearchQuery = this.value; renderPaymentsTab();">
             <select id="paymentStatusFilter" class="adm-select compact" onchange="adminPaymentStatusFilter = this.value; renderPaymentsTab();">
@@ -5081,6 +5124,7 @@ function renderPaymentsTab() {
             </select>
             <select id="paymentPlanFilter" class="adm-select compact" onchange="adminPaymentPlanFilter = this.value; renderPaymentsTab();">
                 <option value="all" ${plFilter === 'all' ? 'selected' : ''}>All Plans</option>
+                <option value="note" ${plFilter === 'note' ? 'selected' : ''}>Note (Rs. 500)</option>
                 <option value="gold" ${plFilter === 'gold' ? 'selected' : ''}>Padandas</option>
                 <option value="diamond" ${plFilter === 'diamond' ? 'selected' : ''}>Topper</option>
             </select>
@@ -5088,8 +5132,7 @@ function renderPaymentsTab() {
                 <option value="all" ${clFilter === 'all' ? 'selected' : ''}>All Classes</option>
                 <option value="class-12" ${clFilter === 'class-12' ? 'selected' : ''}>Class 12</option>
                 <option value="class-11" ${clFilter === 'class-11' ? 'selected' : ''}>Class 11</option>
-                <option value="class-10" ${clFilter === 'class-10' ? 'selected' : ''}>Class 10</option>
-                <option value="after-12" ${clFilter === 'after-12' ? 'selected' : ''}>Entrance Prep</option>
+                <option value="after-12" ${clFilter === 'after-12' ? 'selected' : ''}>IOE</option>
             </select>
             <select id="paymentMethodFilter" class="adm-select compact" onchange="adminPaymentMethodFilter = this.value; renderPaymentsTab();">
                 <option value="all" ${mtFilter === 'all' ? 'selected' : ''}>All Methods</option>
@@ -5157,17 +5200,23 @@ async function handleAdminApproveOrder(orderId) {
     }
 }
 
-async function handleAdminRejectOrder(orderId) {
+async function handleAdminRejectOrder(orderId, isFake = false) {
     if (!orderId) return;
-    const reason = prompt('Enter rejection reason for the student (e.g. "Transaction code not found", "Amount mismatch"):', 'Transaction code not found');
+    const defaultMsg = isFake ? 'Fake / Fraudulent payment submission.' : 'Transaction code not found';
+    const reason = prompt(
+        isFake
+            ? 'Reject as FAKE (+1 Fraud Strike — auto-blocks at 3 strikes). Enter note:'
+            : 'Enter rejection reason for the student (e.g. "Transaction code not found", "Amount mismatch"):',
+        defaultMsg
+    );
     if (reason === null) return;
-    const cleanReason = String(reason || '').trim() || 'Payment verification failed.';
-    setSaveStatus('Rejecting...');
+    const cleanReason = String(reason || '').trim() || defaultMsg;
+    setSaveStatus(isFake ? 'Flagging fake...' : 'Rejecting...');
     try {
         const res = await fetch(`/api/admin/payments/${encodeURIComponent(orderId)}/reject`, {
             method: 'POST',
             headers: getAdminHeaders(),
-            body: JSON.stringify({ action: 'ADMIN_REJECT_ORDER', orderId, rejectionReason: cleanReason })
+            body: JSON.stringify({ action: 'ADMIN_REJECT_ORDER', orderId, rejectionReason: cleanReason, isFake: Boolean(isFake) })
         });
         const json = await res.json();
         if (!res.ok || !json.ok) throw new Error(json.error || 'Rejection failed');
@@ -5180,6 +5229,34 @@ async function handleAdminRejectOrder(orderId) {
         setSaveStatus('Error');
         showAdminToast(err.message || 'Could not reject order.', 'error');
     }
+}
+
+function openAdminReceiptPreview(orderId) {
+    const p = (ADMIN_PAYMENTS || []).find(x => x.orderId === orderId || x.id === orderId);
+    const modal = document.getElementById('adminReceiptModal');
+    const title = document.getElementById('adminReceiptModalTitle');
+    const body = document.getElementById('adminReceiptModalBody');
+    if (!p || !modal || !body) return;
+    if (title) title.textContent = `Receipt · ${p.orderId || p.id} (${p.verifyToken || 'No Token'})`;
+    body.innerHTML = `
+        <div style="text-align:left; font-size:0.84rem; margin-bottom:12px; display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:10px; border-radius:8px; background:var(--adm-bg-subtle);">
+            <div><strong>Student:</strong> ${escapeHtml(p.studentName || p.fullName)} (@${escapeHtml(p.username || '')})</div>
+            <div><strong>Plan &amp; Amt:</strong> ${escapeHtml(p.planLabel || p.planName)} · <strong>${escapeHtml(p.amount)}</strong></div>
+            <div><strong>Tx Code:</strong> <code>${escapeHtml(p.txCode || p.transactionId || '—')}</code></div>
+            <div><strong>Verify Token:</strong> <code style="color:#4f46e5; font-weight:800;">${escapeHtml(p.verifyToken || '—')}</code></div>
+            <div><strong>Wallet:</strong> ${escapeHtml(p.wallet || 'eSewa')}</div>
+            <div><strong>Sender:</strong> ${escapeHtml(p.senderInfo || '—')}</div>
+        </div>
+        ${p.receiptImage
+            ? `<img src="${p.receiptImage}" alt="Uploaded payment receipt" style="max-width:100%; max-height:60vh; border-radius:10px; border:1px solid var(--adm-border);">`
+            : '<div style="padding:24px; color:var(--adm-text-muted);">No receipt image uploaded.</div>'}
+    `;
+    modal.style.display = 'flex';
+}
+
+function closeAdminReceiptPreview() {
+    const modal = document.getElementById('adminReceiptModal');
+    if (modal) modal.style.display = 'none';
 }
 
 function openAdminWhatsappReply(orderId) {
@@ -6332,7 +6409,7 @@ async function saveSiteSettings() {
             code: code.toUpperCase(),
             type: type === 'percent' ? 'percent' : 'flat',
             value: Math.max(0, Number(val) || 0),
-            planKey: ['gold', 'diamond'].includes((planKey || '').toLowerCase()) ? planKey.toLowerCase() : 'all',
+            planKey: ['note', 'gold', 'diamond'].includes((planKey || '').toLowerCase()) ? planKey.toLowerCase() : 'all',
             active: (active || 'on').toLowerCase() !== 'off'
         };
     }).filter(p => p.code && p.value > 0);
@@ -6340,6 +6417,207 @@ async function saveSiteSettings() {
     await persistAcademyState({
         siteSettings: { whatsappNumber, esewaQrUrl, bankQrUrl, bankName, esewaMerchantName, googleClientId, singleDeviceSession, promoCodes }
     }, 'Site settings saved.');
+}
+
+/* --------------------------------------------------------------------------
+   6B. SUB-TOPIC 3-PDF SLOT UPDATER & OTHERS MANAGER (OLYMPIAD + QUESTION BANK)
+   -------------------------------------------------------------------------- */
+async function updateLessonPdfSlot(classKey, subjectId, lessonId, pdfId, nextSlot) {
+    const subjects = JSON.parse(JSON.stringify(getAdminSubjects(classKey)));
+    const subj = subjects.find(s => s.id === subjectId);
+    const lesson = (subj?.lessons || []).find(l => l.id === lessonId);
+    const pdf = (lesson?.pdfs || []).find(p => p.id === pdfId);
+    if (!pdf) return;
+    pdf.pdfSlot = ['concept', 'key_points', 'practice_questions'].includes(nextSlot) ? nextSlot : 'concept';
+    await persistAcademyState({ portals: { [classKey]: { subjects } } }, 'Updated PDF slot.');
+}
+
+function renderOthersAdminTab() {
+    const olymMount = document.getElementById('olympiadAdminMount');
+    const qbMount = document.getElementById('questionBankAdminMount');
+    if (!ADMIN_STATE) return;
+    const olyms = Array.isArray(ADMIN_STATE.olympiadQuestions) ? ADMIN_STATE.olympiadQuestions : [];
+    const qbs = Array.isArray(ADMIN_STATE.questionBank) ? ADMIN_STATE.questionBank : [];
+
+    if (olymMount) {
+        olymMount.innerHTML = `
+            <form onsubmit="handleAddOlympiadItem(event)" class="adm-drawer-form" style="padding:14px; border:1px solid var(--adm-border); border-radius:10px; background:var(--adm-bg-subtle); margin-bottom:16px;">
+                <div class="adm-drawer-grid">
+                    <div><label class="adm-label">Title</label><input type="text" id="olymTitleIn" class="adm-input" placeholder="e.g. IMO Number Theory Set 01" required></div>
+                    <div><label class="adm-label">Topic</label><input type="text" id="olymTopicIn" class="adm-input" placeholder="Algebra / Geometry / Combinatorics" value="Algebra" required></div>
+                    <div>
+                        <label class="adm-label">Difficulty</label>
+                        <select id="olymDiffIn" class="adm-select">
+                            <option value="Easy">Easy</option>
+                            <option value="Medium" selected>Medium</option>
+                            <option value="Hard">Hard</option>
+                            <option value="IMO / National">IMO / National</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="adm-label">Minimum Plan</label>
+                        <select id="olymPlanIn" class="adm-select">
+                            <option value="free">Free</option>
+                            <option value="note">Note (Rs. 500)</option>
+                            <option value="gold">Padandas (Rs. 1,999)</option>
+                            <option value="diamond">Topper (Rs. 2,999)</option>
+                        </select>
+                    </div>
+                    <div><label class="adm-label">PDF File</label><input type="file" id="olymFileIn" class="adm-input" accept="application/pdf" required></div>
+                    <div>
+                        <label class="adm-label">Publish Mode</label>
+                        <select id="olymPubIn" class="adm-select" onchange="document.getElementById('olymPubAtWrap').style.display=this.value==='scheduled'?'block':'none'">
+                            <option value="published" selected>Publish Now</option>
+                            <option value="scheduled">Schedule (NPT)</option>
+                            <option value="draft">Draft</option>
+                        </select>
+                    </div>
+                    <div id="olymPubAtWrap" style="display:none;"><label class="adm-label">Schedule Time (NPT)</label><input type="datetime-local" id="olymPubAtIn" class="adm-input"></div>
+                </div>
+                <div style="margin-top:8px;"><label class="adm-label">Description (optional)</label><input type="text" id="olymDescIn" class="adm-input" placeholder="Short summary of problems & solutions included"></div>
+                <div style="margin-top:10px; display:flex; justify-content:flex-end;"><button type="submit" class="btn-adm-dark">+ Upload Olympiad PDF</button></div>
+            </form>
+            ${olyms.length === 0 ? '<p style="color:var(--adm-text-muted); font-size:0.86rem;">No Olympiad problem sets uploaded yet.</p>' : `
+                <div class="adm-table-wrap"><table class="adm-table"><thead><tr><th>Title</th><th>Topic &amp; Difficulty</th><th>Plan</th><th>Status</th><th>Action</th></tr></thead><tbody>
+                    ${olyms.map(o => `<tr>
+                        <td><strong>${escapeHtml(o.title)}</strong><br><small style="color:var(--adm-text-muted);">${escapeHtml(o.description || '')}</small></td>
+                        <td>${escapeHtml(o.topic)} &middot; <strong>${escapeHtml(o.difficulty)}</strong></td>
+                        <td>${escapeHtml(o.minPlan || 'free')}</td>
+                        <td>${escapeHtml(o.publishStatus || 'published')}${o.publishAt ? `<br><small>${escapeHtml(o.publishAt)}</small>` : ''}</td>
+                        <td><button type="button" class="btn-topbar danger" style="padding:4px 9px; font-size:0.74rem;" onclick="deleteOlympiadItem('${escapeHtml(o.id)}')">Delete</button></td>
+                    </tr>`).join('')}
+                </tbody></table></div>
+            `}
+        `;
+    }
+
+    if (qbMount) {
+        qbMount.innerHTML = `
+            <form onsubmit="handleAddQbankItem(event)" class="adm-drawer-form" style="padding:14px; border:1px solid var(--adm-border); border-radius:10px; background:var(--adm-bg-subtle); margin-bottom:16px;">
+                <div class="adm-drawer-grid">
+                    <div><label class="adm-label">Paper Title</label><input type="text" id="qbTitleIn" class="adm-input" placeholder="e.g. NEB Class 12 Math Board Paper 2081" required></div>
+                    <div>
+                        <label class="adm-label">Class</label>
+                        <select id="qbClassIn" class="adm-select">
+                            <option value="class-12" selected>Class 12</option>
+                            <option value="class-11">Class 11</option>
+                            <option value="after-12">IOE</option>
+                            <option value="all">All Classes</option>
+                        </select>
+                    </div>
+                    <div><label class="adm-label">Year (BS / AD)</label><input type="text" id="qbYearIn" class="adm-input" placeholder="2082" value="2082" required></div>
+                    <div><label class="adm-label">Exam Type</label><input type="text" id="qbTypeIn" class="adm-input" placeholder="NEB Board Paper / Model Set" value="NEB Board Paper"></div>
+                    <div>
+                        <label class="adm-label">Minimum Plan</label>
+                        <select id="qbPlanIn" class="adm-select">
+                            <option value="free">Free</option>
+                            <option value="note">Note (Rs. 500)</option>
+                            <option value="gold">Padandas (Rs. 1,999)</option>
+                            <option value="diamond">Topper (Rs. 2,999)</option>
+                        </select>
+                    </div>
+                    <div><label class="adm-label">PDF File</label><input type="file" id="qbFileIn" class="adm-input" accept="application/pdf" required></div>
+                    <div>
+                        <label class="adm-label">Publish Mode</label>
+                        <select id="qbPubIn" class="adm-select" onchange="document.getElementById('qbPubAtWrap').style.display=this.value==='scheduled'?'block':'none'">
+                            <option value="published" selected>Publish Now</option>
+                            <option value="scheduled">Schedule (NPT)</option>
+                            <option value="draft">Draft</option>
+                        </select>
+                    </div>
+                    <div id="qbPubAtWrap" style="display:none;"><label class="adm-label">Schedule Time (NPT)</label><input type="datetime-local" id="qbPubAtIn" class="adm-input"></div>
+                </div>
+                <div style="margin-top:8px;"><label class="adm-label">Description (optional)</label><input type="text" id="qbDescIn" class="adm-input" placeholder="With complete solutions / official marking scheme"></div>
+                <div style="margin-top:10px; display:flex; justify-content:flex-end;"><button type="submit" class="btn-adm-dark">+ Upload Question Bank PDF</button></div>
+            </form>
+            ${qbs.length === 0 ? '<p style="color:var(--adm-text-muted); font-size:0.86rem;">No Question Bank papers uploaded yet.</p>' : `
+                <div class="adm-table-wrap"><table class="adm-table"><thead><tr><th>Paper</th><th>Class &amp; Year</th><th>Plan</th><th>Status</th><th>Action</th></tr></thead><tbody>
+                    ${qbs.map(q => `<tr>
+                        <td><strong>${escapeHtml(q.title)}</strong><br><small style="color:var(--adm-text-muted);">${escapeHtml(q.examType || '')}</small></td>
+                        <td>${escapeHtml(q.classKey)} &middot; <strong>${escapeHtml(q.year)}</strong></td>
+                        <td>${escapeHtml(q.minPlan || 'free')}</td>
+                        <td>${escapeHtml(q.publishStatus || 'published')}${q.publishAt ? `<br><small>${escapeHtml(q.publishAt)}</small>` : ''}</td>
+                        <td><button type="button" class="btn-topbar danger" style="padding:4px 9px; font-size:0.74rem;" onclick="deleteQbankItem('${escapeHtml(q.id)}')">Delete</button></td>
+                    </tr>`).join('')}
+                </tbody></table></div>
+            `}
+        `;
+    }
+}
+
+async function handleAddOlympiadItem(e) {
+    e.preventDefault();
+    const file = document.getElementById('olymFileIn')?.files?.[0];
+    if (!file) return;
+    setSaveStatus('Uploading Olympiad PDF...');
+    try {
+        const dataUrl = await readFileAsDataUrl(file);
+        const coverImage = await generatePdfFirstPageCover(dataUrl);
+        const pubStatus = document.getElementById('olymPubIn')?.value || 'published';
+        const rawAt = document.getElementById('olymPubAtIn')?.value || '';
+        const list = JSON.parse(JSON.stringify(ADMIN_STATE.olympiadQuestions || []));
+        list.unshift({
+            id: `olym_${Date.now()}`,
+            title: (document.getElementById('olymTitleIn')?.value || file.name).trim(),
+            topic: (document.getElementById('olymTopicIn')?.value || 'Algebra').trim(),
+            difficulty: document.getElementById('olymDiffIn')?.value || 'Medium',
+            description: (document.getElementById('olymDescIn')?.value || '').trim(),
+            minPlan: document.getElementById('olymPlanIn')?.value || 'free',
+            fileName: file.name,
+            fileUrl: dataUrl,
+            coverImage,
+            publishStatus: pubStatus,
+            publishAt: pubStatus === 'scheduled' && rawAt ? `${rawAt}:00+05:45` : '',
+            createdAt: new Date().toISOString()
+        });
+        await persistAcademyState({ olympiadQuestions: list }, 'Olympiad PDF uploaded.');
+    } catch (err) {
+        showAdminToast('Failed to upload Olympiad PDF.', 'error');
+    }
+}
+
+async function deleteOlympiadItem(id) {
+    if (!confirm('Delete this Olympiad PDF?')) return;
+    const next = (ADMIN_STATE.olympiadQuestions || []).filter(x => x.id !== id);
+    await persistAcademyState({ olympiadQuestions: next }, 'Olympiad PDF deleted.');
+}
+
+async function handleAddQbankItem(e) {
+    e.preventDefault();
+    const file = document.getElementById('qbFileIn')?.files?.[0];
+    if (!file) return;
+    setSaveStatus('Uploading Question Bank PDF...');
+    try {
+        const dataUrl = await readFileAsDataUrl(file);
+        const coverImage = await generatePdfFirstPageCover(dataUrl);
+        const pubStatus = document.getElementById('qbPubIn')?.value || 'published';
+        const rawAt = document.getElementById('qbPubAtIn')?.value || '';
+        const list = JSON.parse(JSON.stringify(ADMIN_STATE.questionBank || []));
+        list.unshift({
+            id: `qbank_${Date.now()}`,
+            title: (document.getElementById('qbTitleIn')?.value || file.name).trim(),
+            classKey: document.getElementById('qbClassIn')?.value || 'class-12',
+            year: (document.getElementById('qbYearIn')?.value || '2082').trim(),
+            examType: (document.getElementById('qbTypeIn')?.value || 'NEB Board Paper').trim(),
+            description: (document.getElementById('qbDescIn')?.value || '').trim(),
+            minPlan: document.getElementById('qbPlanIn')?.value || 'free',
+            fileName: file.name,
+            fileUrl: dataUrl,
+            coverImage,
+            publishStatus: pubStatus,
+            publishAt: pubStatus === 'scheduled' && rawAt ? `${rawAt}:00+05:45` : '',
+            createdAt: new Date().toISOString()
+        });
+        await persistAcademyState({ questionBank: list }, 'Question Bank PDF uploaded.');
+    } catch (err) {
+        showAdminToast('Failed to upload Question Bank PDF.', 'error');
+    }
+}
+
+async function deleteQbankItem(id) {
+    if (!confirm('Delete this Question Bank paper?')) return;
+    const next = (ADMIN_STATE.questionBank || []).filter(x => x.id !== id);
+    await persistAcademyState({ questionBank: next }, 'Question Bank paper deleted.');
 }
 
 /* --------------------------------------------------------------------------

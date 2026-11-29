@@ -622,22 +622,22 @@
     <!-- ==========================================================================
          PLAN COMPARISON MODAL (NO PUBLIC QR — TAP BUY TO OPEN SIGNED-IN CHECKOUT)
          ========================================================================== -->
-    <div class="modal-backdrop" id="planComparisonModal" role="dialog" aria-modal="true">
-        <div class="modal-card plan-comparison-card" style="max-width:860px; padding:28px;">
+    <div class="modal-backdrop" id="planComparisonModal" role="dialog" aria-modal="true" onclick="if(event.target===this) closePlanComparisonModal()">
+        <div class="modal-card plan-comparison-card" style="max-width:1020px; padding:26px;">
             <button class="btn-modal-dismiss" onclick="closePlanComparisonModal()"><i class="fa-solid fa-xmark"></i></button>
-            <div style="margin-bottom:20px;">
+            <div style="margin-bottom:18px;">
                 <h3 style="font-size:1.32rem; font-weight:700; margin:0 0 6px 0;">Choose a Plan</h3>
-                <p id="planComparisonSubtitle" style="font-size:0.92rem; color:var(--text-secondary); margin:0;">
-                    Compare Gold and Diamond access across open sections.
+                <p id="planComparisonSubtitle" style="font-size:0.9rem; color:var(--text-secondary); margin:0;">
+                    Compare Note (Rs. 500), Padandas (Rs. 1,999), and Topper (Rs. 2,999) access.
                 </p>
             </div>
-            <div class="plan-compare-grid" id="planComparisonGrid"></div>
+            <div class="plan-compare-grid plan-compare-grid-3" id="planComparisonGrid"></div>
             <div class="plan-payment-box" id="planPaymentBox">
                 <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;">
-                    <div style="max-width:540px;">
+                    <div style="max-width:560px;">
                         <strong style="display:block; font-size:0.94rem; margin-bottom:4px;">Ready to upgrade?</strong>
                         <p style="font-size:0.84rem; color:var(--text-secondary); margin:0;">
-                            Tap <strong>Buy</strong> on your preferred plan to open secure eSewa checkout and WhatsApp confirmation.
+                            Tap <strong>Buy</strong> on your preferred plan to open secure 3-step QR checkout &amp; verified WhatsApp confirmation. Upgrading later charges only the price difference!
                         </p>
                     </div>
                     <button type="button" id="planBuySelectedBtn" class="btn btn-primary" onclick="openCheckoutModal(selectedComparisonPlan)" style="padding:10px 18px; font-size:0.88rem;">
@@ -727,19 +727,19 @@
                 </button>
             </div>
 
-            <!-- STEP 2: ENTER TRANSACTION CODE -->
+            <!-- STEP 2: ENTER TRANSACTION CODE & RECEIPT SCREENSHOT -->
             <div id="checkoutStep2Pane" style="display:none;">
                 <div id="checkoutStep2Error" class="auth-inline-alert" role="alert" style="display:none; margin-bottom:10px;"></div>
 
                 <form id="checkoutProofForm" onsubmit="submitCheckoutPaymentProof(event)">
                     <div class="modal-field">
                         <label for="checkoutTransactionId">Transaction Code / Reference ID <span style="color:#dc2626;">*</span></label>
-                        <input type="text" id="checkoutTransactionId" class="modal-input" placeholder="e.g. 0A9B8C7D (from payment receipt)" minlength="4" maxlength="50" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
-                        <small style="font-size:0.74rem; color:var(--text-secondary);">4–50 characters, found on your eSewa / Fonepay / Bank receipt.</small>
+                        <input type="text" id="checkoutTransactionId" class="modal-input" placeholder="e.g. 0A9B8C7D (min 6 chars from receipt)" minlength="6" maxlength="50" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+                        <small style="font-size:0.74rem; color:var(--text-secondary);">Minimum 6 alphanumeric characters from your payment receipt. Dummy or duplicate codes are automatically rejected.</small>
                     </div>
 
                     <div class="modal-field">
-                        <label for="checkoutWalletSelect">Payment Method Used</label>
+                        <label for="checkoutWalletSelect">Payment Method Used <span style="color:#dc2626;">*</span></label>
                         <select id="checkoutWalletSelect" class="modal-input" required>
                             <option value="eSewa">eSewa</option>
                             <option value="Fonepay / Mobile Banking">Fonepay / Mobile Banking</option>
@@ -749,8 +749,18 @@
                     </div>
 
                     <div class="modal-field">
-                        <label for="checkoutSenderInfo">Sender Name / Phone Number (optional)</label>
-                        <input type="text" id="checkoutSenderInfo" class="modal-input" placeholder="Helpful if a parent paid from their account" maxlength="100">
+                        <label for="checkoutSenderInfo">Sender Full Name <span style="color:#dc2626;">*</span></label>
+                        <input type="text" id="checkoutSenderInfo" class="modal-input" placeholder="Name on the eSewa / Bank account used to pay" minlength="2" maxlength="100" required>
+                    </div>
+
+                    <div class="modal-field">
+                        <label for="checkoutReceiptFile">Payment Receipt Screenshot <span style="color:#dc2626;">*</span></label>
+                        <input type="file" id="checkoutReceiptFile" class="modal-input" accept="image/jpeg,image/png,image/webp" onchange="handleCheckoutReceiptFileChange(event)" required style="padding:7px;">
+                        <small style="font-size:0.74rem; color:var(--text-secondary);">Required to verify your payment and prevent fake submissions.</small>
+                        <div id="checkoutReceiptPreviewWrap" style="display:none; margin-top:8px; align-items:center; gap:10px;">
+                            <img id="checkoutReceiptPreview" src="" alt="Receipt preview" style="width:68px; height:68px; object-fit:cover; border-radius:8px; border:1px solid var(--border-subtle);">
+                            <span id="checkoutReceiptStatus" style="font-size:0.78rem; color:#16a34a; font-weight:600;">Receipt ready</span>
+                        </div>
                     </div>
 
                     <div style="display:flex; gap:8px; margin-top:14px;">
@@ -758,16 +768,20 @@
                             &larr; Back
                         </button>
                         <button type="submit" id="btnCheckoutSubmitProof" class="btn btn-primary" style="flex:1; justify-content:center; padding:11px 16px; font-size:0.9rem;">
-                            Save &amp; Prepare WhatsApp Message &rarr;
+                            Save &amp; Generate Verify Token &rarr;
                         </button>
                     </div>
                 </form>
             </div>
 
-            <!-- STEP 3: SEND READY-MADE WHATSAPP MESSAGE -->
+            <!-- STEP 3: SEND READY-MADE WHATSAPP MESSAGE WITH VERIFY TOKEN -->
             <div id="checkoutStep3Pane" style="display:none;">
-                <div style="padding:11px 14px; border-radius:10px; background:rgba(22,163,74,0.12); border:1px solid #16a34a; color:#15803d; font-size:0.84rem; font-weight:600; margin-bottom:12px;">
-                    <i class="fa-solid fa-circle-check" aria-hidden="true"></i> Order Saved! Now send this ready-made WhatsApp message for fast verification.
+                <div style="padding:11px 14px; border-radius:10px; background:rgba(22,163,74,0.12); border:1px solid #16a34a; color:#15803d; font-size:0.84rem; font-weight:600; margin-bottom:10px;">
+                    <i class="fa-solid fa-circle-check" aria-hidden="true"></i> Order &amp; Receipt Saved! Send this verified WhatsApp message containing your unique Verify Token.
+                </div>
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; padding:8px 12px; border-radius:8px; background:var(--surface-soft); border:1px solid var(--border-subtle); margin-bottom:10px; font-size:0.82rem;">
+                    <span>Server Verify Token:</span>
+                    <code id="checkoutVerifyTokenBadge" style="font-size:0.92rem; font-weight:800; color:#4f46e5;">VRF-XXXXXX</code>
                 </div>
 
                 <label for="checkoutWaMessagePreview" style="display:block; font-size:0.78rem; font-weight:600; color:var(--text-secondary); margin-bottom:5px;">Auto-Generated WhatsApp Message Preview</label>
@@ -837,36 +851,69 @@
         </div>
     </div>
 
-    <!-- PDF / Formula Sheet Viewer Modal (Strict Read-Only / No-Download / Anti-Screenshot) -->
-    <div class="modal-backdrop pdf-reader-modal bpg-protected-content" id="pdfViewerModal" role="dialog" aria-modal="true" oncontextmenu="return false;" onselectstart="return false;" ondragstart="return false;">
-        <div class="modal-card pdf-reader-card" style="max-width: 920px; width: 96%; position: relative;">
-            <div class="pdf-reader-bar" style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--border-soft); margin-bottom: 12px; gap: 10px;">
-                <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-                    <span class="badge-free" id="pdfModalBadge" style="font-size: 0.72rem; padding: 2px 8px; border-radius: 999px;"><i class="fa-solid fa-shield-halved"></i> Read-Only</span>
-                    <h3 id="pdfModalTitle" style="font-size: 1.05rem; margin: 0; color: var(--text-primary);">Mathematical Notes</h3>
+    <!-- Chrome-Style In-Place Read-Only PDF Viewer Modal (No Download / No Print / Dark-Ink Watermark / Anti-Screenshot) -->
+    <div class="modal-backdrop pdf-reader-modal bpg-chrome-pdf-backdrop bpg-protected-content" id="pdfViewerModal" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle" onclick="if(event.target===this) closePdfViewerModal()" oncontextmenu="return false;" onselectstart="return false;" ondragstart="return false;">
+        <div class="modal-card pdf-reader-card bpg-chrome-pdf-shell" id="pdfReaderShell">
+            <!-- Chrome-Style Minimal Dark Top Toolbar (No Download, No Print) -->
+            <div class="bpg-chrome-pdf-bar" role="toolbar" aria-label="PDF Reader Controls">
+                <div class="bpg-pdf-bar-left">
+                    <span class="bpg-pdf-status-badge badge-readonly" id="pdfModalBadge"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Read-Only</span>
+                    <h3 id="pdfModalTitle" class="bpg-pdf-doc-title">Mathematical Notes</h3>
+                    <!-- Compact 3-Tab Sub-Topic PDF Switcher -->
+                    <div class="bpg-pdf-slot-tabs" id="pdfSlotTabsBar" role="tablist" aria-label="Sub-topic PDF sections" style="display:none;">
+                        <button type="button" role="tab" class="bpg-pdf-slot-tab active" data-slot="concept" onclick="switchPdfViewerSlot('concept')">Concept</button>
+                        <button type="button" role="tab" class="bpg-pdf-slot-tab" data-slot="key_points" onclick="switchPdfViewerSlot('key_points')">Key Points</button>
+                        <button type="button" role="tab" class="bpg-pdf-slot-tab" data-slot="practice_questions" onclick="switchPdfViewerSlot('practice_questions')">Practice Questions</button>
+                    </div>
                 </div>
-                <button class="btn-modal-dismiss static" onclick="closePdfViewerModal()"><i class="fa-solid fa-xmark"></i></button>
-            </div>
-            <div class="bpg-protected-rule-bar" role="note">
-                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-                <span>Screenshots and screen recordings are prohibited.</span>
-                <span class="bpg-watermark-chip" id="pdfModalWatermarkId"></span>
-            </div>
-            <p id="pdfModalMeta" style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 10px; display:none;"></p>
-            <div id="pdfCaptureShieldOverlay" class="bpg-capture-shield-overlay" style="display:none;" onclick="dismissScreenshotBlurShield()">
-                <div class="bpg-capture-shield-box">
-                    <i class="fa-solid fa-eye-slash" style="font-size:1.8rem; margin-bottom:8px;"></i>
-                    <strong id="pdfCaptureShieldTitle">Protected Study Material</strong>
-                    <p id="pdfCaptureShieldMsg" style="margin:6px 0 12px; font-size:0.84rem;">Screenshots and screen recordings are prohibited. Click below to resume reading.</p>
-                    <button type="button" class="btn btn-primary" style="font-size:0.82rem; padding:7px 14px;">Resume Reading</button>
+
+                <div class="bpg-pdf-bar-center" id="pdfToolbarControls">
+                    <!-- Direct Page Jump: [ 1 ] / 10 -->
+                    <div class="bpg-pdf-ctrl-group" title="Jump to page (press Enter)">
+                        <input type="number" id="pdfPageInput" class="bpg-pdf-page-input" min="1" value="1" aria-label="Current page number" onkeydown="handlePdfPageInputKeydown(event)" onchange="jumpToPdfPageFromInput()">
+                        <span class="bpg-pdf-page-sep">/</span>
+                        <span id="pdfPageTotal" class="bpg-pdf-page-total">1</span>
+                    </div>
+
+                    <span class="bpg-pdf-divider" aria-hidden="true"></span>
+
+                    <!-- Zoom Controls: - | 100% | + -->
+                    <div class="bpg-pdf-ctrl-group">
+                        <button type="button" class="bpg-pdf-icon-btn" onclick="pdfZoomOut()" title="Zoom out" aria-label="Zoom out"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+                        <span id="pdfZoomLabel" class="bpg-pdf-zoom-label">100%</span>
+                        <button type="button" class="bpg-pdf-icon-btn" onclick="pdfZoomIn()" title="Zoom in" aria-label="Zoom in"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+                    </div>
+
+                    <span class="bpg-pdf-divider" aria-hidden="true"></span>
+
+                    <!-- Fit Toggle, Rotate 90 CW, Fullscreen -->
+                    <div class="bpg-pdf-ctrl-group">
+                        <button type="button" class="bpg-pdf-icon-btn" id="pdfFitToggleBtn" onclick="pdfToggleFitMode()" title="Fit to Width / Fit to Page" aria-label="Toggle Fit Mode"><i class="fa-solid fa-arrows-left-right-to-line" aria-hidden="true"></i></button>
+                        <button type="button" class="bpg-pdf-icon-btn" onclick="pdfRotateCw()" title="Rotate 90° clockwise" aria-label="Rotate clockwise"><i class="fa-solid fa-rotate-right" aria-hidden="true"></i></button>
+                        <button type="button" class="bpg-pdf-icon-btn" id="pdfFullscreenBtn" onclick="pdfToggleFullscreen()" title="Toggle Fullscreen" aria-label="Toggle Fullscreen"><i class="fa-solid fa-expand" aria-hidden="true"></i></button>
+                    </div>
+                </div>
+
+                <div class="bpg-pdf-bar-right">
+                    <span class="bpg-watermark-chip bpg-pdf-wm-chip" id="pdfModalWatermarkId"></span>
+                    <button type="button" class="bpg-pdf-close-btn" onclick="closePdfViewerModal()" aria-label="Close PDF viewer" title="Close (Esc)">
+                        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                    </button>
                 </div>
             </div>
-            <div id="pdfModalBody" class="pdf-embed-wrapper bpg-protected-content" style="max-height: 74vh; overflow-y: auto; margin-bottom: 14px; position: relative;" oncontextmenu="return false;" onselectstart="return false;" ondragstart="return false;"></div>
-            <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; padding-top: 12px; border-top: 1px solid var(--border-soft);">
-                <span style="font-size: 0.76rem; color: var(--text-secondary); display: inline-flex; align-items: center; gap: 6px;">
-                    <i class="fa-solid fa-lock" aria-hidden="true"></i> Screenshots and screen recordings are prohibited.
-                </span>
-                <button class="btn btn-primary" onclick="closePdfViewerModal()" style="font-size: 0.82rem; padding: 8px 14px;">Close</button>
+
+            <!-- Protected Stage Container (Shield Overlay positioned inset:0 inside here so it never misaligns!) -->
+            <div class="bpg-pdf-stage-wrap" id="pdfStageWrap">
+                <div id="pdfDriftingBadge" class="bpg-drifting-wm-badge" aria-hidden="true"></div>
+                <div id="pdfCaptureShieldOverlay" class="bpg-capture-shield-overlay" style="display:none;" onclick="dismissScreenshotBlurShield()">
+                    <div class="bpg-capture-shield-box">
+                        <i class="fa-solid fa-eye-slash" style="font-size:1.8rem; margin-bottom:8px;" aria-hidden="true"></i>
+                        <strong id="pdfCaptureShieldTitle">Protected Study Material</strong>
+                        <p id="pdfCaptureShieldMsg" style="margin:6px 0 12px; font-size:0.84rem;">Screenshots and screen recordings are prohibited. Tap to resume reading.</p>
+                        <button type="button" class="btn btn-primary" style="font-size:0.82rem; padding:7px 14px;">Resume Reading</button>
+                    </div>
+                </div>
+                <div id="pdfModalBody" class="pdf-embed-wrapper bpg-chrome-pdf-viewport bpg-protected-content" oncontextmenu="return false;" onselectstart="return false;" ondragstart="return false;"></div>
             </div>
         </div>
     </div>

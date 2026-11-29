@@ -298,14 +298,18 @@ module.exports = async function studentRosterHandler(req, res) {
         try {
             const roster = readRoster();
 
-            // 0-HEARTBEAT. LIVE STUDENT ACTIVITY TRACKING (for Super Admin Live Activity Monitor)
-            if (payload.action === 'HEARTBEAT') {
+            // 0-HEARTBEAT. LIVE STUDENT ACTIVITY TRACKING (POST /api/activity/heartbeat or action: 'HEARTBEAT')
+            const reqUrlObj = new URL(req.url || '/', `http://${req.headers.host || 'localhost'}`);
+            const inferredRosterAction = String(payload.action || reqUrlObj.searchParams.get('__action') || '').trim().toUpperCase();
+            if (inferredRosterAction === 'HEARTBEAT') {
                 const user = resolveRequestUser(req);
                 if (user && user.email) {
-                    recordStudentActivity(user, req, String(payload.currentSection || '').trim());
+                    const section = String(payload.currentSection || payload.actionLabel || payload.location || '').trim();
+                    const actType = String(payload.activityType || 'heartbeat').trim();
+                    recordStudentActivity(user, req, section, actType);
                 }
                 res.statusCode = 200;
-                res.end(JSON.stringify({ success: true }));
+                res.end(JSON.stringify({ success: true, ok: true, timestamp: new Date().toISOString() }));
                 return;
             }
 

@@ -473,7 +473,7 @@ module.exports = function mockTestsHandler(req, res) {
             .map(t => {
                 const eff = getEffectiveMockTestStatus(t, nowMs);
                 const isScheduled = eff === 'scheduled';
-                const accessCheck = evaluateItemAccess(user, classKey, t, state);
+                const accessCheck = evaluateItemAccess(user, classKey, t, state, { itemKind: 'mock-test' });
                 let activeAttempt = null;
                 let latestSubmitted = null;
 
@@ -720,7 +720,7 @@ module.exports = function mockTestsHandler(req, res) {
         }
 
         // Enforce section lock + plan access on every attempt action
-        const check = evaluateItemAccess(user, test.classKey, test, state);
+        const check = evaluateItemAccess(user, test.classKey, test, state, { itemKind: 'mock-test' });
         if (!check.allowed) {
             res.statusCode = check.status || 403;
             res.end(JSON.stringify({

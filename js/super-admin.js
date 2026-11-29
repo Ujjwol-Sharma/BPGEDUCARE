@@ -109,14 +109,43 @@ function switchSaTab(tab) {
     });
 }
 
+function formatSaDuration(seconds) {
+    const sec = Math.max(0, Number(seconds) || 0);
+    if (sec < 60) return `${sec}s`;
+    const mins = Math.floor(sec / 60);
+    const remS = sec % 60;
+    if (mins < 60) return `${mins}m ${remS}s`;
+    const hrs = Math.floor(mins / 60);
+    return `${hrs}h ${mins % 60}m`;
+}
+
 function renderAllSaViews() {
     if (!SA_DATA) return;
     renderSaKpis();
+    renderSaLiveOnline();
     renderSaUsersTable();
     renderSaAdmins();
     renderSaScheduled();
     renderSaAudit();
     renderSaSystemControls();
+}
+
+function renderSaLiveOnline() {
+    const mount = document.getElementById('saLiveOnlineMount');
+    if (!mount || !SA_DATA) return;
+    const online = (SA_DATA.accounts || []).filter(a => a.isOnline);
+    if (online.length === 0) {
+        mount.innerHTML = '<div style="padding:14px; font-size:0.84rem; color:var(--adm-text-muted);">No students currently active in the last 3 minutes.</div>';
+        return;
+    }
+    mount.innerHTML = `<div class="adm-table-wrap"><table class="adm-table"><thead><tr><th>Student</th><th>Live Location / Action</th><th>Online Duration</th><th>Device &amp; IP</th></tr></thead><tbody>
+        ${online.map(a => `<tr>
+            <td><span class="sa-online-dot"></span><strong>${saEsc(a.name)}</strong> <small>@${saEsc(a.username)}</small><br><small style="color:var(--adm-text-muted);">${saEsc(a.grade || a.classKey)} · ${saEsc(a.plan || 'free')}</small></td>
+            <td><strong>${saEsc(a.currentSection || 'Active on Portal')}</strong></td>
+            <td><span class="adm-status-pill open">${formatSaDuration(a.onlineDurationSeconds)}</span></td>
+            <td style="font-size:0.76rem;">${saEsc(a.deviceInfo || 'Unknown')}<br><code>${saEsc(a.ipAddress || '—')}</code></td>
+        </tr>`).join('')}
+    </tbody></table></div>`;
 }
 
 function renderSaKpis() {
@@ -128,7 +157,8 @@ function renderSaKpis() {
         <div class="sa-kpi-card"><div class="sa-kpi-label">Online Now</div><div class="sa-kpi-val" style="color:#16a34a;">${s.onlineNow}</div></div>
         <div class="sa-kpi-card"><div class="sa-kpi-label">OTP Verified</div><div class="sa-kpi-val">${s.otpVerifiedCount} / ${s.totalUsers}</div></div>
         <div class="sa-kpi-card"><div class="sa-kpi-label">Terms Accepted</div><div class="sa-kpi-val">${s.termsAcceptedCount} / ${s.totalUsers}</div></div>
-        <div class="sa-kpi-card"><div class="sa-kpi-label">Padandas / Topper</div><div class="sa-kpi-val">${s.padandasCount} / ${s.topperCount}</div></div>
+        <div class="sa-kpi-card"><div class="sa-kpi-label">Note / Padandas / Topper</div><div class="sa-kpi-val">${s.noteCount || 0} / ${s.padandasCount} / ${s.topperCount}</div></div>
+        <div class="sa-kpi-card"><div class="sa-kpi-label">Fraud Flagged</div><div class="sa-kpi-val" style="color:${(s.fraudFlaggedCount || 0) > 0 ? '#dc2626' : 'inherit'};">${s.fraudFlaggedCount || 0}</div></div>
         <div class="sa-kpi-card"><div class="sa-kpi-label">Scheduled Queue</div><div class="sa-kpi-val">${s.scheduledCount}</div></div>
     `;
 }
@@ -185,6 +215,7 @@ function renderSaUsersTable() {
                         </select>
                         <select class="adm-select" style="padding:4px 6px; font-size:0.76rem;" onchange="saUpdateUser('${uid}', { plan: this.value })">
                             <option value="free" ${a.plan === 'free' ? 'selected' : ''}>Free</option>
+                            <option value="note" ${a.plan === 'note' ? 'selected' : ''}>Note (Rs. 500)</option>
                             <option value="gold" ${a.plan === 'gold' ? 'selected' : ''}>Padandas</option>
                             <option value="diamond" ${a.plan === 'diamond' ? 'selected' : ''}>Topper</option>
                         </select>
@@ -199,13 +230,16 @@ function renderSaUsersTable() {
                     </div>
                     <div style="margin-top:4px;">Terms: <strong style="color:${a.termsAccepted ? '#16a34a' : '#dc2626'};">${a.termsAccepted ? 'Accepted' : 'Pending'}</strong></div>
                     <div style="margin-top:4px;">Status: <strong style="color:${isSusp ? '#dc2626' : '#16a34a'};">${isSusp ? 'Suspended' : 'Active'}</strong></div>
+                    <div style="margin-top:4px;">Fake Strikes: <strong style="color:${(a.fakePaymentStrikes || 0) > 0 ? '#dc2626' : 'inherit'};">${a.fakePaymentStrikes || 0}/3${a.paymentBlocked ? ' (BLOCKED)' : ''}</strong>
+                        ${(a.fakePaymentStrikes || 0) > 0 || a.paymentBlocked ? `<button type="button" class="sa-btn-mini" style="margin-left:4px;" onclick="saPostAction('RESET_PAYMENT_STRIKES', { userId: '${uid}' })">Clear</button>` : ''}
+                    </div>
                     ${a.mustChangePassword ? '<div style="color:#d97706; font-weight:700; margin-top:2px;">Must Change Pwd</div>' : ''}
                 </td>
-                <td style="font-size:0.76rem; max-width:240px;">
-                    <div><strong>${saEsc(a.currentSection || 'Idle')}</strong></div>
+                <td style="font-size:0.76rem; max-width:260px;">
+                    <div><strong>${saEsc(a.currentSection || 'Idle')}</strong>${a.isOnline ? ` <span style="color:#16a34a; font-weight:700;">(${formatSaDuration(a.onlineDurationSeconds)})</span>` : ''}</div>
                     <div style="color:var(--adm-text-muted);">${saEsc(a.deviceInfo || 'Unknown')} &middot; IP: <code>${saEsc(a.ipAddress || '—')}</code></div>
                     <div style="color:var(--adm-text-muted);">Last active: ${saEsc(lastActive)}</div>
-                    ${logs.length ? `<details style="margin-top:4px;"><summary style="cursor:pointer;">Activity Log (${a.activityLog.length})</summary>${logs.map(l => `<div style="font-size:0.7rem;">${saEsc(l.section)} · ${new Date(l.at).toLocaleTimeString()}</div>`).join('')}</details>` : ''}
+                    ${logs.length ? `<details style="margin-top:4px;"><summary style="cursor:pointer;">Activity Timeline (${a.activityLog.length})</summary>${a.activityLog.slice(0, 12).map(l => `<div style="font-size:0.7rem; padding:2px 0; border-bottom:1px dashed var(--adm-border);">${saEsc(l.section)} · <small>${new Date(l.at).toLocaleString()}</small></div>`).join('')}</details>` : ''}
                 </td>
                 <td>
                     <div class="sa-action-bar">
@@ -323,18 +357,28 @@ function renderSaScheduled() {
 function renderSaAudit() {
     const mount = document.getElementById('saAuditMount');
     if (!mount || !SA_DATA) return;
-    const pays = (SA_DATA.payments || []).slice(0, 30);
-    const logs = (SA_DATA.auditLog || []).slice(0, 30);
+    const pays = (SA_DATA.payments || []).slice(0, 40);
+    const logs = (SA_DATA.auditLog || []).slice(0, 40);
     mount.innerHTML = `
-        <h3 style="margin:0 0 8px; font-size:0.95rem;">Recent Payments (${pays.length})</h3>
-        <div class="adm-table-wrap" style="margin-bottom:18px;"><table class="adm-table"><thead><tr><th>Order</th><th>Student</th><th>Plan &amp; Amount</th><th>Tx Code</th><th>Status</th></tr></thead><tbody>
-            ${pays.map(p => `<tr><td><code>${saEsc(p.orderId || p.id)}</code></td><td>${saEsc(p.fullName || p.email)}</td><td>${saEsc(p.planLabel || p.planName)} · <strong>${saEsc(p.amount)}</strong></td><td><code>${saEsc(p.txCode || p.transactionId || '—')}</code></td><td>${saEsc(p.status)}</td></tr>`).join('') || '<tr><td colspan="5">No payments yet.</td></tr>'}
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:10px;">
+            <h3 style="margin:0; font-size:0.95rem;">Payment Requests Ledger (${(SA_DATA.payments || []).length})</h3>
+            <button type="button" class="sa-btn-mini danger" onclick="saPurgeAllPayments()" style="padding:6px 12px;">
+                <i class="fa-solid fa-broom"></i> Purge All Old Payment Requests (Clean Slate)
+            </button>
+        </div>
+        <div class="adm-table-wrap" style="margin-bottom:18px;"><table class="adm-table"><thead><tr><th>Order &amp; Verify Token</th><th>Student</th><th>Plan &amp; Amount</th><th>Tx Code</th><th>Status</th></tr></thead><tbody>
+            ${pays.map(p => `<tr><td><code>${saEsc(p.orderId || p.id)}</code>${p.verifyToken ? `<br><code style="color:#4f46e5; font-weight:700;">${saEsc(p.verifyToken)}</code>` : ''}</td><td>${saEsc(p.fullName || p.email)}</td><td>${saEsc(p.planLabel || p.planName)} · <strong>${saEsc(p.amount)}</strong></td><td><code>${saEsc(p.txCode || p.transactionId || '—')}</code></td><td>${saEsc(p.status)}${p.flaggedFake ? ' <strong style="color:#dc2626;">(FAKE)</strong>' : ''}</td></tr>`).join('') || '<tr><td colspan="5">Payment queue is completely clean (0 records).</td></tr>'}
         </tbody></table></div>
         <h3 style="margin:0 0 8px; font-size:0.95rem;">Security Audit Log (${logs.length})</h3>
         <div class="adm-table-wrap"><table class="adm-table"><thead><tr><th>Time</th><th>Actor</th><th>Action</th><th>Details</th></tr></thead><tbody>
             ${logs.map(l => `<tr><td><small>${new Date(l.timestamp).toLocaleString()}</small></td><td>${saEsc(l.actor)}</td><td><code>${saEsc(l.action)}</code></td><td>${saEsc(l.details)}</td></tr>`).join('') || '<tr><td colspan="4">No audit entries yet.</td></tr>'}
         </tbody></table></div>
     `;
+}
+
+async function saPurgeAllPayments() {
+    if (!confirm('Purge ALL historical payment requests to start the Payment Verification Queue fresh? All student accounts and active paid plans will remain 100% intact.')) return;
+    await saPostAction('PURGE_ALL_PAYMENTS', {});
 }
 
 function renderSaSystemControls() {

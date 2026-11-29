@@ -139,13 +139,23 @@
 
             <!-- TAB 1: LIVE USERS & ACTIVITY MONITOR -->
             <section class="adm-pane active" id="saPane-users">
+                <div class="adm-card" style="margin-bottom:16px; border-color:rgba(22,163,74,0.35);">
+                    <div class="adm-card-head">
+                        <div>
+                            <h2 class="adm-card-title"><span class="sa-online-dot"></span>Live Online Users Right Now</h2>
+                            <p class="adm-card-subtitle">Real-time heartbeat tracker (updates every 5s) showing active location/PDF page, online duration, device, and IP.</p>
+                        </div>
+                        <button type="button" class="btn-topbar" onclick="loadSuperAdminData()"><i class="fa-solid fa-rotate"></i> Refresh Now</button>
+                    </div>
+                    <div id="saLiveOnlineMount"></div>
+                </div>
+
                 <div class="adm-card">
                     <div class="adm-card-head">
                         <div>
-                            <h2 class="adm-card-title">Full User Inspector &amp; Live Activity Monitor</h2>
-                            <p class="adm-card-subtitle">Monitor real-time presence, current section, device/IP, OTP &amp; Terms compliance, and execute full account &amp; secure password controls.</p>
+                            <h2 class="adm-card-title">Full User Inspector &amp; Activity History</h2>
+                            <p class="adm-card-subtitle">Inspect profiles, per-user timelines, fake-payment strikes, OTP &amp; Terms compliance, and execute full account &amp; secure password controls.</p>
                         </div>
-                        <button type="button" class="btn-topbar" onclick="loadSuperAdminData()"><i class="fa-solid fa-rotate"></i> Refresh</button>
                     </div>
                     <div style="display:grid; grid-template-columns:2fr repeat(5, 1fr); gap:8px; margin-bottom:14px;">
                         <input type="text" id="saUserSearch" class="adm-input" placeholder="Search name, username, email, IP..." oninput="renderSaUsersTable()">
@@ -158,6 +168,7 @@
                         <select id="saFilterPlan" class="adm-select" onchange="renderSaUsersTable()">
                             <option value="all">All Plans</option>
                             <option value="free">Free</option>
+                            <option value="note">Note (Rs. 500)</option>
                             <option value="gold">Padandas</option>
                             <option value="diamond">Topper</option>
                         </select>
@@ -256,6 +267,6 @@
     </div>
 
     <div id="adminToastContainer" class="adm-toast-container"></div>
-    <script src="./js/super-admin.js?v=20261127v2"></script>
+    <script src="./js/super-admin.js?v=20261129v1"></script>
 </body>
 </html>

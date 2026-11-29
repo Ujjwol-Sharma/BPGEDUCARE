@@ -22,6 +22,7 @@
   ],
   "rewrites": [
     { "source": "/api/auth/session", "destination": "/api/academy-state?__route=student-roster&me=1" },
+    { "source": "/api/activity/heartbeat", "destination": "/api/academy-state?__route=student-roster&__action=HEARTBEAT" },
     { "source": "/api/student-roster", "destination": "/api/academy-state?__route=student-roster" },
     { "source": "/api/send-email-otp", "destination": "/api/academy-state?__route=send-email-otp" },
     { "source": "/api/verify-otp", "destination": "/api/academy-state?__route=verify-otp" },

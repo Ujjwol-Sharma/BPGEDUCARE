@@ -79,6 +79,8 @@ function renderEntireStudentPortal() {
     renderHomepageTeamSection();
     renderClassSelectionView();
     if (typeof renderPostsFeed === 'function') renderPostsFeed();
+    if (typeof renderOlympiadView === 'function') renderOlympiadView();
+    if (typeof renderQuestionBankView === 'function') renderQuestionBankView();
 
     ['class-11', 'class-12', 'after-12'].forEach(classKey => {
         const pData = ACADEMY_STATE.portals?.[classKey];
@@ -207,7 +209,7 @@ function renderNotesLessonsView(classKey, subject) {
         return;
     }
 
-    // Padandas -> Topper IOE Lock Banner (IOE is included in the Topper plan)
+    // Padandas/Note -> Topper IOE Lock Banner (IOE is included in the Topper plan)
     let ioeUpgradeCardHtml = '';
     if (classKey === 'after-12') {
         const stuPlan = typeof getStudentPlan === 'function' ? getStudentPlan() : 'free';
@@ -215,6 +217,10 @@ function renderNotesLessonsView(classKey, subject) {
         const hasIoe = stuPlan === 'diamond' || Boolean(stuSession?.ioeAccess);
         if (!hasIoe) {
             const isPadandas = stuPlan === 'gold';
+            const isNote = stuPlan === 'note';
+            const upgradeCta = isPadandas
+                ? 'Upgrade to Topper (Pay Rs. 1,000)'
+                : (isNote ? 'Upgrade to Topper (Pay Rs. 2,499)' : 'Get Topper Plan (Rs. 2,999)');
             ioeUpgradeCardHtml = `
                 <div class="ioe-upgrade-lock-card">
                     <div class="ioe-lock-icon"><i class="fa-solid fa-lock" aria-hidden="true"></i></div>
@@ -222,11 +228,13 @@ function renderNotesLessonsView(classKey, subject) {
                         <strong>IOE is included in the Topper plan</strong>
                         <p>${isPadandas
                             ? 'Your Padandas plan covers Class 11/12. Upgrade to Topper by paying only the Rs. 1,000 difference to unlock all IOE lessons, PDFs, and mock tests.'
-                            : 'Unlock full IOE (Entrance Prep) along with Class 11/12 notes, mock tests, and live Zoom classes with the Topper plan.'}</p>
+                            : (isNote
+                                ? 'Your Note plan covers Class 11/12 Notes & PDFs only. Upgrade to Topper by paying only the Rs. 2,499 difference to unlock IOE, Mock Tests, and Live Classes.'
+                                : 'Unlock full IOE (Entrance Prep) along with Class 11/12 notes, mock tests, and live Zoom classes with the Topper plan.')}</p>
                     </div>
                     <button type="button" class="btn btn-primary ioe-lock-cta" onclick="openCheckoutModal('diamond')">
                         <i class="fa-solid fa-gem" aria-hidden="true"></i>
-                        ${isPadandas ? 'Upgrade to Topper (Pay Rs. 1,000)' : 'Get Topper Plan (Rs. 2,999)'}
+                        ${upgradeCta}
                     </button>
                 </div>
             `;
@@ -235,33 +243,31 @@ function renderNotesLessonsView(classKey, subject) {
 
     notesBox.innerHTML = `
         ${ioeUpgradeCardHtml}
-        <div class="notes-lessons-list">
+        <div class="bpg-unit-cards-grid">
             ${lessons.map((lesson, idx) => {
                 const pdfCount = (lesson.pdfs || []).length;
                 const vidCount = (lesson.videos || []).length;
                 const subTopics = Array.isArray(lesson.subTopics) ? lesson.subTopics : [];
+                const unitNum = String(idx + 1).padStart(2, '0');
+                const unitCode = lesson.code || `Unit ${unitNum}`;
                 const counts = [];
                 if (subTopics.length > 0) counts.push(`${subTopics.length} ${subTopics.length === 1 ? 'Sub-Topic' : 'Sub-Topics'}`);
-                if (pdfCount > 0) counts.push(`${pdfCount} ${pdfCount === 1 ? 'PDF' : 'PDFs'}`);
+                counts.push(`${pdfCount} ${pdfCount === 1 ? 'PDF' : 'PDFs'}`);
                 if (vidCount > 0) counts.push(`${vidCount} ${vidCount === 1 ? 'Video' : 'Videos'}`);
-                const countLabel = counts.length ? counts.join(' · ') : 'No uploads yet';
-                const subTopicsPreview = subTopics.length > 0
-                    ? `<div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:6px;">${subTopics.map(st => `<span style="font-size:0.73rem; padding:2px 8px; border-radius:999px; background:var(--bg-subtle, #f4f4f6); border:1px solid var(--border-subtle, #e4e4e7); color:var(--text-secondary);">${escapeHtml(st.title)}</span>`).join('')}</div>`
-                    : '';
 
                 return `
-                    <button type="button" class="notes-lesson-row" onclick="openNotesLesson('${escapeHtml(classKey)}', '${escapeHtml(subject.id)}', '${escapeHtml(lesson.id)}')">
-                        <div class="notes-lesson-left">
-                            <span class="notes-lesson-num">${String(idx + 1).padStart(2, '0')}</span>
-                            <div class="notes-lesson-text">
-                                <span class="notes-lesson-code">${escapeHtml(lesson.code || `Lesson ${idx + 1}`)}</span>
-                                <h3>${escapeHtml(lesson.title || `Lesson ${idx + 1}`)}</h3>
-                                ${subTopicsPreview}
-                            </div>
+                    <button type="button" class="bpg-unit-card" onclick="openNotesLesson('${escapeHtml(classKey)}', '${escapeHtml(subject.id)}', '${escapeHtml(lesson.id)}')">
+                        <div class="bpg-unit-card-top">
+                            <span class="bpg-unit-num-badge">${unitNum}</span>
+                            <span class="bpg-unit-count-pill">${escapeHtml(counts.join(' · '))}</span>
                         </div>
-                        <div class="notes-lesson-right">
-                            <span class="notes-lesson-count">${escapeHtml(countLabel)}</span>
-                            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                        <div class="bpg-unit-card-body">
+                            <span class="bpg-unit-code-eyebrow">${escapeHtml(unitCode)}</span>
+                            <h3 class="bpg-unit-card-title">${escapeHtml(lesson.title || `Unit ${unitNum}`)}</h3>
+                        </div>
+                        <div class="bpg-unit-card-foot">
+                            <span class="bpg-unit-open-cta">Open Sub-Topics &amp; PDFs</span>
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </div>
                     </button>
                 `;
@@ -330,6 +336,33 @@ function selectLessonSubTopicFilter(classKey, lessonId, subTopicId) {
     }
 }
 
+const BPG_PDF_SLOTS = [
+    { key: 'concept', label: 'Concept', icon: 'fa-book-open' },
+    { key: 'key_points', label: 'Key Points', icon: 'fa-bolt' },
+    { key: 'practice_questions', label: 'Practice Questions', icon: 'fa-pen-to-square' }
+];
+
+function getPdfSlotKey(pdf) {
+    const raw = String(pdf?.pdfSlot || '').toLowerCase().trim();
+    if (raw === 'key_points' || raw === 'practice_questions' || raw === 'concept') return raw;
+    return 'concept';
+}
+
+function getPdfSlotLabel(slotKey) {
+    const match = BPG_PDF_SLOTS.find(s => s.key === slotKey);
+    return match ? match.label : 'Concept';
+}
+
+function buildSubTopicSlotMap(pdfs, subTopicId = '') {
+    const map = { concept: null, key_points: null, practice_questions: null };
+    const list = (Array.isArray(pdfs) ? pdfs : []).filter(p => !subTopicId || (p.subTopicId || '') === subTopicId);
+    list.forEach(p => {
+        const slot = getPdfSlotKey(p);
+        if (!map[slot]) map[slot] = p;
+    });
+    return map;
+}
+
 function renderSelectedLessonContent(notesBox, classKey, subject, lesson) {
     const allPdfs = Array.isArray(lesson.pdfs) ? lesson.pdfs : [];
     const allVideos = Array.isArray(lesson.videos) ? lesson.videos : [];
@@ -343,125 +376,146 @@ function renderSelectedLessonContent(notesBox, classKey, subject, lesson) {
     const videos = activeStFilter === 'all'
         ? allVideos
         : allVideos.filter(v => (v.subTopicId || '') === activeStFilter);
-    const hasContent = pdfs.length > 0 || videos.length > 0;
 
-    const subTopicFilterBarHtml = subTopics.length > 0 ? `
-        <div style="margin-bottom:20px; padding:12px 14px; border-radius:12px; background:var(--bg-subtle, #f4f4f6); border:1px solid var(--border-subtle, #e4e4e7);">
-            <div style="font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:var(--text-secondary); margin-bottom:8px;">
-                Sub-Topics in ${escapeHtml(lesson.title || 'Unit')}
+    // Structured Sub-Topics Cards with 3 Quick PDF Slot Pills (Concept | Key Points | Practice Questions)
+    const subTopicCardsHtml = subTopics.length > 0 ? `
+        <div class="bpg-subtopics-section">
+            <div class="bpg-subtopics-head">
+                <span class="bpg-subtopics-eyebrow">Sub-Topics in ${escapeHtml(lesson.title || 'Unit')}</span>
+                <span class="bpg-subtopics-hint">Tap Concept, Key Points, or Practice Questions to read in-place</span>
             </div>
-            <div style="display:flex; flex-wrap:wrap; gap:8px;">
-                <button type="button" class="subject-pill-btn ${activeStFilter === 'all' ? 'active' : ''}" style="padding:6px 12px; font-size:0.82rem;" onclick="selectLessonSubTopicFilter('${escapeHtml(classKey)}', '${escapeHtml(lesson.id)}', 'all')">
-                    All (${allPdfs.length + allVideos.length})
-                </button>
-                ${subTopics.map(st => {
-                    const count = allPdfs.filter(p => p.subTopicId === st.id).length + allVideos.filter(v => v.subTopicId === st.id).length;
+            <div class="bpg-subtopics-list">
+                ${subTopics.map((st, stIdx) => {
+                    const slotMap = buildSubTopicSlotMap(allPdfs, st.id);
+                    const safeStId = escapeHtml(st.id);
+                    const safeStTitle = escapeHtml(st.title || `Sub-Topic ${stIdx + 1}`);
+                    const jsStTitle = safeStTitle.replace(/'/g, "\\'");
+                    const pillsHtml = BPG_PDF_SLOTS.map(slot => {
+                        const pdf = slotMap[slot.key];
+                        const hasPdf = Boolean(pdf);
+                        const isLocked = Boolean(pdf && pdf.restricted);
+                        const safePdfId = hasPdf ? escapeHtml(pdf.id) : '';
+                        const jsPdfTitle = hasPdf ? escapeHtml(pdf.title || `${st.title} — ${slot.label}`).replace(/'/g, "\\'") : `${jsStTitle} — ${slot.label}`;
+                        return `
+                            <button type="button"
+                                class="bpg-slot-pill ${hasPdf ? (isLocked ? 'is-locked' : 'is-available') : 'is-empty'}"
+                                onclick="openSubTopicSlotPdf('${escapeHtml(classKey)}', '${escapeHtml(subject.id)}', '${escapeHtml(lesson.id)}', '${safeStId}', '${slot.key}', '${safePdfId}', '${jsPdfTitle}')">
+                                <i class="fa-solid ${isLocked ? 'fa-lock' : slot.icon}" aria-hidden="true"></i>
+                                <span>${slot.label}</span>
+                                ${!hasPdf ? '<small class="slot-soon-tag">Soon</small>' : ''}
+                            </button>
+                        `;
+                    }).join('');
                     return `
-                        <button type="button" class="subject-pill-btn ${activeStFilter === st.id ? 'active' : ''}" style="padding:6px 12px; font-size:0.82rem;" onclick="selectLessonSubTopicFilter('${escapeHtml(classKey)}', '${escapeHtml(lesson.id)}', '${escapeHtml(st.id)}')">
-                            ${escapeHtml(st.title)} (${count})
-                        </button>
+                        <div class="bpg-subtopic-card">
+                            <div class="bpg-subtopic-card-main">
+                                <span class="bpg-subtopic-index">${String(stIdx + 1).padStart(2, '0')}</span>
+                                <strong class="bpg-subtopic-title">${safeStTitle}</strong>
+                            </div>
+                            <div class="bpg-subtopic-pills">${pillsHtml}</div>
+                        </div>
                     `;
                 }).join('')}
             </div>
         </div>
     ` : '';
 
-    let bodyHtml = '';
-    if (!hasContent) {
-        bodyHtml = `
-            <div class="lesson-empty-pdfs">
-                <p>No PDFs or videos have been added yet.</p>
-            </div>
-        `;
-    } else {
-        const pdfSection = pdfs.length > 0 ? `
-            <div class="lesson-media-group">
-                <h4 class="lesson-media-heading">PDFs</h4>
-                <div class="media-preview-grid pdf-grid">
-                    ${pdfs.map(pdf => {
-                        const safeTitle = escapeHtml(pdf.title || pdf.fileName || 'PDF');
-                        const safeId = escapeHtml(pdf.id);
-                        const jsTitle = safeTitle.replace(/'/g, "\\'");
-                        const isRestricted = Boolean(pdf.restricted);
-                        const mp = (pdf.minPlan || 'free').toLowerCase();
-                        const mpLabel = typeof formatPlanLabel === 'function' ? formatPlanLabel(mp) : mp;
-                        const canvasId = `pdfCoverCanvas_${safeId.replace(/[^a-zA-Z0-9_-]/g, '_')}`;
+    // Show general / unassigned PDFs (or all PDFs if no sub-topics exist) as cover cards too
+    const unassignedPdfs = subTopics.length > 0
+        ? pdfs.filter(p => !p.subTopicId)
+        : pdfs;
 
-                        const coverHtml = pdf.coverImage
-                            ? `<img src="${pdf.coverImage}" alt="${safeTitle} cover" class="pdf-cover-img">`
-                            : `<canvas id="${canvasId}" class="pdf-cover-canvas" data-class-key="${escapeHtml(classKey)}" data-subject-id="${escapeHtml(subject.id)}" data-lesson-id="${escapeHtml(lesson.id)}" data-pdf-id="${safeId}" data-restricted="${isRestricted ? '1' : '0'}"></canvas>`;
+    const pdfSection = unassignedPdfs.length > 0 ? `
+        <div class="lesson-media-group">
+            <h4 class="lesson-media-heading">${subTopics.length > 0 ? 'Additional Unit PDFs' : 'Unit PDFs'}</h4>
+            <div class="media-preview-grid pdf-grid">
+                ${unassignedPdfs.map(pdf => {
+                    const safeTitle = escapeHtml(pdf.title || pdf.fileName || 'PDF');
+                    const safeId = escapeHtml(pdf.id);
+                    const jsTitle = safeTitle.replace(/'/g, "\\'");
+                    const isRestricted = Boolean(pdf.restricted);
+                    const mp = (pdf.minPlan || 'free').toLowerCase();
+                    const mpLabel = typeof formatPlanLabel === 'function' ? formatPlanLabel(mp) : mp;
+                    const slotLbl = getPdfSlotLabel(getPdfSlotKey(pdf));
+                    const canvasId = `pdfCoverCanvas_${safeId.replace(/[^a-zA-Z0-9_-]/g, '_')}`;
 
-                        return `
-                            <div class="pdf-cover-card ${isRestricted ? 'is-restricted-item' : ''}" role="button" tabindex="0"
-                                 onclick="openLessonPdf('${escapeHtml(classKey)}', '${escapeHtml(lesson.id)}', '${safeId}', '${jsTitle}', '${escapeHtml(subject.id)}')"
-                                 onkeydown="if(event.key==='Enter') openLessonPdf('${escapeHtml(classKey)}', '${escapeHtml(lesson.id)}', '${safeId}', '${jsTitle}', '${escapeHtml(subject.id)}')">
-                                <div class="pdf-cover-thumb">
-                                    ${coverHtml}
-                                    ${isRestricted ? `<span class="media-lock-overlay"><i class="fa-solid fa-lock"></i> ${escapeHtml(mpLabel)}</span>` : ''}
-                                </div>
-                                <div class="media-card-caption">
-                                    <span class="media-card-title">${safeTitle}</span>
-                                    ${pdf.subTopicTitle ? `<span style="display:block; font-size:0.74rem; color:var(--text-secondary); margin-top:2px;">${escapeHtml(pdf.subTopicTitle)}</span>` : ''}
-                                </div>
+                    const coverHtml = pdf.coverImage
+                        ? `<img src="${pdf.coverImage}" alt="${safeTitle} cover" class="pdf-cover-img" loading="lazy">`
+                        : `<canvas id="${canvasId}" class="pdf-cover-canvas" data-class-key="${escapeHtml(classKey)}" data-subject-id="${escapeHtml(subject.id)}" data-lesson-id="${escapeHtml(lesson.id)}" data-pdf-id="${safeId}" data-restricted="${isRestricted ? '1' : '0'}"></canvas>`;
+
+                    return `
+                        <div class="pdf-cover-card ${isRestricted ? 'is-restricted-item' : ''}" role="button" tabindex="0"
+                             onclick="openLessonPdf('${escapeHtml(classKey)}', '${escapeHtml(lesson.id)}', '${safeId}', '${jsTitle}', '${escapeHtml(subject.id)}')"
+                             onkeydown="if(event.key==='Enter') openLessonPdf('${escapeHtml(classKey)}', '${escapeHtml(lesson.id)}', '${safeId}', '${jsTitle}', '${escapeHtml(subject.id)}')">
+                            <div class="pdf-cover-thumb">
+                                ${coverHtml}
+                                <span class="pdf-slot-corner-tag">${escapeHtml(slotLbl)}</span>
+                                ${isRestricted ? `<span class="media-lock-overlay"><i class="fa-solid fa-lock"></i> ${escapeHtml(mpLabel)}</span>` : ''}
                             </div>
-                        `;
-                    }).join('')}
-                </div>
-            </div>
-        ` : '';
-
-        const videoSection = videos.length > 0 ? `
-            <div class="lesson-media-group">
-                <h4 class="lesson-media-heading">Videos</h4>
-                <div class="media-preview-grid video-grid">
-                    ${videos.map(vid => {
-                        const safeTitle = escapeHtml(vid.title || 'Video');
-                        const safeId = escapeHtml(vid.id);
-                        const jsTitle = safeTitle.replace(/'/g, "\\'");
-                        const isRestricted = Boolean(vid.restricted);
-                        const mp = (vid.minPlan || 'free').toLowerCase();
-                        const mpLabel = typeof formatPlanLabel === 'function' ? formatPlanLabel(mp) : mp;
-
-                        return `
-                            <div class="video-thumb-card ${isRestricted ? 'is-restricted-item' : ''}" role="button" tabindex="0"
-                                 onclick="openLessonVideo('${escapeHtml(classKey)}', '${escapeHtml(lesson.id)}', '${safeId}', '${jsTitle}', '${escapeHtml(subject.id)}')"
-                                 onkeydown="if(event.key==='Enter') openLessonVideo('${escapeHtml(classKey)}', '${escapeHtml(lesson.id)}', '${safeId}', '${jsTitle}', '${escapeHtml(subject.id)}')">
-                                <div class="video-thumb-box">
-                                    ${vid.thumbnailUrl
-                                        ? `<img src="${vid.thumbnailUrl}" alt="${safeTitle} thumbnail" class="video-thumb-img">`
-                                        : `<div class="video-thumb-fallback"><span>${safeTitle}</span></div>`}
-                                    <span class="video-play-badge" aria-hidden="true">
-                                        <i class="fa-solid ${isRestricted ? 'fa-lock' : 'fa-play'}"></i>
-                                    </span>
-                                    ${isRestricted ? `<span class="media-lock-overlay"><i class="fa-solid fa-lock"></i> ${escapeHtml(mpLabel)}</span>` : ''}
-                                </div>
-                                <div class="media-card-caption">
-                                    <span class="media-card-title">${safeTitle}</span>
-                                    ${pdf.subTopicTitle ? `<span style="display:block; font-size:0.74rem; color:var(--text-secondary); margin-top:2px;">${escapeHtml(pdf.subTopicTitle)}</span>` : ''}
-                                </div>
+                            <div class="media-card-caption">
+                                <span class="media-card-title">${safeTitle}</span>
+                                ${pdf.subTopicTitle ? `<span style="display:block; font-size:0.74rem; color:var(--text-secondary); margin-top:2px;">${escapeHtml(pdf.subTopicTitle)}</span>` : ''}
                             </div>
-                        `;
-                    }).join('')}
-                </div>
+                        </div>
+                    `;
+                }).join('')}
             </div>
-        ` : '';
+        </div>
+    ` : '';
 
-        bodyHtml = `${pdfSection}${videoSection}`;
-    }
+    const videoSection = videos.length > 0 ? `
+        <div class="lesson-media-group">
+            <h4 class="lesson-media-heading">Videos</h4>
+            <div class="media-preview-grid video-grid">
+                ${videos.map(vid => {
+                    const safeTitle = escapeHtml(vid.title || 'Video');
+                    const safeId = escapeHtml(vid.id);
+                    const jsTitle = safeTitle.replace(/'/g, "\\'");
+                    const isRestricted = Boolean(vid.restricted);
+                    const mp = (vid.minPlan || 'free').toLowerCase();
+                    const mpLabel = typeof formatPlanLabel === 'function' ? formatPlanLabel(mp) : mp;
+
+                    return `
+                        <div class="video-thumb-card ${isRestricted ? 'is-restricted-item' : ''}" role="button" tabindex="0"
+                             onclick="openLessonVideo('${escapeHtml(classKey)}', '${escapeHtml(lesson.id)}', '${safeId}', '${jsTitle}', '${escapeHtml(subject.id)}')"
+                             onkeydown="if(event.key==='Enter') openLessonVideo('${escapeHtml(classKey)}', '${escapeHtml(lesson.id)}', '${safeId}', '${jsTitle}', '${escapeHtml(subject.id)}')">
+                            <div class="video-thumb-box">
+                                ${vid.thumbnailUrl
+                                    ? `<img src="${vid.thumbnailUrl}" alt="${safeTitle} thumbnail" class="video-thumb-img" loading="lazy">`
+                                    : `<div class="video-thumb-fallback"><span>${safeTitle}</span></div>`}
+                                <span class="video-play-badge" aria-hidden="true">
+                                    <i class="fa-solid ${isRestricted ? 'fa-lock' : 'fa-play'}"></i>
+                                </span>
+                                ${isRestricted ? `<span class="media-lock-overlay"><i class="fa-solid fa-lock"></i> ${escapeHtml(mpLabel)}</span>` : ''}
+                            </div>
+                            <div class="media-card-caption">
+                                <span class="media-card-title">${safeTitle}</span>
+                                ${vid.subTopicTitle ? `<span style="display:block; font-size:0.74rem; color:var(--text-secondary); margin-top:2px;">${escapeHtml(vid.subTopicTitle)}</span>` : ''}
+                            </div>
+                        </div>
+                    `;
+                }).join('')}
+            </div>
+        </div>
+    ` : '';
+
+    const hasAnything = subTopics.length > 0 || unassignedPdfs.length > 0 || videos.length > 0;
+    const bodyHtml = hasAnything
+        ? `${subTopicCardsHtml}${pdfSection}${videoSection}`
+        : `<div class="lesson-empty-pdfs"><p>No sub-topics, PDFs, or videos have been added to this unit yet.</p></div>`;
 
     notesBox.innerHTML = `
         <div class="notes-lesson-detail bpg-protected-content">
             ${buildDynamicTiledWatermarkHtml()}
             <div class="notes-lesson-detail-head">
                 <button type="button" class="btn-back" onclick="backToNotesLessonList('${escapeHtml(classKey)}')">
-                    &larr; All Lessons
+                    &larr; Back to All Units
                 </button>
                 <div>
                     <span class="notes-lesson-code">${escapeHtml(lesson.code || '')}</span>
                     <h2>${escapeHtml(lesson.title || '')}</h2>
                 </div>
             </div>
-            ${subTopicFilterBarHtml}
             ${bodyHtml}
         </div>
     `;
@@ -612,17 +666,17 @@ function paintCanvasWatermark(canvas) {
         const wmText = getFullDynamicWatermarkText();
         const w = canvas.width;
         const h = canvas.height;
-        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        const scaleRef = Math.max(1, Math.min(2.5, w / 900));
         ctx.save();
-        ctx.font = '600 13px Inter, sans-serif';
-        ctx.fillStyle = isDark ? 'rgba(200, 200, 210, 0.16)' : 'rgba(128, 128, 128, 0.16)';
+        ctx.font = `600 ${Math.round(13 * scaleRef)}px Inter, sans-serif`;
+        // Always dark ink on white PDF pages (never switch to light gray in Dark Mode!)
+        ctx.fillStyle = 'rgba(17, 17, 20, 0.14)';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
 
-        // Full-page tiled diagonal watermark grid rotated -30deg
         const angle = (-30 * Math.PI) / 180;
-        const textWidth = Math.max(260, ctx.measureText(wmText).width + 90);
-        const rowGap = 150;
+        const textWidth = Math.max(280 * scaleRef, ctx.measureText(wmText).width + 96 * scaleRef);
+        const rowGap = 155 * scaleRef;
         ctx.translate(w / 2, h / 2);
         ctx.rotate(angle);
         const diag = Math.hypot(w, h);
@@ -636,54 +690,456 @@ function paintCanvasWatermark(canvas) {
     } catch (e) {}
 }
 
-async function renderPdfPagesIntoContainer(pdfBytesOrUrl, containerEl) {
+/* --------------------------------------------------------------------------
+   CHROME-STYLE IN-PLACE PDF VIEWER ENGINE (Lazy Pages, DPR, Zoom, Fit, Rotate, Fullscreen, 3 Slots)
+   -------------------------------------------------------------------------- */
+const BPG_PDF_STATE = {
+    doc: null,
+    numPages: 0,
+    currentPage: 1,
+    zoom: 1.0,
+    fitMode: 'width', // 'width' | 'page'
+    rotation: 0,      // 0 | 90 | 180 | 270
+    renderGen: 0,
+    renderedPages: new Set(),
+    renderingPages: new Set(),
+    observer: null,
+    pageTrackObserver: null,
+    context: null,    // { mode, classKey, subjectId, lessonId, lessonTitle, subTopicId, subTopicTitle, activeSlot, slotMap, pdf, fileUrl }
+    pinchDist: 0,
+    pinchZoom: 1.0
+};
+
+function updatePdfToolbarUi() {
+    const pageIn = document.getElementById('pdfPageInput');
+    const pageTot = document.getElementById('pdfPageTotal');
+    const zoomLbl = document.getElementById('pdfZoomLabel');
+    const fitBtn = document.getElementById('pdfFitToggleBtn');
+    const fsBtn = document.getElementById('pdfFullscreenBtn');
+
+    if (pageIn) {
+        pageIn.max = String(Math.max(1, BPG_PDF_STATE.numPages || 1));
+        if (document.activeElement !== pageIn) {
+            pageIn.value = String(BPG_PDF_STATE.currentPage || 1);
+        }
+    }
+    if (pageTot) pageTot.textContent = String(BPG_PDF_STATE.numPages || 1);
+    if (zoomLbl) zoomLbl.textContent = `${Math.round(BPG_PDF_STATE.zoom * 100)}%`;
+    if (fitBtn) {
+        const isPage = BPG_PDF_STATE.fitMode === 'page';
+        fitBtn.title = isPage ? 'Fit to Page (click for Fit to Width)' : 'Fit to Width (click for Fit to Page)';
+        fitBtn.innerHTML = isPage
+            ? '<i class="fa-solid fa-up-down-left-right" aria-hidden="true"></i>'
+            : '<i class="fa-solid fa-arrows-left-right-to-line" aria-hidden="true"></i>';
+    }
+    if (fsBtn) {
+        const isFs = Boolean(document.fullscreenElement);
+        fsBtn.innerHTML = isFs
+            ? '<i class="fa-solid fa-compress" aria-hidden="true"></i>'
+            : '<i class="fa-solid fa-expand" aria-hidden="true"></i>';
+    }
+}
+
+function updatePdfSlotTabsUi() {
+    const bar = document.getElementById('pdfSlotTabsBar');
+    if (!bar) return;
+    const ctx = BPG_PDF_STATE.context;
+    if (!ctx || !ctx.slotMap) {
+        bar.style.display = 'none';
+        return;
+    }
+    bar.style.display = 'inline-flex';
+    bar.querySelectorAll('.bpg-pdf-slot-tab').forEach(btn => {
+        const slot = btn.getAttribute('data-slot');
+        btn.classList.toggle('active', slot === ctx.activeSlot);
+        btn.classList.toggle('has-file', Boolean(ctx.slotMap[slot]));
+        btn.setAttribute('aria-selected', String(slot === ctx.activeSlot));
+    });
+}
+
+function reportPdfReadingHeartbeat(pageNum) {
+    const ctx = BPG_PDF_STATE.context;
+    if (!ctx || typeof sendStudentActivityHeartbeat !== 'function') return;
+    const total = BPG_PDF_STATE.numPages || 1;
+    const p = Math.max(1, Math.min(total, Number(pageNum) || 1));
+    let label = '';
+    if (ctx.mode === 'olympiad') {
+        label = `Viewing Olympiad · ${ctx.pdf?.title || 'PDF'} · Page ${p}/${total}`;
+    } else if (ctx.mode === 'question-bank') {
+        label = `Viewing Question Bank · ${ctx.pdf?.title || 'PDF'} · Page ${p}/${total}`;
+    } else {
+        const slotLbl = getPdfSlotLabel(ctx.activeSlot || 'concept');
+        const unitLbl = ctx.lessonTitle ? `${ctx.lessonTitle} → ` : '';
+        const topicLbl = ctx.subTopicTitle || ctx.pdf?.title || 'Notes';
+        label = `Viewing ${unitLbl}${topicLbl} (${slotLbl} PDF) · Page ${p}/${total}`;
+    }
+    sendStudentActivityHeartbeat(label, 'pdf_page');
+}
+
+function cleanupPdfObservers() {
+    if (BPG_PDF_STATE.observer) {
+        try { BPG_PDF_STATE.observer.disconnect(); } catch (e) {}
+        BPG_PDF_STATE.observer = null;
+    }
+    if (BPG_PDF_STATE.pageTrackObserver) {
+        try { BPG_PDF_STATE.pageTrackObserver.disconnect(); } catch (e) {}
+        BPG_PDF_STATE.pageTrackObserver = null;
+    }
+}
+
+function computePageCssWidth(baseViewport, viewportEl) {
+    const availW = Math.max(260, (viewportEl?.clientWidth || window.innerWidth) - (window.innerWidth <= 768 ? 16 : 40));
+    const availH = Math.max(300, (viewportEl?.clientHeight || window.innerHeight * 0.78) - 28);
+    if (BPG_PDF_STATE.fitMode === 'page') {
+        const scaleByW = availW / baseViewport.width;
+        const scaleByH = availH / baseViewport.height;
+        const fitScale = Math.min(scaleByW, scaleByH);
+        return Math.max(220, Math.round(baseViewport.width * fitScale * BPG_PDF_STATE.zoom));
+    }
+    return Math.max(240, Math.round(availW * BPG_PDF_STATE.zoom));
+}
+
+async function renderSinglePdfPage(pageNum, pageWrap, gen) {
+    if (gen !== BPG_PDF_STATE.renderGen || !BPG_PDF_STATE.doc) return;
+    if (BPG_PDF_STATE.renderedPages.has(pageNum) || BPG_PDF_STATE.renderingPages.has(pageNum)) return;
+    BPG_PDF_STATE.renderingPages.add(pageNum);
+    try {
+        const page = await BPG_PDF_STATE.doc.getPage(pageNum);
+        if (gen !== BPG_PDF_STATE.renderGen) return;
+        const viewportEl = document.getElementById('pdfModalBody');
+        const rot = ((page.rotate || 0) + BPG_PDF_STATE.rotation) % 360;
+        const baseVp = page.getViewport({ scale: 1, rotation: rot });
+        const cssWidth = computePageCssWidth(baseVp, viewportEl);
+        const cssScale = cssWidth / baseVp.width;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+        const renderVp = page.getViewport({ scale: cssScale * dpr, rotation: rot });
+
+        const canvas = pageWrap.querySelector('canvas.bpg-pdf-page-canvas') || document.createElement('canvas');
+        canvas.className = 'bpg-pdf-page-canvas';
+        canvas.width = Math.max(1, Math.floor(renderVp.width));
+        canvas.height = Math.max(1, Math.floor(renderVp.height));
+        canvas.style.width = `${cssWidth}px`;
+        canvas.style.height = `${Math.round(baseVp.height * cssScale)}px`;
+        pageWrap.style.width = `${cssWidth}px`;
+        pageWrap.style.minHeight = `${Math.round(baseVp.height * cssScale)}px`;
+
+        if (!canvas.parentNode) pageWrap.insertBefore(canvas, pageWrap.firstChild);
+        const spinner = pageWrap.querySelector('.bpg-pdf-page-loader');
+        await page.render({ canvasContext: canvas.getContext('2d'), viewport: renderVp }).promise;
+        if (gen !== BPG_PDF_STATE.renderGen) return;
+        paintCanvasWatermark(canvas);
+        if (spinner) spinner.style.display = 'none';
+        BPG_PDF_STATE.renderedPages.add(pageNum);
+    } catch (err) {
+        const spinner = pageWrap.querySelector('.bpg-pdf-page-loader');
+        if (spinner) {
+            spinner.style.display = 'flex';
+            spinner.innerHTML = `<span style="color:#fca5a5;">Page ${pageNum} failed to render</span>`;
+        }
+    } finally {
+        BPG_PDF_STATE.renderingPages.delete(pageNum);
+    }
+}
+
+async function renderPdfPagesIntoContainer(pdfBytesOrUrl, containerEl, retryCb = null) {
     if (!window.pdfjsLib || !containerEl) return false;
+    cleanupPdfObservers();
+    const gen = ++BPG_PDF_STATE.renderGen;
+    BPG_PDF_STATE.renderedPages.clear();
+    BPG_PDF_STATE.renderingPages.clear();
+
+    containerEl.innerHTML = `
+        <div class="bpg-pdf-loading-state">
+            <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+            <span>Loading protected math pages...</span>
+        </div>
+    `;
+
     try {
         window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
         const src = pdfBytesOrUrl instanceof Uint8Array ? { data: pdfBytesOrUrl } : pdfBytesOrUrl;
         const doc = await window.pdfjsLib.getDocument(src).promise;
-        containerEl.innerHTML = '';
-        for (let pageNum = 1; pageNum <= doc.numPages; pageNum++) {
-            const page = await doc.getPage(pageNum);
-            const viewport = page.getViewport({ scale: 1.5 });
-            const pageWrap = document.createElement('div');
-            pageWrap.className = 'bpg-pdf-page-shield';
-            pageWrap.style.position = 'relative';
-            pageWrap.style.marginBottom = '14px';
-            pageWrap.style.userSelect = 'none';
-            pageWrap.oncontextmenu = () => false;
-            pageWrap.ondragstart = () => false;
-
-            const canvas = document.createElement('canvas');
-            canvas.width = viewport.width;
-            canvas.height = viewport.height;
-            canvas.style.width = '100%';
-            canvas.style.height = 'auto';
-            canvas.style.display = 'block';
-            canvas.style.borderRadius = '6px';
-            canvas.style.boxShadow = '0 2px 8px rgba(0,0,0,0.08)';
-            canvas.style.pointerEvents = 'none';
-            canvas.style.userSelect = 'none';
-
-            // Transparent overlay blocking direct canvas interaction / save-image-as
-            const shield = document.createElement('div');
-            shield.style.position = 'absolute';
-            shield.style.inset = '0';
-            shield.style.zIndex = '2';
-            shield.oncontextmenu = (ev) => { ev.preventDefault(); return false; };
-            shield.ondragstart = (ev) => { ev.preventDefault(); return false; };
-
-            pageWrap.appendChild(canvas);
-            pageWrap.appendChild(shield);
-            containerEl.appendChild(pageWrap);
-
-            await page.render({ canvasContext: canvas.getContext('2d'), viewport }).promise;
-            paintCanvasWatermark(canvas);
-        }
+        if (gen !== BPG_PDF_STATE.renderGen) return true;
+        BPG_PDF_STATE.doc = doc;
+        BPG_PDF_STATE.numPages = doc.numPages;
+        BPG_PDF_STATE.currentPage = Math.min(BPG_PDF_STATE.currentPage || 1, doc.numPages);
+        await rebuildPdfPageShells(gen);
         return true;
     } catch (e) {
+        if (gen !== BPG_PDF_STATE.renderGen) return false;
+        containerEl.innerHTML = `
+            <div class="bpg-pdf-error-state">
+                <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+                <strong>Could not load PDF pages</strong>
+                <p>Check your connection and try again.</p>
+                <button type="button" class="btn btn-primary" onclick="retryActivePdfRender()">Retry</button>
+            </div>
+        `;
+        window.__BPG_PDF_RETRY_CB__ = retryCb;
         return false;
     }
+}
+
+async function rebuildPdfPageShells(gen) {
+    const viewportEl = document.getElementById('pdfModalBody');
+    const doc = BPG_PDF_STATE.doc;
+    if (!viewportEl || !doc || gen !== BPG_PDF_STATE.renderGen) return;
+
+    cleanupPdfObservers();
+    BPG_PDF_STATE.renderedPages.clear();
+    BPG_PDF_STATE.renderingPages.clear();
+
+    // Measure page 1 aspect ratio for crisp placeholder height before lazy rendering
+    const firstPage = await doc.getPage(1);
+    if (gen !== BPG_PDF_STATE.renderGen) return;
+    const rot = ((firstPage.rotate || 0) + BPG_PDF_STATE.rotation) % 360;
+    const baseVp = firstPage.getViewport({ scale: 1, rotation: rot });
+    const cssWidth = computePageCssWidth(baseVp, viewportEl);
+    const estHeight = Math.round(baseVp.height * (cssWidth / baseVp.width));
+
+    const stack = document.createElement('div');
+    stack.className = 'bpg-pdf-pages-stack';
+    stack.id = 'pdfJsPagesMount';
+
+    for (let pageNum = 1; pageNum <= doc.numPages; pageNum++) {
+        const pageWrap = document.createElement('div');
+        pageWrap.className = 'bpg-pdf-page-shield';
+        pageWrap.dataset.pageNum = String(pageNum);
+        pageWrap.style.width = `${cssWidth}px`;
+        pageWrap.style.minHeight = `${estHeight}px`;
+        pageWrap.oncontextmenu = () => false;
+        pageWrap.ondragstart = () => false;
+
+        const loader = document.createElement('div');
+        loader.className = 'bpg-pdf-page-loader';
+        loader.innerHTML = `<i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i><span>Page ${pageNum}</span>`;
+
+        const shield = document.createElement('div');
+        shield.className = 'bpg-pdf-page-input-shield';
+        shield.oncontextmenu = (ev) => { ev.preventDefault(); return false; };
+        shield.ondragstart = (ev) => { ev.preventDefault(); return false; };
+
+        pageWrap.appendChild(loader);
+        pageWrap.appendChild(shield);
+        stack.appendChild(pageWrap);
+    }
+
+    viewportEl.innerHTML = '';
+    viewportEl.appendChild(stack);
+    updatePdfToolbarUi();
+
+    // Lazy-render visible pages + 2 buffer pages above/below
+    const renderWithBuffer = (centerPage) => {
+        const start = Math.max(1, centerPage - 1);
+        const end = Math.min(doc.numPages, centerPage + 2);
+        for (let p = start; p <= end; p++) {
+            const el = stack.querySelector(`.bpg-pdf-page-shield[data-page-num="${p}"]`);
+            if (el) renderSinglePdfPage(p, el, gen);
+        }
+    };
+
+    if ('IntersectionObserver' in window) {
+        BPG_PDF_STATE.observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const p = Number(entry.target.dataset.pageNum || 1);
+                    renderWithBuffer(p);
+                }
+            });
+        }, { root: viewportEl, rootMargin: '420px 0px' });
+
+        BPG_PDF_STATE.pageTrackObserver = new IntersectionObserver((entries) => {
+            let best = null;
+            entries.forEach(entry => {
+                if (entry.isIntersecting && (!best || entry.intersectionRatio > best.intersectionRatio)) {
+                    best = entry;
+                }
+            });
+            if (best) {
+                const p = Number(best.target.dataset.pageNum || 1);
+                if (p !== BPG_PDF_STATE.currentPage) {
+                    BPG_PDF_STATE.currentPage = p;
+                    updatePdfToolbarUi();
+                    reportPdfReadingHeartbeat(p);
+                }
+            }
+        }, { root: viewportEl, threshold: [0.35, 0.6] });
+
+        stack.querySelectorAll('.bpg-pdf-page-shield').forEach(el => {
+            BPG_PDF_STATE.observer.observe(el);
+            BPG_PDF_STATE.pageTrackObserver.observe(el);
+        });
+    } else {
+        renderWithBuffer(1);
+    }
+
+    renderWithBuffer(BPG_PDF_STATE.currentPage || 1);
+    reportPdfReadingHeartbeat(BPG_PDF_STATE.currentPage || 1);
+    bindPdfPinchZoom(viewportEl);
+}
+
+function bindPdfPinchZoom(viewportEl) {
+    if (!viewportEl || viewportEl.dataset.pinchBound === '1') return;
+    viewportEl.dataset.pinchBound = '1';
+    viewportEl.addEventListener('touchstart', (e) => {
+        if (e.touches && e.touches.length === 2) {
+            const dx = e.touches[0].clientX - e.touches[1].clientX;
+            const dy = e.touches[0].clientY - e.touches[1].clientY;
+            BPG_PDF_STATE.pinchDist = Math.hypot(dx, dy);
+            BPG_PDF_STATE.pinchZoom = BPG_PDF_STATE.zoom;
+        }
+    }, { passive: true });
+    viewportEl.addEventListener('touchend', (e) => {
+        if (BPG_PDF_STATE.pinchDist > 0 && (!e.touches || e.touches.length < 2)) {
+            BPG_PDF_STATE.pinchDist = 0;
+        }
+    }, { passive: true });
+    viewportEl.addEventListener('touchmove', (e) => {
+        if (e.touches && e.touches.length === 2 && BPG_PDF_STATE.pinchDist > 10) {
+            const dx = e.touches[0].clientX - e.touches[1].clientX;
+            const dy = e.touches[0].clientY - e.touches[1].clientY;
+            const dist = Math.hypot(dx, dy);
+            const next = Math.max(0.5, Math.min(2.5, Math.round((BPG_PDF_STATE.pinchZoom * (dist / BPG_PDF_STATE.pinchDist)) * 20) / 20));
+            if (Math.abs(next - BPG_PDF_STATE.zoom) >= 0.15) {
+                BPG_PDF_STATE.zoom = next;
+                const gen = ++BPG_PDF_STATE.renderGen;
+                rebuildPdfPageShells(gen);
+            }
+        }
+    }, { passive: true });
+}
+
+function retryActivePdfRender() {
+    if (typeof window.__BPG_PDF_RETRY_CB__ === 'function') {
+        window.__BPG_PDF_RETRY_CB__();
+    } else if (BPG_PDF_STATE.context?.pdf && BPG_PDF_STATE.context?.fileUrl) {
+        displayPdfInViewerModal(BPG_PDF_STATE.context.pdf, BPG_PDF_STATE.context.fileUrl, BPG_PDF_STATE.context);
+    }
+}
+
+function handlePdfPageInputKeydown(e) {
+    if (e.key === 'Enter') {
+        e.preventDefault();
+        jumpToPdfPageFromInput();
+        e.target.blur();
+    }
+}
+
+function jumpToPdfPageFromInput() {
+    const input = document.getElementById('pdfPageInput');
+    if (!input || !BPG_PDF_STATE.numPages) return;
+    const target = Math.max(1, Math.min(BPG_PDF_STATE.numPages, parseInt(input.value, 10) || 1));
+    input.value = String(target);
+    BPG_PDF_STATE.currentPage = target;
+    const el = document.querySelector(`#pdfJsPagesMount .bpg-pdf-page-shield[data-page-num="${target}"]`);
+    if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        renderSinglePdfPage(target, el, BPG_PDF_STATE.renderGen);
+    }
+    reportPdfReadingHeartbeat(target);
+}
+
+function pdfZoomIn() {
+    if (!BPG_PDF_STATE.doc) return;
+    BPG_PDF_STATE.zoom = Math.min(2.5, Math.round((BPG_PDF_STATE.zoom + 0.25) * 100) / 100);
+    const gen = ++BPG_PDF_STATE.renderGen;
+    rebuildPdfPageShells(gen);
+}
+
+function pdfZoomOut() {
+    if (!BPG_PDF_STATE.doc) return;
+    BPG_PDF_STATE.zoom = Math.max(0.5, Math.round((BPG_PDF_STATE.zoom - 0.25) * 100) / 100);
+    const gen = ++BPG_PDF_STATE.renderGen;
+    rebuildPdfPageShells(gen);
+}
+
+function pdfToggleFitMode() {
+    if (!BPG_PDF_STATE.doc) return;
+    BPG_PDF_STATE.fitMode = BPG_PDF_STATE.fitMode === 'width' ? 'page' : 'width';
+    BPG_PDF_STATE.zoom = 1.0;
+    const gen = ++BPG_PDF_STATE.renderGen;
+    rebuildPdfPageShells(gen);
+}
+
+function pdfRotateCw() {
+    if (!BPG_PDF_STATE.doc) return;
+    BPG_PDF_STATE.rotation = (BPG_PDF_STATE.rotation + 90) % 360;
+    const gen = ++BPG_PDF_STATE.renderGen;
+    rebuildPdfPageShells(gen);
+}
+
+function pdfToggleFullscreen() {
+    const shell = document.getElementById('pdfReaderShell');
+    if (!shell) return;
+    if (!document.fullscreenElement) {
+        (shell.requestFullscreen || shell.webkitRequestFullscreen || (() => {})).call(shell);
+    } else {
+        (document.exitFullscreen || document.webkitExitFullscreen || (() => {})).call(document);
+    }
+    setTimeout(updatePdfToolbarUi, 120);
+}
+
+async function switchPdfViewerSlot(slotKey) {
+    const ctx = BPG_PDF_STATE.context;
+    if (!ctx || !ctx.slotMap) return;
+    ctx.activeSlot = slotKey;
+    updatePdfSlotTabsUi();
+    const targetPdf = ctx.slotMap[slotKey];
+    const titleEl = document.getElementById('pdfModalTitle');
+    const slotLabel = getPdfSlotLabel(slotKey);
+    const docHeading = ctx.subTopicTitle ? `${ctx.subTopicTitle} · ${slotLabel}` : (targetPdf?.title || slotLabel);
+    if (titleEl) titleEl.textContent = docHeading;
+
+    if (!targetPdf) {
+        cleanupPdfObservers();
+        BPG_PDF_STATE.doc = null;
+        BPG_PDF_STATE.numPages = 0;
+        const bodyEl = document.getElementById('pdfModalBody');
+        const ctrlEl = document.getElementById('pdfToolbarControls');
+        if (ctrlEl) ctrlEl.style.visibility = 'hidden';
+        if (bodyEl) {
+            bodyEl.innerHTML = `
+                <div class="bpg-pdf-coming-soon">
+                    <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                    <h4>${escapeHtml(slotLabel)} &mdash; Coming Soon</h4>
+                    <p>BPG Sir has not uploaded the <strong>${escapeHtml(slotLabel)}</strong> PDF for <strong>${escapeHtml(ctx.subTopicTitle || 'this sub-topic')}</strong> yet. Switch to another tab above to keep studying.</p>
+                </div>
+            `;
+        }
+        return;
+    }
+
+    await openLessonPdf(ctx.classKey, ctx.lessonId, targetPdf.id, docHeading, ctx.subjectId, ctx);
+}
+
+async function openSubTopicSlotPdf(classKey, subjectId, lessonId, subTopicId, slotKey, pdfId, pdfTitle) {
+    const subject = getActiveSubjectForClass(classKey);
+    const lesson = (subject?.lessons || []).find(l => l.id === lessonId);
+    const subTopic = (lesson?.subTopics || []).find(st => st.id === subTopicId);
+    const slotMap = buildSubTopicSlotMap(lesson?.pdfs || [], subTopicId);
+    const ctx = {
+        mode: 'lesson',
+        classKey,
+        subjectId,
+        lessonId,
+        lessonTitle: lesson ? `${lesson.code || ''} ${lesson.title || ''}`.trim() : '',
+        subTopicId,
+        subTopicTitle: subTopic?.title || '',
+        activeSlot: slotKey,
+        slotMap
+    };
+    BPG_PDF_STATE.context = ctx;
+    if (!pdfId || !slotMap[slotKey]) {
+        const badgeEl = document.getElementById('pdfModalBadge');
+        if (badgeEl) {
+            badgeEl.className = 'bpg-pdf-status-badge badge-readonly';
+            badgeEl.innerHTML = '<i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Read-Only';
+        }
+        document.getElementById('pdfViewerModal')?.classList.add('open');
+        await switchPdfViewerSlot(slotKey);
+        return;
+    }
+    await openLessonPdf(classKey, lessonId, pdfId, pdfTitle, subjectId, ctx);
 }
 
 function ensureWorkspaceBlurOverlay() {
@@ -750,7 +1206,7 @@ function dismissScreenshotBlurShield() {
     if (wsOv) wsOv.style.display = 'none';
 }
 
-function displayPdfInViewerModal(pdf, fileUrl) {
+function displayPdfInViewerModal(pdf, fileUrl, contextOverride = null) {
     let pdfBytes = null;
     if (fileUrl.startsWith('data:application/pdf;base64,')) {
         const b64 = fileUrl.slice('data:application/pdf;base64,'.length);
@@ -763,42 +1219,75 @@ function displayPdfInViewerModal(pdf, fileUrl) {
     const titleEl = document.getElementById('pdfModalTitle');
     const bodyEl = document.getElementById('pdfModalBody');
     const wmChipEl = document.getElementById('pdfModalWatermarkId');
+    const driftEl = document.getElementById('pdfDriftingBadge');
+    const ctrlEl = document.getElementById('pdfToolbarControls');
 
     dismissScreenshotBlurShield();
-    if (badgeEl) badgeEl.innerHTML = '<i class="fa-solid fa-shield-halved"></i> Read-Only PDF';
-    if (titleEl) titleEl.textContent = pdf.title || pdf.fileName || 'Lesson PDF';
+    if (badgeEl) {
+        badgeEl.className = 'bpg-pdf-status-badge badge-readonly';
+        badgeEl.innerHTML = '<i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Read-Only';
+    }
+    if (ctrlEl) ctrlEl.style.visibility = 'visible';
+
+    BPG_PDF_STATE.zoom = 1.0;
+    BPG_PDF_STATE.fitMode = 'width';
+    BPG_PDF_STATE.rotation = 0;
+    BPG_PDF_STATE.currentPage = 1;
+    if (contextOverride) {
+        BPG_PDF_STATE.context = Object.assign({}, contextOverride, { pdf, fileUrl });
+    } else {
+        BPG_PDF_STATE.context = Object.assign({}, BPG_PDF_STATE.context || {}, { pdf, fileUrl });
+    }
+
+    const slotLabel = BPG_PDF_STATE.context?.slotMap ? getPdfSlotLabel(BPG_PDF_STATE.context.activeSlot || getPdfSlotKey(pdf)) : '';
+    const displayTitle = BPG_PDF_STATE.context?.subTopicTitle && slotLabel
+        ? `${BPG_PDF_STATE.context.subTopicTitle} · ${slotLabel}`
+        : (pdf.title || pdf.fileName || 'Lesson PDF');
+    if (titleEl) titleEl.textContent = displayTitle;
     if (wmChipEl) wmChipEl.textContent = typeof getMaskedStudentWatermarkId === 'function' ? getMaskedStudentWatermarkId() : '';
+    if (driftEl) driftEl.textContent = getFullDynamicWatermarkText();
+
+    updatePdfSlotTabsUi();
+    updatePdfToolbarUi();
+    ensureDriftingWatermarkLoop();
+    document.getElementById('pdfViewerModal')?.classList.add('open');
 
     if (bodyEl) {
-        bodyEl.innerHTML = `<div id="pdfJsPagesMount" style="padding:4px; text-align:center; color:var(--text-secondary);">Loading protected PDF pages...</div>`;
-        const mount = document.getElementById('pdfJsPagesMount');
-        renderPdfPagesIntoContainer(pdfBytes || fileUrl, mount).then(ok => {
-            if (!ok && mount) {
-                mount.innerHTML = `<div style="padding:32px 16px; text-align:center; color:var(--text-secondary);">Unable to render this PDF in protected mode.</div>`;
-            }
-        });
+        renderPdfPagesIntoContainer(pdfBytes || fileUrl, bodyEl, () => displayPdfInViewerModal(pdf, fileUrl, BPG_PDF_STATE.context));
     }
-
-    document.getElementById('pdfViewerModal')?.classList.add('open');
 }
 
-async function openLessonPdf(classKey, lessonId, pdfId, pdfTitle, subjectId = 'mathematics') {
+async function openLessonPdf(classKey, lessonId, pdfId, pdfTitle, subjectId = 'mathematics', existingCtx = null) {
     if (typeof ensureProtectedContentNoticeAccepted === 'function' && typeof hasAcceptedProtectedContentRule === 'function' && !hasAcceptedProtectedContentRule()) {
-        ensureProtectedContentNoticeAccepted(() => openLessonPdf(classKey, lessonId, pdfId, pdfTitle, subjectId));
+        ensureProtectedContentNoticeAccepted(() => openLessonPdf(classKey, lessonId, pdfId, pdfTitle, subjectId, existingCtx));
         return;
     }
-    // 1. Check if authorized PDF fileUrl is already available in local state
-    const localPdf = findLocalLessonPdf(classKey, subjectId, lessonId, pdfId);
-    if (localPdf && !localPdf.restricted && localPdf.fileUrl) {
-        displayPdfInViewerModal(localPdf, String(localPdf.fileUrl));
-        return;
+
+    let ctx = existingCtx;
+    if (!ctx) {
+        const subject = getActiveSubjectForClass(classKey);
+        const lesson = (subject?.lessons || []).find(l => l.id === lessonId);
+        const localHit = (lesson?.pdfs || []).find(p => String(p.id) === String(pdfId));
+        const stId = localHit?.subTopicId || '';
+        const slotMap = stId ? buildSubTopicSlotMap(lesson?.pdfs || [], stId) : null;
+        ctx = {
+            mode: 'lesson',
+            classKey,
+            subjectId,
+            lessonId,
+            lessonTitle: lesson ? `${lesson.code || ''} ${lesson.title || ''}`.trim() : '',
+            subTopicId: stId,
+            subTopicTitle: localHit?.subTopicTitle || '',
+            activeSlot: localHit ? getPdfSlotKey(localHit) : 'concept',
+            slotMap
+        };
     }
 
     const authHeaders = typeof getStudentAuthHeaders === 'function' ? getStudentAuthHeaders() : {};
     const url = `/api/content-access?classKey=${encodeURIComponent(classKey)}&itemType=lesson-pdf&subjectId=${encodeURIComponent(subjectId)}&lessonId=${encodeURIComponent(lessonId)}&pdfId=${encodeURIComponent(pdfId)}&_t=${Date.now()}`;
 
     try {
-        const res = await fetch(url, { cache: 'no-store', headers: authHeaders });
+        const res = await fetch(url, { cache: 'no-store', credentials: 'same-origin', headers: authHeaders });
         const payload = await res.json();
 
         if (res.status === 401) {
@@ -812,16 +1301,21 @@ async function openLessonPdf(classKey, lessonId, pdfId, pdfTitle, subjectId = 'm
             return;
         }
 
-        if (res.status === 403 && payload.code === 'PLAN_REQUIRED') {
+        if (res.status === 403 && (payload.code === 'PLAN_REQUIRED' || payload.code === 'IOE_REQUIRES_TOPPER')) {
             const reqPlan = payload.requiredPlan || 'gold';
             const title = payload.itemTitle || pdfTitle || 'Lesson PDF';
-            document.getElementById('pdfModalBadge').textContent = `${typeof formatPlanLabel === 'function' ? formatPlanLabel(reqPlan) : reqPlan} Plan Required`;
-            document.getElementById('pdfModalTitle').textContent = title;
+            const badgeEl = document.getElementById('pdfModalBadge');
+            if (badgeEl) {
+                badgeEl.className = 'bpg-pdf-status-badge badge-locked';
+                badgeEl.innerHTML = `<i class="fa-solid fa-lock" aria-hidden="true"></i> ${escapeHtml(typeof formatPlanLabel === 'function' ? formatPlanLabel(reqPlan) : reqPlan)} Required`;
+            }
+            const titleEl = document.getElementById('pdfModalTitle');
+            if (titleEl) titleEl.textContent = title;
+            const ctrlEl = document.getElementById('pdfToolbarControls');
+            if (ctrlEl) ctrlEl.style.visibility = 'hidden';
+            BPG_PDF_STATE.context = ctx;
+            updatePdfSlotTabsUi();
             renderLevelUpCard(document.getElementById('pdfModalBody'), reqPlan, title);
-            const dlBtn = document.getElementById('pdfModalDownloadBtn');
-            if (dlBtn) dlBtn.style.display = 'none';
-            const newTabBtn = document.getElementById('pdfModalNewTabBtn');
-            if (newTabBtn) newTabBtn.style.display = 'none';
             document.getElementById('pdfViewerModal')?.classList.add('open');
             return;
         }
@@ -838,8 +1332,55 @@ async function openLessonPdf(classKey, lessonId, pdfId, pdfTitle, subjectId = 'm
             return;
         }
 
-        displayPdfInViewerModal(pdf, fileUrl);
+        displayPdfInViewerModal(pdf, fileUrl, ctx);
     } catch (err) {
+        showToast('Unable to open PDF right now.');
+    }
+}
+
+async function openOthersPdf(kind, pdfId, title) {
+    if (typeof ensureProtectedContentNoticeAccepted === 'function' && typeof hasAcceptedProtectedContentRule === 'function' && !hasAcceptedProtectedContentRule()) {
+        ensureProtectedContentNoticeAccepted(() => openOthersPdf(kind, pdfId, title));
+        return;
+    }
+    const itemType = kind === 'olympiad' ? 'olympiad-pdf' : 'question-bank-pdf';
+    const ctx = { mode: kind, slotMap: null };
+    try {
+        const authHeaders = typeof getStudentAuthHeaders === 'function' ? getStudentAuthHeaders() : {};
+        const res = await fetch(`/api/content-access?itemType=${encodeURIComponent(itemType)}&pdfId=${encodeURIComponent(pdfId)}&_t=${Date.now()}`, {
+            cache: 'no-store',
+            credentials: 'same-origin',
+            headers: authHeaders
+        });
+        const payload = await res.json();
+        if (res.status === 401) {
+            showToast(payload.error || 'Please sign in to view this PDF.');
+            if (typeof openAuthModal === 'function') openAuthModal('signin');
+            return;
+        }
+        if (res.status === 403 && (payload.code === 'PLAN_REQUIRED' || payload.code === 'IOE_REQUIRES_TOPPER')) {
+            const reqPlan = payload.requiredPlan || 'gold';
+            const badgeEl = document.getElementById('pdfModalBadge');
+            if (badgeEl) {
+                badgeEl.className = 'bpg-pdf-status-badge badge-locked';
+                badgeEl.innerHTML = `<i class="fa-solid fa-lock" aria-hidden="true"></i> ${escapeHtml(typeof formatPlanLabel === 'function' ? formatPlanLabel(reqPlan) : reqPlan)} Required`;
+            }
+            const titleEl = document.getElementById('pdfModalTitle');
+            if (titleEl) titleEl.textContent = title || 'Protected PDF';
+            const ctrlEl = document.getElementById('pdfToolbarControls');
+            if (ctrlEl) ctrlEl.style.visibility = 'hidden';
+            BPG_PDF_STATE.context = ctx;
+            updatePdfSlotTabsUi();
+            renderLevelUpCard(document.getElementById('pdfModalBody'), reqPlan, title || 'Protected PDF');
+            document.getElementById('pdfViewerModal')?.classList.add('open');
+            return;
+        }
+        if (!res.ok || !payload.ok || !payload.item?.fileUrl) {
+            showToast(payload.error || 'PDF is not available yet.');
+            return;
+        }
+        displayPdfInViewerModal(payload.item, String(payload.item.fileUrl), ctx);
+    } catch (e) {
         showToast('Unable to open PDF right now.');
     }
 }
@@ -914,11 +1455,35 @@ function closeVideoPlayerModal() {
 }
 
 function closePdfViewerModal() {
+    cleanupPdfObservers();
+    BPG_PDF_STATE.renderGen++;
+    BPG_PDF_STATE.doc = null;
     dismissScreenshotBlurShield();
+    if (document.fullscreenElement) {
+        try { (document.exitFullscreen || document.webkitExitFullscreen || (() => {})).call(document); } catch (e) {}
+    }
     const bodyEl = document.getElementById('pdfModalBody');
     if (bodyEl) bodyEl.innerHTML = '';
     document.getElementById('pdfViewerModal')?.classList.remove('open');
 }
+
+// Native Capacitor / Android FLAG_SECURE & iOS UIScreen.isCaptured protection bridge
+(function initNativeCaptureProtectionBridge() {
+    try {
+        const cap = window.Capacitor;
+        const privacyPlugin = cap?.Plugins?.PrivacyScreen || cap?.Plugins?.ScreenProtection || window.BPGNativeShield;
+        if (privacyPlugin && typeof privacyPlugin.enable === 'function') {
+            privacyPlugin.enable().catch(() => {});
+        }
+        window.addEventListener('bpg:nativeScreenCaptured', (ev) => {
+            if (ev?.detail?.captured) {
+                activateScreenshotBlurShield('Screen recording detected on device.');
+            } else {
+                dismissScreenshotBlurShield();
+            }
+        });
+    } catch (e) {}
+})();
 
 function isProtectedViewOpen() {
     const pdfOpen = document.getElementById('pdfViewerModal')?.classList.contains('open');
@@ -1601,4 +2166,110 @@ function showToast(message) {
 
 function escapeHtml(str) {
     return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+/* --------------------------------------------------------------------------
+   OTHERS -> OLYMPIAD QUESTIONS & QUESTION BANK RENDERERS
+   -------------------------------------------------------------------------- */
+function renderOlympiadView() {
+    const mount = document.getElementById('olympiadGridMount');
+    if (!mount) return;
+    const all = Array.isArray(ACADEMY_STATE.olympiadQuestions) ? ACADEMY_STATE.olympiadQuestions : [];
+    const topicSel = document.getElementById('olympiadTopicFilter');
+    const diffSel = document.getElementById('olympiadDiffFilter');
+
+    if (topicSel) {
+        const cur = topicSel.value || 'all';
+        const topics = Array.from(new Set(all.map(o => o.topic).filter(Boolean))).sort();
+        topicSel.innerHTML = `<option value="all">All Topics</option>` + topics.map(t => `<option value="${escapeHtml(t)}" ${t === cur ? 'selected' : ''}>${escapeHtml(t)}</option>`).join('');
+    }
+    const selTopic = topicSel?.value || 'all';
+    const selDiff = diffSel?.value || 'all';
+
+    const list = all.filter(o => {
+        if (selTopic !== 'all' && o.topic !== selTopic) return false;
+        if (selDiff !== 'all' && o.difficulty !== selDiff) return false;
+        return true;
+    });
+
+    if (list.length === 0) {
+        mount.innerHTML = `<div class="lesson-empty-pdfs" style="grid-column:1/-1;"><i class="fa-solid fa-medal" style="font-size:1.8rem; margin-bottom:8px; opacity:0.5;" aria-hidden="true"></i><p>No Olympiad problem sets uploaded yet. Check back soon!</p></div>`;
+        return;
+    }
+
+    mount.innerHTML = list.map(o => {
+        const safeId = escapeHtml(o.id);
+        const safeTitle = escapeHtml(o.title || 'Olympiad Problem Set');
+        const jsTitle = safeTitle.replace(/'/g, "\\'");
+        const planLbl = typeof formatPlanLabel === 'function' ? formatPlanLabel(o.minPlan || 'free') : (o.minPlan || 'Free');
+        return `
+            <article class="others-pdf-card ${o.restricted ? 'is-restricted-item' : ''}">
+                <div class="others-card-meta">
+                    <span class="others-pill">${escapeHtml(o.topic || 'Mathematics')}</span>
+                    <span class="others-pill diff">${escapeHtml(o.difficulty || 'Medium')}</span>
+                    <span class="others-pill plan">${escapeHtml(planLbl)}</span>
+                </div>
+                <h3 class="others-card-title">${safeTitle}</h3>
+                ${o.description ? `<p class="others-card-desc">${escapeHtml(o.description)}</p>` : ''}
+                <div class="others-card-foot">
+                    <button type="button" class="btn btn-primary" onclick="openOthersPdf('olympiad', '${safeId}', '${jsTitle}')" style="width:100%; justify-content:center; padding:9px 14px; font-size:0.84rem;">
+                        <i class="fa-solid ${o.restricted ? 'fa-lock' : 'fa-file-pdf'}" aria-hidden="true"></i>
+                        ${o.restricted ? `Unlock with ${escapeHtml(planLbl)}` : 'Open Protected PDF'}
+                    </button>
+                </div>
+            </article>
+        `;
+    }).join('');
+}
+
+function renderQuestionBankView() {
+    const mount = document.getElementById('questionBankGridMount');
+    if (!mount) return;
+    const all = Array.isArray(ACADEMY_STATE.questionBank) ? ACADEMY_STATE.questionBank : [];
+    const classSel = document.getElementById('qbankClassFilter');
+    const yearSel = document.getElementById('qbankYearFilter');
+
+    if (yearSel) {
+        const cur = yearSel.value || 'all';
+        const years = Array.from(new Set(all.map(q => q.year).filter(Boolean))).sort().reverse();
+        yearSel.innerHTML = `<option value="all">All Years</option>` + years.map(y => `<option value="${escapeHtml(y)}" ${y === cur ? 'selected' : ''}>${escapeHtml(y)}</option>`).join('');
+    }
+    const selClass = classSel?.value || 'all';
+    const selYear = yearSel?.value || 'all';
+
+    const list = all.filter(q => {
+        if (selClass !== 'all' && q.classKey !== selClass && q.classKey !== 'all') return false;
+        if (selYear !== 'all' && q.year !== selYear) return false;
+        return true;
+    });
+
+    if (list.length === 0) {
+        mount.innerHTML = `<div class="lesson-empty-pdfs" style="grid-column:1/-1;"><i class="fa-solid fa-file-lines" style="font-size:1.8rem; margin-bottom:8px; opacity:0.5;" aria-hidden="true"></i><p>No Question Bank papers match this filter yet.</p></div>`;
+        return;
+    }
+
+    const clsLabels = { 'class-12': 'Class 12', 'class-11': 'Class 11', 'after-12': 'IOE', all: 'All Classes' };
+    mount.innerHTML = list.map(q => {
+        const safeId = escapeHtml(q.id);
+        const safeTitle = escapeHtml(q.title || 'Model Question Paper');
+        const jsTitle = safeTitle.replace(/'/g, "\\'");
+        const planLbl = typeof formatPlanLabel === 'function' ? formatPlanLabel(q.minPlan || 'free') : (q.minPlan || 'Free');
+        return `
+            <article class="others-pdf-card ${q.restricted ? 'is-restricted-item' : ''}">
+                <div class="others-card-meta">
+                    <span class="others-pill">${escapeHtml(clsLabels[q.classKey] || q.classKey || 'Class 12')}</span>
+                    <span class="others-pill diff">${escapeHtml(q.year || '2082')}</span>
+                    <span class="others-pill plan">${escapeHtml(q.examType || 'NEB Board Paper')}</span>
+                </div>
+                <h3 class="others-card-title">${safeTitle}</h3>
+                ${q.description ? `<p class="others-card-desc">${escapeHtml(q.description)}</p>` : ''}
+                <div class="others-card-foot">
+                    <button type="button" class="btn btn-primary" onclick="openOthersPdf('question-bank', '${safeId}', '${jsTitle}')" style="width:100%; justify-content:center; padding:9px 14px; font-size:0.84rem;">
+                        <i class="fa-solid ${q.restricted ? 'fa-lock' : 'fa-file-pdf'}" aria-hidden="true"></i>
+                        ${q.restricted ? `Unlock with ${escapeHtml(planLbl)}` : 'Open Protected PDF'}
+                    </button>
+                </div>
+            </article>
+        `;
+    }).join('');
 }

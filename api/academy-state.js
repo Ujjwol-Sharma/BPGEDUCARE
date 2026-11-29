@@ -41,7 +41,7 @@ function deepMergeState(currentData, payload) {
 
     if (payload.plansConfig && typeof payload.plansConfig === 'object') {
         updated.plansConfig = Object.assign({}, currentData.plansConfig || {});
-        ['free', 'gold', 'diamond'].forEach(pid => {
+        ['free', 'note', 'gold', 'diamond'].forEach(pid => {
             if (payload.plansConfig[pid]) {
                 updated.plansConfig[pid] = Object.assign(
                     {},
@@ -79,6 +79,14 @@ function deepMergeState(currentData, payload) {
 
     if (Array.isArray(payload.posts)) {
         updated.posts = payload.posts;
+    }
+
+    if (Array.isArray(payload.olympiadQuestions)) {
+        updated.olympiadQuestions = payload.olympiadQuestions;
+    }
+
+    if (Array.isArray(payload.questionBank)) {
+        updated.questionBank = payload.questionBank;
     }
 
     if (Array.isArray(payload.chatbotFaqs)) {
