@@ -1,6 +1,6 @@
 {
-  "revision": 817,
-  "lastUpdated": "2026-11-29T07:45:25.091Z",
+  "revision": 818,
+  "lastUpdated": "2026-11-29T07:52:21.026Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1795938741026_zz4j",
+      "timestamp": "2026-11-29T07:52:21.026Z",
+      "userId": "usr_5178d1460698",
+      "email": "jasminegrg84@gmail.com",
+      "actor": "Jasmine Gurung (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1795937459233_frgd",
       "timestamp": "2026-11-29T07:30:59.233Z",
@@ -979,18 +988,58 @@
       "actor": "Ganesh Sharma (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795709384646_nxsh",
-      "timestamp": "2026-11-26T16:09:44.646Z",
-      "userId": "usr_10821c34fe1c",
-      "email": "brandedexpress777@gmail.com",
-      "actor": "Brandedexpress (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_5178d1460698",
+      "name": "Jasmine Gurung",
+      "username": "jasmine07",
+      "email": "jasminegrg84@gmail.com",
+      "canonicalEmail": "jasminegrg84@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-29T07:52:20.966Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$370b8edbdd4ef2e3e0c8641a6f9150c2$f714d2cb7a1cc42b5e1270bbc62937e66a2c4acd402442896d6ae26f455e535678adb31da126e8294768f0b3d6c1e8ef5854c79eeab208ac5fb306dbc34fcf9e",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-29T07:52:20.966Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_c47dcf95403e4120b687b963",
+      "lastLoginAt": "2026-11-29T07:52:20.966Z",
+      "lastActiveAt": "2026-11-29T07:52:20.966Z",
+      "currentSection": "",
+      "deviceInfo": "Edge on Windows",
+      "ipAddress": "27.34.72.246",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-29",
+      "updatedAt": "2026-11-29T07:52:21.026Z",
+      "lastModifiedBy": "Jasmine Gurung (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1795938741026_gz1w",
+          "timestamp": "2026-11-29T07:52:21.026Z",
+          "actor": "Jasmine Gurung (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_063d27744daf",
       "name": "Rusna Karki",
