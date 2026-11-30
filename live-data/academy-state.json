@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:57:44.821Z",
+  "lastUpdated": "2026-11-30T05:58:15.520Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1054,7 +1054,12 @@
               "title": "Computational Methods or Mechanics",
               "hours": "",
               "marks": "",
-              "subTopics": [],
+              "subTopics": [
+                {
+                  "id": "sub_1796018296680_1",
+                  "title": "7.1  Numerical Computation"
+                }
+              ],
               "pdfs": [],
               "videos": []
             }
@@ -3635,7 +3640,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 358,
+  "revision": 359,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
