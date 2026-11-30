@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:44:17.900Z",
+  "lastUpdated": "2026-11-30T05:44:43.182Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -953,6 +953,10 @@
                 {
                   "id": "sub_1796017459108_1",
                   "title": "1.1 Straight line"
+                },
+                {
+                  "id": "sub_1796017484374_2",
+                  "title": "1.2 Pair of straight lines"
                 }
               ],
               "pdfs": [],
@@ -3574,7 +3578,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 329,
+  "revision": 330,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
