@@ -3652,7 +3652,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 365,
+  "revision": 366,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
@@ -3674,6 +3674,15 @@
   "questionBank": [],
   "explicitSafeDelete": true,
   "adminAuditLog": [
+    {
+      "id": "saud_1796046821066_1f2309",
+      "timestamp": "2026-11-30T13:53:41.066Z",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "userId": "usr_0a03684c1307",
+      "email": "anmol.adh8@gmail.com",
+      "details": "Live alert to @adhx.8: \"Notice from BPG EDUCARE Admin\" — Enjoy Reading and Understanding !"
+    },
     {
       "id": "saud_1796043055978_1ad3cd",
       "timestamp": "2026-11-30T12:50:55.978Z",

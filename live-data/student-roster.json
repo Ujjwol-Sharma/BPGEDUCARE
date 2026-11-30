@@ -1,6 +1,6 @@
 {
-  "revision": 1350,
-  "lastUpdated": "2026-11-30T13:50:17.225Z",
+  "revision": 1351,
+  "lastUpdated": "2026-11-30T13:53:41.067Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -106,6 +106,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796046821067_bs6l",
+      "timestamp": "2026-11-30T13:53:41.067Z",
+      "userId": "usr_0a03684c1307",
+      "email": "anmol.adh8@gmail.com",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "details": "Live alert to @adhx.8: \"Notice from BPG EDUCARE Admin\" — Enjoy Reading and Understanding !"
+    },
     {
       "id": "raud_1796046475341_qu52",
       "timestamp": "2026-11-30T13:47:55.341Z",
@@ -996,15 +1005,6 @@
       "actor": "subarna acharya (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795778997060_gd01",
-      "timestamp": "2026-11-27T11:29:57.060Z",
-      "userId": "usr_048bdacd393a",
-      "email": "giriaryan2525@gmail.com",
-      "actor": "Aryan Giri (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
@@ -1038,14 +1038,22 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_282f009c52f3c3ec8dfd4392",
       "lastLoginAt": "2026-11-30T13:47:55.284Z",
-      "lastActiveAt": "2026-11-30T13:50:15.199Z",
+      "lastActiveAt": "2026-11-30T13:52:59.604Z",
       "onlineSinceAt": "2026-11-30T13:48:00.147Z",
       "currentView": "IOE (Entrance Prep) Mathematics · live",
       "currentDetail": "",
       "currentSection": "IOE (Entrance Prep) Mathematics · live",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
-      "pendingAlerts": [],
+      "pendingAlerts": [
+        {
+          "id": "alrt_1796046821066_5a47",
+          "title": "Notice from BPG EDUCARE Admin",
+          "message": "Enjoy Reading and Understanding !",
+          "from": "BPG EDUCARE Super Admin",
+          "createdAt": "2026-11-30T13:53:41.066Z"
+        }
+      ],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
@@ -1120,9 +1128,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-30",
-      "updatedAt": "2026-11-30T13:47:55.341Z",
-      "lastModifiedBy": "Anmol Adhikari (Email OTP Sign-Up)",
+      "updatedAt": "2026-11-30T13:53:41.066Z",
+      "lastModifiedBy": "Super Admin",
       "auditLog": [
+        {
+          "id": "aud_1796046821066_la53",
+          "timestamp": "2026-11-30T13:53:41.066Z",
+          "actor": "Super Admin",
+          "action": "SEND_LIVE_ALERT",
+          "details": "Notice from BPG EDUCARE Admin: Enjoy Reading and Understanding !"
+        },
         {
           "id": "aud_1796046475341_z9qp",
           "timestamp": "2026-11-30T13:47:55.341Z",
@@ -7202,7 +7217,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-30T13:49:41.056Z",
+      "lastActiveAt": "2026-11-30T13:53:41.049Z",
       "onlineSinceAt": "2026-11-30T13:38:41.366Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
@@ -7216,6 +7231,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.224",
       "activityLog": [
+        {
+          "at": "2026-11-30T13:51:25.219Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.224"
+        },
         {
           "at": "2026-11-30T13:23:26.326Z",
           "type": "tab_visibility",
@@ -7726,13 +7750,6 @@
           "at": "2026-11-29T16:50:27.213Z",
           "type": "pdf_page",
           "section": "Viewing Unit 01 Algebra → 1.2 Binomial Theorem (Concept PDF) · Page 1/8",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:50:22.586Z",
-          "type": "pdf_view",
-          "section": "Viewing Unit 01 Algebra → 1.2 Binomial Theorem (Concept PDF)",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
