@@ -1,6 +1,6 @@
 {
-  "revision": 1353,
-  "lastUpdated": "2026-11-30T15:26:02.891Z",
+  "revision": 1354,
+  "lastUpdated": "2026-11-30T15:27:44.791Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -106,6 +106,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796052464791_z1vd",
+      "timestamp": "2026-11-30T15:27:44.791Z",
+      "userId": "usr_c4bcf7771dc5",
+      "email": "icchhasubedi15@gmail.com",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "details": "Live alert to @icchha_01: \"Notice from BPG EDUCARE Admin\" — Enjoy Learning with us !"
+    },
     {
       "id": "raud_1796052362890_rr74",
       "timestamp": "2026-11-30T15:26:02.890Z",
@@ -996,15 +1005,6 @@
       "actor": "Saugat LC (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795788510864_rban",
-      "timestamp": "2026-11-27T14:08:30.864Z",
-      "userId": "usr_1b558269b9fa",
-      "email": "thapaparibesh01@gmail.com",
-      "actor": "Paribesh Thapa (Google Sign-In)",
-      "action": "GOOGLE_SIGN_IN",
-      "details": "Signed in with Google (Class 12 · FREE)"
     }
   ],
   "accounts": [
@@ -1038,25 +1038,59 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_bcda612373d017a72b255100",
       "lastLoginAt": "2026-11-30T15:26:02.831Z",
-      "lastActiveAt": "2026-11-30T15:26:02.831Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-11-30T15:27:30.575Z",
+      "onlineSinceAt": "2026-11-30T15:27:15.039Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "",
-      "isActiveTab": true,
+      "currentSection": "Grade XII Mathematics · notes",
+      "isActiveTab": false,
       "suspensionReason": "",
-      "pendingAlerts": [],
+      "pendingAlerts": [
+        {
+          "id": "alrt_1796052464790_e818",
+          "title": "Notice from BPG EDUCARE Admin",
+          "message": "Enjoy Learning with us !",
+          "from": "BPG EDUCARE Super Admin",
+          "createdAt": "2026-11-30T15:27:44.790Z"
+        }
+      ],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.73.25",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-11-30T15:27:30.575Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.25"
+        },
+        {
+          "at": "2026-11-30T15:27:15.039Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.25"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-30",
-      "updatedAt": "2026-11-30T15:26:02.890Z",
-      "lastModifiedBy": "Icchha subedi (Email OTP Sign-Up)",
+      "updatedAt": "2026-11-30T15:27:44.790Z",
+      "lastModifiedBy": "Super Admin",
       "auditLog": [
+        {
+          "id": "aud_1796052464790_sb2z",
+          "timestamp": "2026-11-30T15:27:44.790Z",
+          "actor": "Super Admin",
+          "action": "SEND_LIVE_ALERT",
+          "details": "Notice from BPG EDUCARE Admin: Enjoy Learning with us !"
+        },
         {
           "id": "aud_1796052362890_6tle",
           "timestamp": "2026-11-30T15:26:02.890Z",
@@ -7267,7 +7301,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-30T15:25:41.071Z",
+      "lastActiveAt": "2026-11-30T15:27:40.985Z",
       "onlineSinceAt": "2026-11-30T15:22:24.213Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
