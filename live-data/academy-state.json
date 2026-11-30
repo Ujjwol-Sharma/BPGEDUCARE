@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:43:59.670Z",
+  "lastUpdated": "2026-11-30T05:44:17.900Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -949,7 +949,12 @@
               "title": "Analytic Geometry",
               "hours": "15 hrs",
               "marks": "9Marks",
-              "subTopics": [],
+              "subTopics": [
+                {
+                  "id": "sub_1796017459108_1",
+                  "title": "1.1 Straight line"
+                }
+              ],
               "pdfs": [],
               "videos": []
             },
@@ -3569,7 +3574,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 328,
+  "revision": 329,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
