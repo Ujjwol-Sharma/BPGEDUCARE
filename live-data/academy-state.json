@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:56:09.155Z",
+  "lastUpdated": "2026-11-30T05:56:23.671Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -586,7 +586,7 @@
           "weightage": "1 Short (5M) + 1 MCQ (1M)"
         },
         {
-          "code": "Unit 05",
+          "code": "Unit 04",
           "name": "Vectors",
           "hours": "9 hrs",
           "marks": "6 Marks",
@@ -982,7 +982,7 @@
             },
             {
               "id": "class-11-math-l5",
-              "code": "Unit 05",
+              "code": "Unit 04",
               "title": "Vectors",
               "hours": "9 hrs",
               "marks": "6 Marks",
@@ -3635,7 +3635,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 354,
+  "revision": 355,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
