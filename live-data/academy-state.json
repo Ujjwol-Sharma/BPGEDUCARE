@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:42:59.876Z",
+  "lastUpdated": "2026-11-30T05:43:38.173Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -934,6 +934,10 @@
                 {
                   "id": "sub_1796017381072_1",
                   "title": "1.1 Inverse Circular functions"
+                },
+                {
+                  "id": "sub_1796017419354_2",
+                  "title": "Trigonometric Equations and General Values"
                 }
               ],
               "pdfs": [],
@@ -3565,7 +3569,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 325,
+  "revision": 326,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
