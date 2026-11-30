@@ -3652,7 +3652,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 364,
+  "revision": 365,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
@@ -3674,6 +3674,15 @@
   "questionBank": [],
   "explicitSafeDelete": true,
   "adminAuditLog": [
+    {
+      "id": "saud_1796043055978_1ad3cd",
+      "timestamp": "2026-11-30T12:50:55.978Z",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "userId": "usr_25e888886ae4",
+      "email": "creativechessclub01@gmail.com",
+      "details": "Live alert to @prachan: \"Notice from BPG EDUCARE Admin\" — aa"
+    },
     {
       "id": "saud_1796043027667_ab8200",
       "timestamp": "2026-11-30T12:50:27.667Z",

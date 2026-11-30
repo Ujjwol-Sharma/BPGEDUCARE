@@ -1,6 +1,6 @@
 {
-  "revision": 1345,
-  "lastUpdated": "2026-11-30T12:50:33.774Z",
+  "revision": 1346,
+  "lastUpdated": "2026-11-30T12:50:55.978Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -106,6 +106,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796043055978_365r",
+      "timestamp": "2026-11-30T12:50:55.978Z",
+      "userId": "usr_25e888886ae4",
+      "email": "creativechessclub01@gmail.com",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "details": "Live alert to @prachan: \"Notice from BPG EDUCARE Admin\" — aa"
+    },
     {
       "id": "raud_1796043027667_w5rn",
       "timestamp": "2026-11-30T12:50:27.667Z",
@@ -996,15 +1005,6 @@
       "actor": "Creative Chess Club (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795778146549_x0wb",
-      "timestamp": "2026-11-27T11:15:46.549Z",
-      "userId": "usr_35b207967208",
-      "email": "poudlearadhya@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Aradhya Paudel: payment ORD-1795610268743-FADADC marked FAILED"
     }
   ],
   "accounts": [
@@ -7002,14 +7002,22 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-30T12:50:30.612Z",
+      "lastActiveAt": "2026-11-30T12:50:40.699Z",
       "onlineSinceAt": "2026-11-30T12:50:30.612Z",
       "currentView": "Home",
       "currentDetail": "",
       "currentSection": "Home",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
-      "pendingAlerts": [],
+      "pendingAlerts": [
+        {
+          "id": "alrt_1796043055978_7e8d",
+          "title": "Notice from BPG EDUCARE Admin",
+          "message": "aa",
+          "from": "BPG EDUCARE Super Admin",
+          "createdAt": "2026-11-30T12:50:55.978Z"
+        }
+      ],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
@@ -7535,9 +7543,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-11-30T12:50:27.667Z",
+      "updatedAt": "2026-11-30T12:50:55.978Z",
       "lastModifiedBy": "Super Admin",
       "auditLog": [
+        {
+          "id": "aud_1796043055978_ioan",
+          "timestamp": "2026-11-30T12:50:55.978Z",
+          "actor": "Super Admin",
+          "action": "SEND_LIVE_ALERT",
+          "details": "Notice from BPG EDUCARE Admin: aa"
+        },
         {
           "id": "aud_1796043027667_61db",
           "timestamp": "2026-11-30T12:50:27.667Z",
