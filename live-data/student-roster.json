@@ -1,6 +1,6 @@
 {
-  "revision": 1347,
-  "lastUpdated": "2026-11-30T12:50:57.811Z",
+  "revision": 1348,
+  "lastUpdated": "2026-11-30T13:25:07.319Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -106,6 +106,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796045107319_qq8i",
+      "timestamp": "2026-11-30T13:25:07.319Z",
+      "userId": "usr_edac32c06417",
+      "email": "mandipprop@gmail.com",
+      "actor": "Mandip (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (IOE)"
+    },
     {
       "id": "raud_1796043055978_365r",
       "timestamp": "2026-11-30T12:50:55.978Z",
@@ -996,18 +1005,67 @@
       "actor": "Creative Chess Club (Google Sign-In)",
       "action": "GOOGLE_SIGN_IN",
       "details": "Signed in with Google (Class 12 · FREE)"
-    },
-    {
-      "id": "raud_1795778421985_g5e4",
-      "timestamp": "2026-11-27T11:20:21.985Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Creative Chess Club (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_edac32c06417",
+      "name": "Mandip",
+      "username": "subedi",
+      "email": "mandipprop@gmail.com",
+      "canonicalEmail": "mandipprop@gmail.com",
+      "grade": "IOE",
+      "classKey": "after-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-30T13:25:07.253Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$79dce1125e4ac184f690837fb257df76$e476abe210141d139effd1d411532dfd3abf2b11c2f0d125b45ce46e7b2db3def8dce6a4d64bad72874b0a1ac4cae1c52c82993e4f90b0192e5cd4817c99d41f",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-30T13:25:07.253Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_68c18b9c829ed0ceb072bc0d",
+      "lastLoginAt": "2026-11-30T13:25:07.253Z",
+      "lastActiveAt": "2026-11-30T13:25:07.253Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "160.250.254.22",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-30",
+      "updatedAt": "2026-11-30T13:25:07.319Z",
+      "lastModifiedBy": "Mandip (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796045107319_diyh",
+          "timestamp": "2026-11-30T13:25:07.319Z",
+          "actor": "Mandip (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in IOE"
+        }
+      ]
+    },
     {
       "userId": "usr_21bdd6be31f7",
       "name": "Rhythm Karki",
@@ -4996,20 +5054,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5d2071676203681a3b5fce62",
       "lastLoginAt": "2026-11-29T03:33:54.060Z",
-      "lastActiveAt": "2026-11-29T03:37:24.593Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-11-30T13:01:21.393Z",
+      "onlineSinceAt": "2026-11-30T13:01:21.393Z",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "Viewing CLASS-12 Lesson",
-      "isActiveTab": true,
+      "currentSection": "Home",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on macOS",
-      "ipAddress": "113.199.234.102",
+      "deviceInfo": "Safari · macOS",
+      "ipAddress": "49.244.26.102",
       "activityLog": [
+        {
+          "at": "2026-11-30T13:01:21.393Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Safari · macOS",
+          "ip": "49.244.26.102"
+        },
         {
           "at": "2026-11-29T03:37:24.593Z",
           "section": "Viewing CLASS-12 Lesson",
@@ -7002,12 +7069,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-30T12:50:57.810Z",
-      "onlineSinceAt": "2026-11-30T12:50:30.612Z",
-      "currentView": "Home",
-      "currentDetail": "",
-      "currentSection": "Home",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-11-30T13:24:41.073Z",
+      "onlineSinceAt": "2026-11-30T13:01:34.159Z",
+      "currentView": "PDF Reader · Unit 01 Algebra",
+      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -7016,6 +7083,24 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.224",
       "activityLog": [
+        {
+          "at": "2026-11-30T13:23:26.326Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.224"
+        },
+        {
+          "at": "2026-11-30T13:01:34.159Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.224"
+        },
         {
           "at": "2026-11-30T12:50:57.810Z",
           "type": "tab_visibility",
@@ -7515,20 +7600,6 @@
           "at": "2026-11-29T16:50:22.586Z",
           "type": "pdf_view",
           "section": "Viewing Unit 01 Algebra → 1.2 Binomial Theorem (Concept PDF)",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:50:22.579Z",
-          "type": "view",
-          "section": "Viewing CLASS-12 PDF",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:50:15.949Z",
-          "type": "pdf_page",
-          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF) · Page 1/25",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
