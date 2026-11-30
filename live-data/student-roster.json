@@ -1,6 +1,6 @@
 {
-  "revision": 1341,
-  "lastUpdated": "2026-11-30T12:15:53.308Z",
+  "revision": 1342,
+  "lastUpdated": "2026-11-30T12:50:27.667Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -106,6 +106,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796043027667_w5rn",
+      "timestamp": "2026-11-30T12:50:27.667Z",
+      "userId": "usr_25e888886ae4",
+      "email": "creativechessclub01@gmail.com",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "details": "Live alert to @prachan: \"Notice from BPG EDUCARE Admin\" — aa"
+    },
     {
       "id": "raud_1796040953307_aw21",
       "timestamp": "2026-11-30T12:15:53.307Z",
@@ -996,15 +1005,6 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Aradhya Paudel: payment ORD-1795610268743-FADADC marked FAILED"
-    },
-    {
-      "id": "raud_1795778002989_ig7p",
-      "timestamp": "2026-11-27T11:13:22.989Z",
-      "userId": "usr_32c1a5fb30c2",
-      "email": "subedimanjul25@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Manjul Subedi: payment ORD-1795610829916-3D9F45 marked FAILED"
     }
   ],
   "accounts": [
@@ -7009,7 +7009,15 @@
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
       "isActiveTab": false,
       "suspensionReason": "",
-      "pendingAlerts": [],
+      "pendingAlerts": [
+        {
+          "id": "alrt_1796043027667_81d0",
+          "title": "Notice from BPG EDUCARE Admin",
+          "message": "aa",
+          "from": "BPG EDUCARE Super Admin",
+          "createdAt": "2026-11-30T12:50:27.666Z"
+        }
+      ],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
@@ -7533,9 +7541,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-11-29T16:47:32.670Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-11-30T12:50:27.667Z",
+      "lastModifiedBy": "Super Admin",
       "auditLog": [
+        {
+          "id": "aud_1796043027667_61db",
+          "timestamp": "2026-11-30T12:50:27.667Z",
+          "actor": "Super Admin",
+          "action": "SEND_LIVE_ALERT",
+          "details": "Notice from BPG EDUCARE Admin: aa"
+        },
         {
           "id": "aud_1795970852670_n84q",
           "timestamp": "2026-11-29T16:47:32.670Z",
