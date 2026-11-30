@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:49:09.121Z",
+  "lastUpdated": "2026-11-30T05:49:42.547Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1025,6 +1025,10 @@
                 {
                   "id": "sub_1796017750346_2",
                   "title": "1.2 Skewness"
+                },
+                {
+                  "id": "sub_1796017783715_3",
+                  "title": "1.3 Probability"
                 }
               ],
               "pdfs": [],
@@ -3607,7 +3611,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 340,
+  "revision": 341,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
