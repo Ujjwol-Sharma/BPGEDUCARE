@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:59:42.372Z",
+  "lastUpdated": "2026-11-30T05:59:53.436Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1050,7 +1050,7 @@
             },
             {
               "id": "class-11-mathematics-l1796018104451",
-              "code": "Unit 08",
+              "code": "Unit 07",
               "title": "Computational Methods or Mechanics",
               "hours": "",
               "marks": "",
@@ -3652,7 +3652,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 362,
+  "revision": 363,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
