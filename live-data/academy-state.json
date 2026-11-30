@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:56:23.671Z",
+  "lastUpdated": "2026-11-30T05:56:38.968Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -595,7 +595,7 @@
           "weightage": "1 MCQ (1M)+1 S.Q"
         },
         {
-          "code": "Unit 06",
+          "code": "Unit 05",
           "name": "Calculus",
           "hours": "36 hrs",
           "marks": "22 Marks",
@@ -992,7 +992,7 @@
             },
             {
               "id": "class-11-math-l6",
-              "code": "Unit 06",
+              "code": "Unit 05",
               "title": "Calculus",
               "hours": "36 hrs",
               "marks": "22 Marks",
@@ -3635,7 +3635,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 355,
+  "revision": 356,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
