@@ -1,6 +1,6 @@
 {
-  "revision": 1349,
-  "lastUpdated": "2026-11-30T13:47:55.341Z",
+  "revision": 1350,
+  "lastUpdated": "2026-11-30T13:50:17.225Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -1038,21 +1038,87 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_282f009c52f3c3ec8dfd4392",
       "lastLoginAt": "2026-11-30T13:47:55.284Z",
-      "lastActiveAt": "2026-11-30T13:47:55.284Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-11-30T13:50:15.199Z",
+      "onlineSinceAt": "2026-11-30T13:48:00.147Z",
+      "currentView": "IOE (Entrance Prep) Mathematics · live",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "IOE (Entrance Prep) Mathematics · live",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on macOS",
+      "deviceInfo": "Safari · macOS",
       "ipAddress": "27.34.72.155",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2026-11-30T13:50:15.199Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · live",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · live",
+          "device": "Safari · macOS",
+          "ip": "27.34.72.155"
+        },
+        {
+          "at": "2026-11-30T13:50:08.714Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · syllabus",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · syllabus",
+          "device": "Safari · macOS",
+          "ip": "27.34.72.155"
+        },
+        {
+          "at": "2026-11-30T13:49:38.896Z",
+          "type": "tab_visibility",
+          "view": "IOE (Entrance Prep) Mathematics · mocktests",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · mocktests",
+          "device": "Safari · macOS",
+          "ip": "27.34.72.155"
+        },
+        {
+          "at": "2026-11-30T13:48:10.563Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · mocktests",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · mocktests",
+          "device": "Safari · macOS",
+          "ip": "27.34.72.155"
+        },
+        {
+          "at": "2026-11-30T13:48:09.372Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · live",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · live",
+          "device": "Safari · macOS",
+          "ip": "27.34.72.155"
+        },
+        {
+          "at": "2026-11-30T13:48:07.724Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · syllabus",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · syllabus",
+          "device": "Safari · macOS",
+          "ip": "27.34.72.155"
+        },
+        {
+          "at": "2026-11-30T13:48:00.147Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Safari · macOS",
+          "ip": "27.34.72.155"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1795797749481"
+      ],
       "joinedAt": "2026-11-30",
       "updatedAt": "2026-11-30T13:47:55.341Z",
       "lastModifiedBy": "Anmol Adhikari (Email OTP Sign-Up)",
@@ -7136,7 +7202,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-30T13:47:41.199Z",
+      "lastActiveAt": "2026-11-30T13:49:41.056Z",
       "onlineSinceAt": "2026-11-30T13:38:41.366Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
@@ -15945,7 +16011,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_385b715c7654daeb08e2a2ae",
       "lastLoginAt": "2026-11-28T12:48:52.040Z",
-      "lastActiveAt": "2026-11-30T13:47:04.984Z",
+      "lastActiveAt": "2026-11-30T13:50:04.949Z",
       "onlineSinceAt": "2026-11-30T13:38:00.268Z",
       "currentView": "Home",
       "currentDetail": "",
