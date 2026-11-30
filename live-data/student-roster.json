@@ -1,7 +1,23 @@
 {
-  "revision": 1338,
-  "lastUpdated": "2026-11-30T01:51:20.087Z",
+  "revision": 1339,
+  "lastUpdated": "2026-11-30T01:52:53.484Z",
   "classSwitchRequests": [
+    {
+      "id": "csr_1796003573484_3gz9",
+      "userId": "usr_21bdd6be31f7",
+      "studentName": "Rhythm Karki",
+      "email": "rhythmkrk0987@gmail.com",
+      "canonicalEmail": "rhythmkrk0987@gmail.com",
+      "currentClassKey": "after-12",
+      "currentGrade": "IOE",
+      "requestedClassKey": "class-12",
+      "requestedGrade": "Class 12",
+      "reason": "",
+      "status": "pending",
+      "adminNote": "",
+      "submittedAt": "2026-11-30T01:52:53.484Z",
+      "reviewedAt": ""
+    },
     {
       "id": "csr_1795801080183_u2qa",
       "userId": "usr_7deaad37efc0",
@@ -89,6 +105,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796003573484_h4pv",
+      "timestamp": "2026-11-30T01:52:53.484Z",
+      "userId": "usr_21bdd6be31f7",
+      "email": "rhythmkrk0987@gmail.com",
+      "actor": "Rhythm Karki (Student)",
+      "action": "CLASS_SWITCH_REQUESTED",
+      "details": "Requested switch from IOE to Class 12"
+    },
     {
       "id": "raud_1796003480087_8qpr",
       "timestamp": "2026-11-30T01:51:20.087Z",
@@ -979,15 +1004,6 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Bishal chhetri: payment ORD-1795624835330-0A0C50 marked FAILED"
-    },
-    {
-      "id": "raud_1795777904563_wgpn",
-      "timestamp": "2026-11-27T11:11:44.563Z",
-      "userId": "usr_102017d9b135",
-      "email": "shirishtripathi49@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Shirish Tripathi: payment ORD-1795614267812-FE5B4D marked FAILED"
     }
   ],
   "accounts": [
@@ -1021,25 +1037,51 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_f30497afef80e35d8a95d941",
       "lastLoginAt": "2026-11-30T01:51:20.012Z",
-      "lastActiveAt": "2026-11-30T01:51:20.012Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-11-30T01:52:36.734Z",
+      "onlineSinceAt": "2026-11-30T01:52:20.925Z",
+      "currentView": "IOE (Entrance Prep) Mathematics · syllabus",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "IOE (Entrance Prep) Mathematics · syllabus",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "113.199.233.138",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-11-30T01:52:36.734Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · syllabus",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · syllabus",
+          "device": "Chrome · Android",
+          "ip": "113.199.233.138"
+        },
+        {
+          "at": "2026-11-30T01:52:20.925Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "113.199.233.138"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-30",
-      "updatedAt": "2026-11-30T01:51:20.087Z",
-      "lastModifiedBy": "Rhythm Karki (Email OTP Sign-Up)",
+      "updatedAt": "2026-11-30T01:52:53.484Z",
+      "lastModifiedBy": "Rhythm Karki (Student)",
       "auditLog": [
+        {
+          "id": "aud_1796003573484_i2xi",
+          "timestamp": "2026-11-30T01:52:53.484Z",
+          "actor": "Rhythm Karki (Student)",
+          "action": "CLASS_SWITCH_REQUESTED",
+          "details": "Requested switch from IOE to Class 12"
+        },
         {
           "id": "aud_1796003480087_yfg8",
           "timestamp": "2026-11-30T01:51:20.087Z",
