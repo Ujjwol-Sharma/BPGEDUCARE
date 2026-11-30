@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:48:27.060Z",
+  "lastUpdated": "2026-11-30T05:48:48.989Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1017,7 +1017,12 @@
               "title": "Statistics  and Probability",
               "hours": "9 hrs",
               "marks": "6Marks",
-              "subTopics": [],
+              "subTopics": [
+                {
+                  "id": "sub_1796017730173_1",
+                  "title": "1.1 Standard Deviation"
+                }
+              ],
               "pdfs": [],
               "videos": []
             }
@@ -3598,7 +3603,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 338,
+  "revision": 339,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
