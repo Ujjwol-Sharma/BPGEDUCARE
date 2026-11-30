@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:53:49.793Z",
+  "lastUpdated": "2026-11-30T05:54:11.461Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -925,6 +925,10 @@
                 {
                   "id": "sub_1796018030937_6",
                   "title": "1.6 Matrix and determinants"
+                },
+                {
+                  "id": "sub_1796018052632_7",
+                  "title": "1.7 Quadratic equation"
                 }
               ],
               "pdfs": [],
@@ -3617,7 +3621,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 349,
+  "revision": 350,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
