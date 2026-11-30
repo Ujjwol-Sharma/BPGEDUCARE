@@ -1,6 +1,6 @@
 {
-  "revision": 1336,
-  "lastUpdated": "2026-11-30T01:26:19.207Z",
+  "revision": 1337,
+  "lastUpdated": "2026-11-30T01:44:22.729Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796003062729_mmiy",
+      "timestamp": "2026-11-30T01:44:22.729Z",
+      "userId": "usr_3bb624d1061b",
+      "email": "arjupkarki6@gmail.com",
+      "actor": "Arjap Karki (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796001979207_wngn",
       "timestamp": "2026-11-30T01:26:19.207Z",
@@ -979,18 +988,67 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "UJJWOL SHARMA: payment ORD-1795662726202-80D6E0 marked FAILED"
-    },
-    {
-      "id": "raud_1795777900659_5vqi",
-      "timestamp": "2026-11-27T11:11:40.659Z",
-      "userId": "usr_10d588688c4c",
-      "email": "poudelaradhya@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "safdfafadwd: payment ORD-1795665827536-9AE5E4 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_3bb624d1061b",
+      "name": "Arjap Karki",
+      "username": "arjap",
+      "email": "arjupkarki6@gmail.com",
+      "canonicalEmail": "arjupkarki6@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-30T01:44:22.659Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$524f789fafd8e4db21e36d806df262d9$9d057cc973b9ffe5c2172dd6b4f9e5ad09d83cf6c10cf9e23da6fbb716a1acaea4fa05e824e9c6abd0d828cd354a8dfc218bda7d7c4864331d7a48650c02a063",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-30T01:44:22.659Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_28847de8c84d223a35ea0fb6",
+      "lastLoginAt": "2026-11-30T01:44:22.659Z",
+      "lastActiveAt": "2026-11-30T01:44:22.659Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.33",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-30",
+      "updatedAt": "2026-11-30T01:44:22.729Z",
+      "lastModifiedBy": "Arjap Karki (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796003062729_en5h",
+          "timestamp": "2026-11-30T01:44:22.729Z",
+          "actor": "Arjap Karki (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_0c1a15e3c135",
       "name": "Shivam",
