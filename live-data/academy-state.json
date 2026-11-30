@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:44:43.182Z",
+  "lastUpdated": "2026-11-30T05:45:03.319Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -957,6 +957,10 @@
                 {
                   "id": "sub_1796017484374_2",
                   "title": "1.2 Pair of straight lines"
+                },
+                {
+                  "id": "sub_1796017504509_3",
+                  "title": "1.3 Coordinate in Space"
                 }
               ],
               "pdfs": [],
@@ -3578,7 +3582,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 330,
+  "revision": 331,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
