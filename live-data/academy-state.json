@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:46:32.653Z",
+  "lastUpdated": "2026-11-30T05:46:56.837Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -990,6 +990,10 @@
                 {
                   "id": "sub_1796017593843_2",
                   "title": "1.2 Continuity of a function"
+                },
+                {
+                  "id": "sub_1796017617750_3",
+                  "title": "1.3 Derivatives"
                 }
               ],
               "pdfs": [],
@@ -3582,7 +3586,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 335,
+  "revision": 336,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
