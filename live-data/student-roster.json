@@ -1,6 +1,6 @@
 {
-  "revision": 1348,
-  "lastUpdated": "2026-11-30T13:25:07.319Z",
+  "revision": 1349,
+  "lastUpdated": "2026-11-30T13:47:55.341Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -106,6 +106,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796046475341_qu52",
+      "timestamp": "2026-11-30T13:47:55.341Z",
+      "userId": "usr_0a03684c1307",
+      "email": "anmol.adh8@gmail.com",
+      "actor": "Anmol Adhikari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (IOE)"
+    },
     {
       "id": "raud_1796045107319_qq8i",
       "timestamp": "2026-11-30T13:25:07.319Z",
@@ -996,18 +1005,67 @@
       "actor": "Aryan Giri (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795778505633_76jh",
-      "timestamp": "2026-11-27T11:21:45.633Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Creative Chess Club (Google Sign-In)",
-      "action": "GOOGLE_SIGN_IN",
-      "details": "Signed in with Google (Class 12 · FREE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_0a03684c1307",
+      "name": "Anmol Adhikari",
+      "username": "adhx.8",
+      "email": "anmol.adh8@gmail.com",
+      "canonicalEmail": "anmoladh8@gmail.com",
+      "grade": "IOE",
+      "classKey": "after-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-30T13:47:55.284Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$a119cda8b80d7f9414b0f4c93b820c3f$a9bf8cc9b18c68ef103c75f753069329bb1ceef579fbfb48bf404fa757dbe1fbd11d59176e40b3adc602fbb9473645bf91b1c01f9bd72f8ba77981636014f4b9",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-30T13:47:55.284Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_282f009c52f3c3ec8dfd4392",
+      "lastLoginAt": "2026-11-30T13:47:55.284Z",
+      "lastActiveAt": "2026-11-30T13:47:55.284Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on macOS",
+      "ipAddress": "27.34.72.155",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-30",
+      "updatedAt": "2026-11-30T13:47:55.341Z",
+      "lastModifiedBy": "Anmol Adhikari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796046475341_z9qp",
+          "timestamp": "2026-11-30T13:47:55.341Z",
+          "actor": "Anmol Adhikari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in IOE"
+        }
+      ]
+    },
     {
       "userId": "usr_edac32c06417",
       "name": "Mandip",
@@ -5054,8 +5112,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5d2071676203681a3b5fce62",
       "lastLoginAt": "2026-11-29T03:33:54.060Z",
-      "lastActiveAt": "2026-11-30T13:01:21.393Z",
-      "onlineSinceAt": "2026-11-30T13:01:21.393Z",
+      "lastActiveAt": "2026-11-30T13:47:35.785Z",
+      "onlineSinceAt": "2026-11-30T13:47:35.785Z",
       "currentView": "Home",
       "currentDetail": "",
       "currentSection": "Home",
@@ -5068,6 +5126,15 @@
       "deviceInfo": "Safari · macOS",
       "ipAddress": "49.244.26.102",
       "activityLog": [
+        {
+          "at": "2026-11-30T13:47:35.785Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Safari · macOS",
+          "ip": "49.244.26.102"
+        },
         {
           "at": "2026-11-30T13:01:21.393Z",
           "type": "tab_visibility",
@@ -7069,8 +7136,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-30T13:24:41.073Z",
-      "onlineSinceAt": "2026-11-30T13:01:34.159Z",
+      "lastActiveAt": "2026-11-30T13:47:41.199Z",
+      "onlineSinceAt": "2026-11-30T13:38:41.366Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
@@ -15878,20 +15945,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_385b715c7654daeb08e2a2ae",
       "lastLoginAt": "2026-11-28T12:48:52.040Z",
-      "lastActiveAt": "2026-11-29T12:25:16.761Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-11-30T13:47:04.984Z",
+      "onlineSinceAt": "2026-11-30T13:38:00.268Z",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "Viewing CLASS-12 PDF",
-      "isActiveTab": true,
+      "currentSection": "Home",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Edge on Windows",
-      "ipAddress": "150.107.107.50",
+      "deviceInfo": "Edge · Windows",
+      "ipAddress": "103.129.134.162",
       "activityLog": [
+        {
+          "at": "2026-11-30T13:38:00.268Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Edge · Windows",
+          "ip": "103.129.134.162"
+        },
         {
           "at": "2026-11-29T12:25:16.761Z",
           "section": "Viewing CLASS-12 PDF",
