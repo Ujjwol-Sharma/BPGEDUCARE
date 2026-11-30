@@ -1,6 +1,6 @@
 {
-  "revision": 1352,
-  "lastUpdated": "2026-11-30T13:53:51.032Z",
+  "revision": 1353,
+  "lastUpdated": "2026-11-30T15:26:02.891Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -106,6 +106,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796052362890_rr74",
+      "timestamp": "2026-11-30T15:26:02.890Z",
+      "userId": "usr_c4bcf7771dc5",
+      "email": "icchhasubedi15@gmail.com",
+      "actor": "Icchha subedi (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796046821067_bs6l",
       "timestamp": "2026-11-30T13:53:41.067Z",
@@ -996,18 +1005,67 @@
       "actor": "Paribesh Thapa (Google Sign-In)",
       "action": "GOOGLE_SIGN_IN",
       "details": "Signed in with Google (Class 12 · FREE)"
-    },
-    {
-      "id": "raud_1795786690689_lefi",
-      "timestamp": "2026-11-27T13:38:10.689Z",
-      "userId": "usr_054d86b7afab",
-      "email": "subarnaacharya92@gmail.com",
-      "actor": "subarna acharya (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_c4bcf7771dc5",
+      "name": "Icchha subedi",
+      "username": "icchha_01",
+      "email": "icchhasubedi15@gmail.com",
+      "canonicalEmail": "icchhasubedi15@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-30T15:26:02.831Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$979471e5a98c1b45e34cb6e143165ad7$0280a1f4c44a2c653d0c7a36bbba3b38080b7c3172682877c2f49670d8c936fff855df2703cc1ad276183d41d286233626d5eb69795e9d09c5b582330b26776b",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-30T15:26:02.831Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_bcda612373d017a72b255100",
+      "lastLoginAt": "2026-11-30T15:26:02.831Z",
+      "lastActiveAt": "2026-11-30T15:26:02.831Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.25",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-30",
+      "updatedAt": "2026-11-30T15:26:02.890Z",
+      "lastModifiedBy": "Icchha subedi (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796052362890_6tle",
+          "timestamp": "2026-11-30T15:26:02.890Z",
+          "actor": "Icchha subedi (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_0a03684c1307",
       "name": "Anmol Adhikari",
@@ -7209,8 +7267,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-30T13:53:41.049Z",
-      "onlineSinceAt": "2026-11-30T13:38:41.366Z",
+      "lastActiveAt": "2026-11-30T15:25:41.071Z",
+      "onlineSinceAt": "2026-11-30T15:22:24.213Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
@@ -7223,6 +7281,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.224",
       "activityLog": [
+        {
+          "at": "2026-11-30T15:22:24.213Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.224"
+        },
         {
           "at": "2026-11-30T13:51:25.219Z",
           "type": "tab_visibility",
@@ -7735,13 +7802,6 @@
           "at": "2026-11-29T16:51:05.411Z",
           "type": "heartbeat",
           "section": "Grade XII Mathematics · mocktests",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:50:27.213Z",
-          "type": "pdf_page",
-          "section": "Viewing Unit 01 Algebra → 1.2 Binomial Theorem (Concept PDF) · Page 1/8",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
