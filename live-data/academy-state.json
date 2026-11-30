@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:55:03.290Z",
+  "lastUpdated": "2026-11-30T05:55:27.331Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -604,8 +604,8 @@
           "weightage": "1 Long (8M) + 2 Short (10M) + 4 MCQ (4M)"
         },
         {
-          "code": "Unit 07",
-          "name": "Statistics  and Probability",
+          "code": "Unit 08",
+          "name": "Mechanics",
           "hours": "9 hrs",
           "marks": "6Marks",
           "focus": "1 Short (5M) + 1 MCQ (1M)",
@@ -1050,7 +1050,7 @@
             },
             {
               "id": "class-11-mathematics-l1796018104451",
-              "code": "Unit 07",
+              "code": "Unit 08",
               "title": "Mechanics",
               "hours": "",
               "marks": "",
@@ -3635,7 +3635,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 352,
+  "revision": 353,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
