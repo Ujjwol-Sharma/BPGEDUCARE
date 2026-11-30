@@ -1,6 +1,6 @@
 {
-  "revision": 1354,
-  "lastUpdated": "2026-11-30T15:27:44.791Z",
+  "revision": 1355,
+  "lastUpdated": "2026-11-30T15:44:40.634Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -7301,8 +7301,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-30T15:27:40.985Z",
-      "onlineSinceAt": "2026-11-30T15:22:24.213Z",
+      "lastActiveAt": "2026-11-30T15:43:41.015Z",
+      "onlineSinceAt": "2026-11-30T15:32:41.333Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
@@ -9430,9 +9430,9 @@
       "termsAcceptedAt": "2026-11-28T12:18:45.081Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_1364eddfcfdad72edcfc35f4",
-      "lastLoginAt": "2026-11-29T15:06:31.806Z",
-      "lastActiveAt": "2026-11-29T15:06:49.293Z",
+      "activeSessionId": "sid_de17a4c9abfd303cc79c5f67",
+      "lastLoginAt": "2026-11-30T15:44:40.633Z",
+      "lastActiveAt": "2026-11-30T15:44:40.633Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
@@ -9443,8 +9443,8 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
-      "ipAddress": "160.250.255.36",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "160.250.255.181",
       "activityLog": [
         {
           "at": "2026-11-29T15:06:49.293Z",
