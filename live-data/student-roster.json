@@ -1,6 +1,6 @@
 {
-  "revision": 1340,
-  "lastUpdated": "2026-11-30T08:09:50.012Z",
+  "revision": 1341,
+  "lastUpdated": "2026-11-30T12:15:53.308Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -13,10 +13,11 @@
       "requestedClassKey": "class-12",
       "requestedGrade": "Class 12",
       "reason": "",
-      "status": "pending",
+      "status": "approved",
       "adminNote": "",
       "submittedAt": "2026-11-30T01:52:53.484Z",
-      "reviewedAt": ""
+      "reviewedAt": "2026-11-30T12:15:53.307Z",
+      "reviewedBy": "Admin Console"
     },
     {
       "id": "csr_1795801080183_u2qa",
@@ -105,6 +106,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796040953307_aw21",
+      "timestamp": "2026-11-30T12:15:53.307Z",
+      "userId": "usr_21bdd6be31f7",
+      "email": "rhythmkrk0987@gmail.com",
+      "actor": "Admin Console",
+      "action": "CLASS_SWITCH_APPROVED",
+      "details": "Rhythm Karki: switch approved IOE -> Class 12"
+    },
     {
       "id": "raud_1796003573484_h4pv",
       "timestamp": "2026-11-30T01:52:53.484Z",
@@ -995,15 +1005,6 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Manjul Subedi: payment ORD-1795610829916-3D9F45 marked FAILED"
-    },
-    {
-      "id": "raud_1795778001285_snjl",
-      "timestamp": "2026-11-27T11:13:21.285Z",
-      "userId": "usr_d6872f7a8cbc",
-      "email": "bishalchhetri0099@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Bishal chhetri: payment ORD-1795624835330-0A0C50 marked FAILED"
     }
   ],
   "accounts": [
@@ -1013,8 +1014,8 @@
       "username": "rhythm",
       "email": "rhythmkrk0987@gmail.com",
       "canonicalEmail": "rhythmkrk0987@gmail.com",
-      "grade": "IOE",
-      "classKey": "after-12",
+      "grade": "Class 12",
+      "classKey": "class-12",
       "plan": "free",
       "planExpiresAt": "",
       "planExplicitlySet": false,
@@ -1072,9 +1073,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-30",
-      "updatedAt": "2026-11-30T01:52:53.484Z",
-      "lastModifiedBy": "Rhythm Karki (Student)",
+      "updatedAt": "2026-11-30T12:15:53.307Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1796040953307_gaqa",
+          "timestamp": "2026-11-30T12:15:53.307Z",
+          "actor": "Admin Console",
+          "action": "CLASS_SWITCH_APPROVED",
+          "details": "Approved class switch from IOE to Class 12"
+        },
         {
           "id": "aud_1796003573484_i2xi",
           "timestamp": "2026-11-30T01:52:53.484Z",
