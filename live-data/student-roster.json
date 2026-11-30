@@ -1,6 +1,6 @@
 {
-  "revision": 1337,
-  "lastUpdated": "2026-11-30T01:44:22.729Z",
+  "revision": 1338,
+  "lastUpdated": "2026-11-30T01:51:20.087Z",
   "classSwitchRequests": [
     {
       "id": "csr_1795801080183_u2qa",
@@ -89,6 +89,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796003480087_8qpr",
+      "timestamp": "2026-11-30T01:51:20.087Z",
+      "userId": "usr_21bdd6be31f7",
+      "email": "rhythmkrk0987@gmail.com",
+      "actor": "Rhythm Karki (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (IOE)"
+    },
     {
       "id": "raud_1796003062729_mmiy",
       "timestamp": "2026-11-30T01:44:22.729Z",
@@ -979,18 +988,67 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Shirish Tripathi: payment ORD-1795614267812-FE5B4D marked FAILED"
-    },
-    {
-      "id": "raud_1795777902749_x2ha",
-      "timestamp": "2026-11-27T11:11:42.749Z",
-      "userId": "usr_974c713f29dd",
-      "email": "intumintuchintu76@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "UJJWOL SHARMA: payment ORD-1795662726202-80D6E0 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_21bdd6be31f7",
+      "name": "Rhythm Karki",
+      "username": "rhythm",
+      "email": "rhythmkrk0987@gmail.com",
+      "canonicalEmail": "rhythmkrk0987@gmail.com",
+      "grade": "IOE",
+      "classKey": "after-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-30T01:51:20.012Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$916cb80adbf341d732f02d8d621bf9b1$7d52fc6d4dd38239b5d1ce8d40c5fc73b9a5dea16760ebfa66a1566e76e8e9b0e746464b6b07270fcda011ad2c136e342459fe785f42d57ed00043848834fa51",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-30T01:51:20.012Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_f30497afef80e35d8a95d941",
+      "lastLoginAt": "2026-11-30T01:51:20.012Z",
+      "lastActiveAt": "2026-11-30T01:51:20.012Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "113.199.233.138",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-30",
+      "updatedAt": "2026-11-30T01:51:20.087Z",
+      "lastModifiedBy": "Rhythm Karki (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796003480087_yfg8",
+          "timestamp": "2026-11-30T01:51:20.087Z",
+          "actor": "Rhythm Karki (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in IOE"
+        }
+      ]
+    },
     {
       "userId": "usr_3bb624d1061b",
       "name": "Arjap Karki",
@@ -3556,20 +3614,38 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_4f36a88e84ef39e8ce117ad3",
       "lastLoginAt": "2026-11-29T11:28:44.140Z",
-      "lastActiveAt": "2026-11-29T11:47:24.990Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-11-30T01:48:29.591Z",
+      "onlineSinceAt": "2026-11-30T01:48:25.873Z",
+      "currentView": "Grade XII → Unit 02 Trigonometry",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
-      "ipAddress": "203.9.211.185",
+      "deviceInfo": "Chrome · Android",
+      "ipAddress": "27.34.73.107",
       "activityLog": [
+        {
+          "at": "2026-11-30T01:48:29.591Z",
+          "type": "tab_visibility",
+          "view": "Grade XII → Unit 02 Trigonometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.107"
+        },
+        {
+          "at": "2026-11-30T01:48:25.873Z",
+          "type": "view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Chrome on Android",
+          "ip": "27.34.73.107"
+        },
         {
           "at": "2026-11-29T11:47:24.990Z",
           "section": "Grade XII Mathematics · notes",
