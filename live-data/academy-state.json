@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:47:48.792Z",
+  "lastUpdated": "2026-11-30T05:48:27.060Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1002,6 +1002,10 @@
                 {
                   "id": "sub_1796017669942_5",
                   "title": "1.5 Antiderivative (integration)"
+                },
+                {
+                  "id": "sub_1796017708258_6",
+                  "title": "1.6 Application of Integration (Area Under the Curve)"
                 }
               ],
               "pdfs": [],
@@ -3594,7 +3598,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 337,
+  "revision": 338,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
