@@ -1,6 +1,6 @@
 {
-  "revision": 1339,
-  "lastUpdated": "2026-11-30T01:52:53.484Z",
+  "revision": 1340,
+  "lastUpdated": "2026-11-30T08:09:50.012Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -11493,20 +11493,83 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_580a151b79f2370b54021a19",
       "lastLoginAt": "2026-11-29T03:12:10.096Z",
-      "lastActiveAt": "2026-11-29T03:12:23.420Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "Viewing CLASS-12 PDF",
+      "lastActiveAt": "2026-11-30T08:09:40.526Z",
+      "onlineSinceAt": "2026-11-30T08:07:54.488Z",
+      "currentView": "PDF Reader · Unit 03 Analytic Geometry",
+      "currentDetail": "1.1 Circle · Concept PDF (Page 1/6)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Circle · Concept PDF (Page 1/6)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
-      "ipAddress": "103.134.219.16",
+      "deviceInfo": "Chrome · Windows",
+      "ipAddress": "103.134.219.240",
       "activityLog": [
+        {
+          "at": "2026-11-30T08:08:51.557Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Circle · Concept PDF (Page 1/6)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Circle · Concept PDF (Page 1/6)",
+          "device": "Chrome · Windows",
+          "ip": "103.134.219.240"
+        },
+        {
+          "at": "2026-11-30T08:08:26.157Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "103.134.219.240"
+        },
+        {
+          "at": "2026-11-30T08:08:22.229Z",
+          "type": "view",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on Windows",
+          "ip": "103.134.219.240"
+        },
+        {
+          "at": "2026-11-30T08:08:19.381Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "103.134.219.240"
+        },
+        {
+          "at": "2026-11-30T08:08:18.007Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Windows",
+          "ip": "103.134.219.240"
+        },
+        {
+          "at": "2026-11-30T08:08:15.200Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "103.134.219.240"
+        },
+        {
+          "at": "2026-11-30T08:07:54.488Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Circle · Concept PDF (Page 1/6)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Circle · Concept PDF (Page 1/6)",
+          "device": "Chrome · Windows",
+          "ip": "103.134.219.240"
+        },
         {
           "at": "2026-11-29T03:12:23.420Z",
           "section": "Viewing CLASS-12 PDF",
@@ -11528,7 +11591,8 @@
       ],
       "readNotificationIds": [
         "notif_mock_live_mt_1795626947423",
-        "notif_1795630727465"
+        "notif_1795630727465",
+        "notif_1795797749481"
       ],
       "joinedAt": "2026-11-26",
       "updatedAt": "2026-11-27T11:02:53.062Z",
