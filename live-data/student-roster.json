@@ -1,6 +1,6 @@
 {
-  "revision": 1346,
-  "lastUpdated": "2026-11-30T12:50:55.978Z",
+  "revision": 1347,
+  "lastUpdated": "2026-11-30T12:50:57.811Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -7002,28 +7002,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-30T12:50:40.699Z",
+      "lastActiveAt": "2026-11-30T12:50:57.810Z",
       "onlineSinceAt": "2026-11-30T12:50:30.612Z",
       "currentView": "Home",
       "currentDetail": "",
       "currentSection": "Home",
-      "isActiveTab": false,
+      "isActiveTab": true,
       "suspensionReason": "",
-      "pendingAlerts": [
-        {
-          "id": "alrt_1796043055978_7e8d",
-          "title": "Notice from BPG EDUCARE Admin",
-          "message": "aa",
-          "from": "BPG EDUCARE Super Admin",
-          "createdAt": "2026-11-30T12:50:55.978Z"
-        }
-      ],
+      "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.224",
       "activityLog": [
+        {
+          "at": "2026-11-30T12:50:57.810Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.224"
+        },
         {
           "at": "2026-11-30T12:50:30.612Z",
           "type": "tab_visibility",
@@ -7528,13 +7529,6 @@
           "at": "2026-11-29T16:50:15.949Z",
           "type": "pdf_page",
           "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF) · Page 1/25",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:50:14.478Z",
-          "type": "pdf_view",
-          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
