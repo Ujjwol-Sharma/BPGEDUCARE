@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T17:39:05.881Z",
+  "lastUpdated": "2026-11-30T01:52:06.294Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -3516,8 +3516,51 @@
       "updatedAt": "2026-11-22T09:52:55.815Z"
     }
   ],
-  "payments": [],
-  "revision": 323,
+  "payments": [
+    {
+      "id": "pay_1796003526294_bhnm",
+      "orderId": "BPG-2026-00101",
+      "verifyToken": "VRF-77B2X8",
+      "userId": "usr_21bdd6be31f7",
+      "studentName": "Rhythm Karki",
+      "fullName": "Rhythm Karki",
+      "username": "rhythm",
+      "email": "rhythmkrk0987@gmail.com",
+      "canonicalEmail": "rhythmkrk0987@gmail.com",
+      "classKey": "after-12",
+      "className": "IOE",
+      "planKey": "diamond",
+      "planId": "diamond",
+      "planLabel": "Topper",
+      "planName": "Topper",
+      "isUpgrade": false,
+      "upgradeFromLabel": "",
+      "baseAmount": 2999,
+      "discountAmount": 0,
+      "promoCode": "",
+      "finalAmount": 2999,
+      "expectedAmount": 2999,
+      "amount": "Rs. 2,999",
+      "currency": "NPR",
+      "wallet": "eSewa",
+      "method": "eSewa",
+      "txCode": "",
+      "transactionId": "",
+      "senderInfo": "",
+      "receiptImage": "",
+      "flaggedFake": false,
+      "orderSignature": "06287d92a1cc767d5b2add36a5950bc9db45303c633e24a8b84c444fb5084a20",
+      "status": "created",
+      "rejectionReason": "",
+      "verifiedBy": "",
+      "verifiedAt": "",
+      "adminNote": "Order created on server; awaiting QR payment and transaction code.",
+      "createdAt": "2026-11-30T01:52:06.294Z",
+      "updatedAt": "2026-11-30T01:52:06.294Z",
+      "reviewedAt": ""
+    }
+  ],
+  "revision": 324,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
