@@ -1,6 +1,6 @@
 {
-  "revision": 1357,
-  "lastUpdated": "2026-11-30T18:39:31.917Z",
+  "revision": 1358,
+  "lastUpdated": "2026-11-30T23:49:47.482Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -106,6 +106,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796082587482_bxc9",
+      "timestamp": "2026-11-30T23:49:47.482Z",
+      "userId": "usr_52939f367a94",
+      "email": "saraswatib371@gmail.com",
+      "actor": "Salina Baral (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796063971917_pvrh",
       "timestamp": "2026-11-30T18:39:31.917Z",
@@ -996,18 +1005,67 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Ganesh Sharma: payment ORD-1795791759258-053993 marked FAILED"
-    },
-    {
-      "id": "raud_1795791234855_usuy",
-      "timestamp": "2026-11-27T14:53:54.855Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Creative Chess Club: payment ORD-1795778511241-290A32 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_52939f367a94",
+      "name": "Salina Baral",
+      "username": "salina",
+      "email": "saraswatib371@gmail.com",
+      "canonicalEmail": "saraswatib371@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-30T23:49:47.418Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$27c71d808a385ee3c69b7b385435ccd4$0213cf9f82195efacb54543a7059746a7b0e39625148f7ac55feb36c0f363ad37dd0e03b2fb35829306e3444a0d804b141ddefb0e784843b82ac16545b88fbca",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-30T23:49:47.418Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_c8bf06acbb434f51ca3f3676",
+      "lastLoginAt": "2026-11-30T23:49:47.418Z",
+      "lastActiveAt": "2026-11-30T23:49:47.418Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.124.99.229",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-30",
+      "updatedAt": "2026-11-30T23:49:47.482Z",
+      "lastModifiedBy": "Salina Baral (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796082587482_whgw",
+          "timestamp": "2026-11-30T23:49:47.482Z",
+          "actor": "Salina Baral (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_88327d7eafad",
       "name": "Bibek Sigdel",
