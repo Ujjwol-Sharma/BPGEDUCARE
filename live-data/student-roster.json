@@ -1,6 +1,6 @@
 {
-  "revision": 1342,
-  "lastUpdated": "2026-11-30T12:50:27.667Z",
+  "revision": 1344,
+  "lastUpdated": "2026-11-30T12:50:30.653Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -7002,28 +7002,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-29T17:40:53.305Z",
-      "onlineSinceAt": "2026-11-29T17:34:00.188Z",
-      "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+      "lastActiveAt": "2026-11-30T12:50:30.109Z",
+      "onlineSinceAt": "2026-11-30T12:50:30.109Z",
+      "currentView": "Home",
+      "currentDetail": "",
+      "currentSection": "Home",
       "isActiveTab": false,
       "suspensionReason": "",
-      "pendingAlerts": [
-        {
-          "id": "alrt_1796043027667_81d0",
-          "title": "Notice from BPG EDUCARE Admin",
-          "message": "aa",
-          "from": "BPG EDUCARE Super Admin",
-          "createdAt": "2026-11-30T12:50:27.666Z"
-        }
-      ],
+      "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "27.34.72.165",
+      "ipAddress": "27.34.72.224",
       "activityLog": [
+        {
+          "at": "2026-11-30T12:50:30.109Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.224"
+        },
         {
           "at": "2026-11-29T17:40:51.140Z",
           "type": "tab_visibility",
@@ -7526,13 +7527,6 @@
           "at": "2026-11-29T16:50:14.478Z",
           "type": "pdf_view",
           "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:50:14.472Z",
-          "type": "view",
-          "section": "Viewing CLASS-12 PDF",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
