@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:53:03.200Z",
+  "lastUpdated": "2026-11-30T05:53:24.101Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -917,6 +917,10 @@
                 {
                   "id": "sub_1796017984388_4",
                   "title": "1.4 Curve sketching"
+                },
+                {
+                  "id": "sub_1796018005317_5",
+                  "title": "1.5 Sequence and series"
                 }
               ],
               "pdfs": [],
@@ -3609,7 +3613,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 347,
+  "revision": 348,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
