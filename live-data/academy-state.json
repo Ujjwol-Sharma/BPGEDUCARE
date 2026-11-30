@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:48:48.989Z",
+  "lastUpdated": "2026-11-30T05:49:09.121Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1021,6 +1021,10 @@
                 {
                   "id": "sub_1796017730173_1",
                   "title": "1.1 Standard Deviation"
+                },
+                {
+                  "id": "sub_1796017750346_2",
+                  "title": "1.2 Skewness"
                 }
               ],
               "pdfs": [],
@@ -3603,7 +3607,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 339,
+  "revision": 340,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
