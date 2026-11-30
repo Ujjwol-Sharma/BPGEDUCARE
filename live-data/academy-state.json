@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:59:08.488Z",
+  "lastUpdated": "2026-11-30T05:59:42.372Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1066,6 +1066,10 @@
                 {
                   "id": "sub_1796018349670_3",
                   "title": "7.1 Statics"
+                },
+                {
+                  "id": "sub_1796018383557_4",
+                  "title": "7.2 Dynamics"
                 }
               ],
               "pdfs": [],
@@ -3648,7 +3652,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 361,
+  "revision": 362,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
