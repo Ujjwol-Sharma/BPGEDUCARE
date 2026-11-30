@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:46:02.823Z",
+  "lastUpdated": "2026-11-30T05:46:32.653Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -986,6 +986,10 @@
                 {
                   "id": "sub_1796017540444_3",
                   "title": "1.1 Limit of a function"
+                },
+                {
+                  "id": "sub_1796017593843_2",
+                  "title": "1.2 Continuity of a function"
                 }
               ],
               "pdfs": [],
@@ -3578,7 +3582,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 334,
+  "revision": 335,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
