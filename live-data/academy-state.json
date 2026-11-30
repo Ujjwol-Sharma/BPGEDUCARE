@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:45:03.319Z",
+  "lastUpdated": "2026-11-30T05:45:39.255Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -990,6 +990,10 @@
                 {
                   "id": "sub_1795709767716_2",
                   "title": "Application of Derivatives"
+                },
+                {
+                  "id": "sub_1796017540444_3",
+                  "title": "1.1 Limit of a function"
                 }
               ],
               "pdfs": [],
@@ -3582,7 +3586,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 331,
+  "revision": 332,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
