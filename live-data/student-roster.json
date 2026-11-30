@@ -1,6 +1,6 @@
 {
-  "revision": 1355,
-  "lastUpdated": "2026-11-30T15:44:40.634Z",
+  "revision": 1356,
+  "lastUpdated": "2026-11-30T16:59:14.807Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -106,6 +106,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796057954807_xsxe",
+      "timestamp": "2026-11-30T16:59:14.807Z",
+      "userId": "usr_a9a403fa933d",
+      "email": "susmitabaral544@gmail.com",
+      "actor": "Susmita Baral (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796052464791_z1vd",
       "timestamp": "2026-11-30T15:27:44.791Z",
@@ -996,18 +1005,67 @@
       "actor": "Creative Chess Club (Google Sign-In)",
       "action": "GOOGLE_SIGN_IN",
       "details": "Signed in with Google (Class 12 · FREE)"
-    },
-    {
-      "id": "raud_1795790201805_d0v6",
-      "timestamp": "2026-11-27T14:36:41.805Z",
-      "userId": "usr_203abefa9959",
-      "email": "lcsaugat369@gmail.com",
-      "actor": "Saugat LC (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_a9a403fa933d",
+      "name": "Susmita Baral",
+      "username": "sush",
+      "email": "susmitabaral544@gmail.com",
+      "canonicalEmail": "susmitabaral544@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-11-30T16:59:14.746Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$386c02b17095fcfd62af06255d3270d2$00a328811f6c36d159bb8a30787135c446bb2463342b0b65b2c12fa4abef0c695a46dbcaa7c04507f357f592cca615805001a05f699d5821181f0c2fc12072f7",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-11-30T16:59:14.746Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_9d76b362f032ad49bb42dcdf",
+      "lastLoginAt": "2026-11-30T16:59:14.746Z",
+      "lastActiveAt": "2026-11-30T16:59:14.746Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "160.250.254.166",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-11-30",
+      "updatedAt": "2026-11-30T16:59:14.807Z",
+      "lastModifiedBy": "Susmita Baral (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796057954807_megx",
+          "timestamp": "2026-11-30T16:59:14.807Z",
+          "actor": "Susmita Baral (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_c4bcf7771dc5",
       "name": "Icchha subedi",
