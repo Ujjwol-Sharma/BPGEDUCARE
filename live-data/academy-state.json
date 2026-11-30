@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:58:15.520Z",
+  "lastUpdated": "2026-11-30T05:58:41.089Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1058,6 +1058,10 @@
                 {
                   "id": "sub_1796018296680_1",
                   "title": "7.1  Numerical Computation"
+                },
+                {
+                  "id": "sub_1796018322287_2",
+                  "title": "7.2 Numerical Integration"
                 }
               ],
               "pdfs": [],
@@ -3640,7 +3644,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 359,
+  "revision": 360,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
