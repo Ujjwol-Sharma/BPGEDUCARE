@@ -1,6 +1,6 @@
 {
-  "revision": 1369,
-  "lastUpdated": "2026-12-01T12:19:25.431Z",
+  "revision": 1370,
+  "lastUpdated": "2026-12-01T12:26:24.420Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796127382860_cztr",
@@ -122,6 +122,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796127984420_7kvd",
+      "timestamp": "2026-12-01T12:26:24.420Z",
+      "userId": "usr_95cabdf75a82",
+      "email": "sokiyabastola@gmail.com",
+      "actor": "Sokiya Bastola (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (IOE)"
+    },
     {
       "id": "raud_1796127382861_eru1",
       "timestamp": "2026-12-01T12:16:22.861Z",
@@ -1012,18 +1021,67 @@
       "actor": "Admin Console",
       "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
       "details": "Creative Chess Club: GOLD active via verified payment (ORD-1795792008416-F4CCC5)"
-    },
-    {
-      "id": "raud_1795792682659_jeih",
-      "timestamp": "2026-11-27T15:18:02.659Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Creative Chess Club: payment ORD-1795792476576-A01990 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_95cabdf75a82",
+      "name": "Sokiya Bastola",
+      "username": "sokku_67",
+      "email": "sokiyabastola@gmail.com",
+      "canonicalEmail": "sokiyabastola@gmail.com",
+      "grade": "IOE",
+      "classKey": "after-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T12:26:24.364Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$88e559487825c2a16a533245b34c24ea$67b9d81801dfa40895686122d7fb1caf21003d8c25d12edf55deabba5a5cea6e055ff276b2daec5c70c03bc0b9c2fecf8f5f1819775d926d4d9212ad47f6b72e",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T12:26:24.364Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_dffe4dcc209378c0554c3947",
+      "lastLoginAt": "2026-12-01T12:26:24.364Z",
+      "lastActiveAt": "2026-12-01T12:26:24.364Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Web",
+      "ipAddress": "113.199.233.141",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T12:26:24.419Z",
+      "lastModifiedBy": "Sokiya Bastola (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796127984420_1qib",
+          "timestamp": "2026-12-01T12:26:24.419Z",
+          "actor": "Sokiya Bastola (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in IOE"
+        }
+      ]
+    },
     {
       "userId": "usr_794327408037",
       "name": "Bijay Poudel",
@@ -10043,8 +10101,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_fbf8ec3af8f3f43f5df1e87c",
       "lastLoginAt": "2026-12-01T12:12:30.926Z",
-      "lastActiveAt": "2026-12-01T12:19:24.845Z",
-      "onlineSinceAt": "2026-12-01T12:12:43.279Z",
+      "lastActiveAt": "2026-12-01T12:24:10.848Z",
+      "onlineSinceAt": "2026-12-01T12:22:10.793Z",
       "currentView": "IOE (Entrance Prep) → IOE-05 Vectors & 3D (Dot/Cross Product & Skew Lines)",
       "currentDetail": "Sub-Topics & PDFs",
       "currentSection": "IOE (Entrance Prep) → IOE-05 Vectors & 3D (Dot/Cross Product & Skew Lines) · Sub-Topics & PDFs",
