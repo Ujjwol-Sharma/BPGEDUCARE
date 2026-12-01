@@ -1,6 +1,6 @@
 {
-  "revision": 1372,
-  "lastUpdated": "2026-12-01T12:48:26.719Z",
+  "revision": 1373,
+  "lastUpdated": "2026-12-01T12:50:29.981Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796127382860_cztr",
@@ -1052,20 +1052,20 @@
       "termsAcceptedAt": "2026-12-01T12:46:36.341Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "revoked_sid_31bc65b88bc5e915a7f7b2c4",
-      "lastLoginAt": "2026-12-01T12:46:36.341Z",
-      "lastActiveAt": "2026-12-01T12:48:12.485Z",
+      "activeSessionId": "sid_168794b8fdf141f3a3468481",
+      "lastLoginAt": "2026-12-01T12:50:29.980Z",
+      "lastActiveAt": "2026-12-01T12:50:29.980Z",
       "onlineSinceAt": "2026-12-01T12:47:31.680Z",
       "currentView": "IOE (Entrance Prep) Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
+      "currentSection": "Signed in (IOE)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Android",
+      "deviceInfo": "Chrome on Android",
       "ipAddress": "160.250.254.58",
       "activityLog": [
         {
