@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T02:56:20.062Z",
+  "lastUpdated": "2026-12-01T02:57:21.309Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1137,6 +1137,25 @@
                   "fileSizeBytes": 726522,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796093779477_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796093840595_0",
+                  "title": "Integration practice questions (Final)",
+                  "fileName": "Integration practice questions (Final).pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796093840595_0",
+                  "subTopicId": "sub_1796017669942_5",
+                  "subTopicTitle": "1.5 Antiderivative (integration)",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "note",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-01",
+                  "storageKey": "pdfs/lpdf_1796093840595_0.pdf",
+                  "fileSizeBytes": 1014216,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796093840595_0.jpg"
                 }
               ],
               "videos": []
@@ -3768,7 +3787,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 377,
+  "revision": 378,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
