@@ -1,6 +1,6 @@
 {
-  "revision": 1396,
-  "lastUpdated": "2026-12-01T14:50:53.572Z",
+  "revision": 1397,
+  "lastUpdated": "2026-12-01T14:51:13.014Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796135758716_rlzl",
@@ -173,6 +173,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796136673014_4m8d",
+      "timestamp": "2026-12-01T14:51:13.014Z",
+      "userId": "usr_3784c1b032a1",
+      "email": "pratikadhikarib@gmail.com",
+      "actor": "PRATIK ADHIKARI (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796136653572_7xri",
       "timestamp": "2026-12-01T14:50:53.572Z",
@@ -1063,18 +1072,67 @@
       "actor": "Super Admin",
       "action": "SUPER_ADMIN_UPDATE",
       "details": "OTP Verified: Yes"
-    },
-    {
-      "id": "raud_1795797879258_p5ib",
-      "timestamp": "2026-11-27T16:44:39.258Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Super Admin",
-      "action": "SUPER_ADMIN_UPDATE",
-      "details": "OTP Verified: No"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_3784c1b032a1",
+      "name": "PRATIK ADHIKARI",
+      "username": "mrloppyc",
+      "email": "pratikadhikarib@gmail.com",
+      "canonicalEmail": "pratikadhikarib@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T14:51:12.955Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$144b761b8477ab421672d014260f14a1$da8285845c6de8c6d07a8f9f59e23cb3210dbef7f8cb910424a2e07d511926c135af7dfa8890fcfab2b865342ecb537462b31e79ec25cf55274c4c2eba8dcfd4",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T14:51:12.955Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_962c912065d9b0b0219dcea7",
+      "lastLoginAt": "2026-12-01T14:51:12.955Z",
+      "lastActiveAt": "2026-12-01T14:51:12.955Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on macOS",
+      "ipAddress": "113.199.235.32",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T14:51:13.014Z",
+      "lastModifiedBy": "PRATIK ADHIKARI (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796136673014_5wwq",
+          "timestamp": "2026-12-01T14:51:13.014Z",
+          "actor": "PRATIK ADHIKARI (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_81dfb633e03f",
       "name": "Jenith grg",
