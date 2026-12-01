@@ -1,6 +1,6 @@
 {
-  "revision": 1359,
-  "lastUpdated": "2026-12-01T01:55:23.099Z",
+  "revision": 1360,
+  "lastUpdated": "2026-12-01T01:55:56.730Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -4218,13 +4218,13 @@
       "termsAcceptedAt": "2026-11-29T11:12:12.992Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_7cdf4ee008a0fece07cd422d",
-      "lastLoginAt": "2026-12-01T01:55:23.099Z",
-      "lastActiveAt": "2026-12-01T01:55:23.099Z",
+      "activeSessionId": "sid_e5ab210b06af6ddf86642254",
+      "lastLoginAt": "2026-12-01T01:55:56.730Z",
+      "lastActiveAt": "2026-12-01T01:55:56.730Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
-      "currentSection": "Viewing CLASS-12 PDF",
+      "currentSection": "Signed in (Class 12)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
