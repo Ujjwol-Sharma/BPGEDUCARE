@@ -1,7 +1,23 @@
 {
-  "revision": 1377,
-  "lastUpdated": "2026-12-01T13:28:12.485Z",
+  "revision": 1378,
+  "lastUpdated": "2026-12-01T13:29:03.192Z",
   "classSwitchRequests": [
+    {
+      "id": "csr_1796131743192_mmpu",
+      "userId": "usr_858738cd95ed",
+      "studentName": "KRISHA BANIYA",
+      "email": "baniyakrisha83@gmail.com",
+      "canonicalEmail": "baniyakrisha83@gmail.com",
+      "currentClassKey": "after-12",
+      "currentGrade": "IOE",
+      "requestedClassKey": "class-12",
+      "requestedGrade": "Class 12",
+      "reason": "",
+      "status": "pending",
+      "adminNote": "",
+      "submittedAt": "2026-12-01T13:29:03.192Z",
+      "reviewedAt": ""
+    },
     {
       "id": "csr_1796127382860_cztr",
       "userId": "usr_a786d18f0f8c",
@@ -122,6 +138,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796131743192_vs9d",
+      "timestamp": "2026-12-01T13:29:03.192Z",
+      "userId": "usr_858738cd95ed",
+      "email": "baniyakrisha83@gmail.com",
+      "actor": "KRISHA BANIYA (Student)",
+      "action": "CLASS_SWITCH_REQUESTED",
+      "details": "Requested switch from IOE to Class 12"
+    },
     {
       "id": "raud_1796131052448_heks",
       "timestamp": "2026-12-01T13:17:32.448Z",
@@ -1012,15 +1037,6 @@
       "actor": "shlok (Google Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Google Sign-Up (Class 12)"
-    },
-    {
-      "id": "raud_1795792703156_swdk",
-      "timestamp": "2026-11-27T15:18:23.156Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Creative Chess Club: payment ORD-1795792008416-F4CCC5 marked FAILED"
     }
   ],
   "accounts": [
@@ -1122,20 +1138,56 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9f214a23e4897428030f952d",
       "lastLoginAt": "2026-12-01T13:28:12.485Z",
-      "lastActiveAt": "2026-12-01T13:28:12.485Z",
+      "lastActiveAt": "2026-12-01T13:28:45.533Z",
       "onlineSinceAt": "2026-12-01T12:47:31.680Z",
-      "currentView": "IOE (Entrance Prep) Mathematics · notes",
+      "currentView": "Viewing Others · Question Bank",
       "currentDetail": "",
-      "currentSection": "Signed in (IOE)",
+      "currentSection": "Viewing Others · Question Bank",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "160.250.254.58",
       "activityLog": [
+        {
+          "at": "2026-12-01T13:28:45.533Z",
+          "type": "view",
+          "view": "Viewing Others · Question Bank",
+          "detail": "",
+          "section": "Viewing Others · Question Bank",
+          "device": "Chrome · Android",
+          "ip": "160.250.254.58"
+        },
+        {
+          "at": "2026-12-01T13:28:35.140Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Android",
+          "ip": "160.250.254.58"
+        },
+        {
+          "at": "2026-12-01T13:28:32.045Z",
+          "type": "tab_visibility",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "160.250.254.58"
+        },
+        {
+          "at": "2026-12-01T13:28:16.475Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "160.250.254.58"
+        },
         {
           "at": "2026-12-01T12:48:12.485Z",
           "type": "heartbeat",
@@ -1157,9 +1209,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-01",
-      "updatedAt": "2026-12-01T12:46:36.396Z",
-      "lastModifiedBy": "KRISHA BANIYA (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-01T13:29:03.192Z",
+      "lastModifiedBy": "KRISHA BANIYA (Student)",
       "auditLog": [
+        {
+          "id": "aud_1796131743192_g2cb",
+          "timestamp": "2026-12-01T13:29:03.192Z",
+          "actor": "KRISHA BANIYA (Student)",
+          "action": "CLASS_SWITCH_REQUESTED",
+          "details": "Requested switch from IOE to Class 12"
+        },
         {
           "id": "aud_1796129196397_rx86",
           "timestamp": "2026-12-01T12:46:36.396Z",
