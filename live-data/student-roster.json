@@ -1,7 +1,23 @@
 {
-  "revision": 1379,
-  "lastUpdated": "2026-12-01T13:46:08.611Z",
+  "revision": 1380,
+  "lastUpdated": "2026-12-01T13:47:06.961Z",
   "classSwitchRequests": [
+    {
+      "id": "csr_1796132826961_siuw",
+      "userId": "usr_437be9c554cc",
+      "studentName": "Abhimanyu Poudel",
+      "email": "abhimanyupoudel24@gmail.com",
+      "canonicalEmail": "abhimanyupoudel24@gmail.com",
+      "currentClassKey": "after-12",
+      "currentGrade": "IOE",
+      "requestedClassKey": "class-12",
+      "requestedGrade": "Class 12",
+      "reason": "",
+      "status": "pending",
+      "adminNote": "",
+      "submittedAt": "2026-12-01T13:47:06.961Z",
+      "reviewedAt": ""
+    },
     {
       "id": "csr_1796131743192_mmpu",
       "userId": "usr_858738cd95ed",
@@ -138,6 +154,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796132826961_wcd4",
+      "timestamp": "2026-12-01T13:47:06.961Z",
+      "userId": "usr_437be9c554cc",
+      "email": "abhimanyupoudel24@gmail.com",
+      "actor": "Abhimanyu Poudel (Student)",
+      "action": "CLASS_SWITCH_REQUESTED",
+      "details": "Requested switch from IOE to Class 12"
+    },
     {
       "id": "raud_1796131743192_vs9d",
       "timestamp": "2026-12-01T13:29:03.192Z",
@@ -1028,15 +1053,6 @@
       "actor": "Admin Console",
       "action": "ADMIN_DELETED_STUDENT",
       "details": "Deleted student account UJJWOL SHARMA (intumintuchintu76@gmail.com)"
-    },
-    {
-      "id": "raud_1795793161632_a0r8",
-      "timestamp": "2026-11-27T15:26:01.632Z",
-      "userId": "usr_03976352f8cf",
-      "email": "shloknepaldon12@gmail.com",
-      "actor": "shlok (Google Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Google Sign-Up (Class 12)"
     }
   ],
   "accounts": [
@@ -9297,25 +9313,60 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_71636add3aefafa30b3404a8",
       "lastLoginAt": "2026-12-01T13:46:08.611Z",
-      "lastActiveAt": "2026-12-01T13:46:08.611Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-01T13:46:40.248Z",
+      "onlineSinceAt": "2026-12-01T13:46:20.981Z",
+      "currentView": "Viewing Others · Question Bank",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Viewing Others · Question Bank",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.72.205",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-01T13:46:40.248Z",
+          "type": "view",
+          "view": "Viewing Others · Question Bank",
+          "detail": "",
+          "section": "Viewing Others · Question Bank",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.205"
+        },
+        {
+          "at": "2026-12-01T13:46:33.799Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.205"
+        },
+        {
+          "at": "2026-12-01T13:46:20.981Z",
+          "type": "view",
+          "view": "IOE (Entrance Prep) → IOE-02 Coordinate Geometry (Lines, Circle, Conics & 3D Planes)",
+          "detail": "Sub-Topics & PDFs",
+          "section": "IOE (Entrance Prep) → IOE-02 Coordinate Geometry (Lines, Circle, Conics & 3D Planes) · Sub-Topics & PDFs",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.205"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-12-01T13:46:08.611Z",
-      "lastModifiedBy": "Abhimanyu Poudel (Password Reset)",
+      "updatedAt": "2026-12-01T13:47:06.961Z",
+      "lastModifiedBy": "Abhimanyu Poudel (Student)",
       "auditLog": [
+        {
+          "id": "aud_1796132826961_wwg2",
+          "timestamp": "2026-12-01T13:47:06.961Z",
+          "actor": "Abhimanyu Poudel (Student)",
+          "action": "CLASS_SWITCH_REQUESTED",
+          "details": "Requested switch from IOE to Class 12"
+        },
         {
           "id": "aud_1796132768611_3w3v",
           "timestamp": "2026-12-01T13:46:08.611Z",
