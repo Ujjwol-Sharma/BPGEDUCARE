@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T14:38:47.912Z",
+  "lastUpdated": "2026-12-01T15:27:41.798Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -3341,6 +3341,18 @@
   },
   "notifications": [
     {
+      "id": "notif_1796138851755",
+      "title": "CLASS 12 DEMO CLASS",
+      "body": "BPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐",
+      "category": "Class Alert",
+      "scope": "class-12",
+      "published": true,
+      "publishStatus": "published",
+      "publishAt": "",
+      "createdAt": "2026-12-01T15:27:31.755Z",
+      "updatedAt": "2026-12-01T15:27:31.755Z"
+    },
+    {
       "id": "notif_1795797749481",
       "title": "📢 *Important Notice — BPG EDUCARE*",
       "body": "Dear Students,\nWe have upgraded our security system on www.bpgeducare.com. All users are requested to complete a quick one-time verification:\n1️⃣ Log in again using your *same username*\n2️⃣ Complete *6-digit Email OTP verification* (required for both Gmail & Google Sign-In users)\n3️⃣ Tick & accept our updated *Terms & Conditions and Privacy Policy*\n✅ Your account, class, and paid *Padandas / Topper* plan are 100% safe.\nNeed help? Message us on WhatsApp: 9866064252\n—Technical Team BPG EDUCARE",
@@ -3951,7 +3963,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 387,
+  "revision": 388,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
