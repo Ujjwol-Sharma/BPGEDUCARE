@@ -1,6 +1,6 @@
 {
-  "revision": 1381,
-  "lastUpdated": "2026-12-01T13:54:47.618Z",
+  "revision": 1382,
+  "lastUpdated": "2026-12-01T14:20:37.519Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796132826961_siuw",
@@ -154,6 +154,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796134837519_eibi",
+      "timestamp": "2026-12-01T14:20:37.519Z",
+      "userId": "usr_121c46385ce4",
+      "email": "baralankita650@gmail.com",
+      "actor": "Ankita baral (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796133287618_cdfe",
       "timestamp": "2026-12-01T13:54:47.618Z",
@@ -1044,18 +1053,67 @@
       "actor": "Admin Console",
       "action": "ADMIN_PLAN_CHANGE",
       "details": "Creative Chess Club: plan changed from GOLD to FREE"
-    },
-    {
-      "id": "raud_1795793797790_vuqs",
-      "timestamp": "2026-11-27T15:36:37.790Z",
-      "userId": "usr_974c713f29dd",
-      "email": "intumintuchintu76@gmail.com",
-      "actor": "UJJWOL SHARMA (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_121c46385ce4",
+      "name": "Ankita baral",
+      "username": "ankita__18",
+      "email": "baralankita650@gmail.com",
+      "canonicalEmail": "baralankita650@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T14:20:37.450Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$93c68b07c2d9d1ceb010216e84d31405$39176a1f0727407d9e763e367be0606a43ac47fd54d6a78ba3127d4183a5f46a072ada068331a7984796f1ac779b17c77dfeeda0afcaca95ebef7cd51700abda",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T14:20:37.450Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_849908ea4c6c8aaf1655cae2",
+      "lastLoginAt": "2026-12-01T14:20:37.450Z",
+      "lastActiveAt": "2026-12-01T14:20:37.450Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.79",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T14:20:37.518Z",
+      "lastModifiedBy": "Ankita baral (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796134837518_6hjx",
+          "timestamp": "2026-12-01T14:20:37.518Z",
+          "actor": "Ankita baral (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_187bd06b33c7",
       "name": "aditi gautam",
@@ -7975,11 +8033,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-11-30T15:43:41.015Z",
-      "onlineSinceAt": "2026-11-30T15:32:41.333Z",
-      "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+      "lastActiveAt": "2026-12-01T14:17:45.979Z",
+      "onlineSinceAt": "2026-12-01T14:11:46.473Z",
+      "currentView": "Home",
+      "currentDetail": "",
+      "currentSection": "Home",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -7987,8 +8045,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "27.34.72.224",
+      "ipAddress": "27.34.72.155",
       "activityLog": [
+        {
+          "at": "2026-12-01T14:11:46.473Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.155"
+        },
         {
           "at": "2026-11-30T15:22:24.213Z",
           "type": "tab_visibility",
@@ -8503,13 +8570,6 @@
           "at": "2026-11-29T16:51:08.272Z",
           "type": "heartbeat",
           "section": "Grade XII Mathematics · syllabus",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T16:51:05.411Z",
-          "type": "heartbeat",
-          "section": "Grade XII Mathematics · mocktests",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
