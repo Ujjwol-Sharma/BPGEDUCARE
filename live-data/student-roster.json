@@ -1,6 +1,6 @@
 {
-  "revision": 1386,
-  "lastUpdated": "2026-12-01T14:28:23.168Z",
+  "revision": 1387,
+  "lastUpdated": "2026-12-01T14:28:30.303Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796132826961_siuw",
@@ -47,10 +47,11 @@
       "requestedClassKey": "class-12",
       "requestedGrade": "Class 12",
       "reason": "",
-      "status": "pending",
+      "status": "approved",
       "adminNote": "",
       "submittedAt": "2026-12-01T12:16:22.860Z",
-      "reviewedAt": ""
+      "reviewedAt": "2026-12-01T14:28:30.303Z",
+      "reviewedBy": "Admin Console"
     },
     {
       "id": "csr_1796003573484_3gz9",
@@ -156,6 +157,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796135310303_6dvw",
+      "timestamp": "2026-12-01T14:28:30.303Z",
+      "userId": "usr_a786d18f0f8c",
+      "email": "smithkandel593@gmail.com",
+      "actor": "Admin Console",
+      "action": "CLASS_SWITCH_APPROVED",
+      "details": "Smith Kandel: switch approved Class 11 -> Class 12"
+    },
     {
       "id": "raud_1796135303168_s7rg",
       "timestamp": "2026-12-01T14:28:23.168Z",
@@ -1046,15 +1056,6 @@
       "actor": "Admin Console",
       "action": "ADMIN_DELETED_STUDENT",
       "details": "Deleted student account Creative Chess Club (creativechessclub01@gmail.com)"
-    },
-    {
-      "id": "raud_1795793914520_gisk",
-      "timestamp": "2026-11-27T15:38:34.520Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Creative Chess Club: payment ORD-1795793355983-BD0A1F marked FAILED"
     }
   ],
   "accounts": [
@@ -4395,20 +4396,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_121837efdba531f85c542735",
       "lastLoginAt": "2026-11-29T13:30:13.360Z",
-      "lastActiveAt": "2026-12-01T14:28:14.725Z",
+      "lastActiveAt": "2026-12-01T14:28:28.636Z",
       "onlineSinceAt": "2026-12-01T14:27:35.070Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
-      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
-      "isActiveTab": false,
+      "currentSection": "Viewing CLASS-11 Lesson",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Edge · Windows",
+      "deviceInfo": "Edge on Windows",
       "ipAddress": "27.34.72.160",
       "activityLog": [
+        {
+          "at": "2026-12-01T14:28:28.636Z",
+          "type": "view",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "Viewing CLASS-11 Lesson",
+          "device": "Edge on Windows",
+          "ip": "27.34.72.160"
+        },
         {
           "at": "2026-12-01T14:28:10.894Z",
           "type": "pdf_page",
@@ -10632,8 +10642,8 @@
       "username": "smithkandel593",
       "email": "smithkandel593@gmail.com",
       "canonicalEmail": "smithkandel593@gmail.com",
-      "grade": "Class 11",
-      "classKey": "class-11",
+      "grade": "Class 12",
+      "classKey": "class-12",
       "plan": "free",
       "planExpiresAt": "",
       "planExplicitlySet": false,
@@ -10808,9 +10818,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-26",
-      "updatedAt": "2026-12-01T12:16:22.861Z",
-      "lastModifiedBy": "Smith Kandel (Student)",
+      "updatedAt": "2026-12-01T14:28:30.303Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1796135310303_tqtv",
+          "timestamp": "2026-12-01T14:28:30.303Z",
+          "actor": "Admin Console",
+          "action": "CLASS_SWITCH_APPROVED",
+          "details": "Approved class switch from Class 11 to Class 12"
+        },
         {
           "id": "aud_1796127382861_76ym",
           "timestamp": "2026-12-01T12:16:22.861Z",
