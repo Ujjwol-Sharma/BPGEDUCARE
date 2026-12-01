@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T02:53:27.005Z",
+  "lastUpdated": "2026-12-01T02:54:02.496Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1080,6 +1080,25 @@
                   "fileSizeBytes": 784700,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796093606026_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796093641943_0",
+                  "title": "Limit of trigonometric Functions",
+                  "fileName": "Limit of trigonometric Functions.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796093641943_0",
+                  "subTopicId": "sub_1796017540444_3",
+                  "subTopicTitle": "1.1 Limit of a function",
+                  "pdfSlot": "concept",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-01",
+                  "storageKey": "pdfs/lpdf_1796093641943_0.pdf",
+                  "fileSizeBytes": 862185,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796093641943_0.jpg"
                 }
               ],
               "videos": []
@@ -3711,7 +3730,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 372,
+  "revision": 373,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
