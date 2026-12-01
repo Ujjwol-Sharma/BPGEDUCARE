@@ -1,6 +1,6 @@
 {
-  "revision": 1402,
-  "lastUpdated": "2026-12-01T15:01:38.563Z",
+  "revision": 1403,
+  "lastUpdated": "2026-12-01T15:06:31.475Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796135758716_rlzl",
@@ -6936,7 +6936,9 @@
           "ip": "27.34.73.67"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1795797749481"
+      ],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T03:54:05.952Z",
       "lastModifiedBy": "Prajal Subedi (Email OTP Sign-Up)",
@@ -13603,20 +13605,30 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_90088ca27679848a9dba2dc2",
       "lastLoginAt": "2026-12-01T15:01:38.562Z",
-      "lastActiveAt": "2026-12-01T15:01:38.562Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-12-01T15:06:27.979Z",
+      "onlineSinceAt": "2026-12-01T15:06:27.979Z",
+      "currentView": "PDF Reader · Unit 01 Algebra",
+      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "212.8.249.221",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-01T15:06:27.979Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+          "device": "Chrome · Windows",
+          "ip": "212.8.249.221"
+        }
+      ],
       "readNotificationIds": [
         "notif_mock_live_mt_1795626947423"
       ],
