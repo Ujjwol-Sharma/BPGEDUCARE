@@ -1,6 +1,6 @@
 {
-  "revision": 1412,
-  "lastUpdated": "2026-12-01T15:20:04.003Z",
+  "revision": 1413,
+  "lastUpdated": "2026-12-01T15:20:23.921Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -1121,9 +1121,9 @@
       "termsAcceptedAt": "2026-12-01T15:19:28.276Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_e71eec83d1804c9c8883509f",
-      "lastLoginAt": "2026-12-01T15:19:50.291Z",
-      "lastActiveAt": "2026-12-01T15:19:50.291Z",
+      "activeSessionId": "sid_5cd74dbff6bff1c93b15cf85",
+      "lastLoginAt": "2026-12-01T15:20:23.921Z",
+      "lastActiveAt": "2026-12-01T15:20:23.921Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
@@ -2012,8 +2012,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_db4a3d86f9441399f2f1c361",
       "lastLoginAt": "2026-12-01T13:54:47.563Z",
-      "lastActiveAt": "2026-12-01T15:12:21.914Z",
-      "onlineSinceAt": "2026-12-01T15:12:21.914Z",
+      "lastActiveAt": "2026-12-01T15:20:22.837Z",
+      "onlineSinceAt": "2026-12-01T15:20:22.837Z",
       "currentView": "PDF Reader · Unit 05 Calculus",
       "currentDetail": "2.1  Integration · Concept PDF (Page 10/12)",
       "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 10/12)",
