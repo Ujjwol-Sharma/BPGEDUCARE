@@ -1,7 +1,23 @@
 {
-  "revision": 1391,
-  "lastUpdated": "2026-12-01T14:35:27.502Z",
+  "revision": 1392,
+  "lastUpdated": "2026-12-01T14:35:58.717Z",
   "classSwitchRequests": [
+    {
+      "id": "csr_1796135758716_rlzl",
+      "userId": "usr_cc9729b37a25",
+      "studentName": "Alisha Bhattarai",
+      "email": "alishabhattarai67@gmail.com",
+      "canonicalEmail": "alishabhattarai67@gmail.com",
+      "currentClassKey": "class-12",
+      "currentGrade": "Class 12",
+      "requestedClassKey": "class-11",
+      "requestedGrade": "Class 11",
+      "reason": "Grade XI Mathematics",
+      "status": "pending",
+      "adminNote": "",
+      "submittedAt": "2026-12-01T14:35:58.716Z",
+      "reviewedAt": ""
+    },
     {
       "id": "csr_1796132826961_siuw",
       "userId": "usr_437be9c554cc",
@@ -157,6 +173,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796135758716_r3w8",
+      "timestamp": "2026-12-01T14:35:58.716Z",
+      "userId": "usr_cc9729b37a25",
+      "email": "alishabhattarai67@gmail.com",
+      "actor": "Alisha Bhattarai (Student)",
+      "action": "CLASS_SWITCH_REQUESTED",
+      "details": "Requested switch from Class 12 to Class 11"
+    },
     {
       "id": "raud_1796135358670_omo0",
       "timestamp": "2026-12-01T14:29:18.670Z",
@@ -1047,15 +1072,6 @@
       "actor": "Admin Console",
       "action": "ADMIN_PLAN_CHANGE",
       "details": "Creative Chess Club: plan changed from FREE to DIAMOND"
-    },
-    {
-      "id": "raud_1795794001194_4umv",
-      "timestamp": "2026-11-27T15:40:01.194Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Creative Chess Club (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
@@ -1358,20 +1374,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_627931f660c0c11e6455effb",
       "lastLoginAt": "2026-12-01T14:35:27.501Z",
-      "lastActiveAt": "2026-12-01T14:35:27.501Z",
+      "lastActiveAt": "2026-12-01T14:35:58.278Z",
       "onlineSinceAt": "2026-12-01T13:18:26.491Z",
-      "currentView": "Grade XII Mathematics · mocktests",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "Signed in (Class 12)",
-      "isActiveTab": false,
+      "currentSection": "Home",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "103.166.100.41",
       "activityLog": [
+        {
+          "at": "2026-12-01T14:35:58.278Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Android",
+          "ip": "103.166.100.41"
+        },
         {
           "at": "2026-12-01T13:18:26.491Z",
           "type": "tab_visibility",
@@ -1384,9 +1409,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-01",
-      "updatedAt": "2026-12-01T13:17:32.447Z",
-      "lastModifiedBy": "Alisha Bhattarai (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-01T14:35:58.716Z",
+      "lastModifiedBy": "Alisha Bhattarai (Student)",
       "auditLog": [
+        {
+          "id": "aud_1796135758716_xn7j",
+          "timestamp": "2026-12-01T14:35:58.716Z",
+          "actor": "Alisha Bhattarai (Student)",
+          "action": "CLASS_SWITCH_REQUESTED",
+          "details": "Requested switch from Class 12 to Class 11"
+        },
         {
           "id": "aud_1796131052447_8749",
           "timestamp": "2026-12-01T13:17:32.447Z",
