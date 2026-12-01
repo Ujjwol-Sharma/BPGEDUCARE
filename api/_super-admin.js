@@ -175,7 +175,7 @@ function collectScheduledQueue(state) {
     });
     // 5. Lesson PDFs & Videos
     Object.entries(state.portals || {}).forEach(([ck, portal]) => {
-        if (ck === 'class-10' || !portal) return;
+        if (!portal) return;
         (portal.subjects || []).forEach(subj => {
             (subj.lessons || []).forEach(lesson => {
                 (lesson.pdfs || []).forEach(pdf => {

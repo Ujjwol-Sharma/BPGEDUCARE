@@ -197,10 +197,10 @@ module.exports = async function contentAccessHandler(req, res) {
         return;
     }
 
-    // 0b. Class access rule: Class 11 & Class 12 students can ALSO open IOE ('after-12') side-by-side!
+    // 0b. Class access rule: Class 10, Class 11 & Class 12 students can ALSO open IOE ('after-12') side-by-side!
     if (!isAdmin && user && user.email && user.classKey) {
         const uClass = gradeToClassKey(user.classKey || user.grade);
-        const isSideBySideIoe = classKey === 'after-12' && (uClass === 'class-11' || uClass === 'class-12' || uClass === 'after-12');
+        const isSideBySideIoe = classKey === 'after-12' && (uClass === 'class-10' || uClass === 'class-11' || uClass === 'class-12' || uClass === 'after-12');
         if (classKey !== uClass && !isSideBySideIoe) {
             res.statusCode = 403;
             res.end(JSON.stringify({

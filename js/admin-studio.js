@@ -15,6 +15,7 @@ try {
 const SECTION_META = [
     { key: 'class-12', label: 'Class 12', sub: 'Grade XII' },
     { key: 'class-11', label: 'Class 11', sub: 'Grade XI' },
+    { key: 'class-10', label: 'Class 10', sub: 'Grade X · SEE' },
     { key: 'after-12', label: 'IOE', sub: 'Entrance Prep · Topper' }
 ];
 
@@ -5132,6 +5133,7 @@ function renderPaymentsTab() {
                 <option value="all" ${clFilter === 'all' ? 'selected' : ''}>All Classes</option>
                 <option value="class-12" ${clFilter === 'class-12' ? 'selected' : ''}>Class 12</option>
                 <option value="class-11" ${clFilter === 'class-11' ? 'selected' : ''}>Class 11</option>
+                <option value="class-10" ${clFilter === 'class-10' ? 'selected' : ''}>Class 10</option>
                 <option value="after-12" ${clFilter === 'after-12' ? 'selected' : ''}>IOE</option>
             </select>
             <select id="paymentMethodFilter" class="adm-select compact" onchange="adminPaymentMethodFilter = this.value; renderPaymentsTab();">
@@ -5465,6 +5467,7 @@ function renderNotificationsTab() {
                         <option value="sitewide" ${editingNotification.scope === 'sitewide' ? 'selected' : ''}>Sitewide (All Students)</option>
                         <option value="class-12" ${editingNotification.scope === 'class-12' ? 'selected' : ''}>Class 12 Only</option>
                         <option value="class-11" ${editingNotification.scope === 'class-11' ? 'selected' : ''}>Class 11 Only</option>
+                        <option value="class-10" ${editingNotification.scope === 'class-10' ? 'selected' : ''}>Class 10 Only</option>
                         <option value="after-12" ${editingNotification.scope === 'after-12' ? 'selected' : ''}>IOE Only</option>
                     </select>
                 </div>
@@ -5889,7 +5892,7 @@ function collectAdminScheduledItems() {
         }
     });
     Object.entries(ADMIN_STATE.portals || {}).forEach(([ck, portal]) => {
-        if (ck === 'class-10' || !portal) return;
+        if (!portal) return;
         (portal.subjects || []).forEach(s => {
             (s.lessons || []).forEach(l => {
                 (l.pdfs || []).forEach(pdf => {
@@ -6501,6 +6504,7 @@ function renderOthersAdminTab() {
                         <select id="qbClassIn" class="adm-select">
                             <option value="class-12" selected>Class 12</option>
                             <option value="class-11">Class 11</option>
+                            <option value="class-10">Class 10</option>
                             <option value="after-12">IOE</option>
                             <option value="all">All Classes</option>
                         </select>

@@ -10,7 +10,7 @@ const GUIDE_KNOWLEDGE_BASE = {
             <p>Registering on <strong>BPG Academy</strong> takes less than 30 seconds:</p>
             <ul>
                 <li>Click <strong>Sign In / Register</strong> at the top-right navigation bar and choose <strong>Create Account</strong>.</li>
-                <li>Enter your Full Name, select your primary class (Class 11, Class 12, or IOE), accept the Terms &amp; Conditions, and enter your Gmail address.</li>
+                <li>Enter your Full Name, select your primary class (Class 10, Class 11, Class 12, or IOE), accept the Terms &amp; Conditions, and enter your Gmail address.</li>
                 <li>Enter the <strong>6-digit OTP verification code</strong> sent to your email (or displayed in the instant local preview box) to unlock your primary class workspace free forever!</li>
             </ul>
         `
@@ -29,12 +29,13 @@ const GUIDE_KNOWLEDGE_BASE = {
     single_class_rule: {
         question: "How does single-class registration work?",
         reply: `
-            <p><strong>BPG EDUCARE</strong> offers Class 11, Class 12, and side-by-side IOE (Entrance Prep):</p>
+            <p><strong>BPG EDUCARE</strong> offers Class 10 (SEE), Class 11, Class 12, and side-by-side IOE (Entrance Prep):</p>
             <ul>
-                <li>When you create an account, you select your primary class (Class 11, Class 12, or IOE).</li>
-                <li>Class 11 &amp; Class 12 students can also explore <strong>IOE</strong> side-by-side without losing their primary class!</li>
-                <li><strong>Padandas (Rs. 1,999/yr):</strong> Full Class 11 or Class 12 access (IOE not included).</li>
-                <li><strong>Topper (Rs. 2,999/yr):</strong> Full Class 11/12 access <strong>PLUS full IOE included</strong>.</li>
+                <li>When you create an account, you select your primary class (Class 10, Class 11, Class 12, or IOE).</li>
+                <li>Class 10, Class 11 &amp; Class 12 students can also explore <strong>IOE</strong> side-by-side without losing their primary class!</li>
+                <li><strong>Note (Rs. 500):</strong> All Notes &amp; Sub-Topic PDFs ONLY for your Class 10, 11, or 12.</li>
+                <li><strong>Padandas (Rs. 1,999/yr):</strong> Full Class 10, Class 11, or Class 12 access (IOE not included).</li>
+                <li><strong>Topper (Rs. 2,999/yr):</strong> Full Class 10/11/12 access <strong>PLUS full IOE included</strong>.</li>
             </ul>
         `
     },

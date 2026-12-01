@@ -509,16 +509,17 @@ function applyIncomingAdminState(remote) {
 }
 
 const DEFAULT_SECTION_LOCKS_CLIENT = {
-    'class-10': { locked: true, reason: 'Temporarily unavailable' },
+    'class-10': { locked: false, reason: '' },
     'class-11': { locked: false, reason: '' },
     'class-12': { locked: false, reason: '' },
-    'after-12': { locked: true, reason: 'Temporarily unavailable' }
+    'after-12': { locked: false, reason: '' }
 };
 
 const DEFAULT_PLANS_CONFIG_CLIENT = {
     free: { id: 'free', name: 'Free', price: 'Rs. 0', period: 'Forever free', description: 'Access admin-selected sample questions and PDFs in open sections.' },
-    gold: { id: 'gold', name: 'Padandas', price: 'Rs. 1,999', period: 'Until NEB Final Exam', description: 'Includes all Free content plus Padandas lessons, full answers, mock tests, and study PDFs.' },
-    diamond: { id: 'diamond', name: 'Topper', price: 'Rs. 2,999', period: 'Until NEB Final Exam', description: 'Unlocks every Topper lesson, mock test, live class, and PDF across all open sections.' }
+    note: { id: 'note', name: 'Note', price: 'Rs. 500', period: 'Until Final Exam', description: 'Notes & Sub-Topic PDFs ONLY (Concept, Key Points, Practice Questions for your Class 10, Class 11, or Class 12).' },
+    gold: { id: 'gold', name: 'Padandas', price: 'Rs. 1,999', period: 'Until Final Exam', description: 'Includes all Free content plus Padandas lessons, full answers, mock tests, and study PDFs.' },
+    diamond: { id: 'diamond', name: 'Topper', price: 'Rs. 2,999', period: 'Until Final Exam', description: 'Unlocks every Topper lesson, mock test, live class, and PDF across all open sections.' }
 };
 
 function getSectionLockInfo(classKey) {

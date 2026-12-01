@@ -7,6 +7,7 @@
    ========================================================================== */
 
 const CLASS_DISPLAY_PREFIX = {
+    'class-10': 'Grade X',
     'class-11': 'Grade XI',
     'class-12': 'Grade XII',
     'after-12': 'IOE (Entrance Prep)'
@@ -82,7 +83,7 @@ function renderEntireStudentPortal() {
     if (typeof renderOlympiadView === 'function') renderOlympiadView();
     if (typeof renderQuestionBankView === 'function') renderQuestionBankView();
 
-    ['class-11', 'class-12', 'after-12'].forEach(classKey => {
+    ['class-10', 'class-11', 'class-12', 'after-12'].forEach(classKey => {
         const pData = ACADEMY_STATE.portals?.[classKey];
         if (!pData) return;
 
@@ -1807,6 +1808,7 @@ function renderHomepageNotifications() {
         sitewide: 'Sitewide',
         'class-12': 'Class 12',
         'class-11': 'Class 11',
+        'class-10': 'Class 10',
         'after-12': 'IOE'
     };
 
@@ -2031,6 +2033,7 @@ function renderClassSelectionView() {
     const cards = [
         { short: 'c12', key: 'class-12', title: 'Class 12 Mathematics', sub: 'Grade XII · NEB Mat. 102', desc: 'Calculus, 3D Vectors, Conic Sections, Differential Equations & Board Model Sets.' },
         { short: 'c11', key: 'class-11', title: 'Class 11 Mathematics', sub: 'Grade XI · NEB Mat. 101', desc: 'Logic, Algebra, Complex Numbers, Coordinate Geometry & First-Principle Calculus.' },
+        { short: 'c10', key: 'class-10', title: 'Class 10 Mathematics', sub: 'Grade X · SEE Mathematics', desc: 'Sets, Arithmetic, Mensuration, Algebra, Circle Theorems, Trigonometry & SEE Model Sets.' },
         { short: 'entrance', key: 'after-12', title: 'IOE (Entrance Prep)', sub: 'Side-by-Side · Included in Topper', desc: 'IOE Pulchowk CBT Speed Calculus, 15-Year Past Papers & Scientific Speed Techniques.' }
     ];
 
@@ -2102,7 +2105,7 @@ function buildZoomClassCardHtml(zc, isModal = false) {
     const start12 = formatNepalTime12h(zc.startTime);
     const end12 = computeNepalEndTime(zc.startTime, zc.durationMinutes);
     const dateLabel = formatNepalDateReadable(zc.date);
-    const classLabelMap = { 'class-12': 'Class 12', 'class-11': 'Class 11', 'after-12': 'IOE', all: 'All Programs' };
+    const classLabelMap = { 'class-12': 'Class 12', 'class-11': 'Class 11', 'class-10': 'Class 10', 'after-12': 'IOE', all: 'All Programs' };
     const classLabel = classLabelMap[zc.classKey] || zc.classKey || '';
     const planLabel = typeof formatPlanLabel === 'function' ? formatPlanLabel(zc.minPlan || 'free') : (zc.minPlan || 'Free');
     const safeTitle = escapeHtml(zc.title || 'Live Zoom Class');
@@ -2351,7 +2354,7 @@ function renderQuestionBankView() {
         return;
     }
 
-    const clsLabels = { 'class-12': 'Class 12', 'class-11': 'Class 11', 'after-12': 'IOE', all: 'All Classes' };
+    const clsLabels = { 'class-12': 'Class 12', 'class-11': 'Class 11', 'class-10': 'Class 10', 'after-12': 'IOE', all: 'All Classes' };
     mount.innerHTML = list.map(q => {
         const safeId = escapeHtml(q.id);
         const safeTitle = escapeHtml(q.title || 'Model Question Paper');

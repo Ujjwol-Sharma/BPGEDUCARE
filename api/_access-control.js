@@ -29,6 +29,7 @@ const PLAN_RANK = {
 };
 
 const DEFAULT_SECTION_LOCKS = {
+    'class-10': { locked: false, reason: '' },
     'class-11': { locked: false, reason: '' },
     'class-12': { locked: false, reason: '' },
     'after-12': { locked: false, reason: '' }
@@ -46,21 +47,21 @@ const DEFAULT_PLANS_CONFIG = {
         id: 'note',
         name: 'Note',
         price: 'Rs. 500',
-        period: 'Until NEB Final Exam',
-        description: 'Notes & Sub-Topic PDFs ONLY (Concept, Key Points, Practice Questions for your Class 11 or Class 12). Mock Tests, Live Zoom Classes, and IOE are not included.'
+        period: 'Until Final Exam',
+        description: 'Notes & Sub-Topic PDFs ONLY (Concept, Key Points, Practice Questions for your Class 10, Class 11, or Class 12). Mock Tests, Live Zoom Classes, and IOE are not included.'
     },
     gold: {
         id: 'gold',
         name: 'Padandas',
         price: 'Rs. 1,999',
-        period: 'Until NEB Final Exam',
-        description: 'Full Class 11 or Class 12 Notes, Sub-Topic PDFs, Mock Tests, and Live Zoom Classes. (IOE Entrance Prep not included.)'
+        period: 'Until Final Exam',
+        description: 'Full Class 10, Class 11, or Class 12 Notes, Sub-Topic PDFs, Mock Tests, and Live Zoom Classes. (IOE Entrance Prep not included.)'
     },
     diamond: {
         id: 'diamond',
         name: 'Topper',
         price: 'Rs. 2,999',
-        period: 'Until NEB Final Exam',
+        period: 'Until Final Exam',
         description: 'Everything in Padandas PLUS full IOE (Entrance Prep) access, all mock tests, live classes, and PDFs included.'
     }
 };
@@ -162,10 +163,10 @@ const DEFAULT_TEAM_MEMBERS = [
 ];
 
 const DEFAULT_HOMEPAGE_CONTENT = {
-    heroPillText: 'Pokhara, Nepal · NEB & IOE Mathematics',
+    heroPillText: 'Pokhara, Nepal · SEE, NEB & IOE Mathematics',
     heroTitleMain: 'Understand Mathematics.',
     heroTitleMuted: 'Master every concept.',
-    heroDescription: 'Structured, concept-first mathematics portals for Class 11, Class 12, and IOE Entrance — mentored by Bishnu Prasad Gautam (BPG Sir).',
+    heroDescription: 'Structured, concept-first mathematics portals for Class 10, Class 11, Class 12, and IOE Entrance — mentored by Bishnu Prasad Gautam (BPG Sir).',
     heroPrimaryBtnLabel: 'Get Started',
     heroSecondaryBtnLabel: 'Ask BPG AI',
     heroSecondaryBtnLink: '#ai',
@@ -174,7 +175,7 @@ const DEFAULT_HOMEPAGE_CONTENT = {
     heroFacultyRole: 'Founder & Lead Faculty · BPG Sir',
     heroFacultyTag: 'TU M.Sc.',
     bannerEnabled: false,
-    bannerText: 'Admissions open for Class 11, Class 12 & IOE Mathematics batches.',
+    bannerText: 'Admissions open for Class 10, Class 11, Class 12 & IOE Mathematics batches.',
     bannerLinkLabel: 'View Plans',
     bannerLinkUrl: '#plans',
     featuresEyebrow: 'Explore BPG EDUCARE',
@@ -546,6 +547,7 @@ function normalizePlan(plan) {
 function gradeToClassKey(grade) {
     if (!grade) return 'class-12';
     const g = String(grade).toLowerCase().trim();
+    if (g === 'class-10' || g === 'c10' || g.includes('10') || g === 'see') return 'class-10';
     if (g === 'class-11' || g === 'c11' || g.includes('11')) return 'class-11';
     if (g === 'after-12' || g === 'entrance' || g.includes('entrance') || g.includes('after') || g.includes('ioe') || g.includes('cee')) return 'after-12';
     if (g === 'class-12' || g === 'c12' || g.includes('12')) return 'class-12';
@@ -554,6 +556,7 @@ function gradeToClassKey(grade) {
 
 function normalizeGradeName(grade) {
     const key = gradeToClassKey(grade);
+    if (key === 'class-10') return 'Class 10';
     if (key === 'class-11') return 'Class 11';
     if (key === 'after-12') return 'IOE';
     return 'Class 12';
@@ -1146,15 +1149,16 @@ function findAccountByEmail(email, userId = '', googleSub = '') {
 function ensureAccessModelDefaults(state) {
     if (!state || typeof state !== 'object') return state;
 
-    // 1. Section Locks (Class 10 removed; Class 11, Class 12 & IOE open side-by-side by default)
+    // 1. Section Locks (Class 10, Class 11, Class 12 & IOE open by default)
     if (!state.sectionLocks || typeof state.sectionLocks !== 'object') {
         state.sectionLocks = JSON.parse(JSON.stringify(DEFAULT_SECTION_LOCKS));
     } else {
-        delete state.sectionLocks['class-10'];
-        // Automatically unlock legacy default-locked IOE ('after-12') unless an admin explicitly re-locks it
-        if (state.sectionLocks['after-12'] && state.sectionLocks['after-12'].locked && !state.sectionLocks['after-12'].adminExplicitlyLocked) {
-            state.sectionLocks['after-12'] = { locked: false, reason: '' };
-        }
+        // Automatically unlock legacy default-locked Class 10 & IOE ('after-12') unless an admin explicitly re-locks them
+        ['class-10', 'after-12'].forEach(k => {
+            if (state.sectionLocks[k] && state.sectionLocks[k].locked && !state.sectionLocks[k].adminExplicitlyLocked) {
+                state.sectionLocks[k] = { locked: false, reason: '' };
+            }
+        });
         Object.keys(DEFAULT_SECTION_LOCKS).forEach(key => {
             if (!state.sectionLocks[key] || typeof state.sectionLocks[key] !== 'object') {
                 state.sectionLocks[key] = { ...DEFAULT_SECTION_LOCKS[key] };
@@ -1163,6 +1167,39 @@ function ensureAccessModelDefaults(state) {
                 state.sectionLocks[key].reason = state.sectionLocks[key].reason || (state.sectionLocks[key].locked ? 'Temporarily unavailable' : '');
             }
         });
+    }
+
+    // 1B. Ensure Class 10 portal exists with SEE Mathematics default syllabus rows if missing
+    if (!state.portals || typeof state.portals !== 'object') {
+        state.portals = {};
+    }
+    const DEFAULT_C10_SYLLABUS = [
+        { code: 'Unit 01', name: 'Sets, Venn Diagrams & Cardinality Applications', hours: '12 hrs', marks: '6 Marks', focus: '1 Full Set Problem (4M + 2M)' },
+        { code: 'Unit 02', name: 'Arithmetic (Compound Interest & Money Exchange)', hours: '24 hrs', marks: '13 Marks', focus: '3 Structured Problems' },
+        { code: 'Unit 03', name: 'Mensuration (Prisms, Pyramids, Cones & Solids)', hours: '24 hrs', marks: '13 Marks', focus: '2 Structured + 1 High-Order Rider' },
+        { code: 'Unit 04', name: 'Algebra (Indices, Expressions & Quadratics)', hours: '30 hrs', marks: '15 Marks', focus: 'Simplification + Word Problem' },
+        { code: 'Unit 05', name: 'Geometry (Circle Theorems & Unseen Riders)', hours: '28 hrs', marks: '13 Marks', focus: 'Theoretical Proof + Unseen Rider' },
+        { code: 'Unit 06', name: 'Trigonometry & Statistics (Heights & Distances, Quartiles)', hours: '26 hrs', marks: '15 Marks', focus: 'Elevation/Depression + Median/Ogive' }
+    ];
+    if (!state.portals['class-10'] || typeof state.portals['class-10'] !== 'object') {
+        state.portals['class-10'] = {
+            curriculumHeader: 'CDC SEE Specification Grid',
+            gradeTitle: 'Grade X Mathematics',
+            description: 'Strengthen mathematical fundamentals through algebra, geometry, trigonometry, coordinate geometry and examination-focused practice.',
+            syllabusRows: DEFAULT_C10_SYLLABUS,
+            units: [],
+            notes: []
+        };
+    } else {
+        if (!Array.isArray(state.portals['class-10'].syllabusRows) || state.portals['class-10'].syllabusRows.length === 0) {
+            state.portals['class-10'].syllabusRows = DEFAULT_C10_SYLLABUS;
+        }
+        if (!state.portals['class-10'].curriculumHeader) {
+            state.portals['class-10'].curriculumHeader = 'CDC SEE Specification Grid';
+        }
+        if (!state.portals['class-10'].gradeTitle) {
+            state.portals['class-10'].gradeTitle = 'Grade X Mathematics';
+        }
     }
 
     // 2. Configurable Free / Note / Padandas (Gold) / Topper (Diamond) Plans
@@ -1447,7 +1484,7 @@ function ensureAccessModelDefaults(state) {
         state.questionBank = state.questionBank.map((q, idx) => ({
             id: q.id || `qbank_${idx + 1}`,
             title: String(q.title || 'Model Question Paper').trim(),
-            classKey: ['class-11', 'class-12', 'after-12', 'all'].includes(String(q.classKey || ''))
+            classKey: ['class-10', 'class-11', 'class-12', 'after-12', 'all'].includes(String(q.classKey || ''))
                 ? String(q.classKey)
                 : gradeToClassKey(q.classKey || 'class-12'),
             year: String(q.year || '2082').trim(),
@@ -1695,10 +1732,10 @@ function evaluateItemAccess(user, classKey, item, state, options = {}) {
         }
     }
 
-    // 1. Class access rule: Class 11 & Class 12 students can ALSO open IOE ('after-12') side-by-side!
+    // 1. Class access rule: Class 10, Class 11 & Class 12 students can ALSO open IOE ('after-12') side-by-side!
     if (!isGlobalOthers && user && user.email && user.classKey) {
         const userClass = gradeToClassKey(user.classKey || user.grade);
-        const isSideBySideIoe = normClass === 'after-12' && (userClass === 'class-11' || userClass === 'class-12' || userClass === 'after-12');
+        const isSideBySideIoe = normClass === 'after-12' && (userClass === 'class-10' || userClass === 'class-11' || userClass === 'class-12' || userClass === 'after-12');
         if (normClass !== userClass && !isSideBySideIoe) {
             return {
                 allowed: false,
@@ -1795,7 +1832,7 @@ function evaluateItemAccess(user, classKey, item, state, options = {}) {
                 error: 'Your Note plan covers Notes & Sub-Topic PDFs only. Upgrade to Padandas (pay only Rs. 1,499 difference) or Topper (Rs. 2,499 difference) to unlock Mock Tests and Live Zoom Classes.'
             };
         }
-        if ((itemKind === 'lesson-pdf' || itemKind === 'notes') && (normClass === 'class-11' || normClass === 'class-12')) {
+        if ((itemKind === 'lesson-pdf' || itemKind === 'notes') && (normClass === 'class-10' || normClass === 'class-11' || normClass === 'class-12')) {
             return {
                 allowed: true,
                 status: 200,
@@ -1843,8 +1880,6 @@ function sanitizeStateForStudent(rawState, user) {
     delete clone.adminUsers; // Strictly Super Admin only
     delete clone.mockTests; // Keep mock test answer keys strictly server-side via /api/mock-tests
     delete clone.payments;  // Keep payment ledger strictly admin-side (or /api/payments?me=1)
-    if (clone.portals) delete clone.portals['class-10'];
-    if (clone.sectionLocks) delete clone.sectionLocks['class-10'];
 
     // Never expose payment QRs to unauthenticated guests, and never expose promoCodes list to students/guests
     if (clone.siteSettings) {
@@ -1934,7 +1969,7 @@ function sanitizeStateForStudent(rawState, user) {
             .filter(n => {
                 if (!isItemPublishedNow(n, nowMs)) return false;
                 if (n.scope === 'sitewide') return true;
-                if (n.scope === 'after-12' && (userClassKey === 'class-11' || userClassKey === 'class-12' || userClassKey === 'after-12')) return true;
+                if (n.scope === 'after-12' && (userClassKey === 'class-10' || userClassKey === 'class-11' || userClassKey === 'class-12' || userClassKey === 'after-12')) return true;
                 return Boolean(userClassKey && n.scope === userClassKey);
             })
             .sort((a, b) => new Date(b.publishAt || b.createdAt || 0).getTime() - new Date(a.publishAt || a.createdAt || 0).getTime());
@@ -2109,7 +2144,6 @@ function sanitizeStateForStudent(rawState, user) {
         clone.zoomClasses = clone.zoomClasses
             .filter(zc => {
                 if (!isItemPublishedNow(zc, nowMs)) return false;
-                if (zc.classKey === 'class-10') return false;
                 if (!zc.classKey || zc.classKey === 'all') return true;
                 const lock = clone.sectionLocks?.[zc.classKey];
                 return !(lock && lock.locked);

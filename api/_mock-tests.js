@@ -436,7 +436,7 @@ module.exports = function mockTestsHandler(req, res) {
         const classKey = gradeToClassKey(rawClass || user?.classKey || 'class-12');
         if (user && user.email && user.classKey) {
             const uClass = gradeToClassKey(user.classKey || user.grade);
-            const isSideBySideIoe = classKey === 'after-12' && (uClass === 'class-11' || uClass === 'class-12' || uClass === 'after-12');
+            const isSideBySideIoe = classKey === 'after-12' && (uClass === 'class-10' || uClass === 'class-11' || uClass === 'class-12' || uClass === 'after-12');
             if (classKey !== uClass && !isSideBySideIoe) {
                 res.statusCode = 403;
                 res.end(JSON.stringify({

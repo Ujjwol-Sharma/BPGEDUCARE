@@ -14,6 +14,7 @@ const { readAcademyState, gradeToClassKey, isItemPublishedNow } = require('./_ac
 const GRADE_LABELS = {
     'class-12': 'Grade XII (Class 12)',
     'class-11': 'Grade XI (Class 11)',
+    'class-10': 'Grade X (Class 10 · SEE)',
     'after-12': 'IOE (Entrance Prep)'
 };
 

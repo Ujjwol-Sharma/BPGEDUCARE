@@ -11,6 +11,7 @@
     const workspacesMount = document.getElementById('bpgWorkspacesMount');
     if (workspacesMount) {
         const classes = [
+            { short: 'c10', key: 'class-10', label: 'Class 10', defaultHeading: 'Grade X Mathematics' },
             { short: 'c11', key: 'class-11', label: 'Class 11', defaultHeading: 'Grade XI Mathematics' },
             { short: 'c12', key: 'class-12', label: 'Class 12', defaultHeading: 'Grade XII Mathematics' },
             { short: 'entrance', key: 'after-12', label: 'IOE', defaultHeading: 'IOE (Entrance Prep) Mathematics' }
@@ -111,7 +112,7 @@
                 </div>
                 <div class="guide-msg-content">
                     <p><strong>Namaste!</strong> I&rsquo;m the <strong>BPG EDUCARE AI</strong>.</p>
-                    <p>Ask me anything about <strong>Class 11, Class 12, or IOE Entrance</strong> &mdash; syllabus units, marks weightage, live Zoom timings, plans (Padandas &amp; Topper), notes, or how to enroll.</p>
+                    <p>Ask me anything about <strong>Class 10, Class 11, Class 12, or IOE Entrance</strong> &mdash; syllabus units, marks weightage, live Zoom timings, plans (Note, Padandas &amp; Topper), notes, or how to enroll.</p>
                 </div>
             </div>
         </div>
@@ -397,6 +398,7 @@
                         <select id="signupGrade" class="modal-input" required>
                             <option value="Class 12" selected>Class 12 (NEB Mat. 102)</option>
                             <option value="Class 11">Class 11 (NEB Mat. 101)</option>
+                            <option value="Class 10" id="signupOpt-class-10">Class 10 (SEE Mathematics)</option>
                             <option value="IOE" id="signupOpt-after-12">IOE (Entrance Prep)</option>
                         </select>
                     </div>

@@ -184,7 +184,7 @@ document.addEventListener('DOMContentLoaded', () => {
     } else if (isUserAuthenticated()) {
         if (typeof checkAndResumeActiveMockTestOnBoot === 'function' && localStorage.getItem('bpg_active_mock_attempt_v1')) {
             checkAndResumeActiveMockTestOnBoot();
-        } else if (['entrance', 'ioe', 'c11', 'c12'].includes(hash)) {
+        } else if (['entrance', 'ioe', 'c10', 'c11', 'c12'].includes(hash)) {
             handleClassNavClick(hash === 'ioe' ? 'entrance' : hash);
         } else if (hash === 'classes') {
             openClassSelectionView();
@@ -193,7 +193,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     } else {
         setActiveNavLink('home');
-        if (['entrance', 'ioe', 'c11', 'c12'].includes(hash)) handleClassNavClick(hash === 'ioe' ? 'entrance' : hash);
+        if (['entrance', 'ioe', 'c10', 'c11', 'c12'].includes(hash)) handleClassNavClick(hash === 'ioe' ? 'entrance' : hash);
         else switchPortal('view-home');
     }
 

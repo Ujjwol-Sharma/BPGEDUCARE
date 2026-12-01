@@ -236,6 +236,7 @@ function renderSaUsersTable() {
                         <select class="adm-select" style="padding:4px 6px; font-size:0.76rem;" onchange="saUpdateUser('${uid}', { classKey: this.value })">
                             <option value="class-12" ${a.classKey === 'class-12' ? 'selected' : ''}>Class 12</option>
                             <option value="class-11" ${a.classKey === 'class-11' ? 'selected' : ''}>Class 11</option>
+                            <option value="class-10" ${a.classKey === 'class-10' ? 'selected' : ''}>Class 10</option>
                             <option value="after-12" ${a.classKey === 'after-12' ? 'selected' : ''}>IOE</option>
                         </select>
                         <select class="adm-select" style="padding:4px 6px; font-size:0.76rem;" onchange="saUpdateUser('${uid}', { plan: this.value })">
@@ -419,6 +420,7 @@ function renderSaInspectorBody() {
                     <select id="saInspClass" class="adm-select">
                         <option value="class-12" ${a.classKey === 'class-12' ? 'selected' : ''}>Class 12</option>
                         <option value="class-11" ${a.classKey === 'class-11' ? 'selected' : ''}>Class 11</option>
+                        <option value="class-10" ${a.classKey === 'class-10' ? 'selected' : ''}>Class 10</option>
                         <option value="after-12" ${a.classKey === 'after-12' ? 'selected' : ''}>IOE</option>
                     </select>
                 </div>

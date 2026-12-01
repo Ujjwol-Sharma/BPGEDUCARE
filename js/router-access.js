@@ -8,7 +8,7 @@ function recordLastClassActivity(classShortKey, tabKey = 'notes') {
     const session = getStoredStudentSession();
     if (!session || !session.email) return;
     const norm = normalizeClassKey(classShortKey);
-    if (!['c11', 'c12', 'entrance'].includes(norm)) return;
+    if (!['c10', 'c11', 'c12', 'entrance'].includes(norm)) return;
     try {
         const all = JSON.parse(localStorage.getItem(BPG_LAST_CLASS_ACTIVITY_KEY) || '{}');
         all[String(session.email).toLowerCase()] = {
@@ -402,6 +402,7 @@ function isUserAuthenticated() {
 function normalizeClassKey(key) {
     if (!key) return 'c12';
     const k = String(key).toLowerCase().trim().replace('view-', '').replace(/\s+/g, '-');
+    if (k === 'c10' || k === 'class-10' || k === 'class10' || k === '10' || k.includes('10') || k === 'see') return 'c10';
     if (k === 'c11' || k === 'class-11' || k === 'class11' || k === '11' || k.includes('11')) return 'c11';
     if (k === 'c12' || k === 'class-12' || k === 'class12' || k === '12') return 'c12';
     if (k === 'entrance' || k === 'after-12' || k === 'after12' || k.includes('after-12') || k.includes('entrance') || k === 'ioe' || k === 'cee' || k === 'ku') return 'entrance';
@@ -414,17 +415,19 @@ function getStudentRegisteredClass() {
     const session = getStoredStudentSession();
     if (session && session.grade) {
         const g = String(session.grade).toLowerCase();
+        if (g.includes('10') || g === 'see') return 'c10';
         if (g.includes('11')) return 'c11';
         if (g.includes('after') || g.includes('entrance') || g.includes('ioe') || g.includes('cee')) return 'entrance';
         if (g.includes('12')) return 'c12';
     }
     const directClass = localStorage.getItem('bpg_student_class');
-    if (directClass && directClass !== 'c10' && directClass !== 'class-10') return normalizeClassKey(directClass);
+    if (directClass) return normalizeClassKey(directClass);
     return 'c12';
 }
 
 function getClassDisplayTitle(classKey) {
     const norm = normalizeClassKey(classKey);
+    if (norm === 'c10') return 'Grade X Mathematics';
     if (norm === 'c11') return 'Grade XI Mathematics';
     if (norm === 'c12') return 'Grade XII Mathematics';
     if (norm === 'entrance') return 'IOE (Entrance Prep) Mathematics';
@@ -433,6 +436,7 @@ function getClassDisplayTitle(classKey) {
 
 function shortKeyToPortalKey(key) {
     const norm = normalizeClassKey(key);
+    if (norm === 'c10') return 'class-10';
     if (norm === 'c11') return 'class-11';
     if (norm === 'c12') return 'class-12';
     if (norm === 'entrance') return 'after-12';
@@ -455,6 +459,7 @@ function syncSectionLockBadges() {
     const sections = [
         { key: 'class-12', defaultSub: 'NEB Mat. 102 · Senior Secondary', optId: null, optLabel: 'Class 12 (NEB Mat. 102)' },
         { key: 'class-11', defaultSub: 'NEB Mat. 101 · Foundations', optId: null, optLabel: 'Class 11 (NEB Mat. 101)' },
+        { key: 'class-10', defaultSub: 'SEE Mathematics · Grade X', optId: 'signupOpt-class-10', optLabel: 'Class 10 (SEE Mathematics)' },
         { key: 'after-12', defaultSub: 'Entrance Prep · Included in Topper', optId: 'signupOpt-after-12', optLabel: 'IOE (Entrance Prep)' }
     ];
 
@@ -576,14 +581,14 @@ function openPlanComparisonModal(requiredPlan = 'gold', itemTitle = '') {
     if (sub) {
         sub.innerHTML = itemTitle
             ? `Unlock <strong>${escapeHtml ? escapeHtml(itemTitle) : itemTitle}</strong> by upgrading to <strong>${formatPlanLabel(targetPlan)}</strong> or higher.`
-            : `Choose between <strong>${escapeHtml ? escapeHtml(noteName) : noteName}</strong> (Notes only), <strong>${escapeHtml ? escapeHtml(goldName) : goldName}</strong> (Full Class 11/12), and <strong>${escapeHtml ? escapeHtml(diamondName) : diamondName}</strong> (Full Class + IOE).`;
+            : `Choose between <strong>${escapeHtml ? escapeHtml(noteName) : noteName}</strong> (Notes only), <strong>${escapeHtml ? escapeHtml(goldName) : goldName}</strong> (Full Class 10/11/12), and <strong>${escapeHtml ? escapeHtml(diamondName) : diamondName}</strong> (Full Class + IOE).`;
     }
 
     const tiers = ['note', 'gold', 'diamond'];
     const tierDefaults = {
-        note: { name: 'Note', price: 'Rs. 500', period: 'Until NEB Final Exam', description: 'Notes & Sub-Topic PDFs ONLY (Concept, Key Points, Practice Questions for your Class 11 or 12).' },
-        gold: { name: 'Padandas', price: 'Rs. 1,999', period: 'Until NEB Final Exam', description: 'Full Class 11 or Class 12 Notes, Sub-Topic PDFs, Mock Tests & Live Zoom Classes.' },
-        diamond: { name: 'Topper', price: 'Rs. 2,999', period: 'Until NEB Final Exam', description: 'Everything in Padandas PLUS full IOE (Entrance Prep) access included.' }
+        note: { name: 'Note', price: 'Rs. 500', period: 'Until Final Exam', description: 'Notes & Sub-Topic PDFs ONLY (Concept, Key Points, Practice Questions for your Class 10, 11, or 12).' },
+        gold: { name: 'Padandas', price: 'Rs. 1,999', period: 'Until Final Exam', description: 'Full Class 10, Class 11, or Class 12 Notes, Sub-Topic PDFs, Mock Tests & Live Zoom Classes.' },
+        diamond: { name: 'Topper', price: 'Rs. 2,999', period: 'Until Final Exam', description: 'Everything in Padandas PLUS full IOE (Entrance Prep) access included.' }
     };
 
     grid.innerHTML = tiers.map(pid => {
@@ -597,13 +602,13 @@ function openPlanComparisonModal(requiredPlan = 'gold', itemTitle = '') {
         if (pid === 'note') {
             bulletsHtml = `
                 <li><strong>All Notes &amp; Sub-Topic PDFs</strong> (Concept, Key Points, Practice Questions)</li>
-                <li>Covers your enrolled Class 11 or Class 12</li>
+                <li>Covers your enrolled Class 10, Class 11, or Class 12</li>
                 <li style="color:var(--text-secondary);">Mock Tests, Live Zoom Classes &amp; IOE not included</li>
                 <li style="color:#16a34a; font-weight:600;">Upgrade anytime by paying only the difference!</li>
             `;
         } else if (pid === 'gold') {
             bulletsHtml = `
-                <li><strong>All Notes, Sub-Topic PDFs &amp; Videos</strong> (Class 11 or 12)</li>
+                <li><strong>All Notes, Sub-Topic PDFs &amp; Videos</strong> (Class 10, 11, or 12)</li>
                 <li><strong>All Timed Mock Tests</strong> &amp; instant score analytics</li>
                 <li><strong>All Live Zoom Classes</strong> &amp; exam clinics</li>
                 <li style="color:var(--text-secondary);">IOE Entrance Prep not included</li>
@@ -1592,8 +1597,8 @@ function hasAccessToClass(classKey) {
     const norm = normalizeClassKey(classKey);
     if (typeof isSectionLocked === 'function' && isSectionLocked(shortKeyToPortalKey(norm))) return false;
     const myClass = getStudentRegisteredClass();
-    // Both Class 11 & Class 12 students can access IOE ('entrance') side-by-side!
-    if (norm === 'entrance' && (myClass === 'c11' || myClass === 'c12' || myClass === 'entrance')) return true;
+    // Class 10, Class 11 & Class 12 students can access IOE ('entrance') side-by-side!
+    if (norm === 'entrance' && (myClass === 'c10' || myClass === 'c11' || myClass === 'c12' || myClass === 'entrance')) return true;
     return norm === myClass;
 }
 
@@ -1715,7 +1720,7 @@ function handleClassNavClick(targetClassKey) {
     }
 
     const myClass = getStudentRegisteredClass();
-    if (targetNorm === myClass || (targetNorm === 'entrance' && (myClass === 'c11' || myClass === 'c12'))) {
+    if (targetNorm === myClass || (targetNorm === 'entrance' && (myClass === 'c10' || myClass === 'c11' || myClass === 'c12'))) {
         switchPortal(`view-${targetNorm}`);
     } else {
         showRestrictedAccessModal(targetNorm);
@@ -1884,7 +1889,7 @@ function switchPortal(portalId) {
     const norm = normalizeClassKey(targetId.replace('view-', ''));
 
     // SECTION LOCK GUARD: Applies to every plan (including Diamond) and direct links!
-    if (['c11', 'c12', 'entrance'].includes(norm)) {
+    if (['c10', 'c11', 'c12', 'entrance'].includes(norm)) {
         const portalKey = shortKeyToPortalKey(norm);
         if (typeof isSectionLocked === 'function' && isSectionLocked(portalKey)) {
             showSectionLockedModal(norm);
@@ -1893,16 +1898,16 @@ function switchPortal(portalId) {
     }
 
     // GUEST ROUTING GUARD: Guests cannot enter class workspaces directly
-    if (!isAuth && ['c11', 'c12', 'entrance'].includes(norm) && targetId !== 'view-home') {
+    if (!isAuth && ['c10', 'c11', 'c12', 'entrance'].includes(norm) && targetId !== 'view-home') {
         openAuthModal('signup', norm);
         return;
     }
 
-    // AUTHENTICATED ROUTING: Class 11 & Class 12 students can open IOE ('entrance') side-by-side!
+    // AUTHENTICATED ROUTING: Class 10, Class 11 & Class 12 students can open IOE ('entrance') side-by-side!
     if (isAuth && targetId !== 'view-home') {
         const myClass = getStudentRegisteredClass();
-        const isSideBySideIoe = norm === 'entrance' && (myClass === 'c11' || myClass === 'c12' || myClass === 'entrance');
-        if (['c11', 'c12', 'entrance'].includes(norm) && norm !== myClass && !isSideBySideIoe) {
+        const isSideBySideIoe = norm === 'entrance' && (myClass === 'c10' || myClass === 'c11' || myClass === 'c12' || myClass === 'entrance');
+        if (['c10', 'c11', 'c12', 'entrance'].includes(norm) && norm !== myClass && !isSideBySideIoe) {
             showRestrictedAccessModal(norm);
             return;
         }

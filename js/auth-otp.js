@@ -169,7 +169,8 @@ function openAuthModal(initialTab = 'signin', targetClass = null) {
         pendingTargetClass = normalizeClassKey(targetClass);
         const gradeSelect = document.getElementById('signupGrade');
         if (gradeSelect) {
-            if (pendingTargetClass === 'c11' && !isSectionLocked('class-11')) gradeSelect.value = 'Class 11';
+            if (pendingTargetClass === 'c10' && !isSectionLocked('class-10')) gradeSelect.value = 'Class 10';
+            else if (pendingTargetClass === 'c11' && !isSectionLocked('class-11')) gradeSelect.value = 'Class 11';
             else if (pendingTargetClass === 'entrance' && !isSectionLocked('after-12')) gradeSelect.value = 'IOE';
             else if (!isSectionLocked('class-12')) gradeSelect.value = 'Class 12';
             else gradeSelect.value = 'Class 11';
@@ -996,7 +997,7 @@ async function handleRequestEmailOtp(e) {
     }
 
     // Block registering directly into a locked section
-    const classKeyMap = { 'Class 11': 'class-11', 'Class 12': 'class-12', 'IOE': 'after-12', 'After 12': 'after-12' };
+    const classKeyMap = { 'Class 10': 'class-10', 'Class 11': 'class-11', 'Class 12': 'class-12', 'IOE': 'after-12', 'After 12': 'after-12' };
     const mappedClass = classKeyMap[grade] || 'class-12';
     if (typeof isSectionLocked === 'function' && isSectionLocked(mappedClass)) {
         showSectionLockedModal(mappedClass);

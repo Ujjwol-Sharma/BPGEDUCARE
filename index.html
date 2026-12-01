@@ -4,13 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BPG EDUCARE — Mathematics for Class 11, Class 12 &amp; IOE</title>
+    <title>BPG EDUCARE — Mathematics for Class 10, Class 11, Class 12 &amp; IOE</title>
     <meta name="description"
-        content="BPG EDUCARE, Pokhara, Nepal. Mathematics for Class 11, Class 12, and IOE Entrance by Bishnu Prasad Gautam (BPG Sir).">
+        content="BPG EDUCARE, Pokhara, Nepal. Mathematics for Class 10, Class 11, Class 12, and IOE Entrance by Bishnu Prasad Gautam (BPG Sir).">
     <meta name="theme-color" content="#ffffff">
     <meta property="og:title" content="BPG EDUCARE — Mathematics Education">
     <meta property="og:description"
-        content="Concept-first mathematics for Class 11, Class 12, and IOE Entrance with Bishnu Prasad Gautam (BPG Sir), Pokhara.">
+        content="Concept-first mathematics for Class 10, Class 11, Class 12, and IOE Entrance with Bishnu Prasad Gautam (BPG Sir), Pokhara.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="images/bpg_sir.jpg">
     <link rel="icon" href="images/bpg-educare-logo.jpg" type="image/jpeg">
@@ -86,6 +86,12 @@
                             <div class="dropdown-item-head"><strong>Class 11</strong><span class="section-status-badge"
                                     id="navBadge-class-11"></span></div>
                             <small id="navSub-class-11">NEB Mat. 101 &middot; Foundations</small>
+                        </button>
+                        <button type="button" role="menuitem" class="classes-dropdown-item" data-section-key="class-10"
+                            onclick="handleClassNavClick('c10'); closeClassesDropdown(); closeMobileNav();">
+                            <div class="dropdown-item-head"><strong>Class 10</strong><span class="section-status-badge"
+                                    id="navBadge-class-10"></span></div>
+                            <small id="navSub-class-10">SEE Mathematics &middot; Grade X</small>
                         </button>
                         <button type="button" role="menuitem" class="classes-dropdown-item"
                             data-section-key="after-12"
@@ -327,7 +333,7 @@
                         <span class="hero-muted" id="heroTitleMuted">Master every concept.</span>
                     </h1>
                     <p class="bpg-hero-lead" id="heroLeadText">
-                        Structured, concept-first mathematics portals for Class 11, Class 12, and IOE Entrance
+                        Structured, concept-first mathematics portals for Class 10, Class 11, Class 12, and IOE Entrance
                         &mdash; mentored by <strong>Bishnu Prasad Gautam (BPG Sir)</strong>.
                     </p>
                     <div class="bpg-hero-actions">
@@ -564,6 +570,7 @@
                         <option value="all">All Classes</option>
                         <option value="class-12">Class 12</option>
                         <option value="class-11">Class 11</option>
+                        <option value="class-10">Class 10</option>
                         <option value="after-12">IOE</option>
                     </select>
                     <select id="qbankYearFilter" class="modal-input others-filter-select" onchange="renderQuestionBankView()" aria-label="Filter by year">
@@ -635,14 +642,14 @@
     <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
 
     <!-- Application Scripts (Durable Cloud Storage Active) -->
-    <script src="./js/ui-templates.js?v=20261129v2"></script>
-    <script src="./js/state-sync.js?v=20261129v2"></script>
-    <script src="./js/portal-renderer.js?v=20261129v2"></script>
-    <script src="./js/mock-tests-student.js?v=20261129v2"></script>
-    <script src="./js/router-access.js?v=20261129v2"></script>
-    <script src="./js/widgets-ai.js?v=20261129v2"></script>
-    <script src="./js/auth-otp.js?v=20261129v2"></script>
-    <script src="./js/app-init.js?v=20261129v2"></script>
+    <script src="./js/ui-templates.js?v=20261201v1"></script>
+    <script src="./js/state-sync.js?v=20261201v1"></script>
+    <script src="./js/portal-renderer.js?v=20261201v1"></script>
+    <script src="./js/mock-tests-student.js?v=20261201v1"></script>
+    <script src="./js/router-access.js?v=20261201v1"></script>
+    <script src="./js/widgets-ai.js?v=20261201v1"></script>
+    <script src="./js/auth-otp.js?v=20261201v1"></script>
+    <script src="./js/app-init.js?v=20261201v1"></script>
 </body>
 
 </html>
