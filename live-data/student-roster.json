@@ -1,6 +1,6 @@
 {
-  "revision": 1358,
-  "lastUpdated": "2026-11-30T23:49:47.482Z",
+  "revision": 1359,
+  "lastUpdated": "2026-12-01T01:55:23.099Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -4211,16 +4211,16 @@
       "googleSub": "",
       "avatarUrl": "",
       "hasPassword": true,
-      "passkey": "scrypt$8e71b80c5393872b05dd0855b6bbcdb7$4b6fb21e7af52ac4248e4bfd4f29259463e13dd23f46b3596588f375462786db64f72ea605852e47b4e2360107cc59e07d89570f76325d538d81ff42b5f16f7d",
+      "passkey": "scrypt$cb3a79d08f194c5d7385a329a42e1a29$59ca278f48c7094de5c03e75f76c7d70454197cdba0560718014eb9936410961cace9877e531618bd663e9d34dffaab46529ff10f80b1a952193371e784dbe58",
       "otpVerified": true,
       "termsAccepted": true,
       "termsVersion": "2026-11-27",
       "termsAcceptedAt": "2026-11-29T11:12:12.992Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_2e928b0547d1fcb5be090a98",
-      "lastLoginAt": "2026-11-29T11:12:12.992Z",
-      "lastActiveAt": "2026-11-29T11:12:56.771Z",
+      "activeSessionId": "sid_7cdf4ee008a0fece07cd422d",
+      "lastLoginAt": "2026-12-01T01:55:23.099Z",
+      "lastActiveAt": "2026-12-01T01:55:23.099Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
@@ -4231,8 +4231,8 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPhone",
-      "ipAddress": "120.89.105.122",
+      "deviceInfo": "Browser on iPhone",
+      "ipAddress": "120.89.104.178",
       "activityLog": [
         {
           "at": "2026-11-29T11:12:56.771Z",
@@ -4255,9 +4255,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-29",
-      "updatedAt": "2026-11-29T11:12:13.061Z",
-      "lastModifiedBy": "Binisa Gautam (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-01T01:55:23.099Z",
+      "lastModifiedBy": "Binisa Gautam (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1796090123099_vl3z",
+          "timestamp": "2026-12-01T01:55:23.099Z",
+          "actor": "Binisa Gautam (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1795950733061_wbj1",
           "timestamp": "2026-11-29T11:12:13.061Z",
