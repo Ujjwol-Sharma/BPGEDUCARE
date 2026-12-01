@@ -1,6 +1,6 @@
 {
-  "revision": 1424,
-  "lastUpdated": "2026-12-01T15:30:03.342Z",
+  "revision": 1425,
+  "lastUpdated": "2026-12-01T15:30:04.399Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -1400,22 +1400,14 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_264c7cc2de779c804f96d8cb",
       "lastLoginAt": "2026-12-01T14:59:35.141Z",
-      "lastActiveAt": "2026-12-01T15:28:04.652Z",
+      "lastActiveAt": "2026-12-01T15:30:04.398Z",
       "onlineSinceAt": "2026-12-01T15:28:04.652Z",
       "currentView": "PDF Reader · Unit 05 Calculus",
       "currentDetail": "2.1  Integration · Concept PDF (Page 1/12)",
       "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 1/12)",
       "isActiveTab": true,
       "suspensionReason": "",
-      "pendingAlerts": [
-        {
-          "id": "alrt_1796139003342_d754",
-          "title": "Notice from BPG EDUCARE Admin",
-          "message": "📢 OFFICIAL NOTICE: CLASS 12 DEMO CLASS\n\nBPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐",
-          "from": "BPG EDUCARE Super Admin",
-          "createdAt": "2026-12-01T15:30:03.342Z"
-        }
-      ],
+      "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
