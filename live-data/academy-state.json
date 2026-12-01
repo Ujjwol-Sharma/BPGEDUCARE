@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T02:57:52.934Z",
+  "lastUpdated": "2026-12-01T02:58:13.921Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1035,7 +1035,7 @@
                 },
                 {
                   "id": "sub_1796017669942_5",
-                  "title": "1.5 Antiderivative (integration)"
+                  "title": "1.5 Antiderivative (integration) and its application"
                 }
               ],
               "pdfs": [
@@ -1141,7 +1141,7 @@
                   "fileUrl": "",
                   "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796093840595_0",
                   "subTopicId": "sub_1796017669942_5",
-                  "subTopicTitle": "1.5 Antiderivative (integration)",
+                  "subTopicTitle": "1.5 Antiderivative (integration) and its application",
                   "pdfSlot": "practice_questions",
                   "publishStatus": "published",
                   "publishAt": "",
@@ -3783,7 +3783,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 379,
+  "revision": 380,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
