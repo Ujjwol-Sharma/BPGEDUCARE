@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T02:55:27.616Z",
+  "lastUpdated": "2026-12-01T02:56:20.062Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1118,6 +1118,25 @@
                   "fileSizeBytes": 771947,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796093688681_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796093779477_0",
+                  "title": "Applications of Derivatives Complete-2083 (Grade-11) {no watermark)",
+                  "fileName": "Applications of Derivatives Complete-2083 (Grade-11) {no watermark).pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796093779477_0",
+                  "subTopicId": "sub_1796017641852_4",
+                  "subTopicTitle": "1.4 Application of Derivatives",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "note",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-01",
+                  "storageKey": "pdfs/lpdf_1796093779477_0.pdf",
+                  "fileSizeBytes": 726522,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796093779477_0.jpg"
                 }
               ],
               "videos": []
@@ -3749,7 +3768,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 376,
+  "revision": 377,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
