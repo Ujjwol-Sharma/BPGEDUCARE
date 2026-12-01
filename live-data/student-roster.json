@@ -1,6 +1,6 @@
 {
-  "revision": 1423,
-  "lastUpdated": "2026-12-01T15:29:44.649Z",
+  "revision": 1424,
+  "lastUpdated": "2026-12-01T15:30:03.342Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -191,6 +191,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796139003342_0w0y",
+      "timestamp": "2026-12-01T15:30:03.342Z",
+      "userId": "usr_3bb1fd41dcf7",
+      "email": "noneeee555@gmail.com",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "details": "Live alert to @elara45: \"Notice from BPG EDUCARE Admin\" — 📢 OFFICIAL NOTICE: CLASS 12 DEMO CLASS\n\nBPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐"
+    },
     {
       "id": "raud_1796138984648_mwn5",
       "timestamp": "2026-12-01T15:29:44.648Z",
@@ -1081,15 +1090,6 @@
       "actor": "Gaurab Dhungana (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795878407851_gtbo",
-      "timestamp": "2026-11-28T15:06:47.851Z",
-      "userId": "usr_7deaad37efc0",
-      "email": "bloodk395@gmail.com",
-      "actor": "Admin Console",
-      "action": "CLASS_SWITCH_APPROVED",
-      "details": "king blood: switch approved IOE -> Class 11"
     }
   ],
   "accounts": [
@@ -1307,12 +1307,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_3e56c9836c2bd764836d790e",
       "lastLoginAt": "2026-12-01T15:25:45.492Z",
-      "lastActiveAt": "2026-12-01T15:28:01.472Z",
+      "lastActiveAt": "2026-12-01T15:29:55.120Z",
       "onlineSinceAt": "2026-12-01T15:28:01.472Z",
-      "currentView": "Grade XI Mathematics · syllabus",
+      "currentView": "Grade XI Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Grade XI Mathematics · syllabus",
-      "isActiveTab": false,
+      "currentSection": "Grade XI Mathematics · live",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -1321,6 +1321,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.240",
       "activityLog": [
+        {
+          "at": "2026-12-01T15:29:55.120Z",
+          "type": "heartbeat",
+          "view": "Grade XI Mathematics · live",
+          "detail": "",
+          "section": "Grade XI Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.240"
+        },
         {
           "at": "2026-12-01T15:28:01.472Z",
           "type": "heartbeat",
@@ -1398,7 +1407,15 @@
       "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 1/12)",
       "isActiveTab": true,
       "suspensionReason": "",
-      "pendingAlerts": [],
+      "pendingAlerts": [
+        {
+          "id": "alrt_1796139003342_d754",
+          "title": "Notice from BPG EDUCARE Admin",
+          "message": "📢 OFFICIAL NOTICE: CLASS 12 DEMO CLASS\n\nBPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐",
+          "from": "BPG EDUCARE Super Admin",
+          "createdAt": "2026-12-01T15:30:03.342Z"
+        }
+      ],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
@@ -1509,9 +1526,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-12-01",
-      "updatedAt": "2026-12-01T14:59:35.217Z",
-      "lastModifiedBy": "elaraa (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-01T15:30:03.342Z",
+      "lastModifiedBy": "Super Admin",
       "auditLog": [
+        {
+          "id": "aud_1796139003342_4nyv",
+          "timestamp": "2026-12-01T15:30:03.342Z",
+          "actor": "Super Admin",
+          "action": "SEND_LIVE_ALERT",
+          "details": "Notice from BPG EDUCARE Admin: 📢 OFFICIAL NOTICE: CLASS 12 DEMO CLASS\n\nBPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐"
+        },
         {
           "id": "aud_1796137175217_23b1",
           "timestamp": "2026-12-01T14:59:35.217Z",
@@ -1735,12 +1759,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0dd2275c4c6a355b3a8a632a",
       "lastLoginAt": "2026-12-01T14:50:53.512Z",
-      "lastActiveAt": "2026-12-01T15:29:40.615Z",
+      "lastActiveAt": "2026-12-01T15:29:48.610Z",
       "onlineSinceAt": "2026-12-01T15:28:00.287Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
       "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -1749,6 +1773,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "113.199.232.133",
       "activityLog": [
+        {
+          "at": "2026-12-01T15:29:48.610Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "device": "Chrome · Android",
+          "ip": "113.199.232.133"
+        },
         {
           "at": "2026-12-01T15:24:13.762Z",
           "type": "pdf_page",
@@ -2349,11 +2382,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9f214a23e4897428030f952d",
       "lastLoginAt": "2026-12-01T13:28:12.485Z",
-      "lastActiveAt": "2026-12-01T15:28:05.300Z",
+      "lastActiveAt": "2026-12-01T15:29:54.493Z",
       "onlineSinceAt": "2026-12-01T15:28:05.300Z",
-      "currentView": "Grade XI Mathematics · notes",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "Grade XI Mathematics · notes",
+      "currentSection": "Home",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -2363,6 +2396,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "160.250.254.58",
       "activityLog": [
+        {
+          "at": "2026-12-01T15:29:54.493Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Android",
+          "ip": "160.250.254.58"
+        },
         {
           "at": "2026-12-01T15:28:05.300Z",
           "type": "heartbeat",
@@ -9533,12 +9575,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-12-01T15:28:12.805Z",
+      "lastActiveAt": "2026-12-01T15:29:54.937Z",
       "onlineSinceAt": "2026-12-01T15:27:52.659Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
