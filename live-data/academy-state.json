@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T02:54:02.496Z",
+  "lastUpdated": "2026-12-01T02:54:48.651Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1099,6 +1099,25 @@
                   "fileSizeBytes": 862185,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796093641943_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796093688681_0",
+                  "title": "Derivative  Complete -2083",
+                  "fileName": "Derivative  Complete -2083.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796093688681_0",
+                  "subTopicId": "sub_1796017617750_3",
+                  "subTopicTitle": "1.3 Derivatives",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "note",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-01",
+                  "storageKey": "pdfs/lpdf_1796093688681_0.pdf",
+                  "fileSizeBytes": 771947,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796093688681_0.jpg"
                 }
               ],
               "videos": []
@@ -3730,7 +3749,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 373,
+  "revision": 374,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
