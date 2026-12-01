@@ -3980,7 +3980,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 389,
+  "revision": 390,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
@@ -4002,6 +4002,15 @@
   "questionBank": [],
   "explicitSafeDelete": true,
   "adminAuditLog": [
+    {
+      "id": "saud_1796138984648_a941f2",
+      "timestamp": "2026-12-01T15:29:44.648Z",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "userId": "usr_2e57cd27d3d8",
+      "email": "ganeshsharma0224@gmail.com",
+      "details": "Live alert to @ganeshsharma0224: \"Notice from BPG EDUCARE Admin\" — 📢 OFFICIAL NOTICE: CLASS 12 DEMO CLASS\n\nBPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐"
+    },
     {
       "id": "saud_1796052464791_73ef11",
       "timestamp": "2026-11-30T15:27:44.791Z",

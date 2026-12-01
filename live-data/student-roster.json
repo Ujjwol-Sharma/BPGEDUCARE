@@ -1,6 +1,6 @@
 {
-  "revision": 1422,
-  "lastUpdated": "2026-12-01T15:28:22.389Z",
+  "revision": 1423,
+  "lastUpdated": "2026-12-01T15:29:44.649Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -191,6 +191,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796138984648_mwn5",
+      "timestamp": "2026-12-01T15:29:44.648Z",
+      "userId": "usr_2e57cd27d3d8",
+      "email": "ganeshsharma0224@gmail.com",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "details": "Live alert to @ganeshsharma0224: \"Notice from BPG EDUCARE Admin\" — 📢 OFFICIAL NOTICE: CLASS 12 DEMO CLASS\n\nBPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐"
+    },
     {
       "id": "raud_1796138823539_fnmd",
       "timestamp": "2026-12-01T15:27:03.539Z",
@@ -1081,15 +1090,6 @@
       "actor": "Admin Console",
       "action": "CLASS_SWITCH_APPROVED",
       "details": "king blood: switch approved IOE -> Class 11"
-    },
-    {
-      "id": "raud_1795877846929_o67t",
-      "timestamp": "2026-11-28T14:57:26.929Z",
-      "userId": "usr_cf95f2af83fc",
-      "email": "subedisushanta10@gmail.com",
-      "actor": "Sushanta Subedi (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
@@ -1735,7 +1735,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0dd2275c4c6a355b3a8a632a",
       "lastLoginAt": "2026-12-01T14:50:53.512Z",
-      "lastActiveAt": "2026-12-01T15:28:00.287Z",
+      "lastActiveAt": "2026-12-01T15:29:40.615Z",
       "onlineSinceAt": "2026-12-01T15:28:00.287Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
@@ -11765,7 +11765,15 @@
       "currentSection": "Viewing Others · Olympiad Questions",
       "isActiveTab": false,
       "suspensionReason": "",
-      "pendingAlerts": [],
+      "pendingAlerts": [
+        {
+          "id": "alrt_1796138984648_3e92",
+          "title": "Notice from BPG EDUCARE Admin",
+          "message": "📢 OFFICIAL NOTICE: CLASS 12 DEMO CLASS\n\nBPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐",
+          "from": "BPG EDUCARE Super Admin",
+          "createdAt": "2026-12-01T15:29:44.648Z"
+        }
+      ],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
@@ -11854,9 +11862,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-26",
-      "updatedAt": "2026-11-29T15:06:31.805Z",
-      "lastModifiedBy": "Ganesh Sharma (Password Reset)",
+      "updatedAt": "2026-12-01T15:29:44.648Z",
+      "lastModifiedBy": "Super Admin",
       "auditLog": [
+        {
+          "id": "aud_1796138984648_3yla",
+          "timestamp": "2026-12-01T15:29:44.648Z",
+          "actor": "Super Admin",
+          "action": "SEND_LIVE_ALERT",
+          "details": "Notice from BPG EDUCARE Admin: 📢 OFFICIAL NOTICE: CLASS 12 DEMO CLASS\n\nBPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐"
+        },
         {
           "id": "aud_1795964791805_9a99",
           "timestamp": "2026-11-29T15:06:31.805Z",
