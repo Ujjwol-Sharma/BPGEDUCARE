@@ -1,7 +1,23 @@
 {
-  "revision": 1437,
-  "lastUpdated": "2026-12-01T16:15:03.764Z",
+  "revision": 1438,
+  "lastUpdated": "2026-12-01T16:15:26.801Z",
   "classSwitchRequests": [
+    {
+      "id": "csr_1796141726800_qrl7",
+      "userId": "usr_95cabdf75a82",
+      "studentName": "Sokiya Bastola",
+      "email": "sokiyabastola@gmail.com",
+      "canonicalEmail": "sokiyabastola@gmail.com",
+      "currentClassKey": "after-12",
+      "currentGrade": "IOE",
+      "requestedClassKey": "class-11",
+      "requestedGrade": "Class 11",
+      "reason": "",
+      "status": "pending",
+      "adminNote": "",
+      "submittedAt": "2026-12-01T16:15:26.800Z",
+      "reviewedAt": ""
+    },
     {
       "id": "csr_1796137700513_sksv",
       "userId": "usr_858738cd95ed",
@@ -191,6 +207,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796141726801_96k6",
+      "timestamp": "2026-12-01T16:15:26.801Z",
+      "userId": "usr_95cabdf75a82",
+      "email": "sokiyabastola@gmail.com",
+      "actor": "Sokiya Bastola (Student)",
+      "action": "CLASS_SWITCH_REQUESTED",
+      "details": "Requested switch from IOE to Class 11"
+    },
     {
       "id": "raud_1796141151199_ftsw",
       "timestamp": "2026-12-01T16:05:51.199Z",
@@ -1081,15 +1106,6 @@
       "actor": "Sushil (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1795921094451_doa3",
-      "timestamp": "2026-11-29T02:58:14.451Z",
-      "userId": "usr_94f865f30dbb",
-      "email": "clodmanish@gmail.com",
-      "actor": "Manish Adhikari (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
@@ -2870,9 +2886,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-01",
-      "updatedAt": "2026-12-01T12:26:24.419Z",
-      "lastModifiedBy": "Sokiya Bastola (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-01T16:15:26.801Z",
+      "lastModifiedBy": "Sokiya Bastola (Student)",
       "auditLog": [
+        {
+          "id": "aud_1796141726801_16kt",
+          "timestamp": "2026-12-01T16:15:26.801Z",
+          "actor": "Sokiya Bastola (Student)",
+          "action": "CLASS_SWITCH_REQUESTED",
+          "details": "Requested switch from IOE to Class 11"
+        },
         {
           "id": "aud_1796127984420_1qib",
           "timestamp": "2026-12-01T12:26:24.419Z",
