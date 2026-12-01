@@ -1,6 +1,6 @@
 {
-  "revision": 1440,
-  "lastUpdated": "2026-12-01T16:38:37.770Z",
+  "revision": 1441,
+  "lastUpdated": "2026-12-01T16:43:44.199Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796141726800_qrl7",
@@ -3639,7 +3639,7 @@
       "termsAcceptedAt": "2026-11-30T01:51:20.012Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_f30497afef80e35d8a95d941",
+      "activeSessionId": "revoked_sid_76567323cf7eab471706fc2f",
       "lastLoginAt": "2026-11-30T01:51:20.012Z",
       "lastActiveAt": "2026-11-30T01:52:36.734Z",
       "onlineSinceAt": "2026-11-30T01:52:20.925Z",
