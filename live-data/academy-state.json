@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:59:53.436Z",
+  "lastUpdated": "2026-12-01T00:23:36.738Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -977,7 +977,27 @@
                   "title": "1.3 Coordinate in Space"
                 }
               ],
-              "pdfs": [],
+              "pdfs": [
+                {
+                  "id": "lpdf_1796084617929_0",
+                  "title": "Straight line practice Questions",
+                  "fileName": "Straight line practice Questions.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796084617929_0",
+                  "subTopicId": "sub_1796017459108_1",
+                  "subTopicTitle": "1.1 Straight line",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-01",
+                  "storageKey": "pdfs/lpdf_1796084617929_0.pdf",
+                  "fileSizeBytes": 159131,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796084617929_0.jpg"
+                }
+              ],
               "videos": []
             },
             {
@@ -3652,7 +3672,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 367,
+  "revision": 368,
   "explicitDeleteUploadId": "lpdf_1795619296100_0",
   "posts": [
     {
