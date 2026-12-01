@@ -1,6 +1,6 @@
 {
-  "revision": 1375,
-  "lastUpdated": "2026-12-01T12:51:52.279Z",
+  "revision": 1376,
+  "lastUpdated": "2026-12-01T13:17:32.448Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796127382860_cztr",
@@ -122,6 +122,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796131052448_heks",
+      "timestamp": "2026-12-01T13:17:32.448Z",
+      "userId": "usr_cc9729b37a25",
+      "email": "alishabhattarai67@gmail.com",
+      "actor": "Alisha Bhattarai (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796129196397_gpxc",
       "timestamp": "2026-12-01T12:46:36.397Z",
@@ -1012,18 +1021,67 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Creative Chess Club: payment ORD-1795792008416-F4CCC5 marked FAILED"
-    },
-    {
-      "id": "raud_1795792701519_8wdp",
-      "timestamp": "2026-11-27T15:18:21.519Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Creative Chess Club: payment ORD-1795792476576-A01990 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_cc9729b37a25",
+      "name": "Alisha Bhattarai",
+      "username": "aisha07",
+      "email": "alishabhattarai67@gmail.com",
+      "canonicalEmail": "alishabhattarai67@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T13:17:32.392Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$bd1bdb8747f844ab7fd11ece28b57779$302e6d199c875bf5b269645b77a20071ac81eb630231e32e70ac5ff6fb105b63a944b48e07af00ef55416a00855632bbf512cb8d85e94a219b24fcdddde28ec1",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T13:17:32.392Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_a74d11c9e676c3249b458ce7",
+      "lastLoginAt": "2026-12-01T13:17:32.392Z",
+      "lastActiveAt": "2026-12-01T13:17:32.392Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.166.100.41",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T13:17:32.447Z",
+      "lastModifiedBy": "Alisha Bhattarai (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796131052447_8749",
+          "timestamp": "2026-12-01T13:17:32.447Z",
+          "actor": "Alisha Bhattarai (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_858738cd95ed",
       "name": "KRISHA BANIYA",
