@@ -1,6 +1,6 @@
 {
-  "revision": 1418,
-  "lastUpdated": "2026-12-01T15:25:45.492Z",
+  "revision": 1419,
+  "lastUpdated": "2026-12-01T15:27:03.539Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -191,6 +191,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796138823539_fnmd",
+      "timestamp": "2026-12-01T15:27:03.539Z",
+      "userId": "usr_c31d5b817e5e",
+      "email": "aayushkc1234567890@gmail.com",
+      "actor": "Aayush kc (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796138642517_izgx",
       "timestamp": "2026-12-01T15:24:02.517Z",
@@ -1081,18 +1090,67 @@
       "actor": "Sushanta Subedi (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795873501917_ufj2",
-      "timestamp": "2026-11-28T13:45:01.917Z",
-      "userId": "usr_b6ecedc3642d",
-      "email": "dhakalanish601@gmail.com",
-      "actor": "Anish Dhakal (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_c31d5b817e5e",
+      "name": "Aayush kc",
+      "username": "aayush",
+      "email": "aayushkc1234567890@gmail.com",
+      "canonicalEmail": "aayushkc1234567890@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T15:27:03.482Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$2290305b8c68357e857c485532764dd4$8b4924084dd691dbb923c2a4730e925eecea26e3d6e02a2835ddf94a2990ef0ec0f8a0a3b479269efbb3f6cf73656db8ed39f79b6ae8e25852898556838e8942",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T15:27:03.482Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_d311b30b852cf3d099f1f437",
+      "lastLoginAt": "2026-12-01T15:27:03.482Z",
+      "lastActiveAt": "2026-12-01T15:27:03.482Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "103.129.134.203",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T15:27:03.539Z",
+      "lastModifiedBy": "Aayush kc (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796138823539_ua1n",
+          "timestamp": "2026-12-01T15:27:03.539Z",
+          "actor": "Aayush kc (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_e3ef196c44c8",
       "name": "Abiral",
