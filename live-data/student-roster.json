@@ -1,6 +1,6 @@
 {
-  "revision": 1371,
-  "lastUpdated": "2026-12-01T12:46:36.397Z",
+  "revision": 1372,
+  "lastUpdated": "2026-12-01T12:48:26.719Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796127382860_cztr",
@@ -1052,22 +1052,41 @@
       "termsAcceptedAt": "2026-12-01T12:46:36.341Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_3b40bc409583e3af2a663a6e",
+      "activeSessionId": "revoked_sid_31bc65b88bc5e915a7f7b2c4",
       "lastLoginAt": "2026-12-01T12:46:36.341Z",
-      "lastActiveAt": "2026-12-01T12:46:36.341Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-01T12:48:12.485Z",
+      "onlineSinceAt": "2026-12-01T12:47:31.680Z",
+      "currentView": "IOE (Entrance Prep) Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "160.250.254.58",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-01T12:48:12.485Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "160.250.254.58"
+        },
+        {
+          "at": "2026-12-01T12:47:31.680Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · live",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · live",
+          "device": "Chrome · Android",
+          "ip": "160.250.254.58"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-01",
       "updatedAt": "2026-12-01T12:46:36.396Z",
