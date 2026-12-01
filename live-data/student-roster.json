@@ -1,6 +1,6 @@
 {
-  "revision": 1368,
-  "lastUpdated": "2026-12-01T12:17:54.876Z",
+  "revision": 1369,
+  "lastUpdated": "2026-12-01T12:19:25.431Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796127382860_cztr",
@@ -2035,13 +2035,13 @@
       "termsAcceptedAt": "2026-11-29T16:11:17.625Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_fb8f6c06564a5ee1dd91c8fb",
-      "lastLoginAt": "2026-12-01T12:17:54.876Z",
-      "lastActiveAt": "2026-12-01T12:17:54.876Z",
+      "activeSessionId": "sid_4e9aa3c9d91e6fa70de869e1",
+      "lastLoginAt": "2026-12-01T12:19:25.430Z",
+      "lastActiveAt": "2026-12-01T12:19:25.430Z",
       "onlineSinceAt": "2026-12-01T12:17:08.769Z",
       "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "Home",
+      "currentSection": "Signed in (Class 11)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -10043,12 +10043,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_fbf8ec3af8f3f43f5df1e87c",
       "lastLoginAt": "2026-12-01T12:12:30.926Z",
-      "lastActiveAt": "2026-12-01T12:17:44.398Z",
+      "lastActiveAt": "2026-12-01T12:19:24.845Z",
       "onlineSinceAt": "2026-12-01T12:12:43.279Z",
-      "currentView": "IOE (Entrance Prep) Mathematics · syllabus",
-      "currentDetail": "",
-      "currentSection": "IOE (Entrance Prep) Mathematics · syllabus",
-      "isActiveTab": true,
+      "currentView": "IOE (Entrance Prep) → IOE-05 Vectors & 3D (Dot/Cross Product & Skew Lines)",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "IOE (Entrance Prep) → IOE-05 Vectors & 3D (Dot/Cross Product & Skew Lines) · Sub-Topics & PDFs",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -10057,6 +10057,42 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.254.96",
       "activityLog": [
+        {
+          "at": "2026-12-01T12:18:08.512Z",
+          "type": "view",
+          "view": "IOE (Entrance Prep) → IOE-05 Vectors & 3D (Dot/Cross Product & Skew Lines)",
+          "detail": "Sub-Topics & PDFs",
+          "section": "IOE (Entrance Prep) → IOE-05 Vectors & 3D (Dot/Cross Product & Skew Lines) · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        },
+        {
+          "at": "2026-12-01T12:18:04.644Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        },
+        {
+          "at": "2026-12-01T12:18:01.891Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · mocktests",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · mocktests",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        },
+        {
+          "at": "2026-12-01T12:18:00.150Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · live",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        },
         {
           "at": "2026-12-01T12:17:27.817Z",
           "type": "heartbeat",
