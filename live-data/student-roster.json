@@ -1,6 +1,6 @@
 {
-  "revision": 1431,
-  "lastUpdated": "2026-12-01T16:05:20.277Z",
+  "revision": 1432,
+  "lastUpdated": "2026-12-01T16:05:51.199Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -191,6 +191,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796141151199_ftsw",
+      "timestamp": "2026-12-01T16:05:51.199Z",
+      "userId": "usr_93afc10ff25b",
+      "email": "krishsapkota2010@gmail.com",
+      "actor": "Kris Sapkota (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796140464074_wn1d",
       "timestamp": "2026-12-01T15:54:24.074Z",
@@ -1081,18 +1090,67 @@
       "actor": "Manish Adhikari (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795918055664_dvyc",
-      "timestamp": "2026-11-29T02:07:35.664Z",
-      "userId": "usr_7987ae0f4edd",
-      "email": "ayushma.o622@gmail.com",
-      "actor": "ayushma ojha (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_93afc10ff25b",
+      "name": "Kris Sapkota",
+      "username": "kris",
+      "email": "krishsapkota2010@gmail.com",
+      "canonicalEmail": "krishsapkota2010@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T16:05:51.144Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$6a98aad76c020dff5aef1e15a14e47ae$9da584301a4ffcb29301cdb4623c515467969829d110d492e6eeec2fc185105cc44eaa8d8f49c2fab11b77dc76ca2e1144baeea258724b731e4ed832ab98b15c",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T16:05:51.144Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_fa20d204bb22093fe963aa37",
+      "lastLoginAt": "2026-12-01T16:05:51.144Z",
+      "lastActiveAt": "2026-12-01T16:05:51.144Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "27.34.72.217",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T16:05:51.199Z",
+      "lastModifiedBy": "Kris Sapkota (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796141151199_tkxm",
+          "timestamp": "2026-12-01T16:05:51.199Z",
+          "actor": "Kris Sapkota (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_939b7fc94935",
       "name": "Aditya baral",
@@ -1181,7 +1239,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_dcb2b7179be94a66e5dfe8f4",
       "lastLoginAt": "2026-12-01T15:33:18.237Z",
-      "lastActiveAt": "2026-12-01T16:05:19.299Z",
+      "lastActiveAt": "2026-12-01T16:05:39.175Z",
       "onlineSinceAt": "2026-12-01T16:04:59.709Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 5/5)",
@@ -9720,8 +9778,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-12-01T15:33:12.154Z",
-      "onlineSinceAt": "2026-12-01T15:33:12.154Z",
+      "lastActiveAt": "2026-12-01T16:05:46.425Z",
+      "onlineSinceAt": "2026-12-01T16:05:46.425Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -10410,11 +10468,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-12-01T15:53:58.092Z",
-      "onlineSinceAt": "2026-12-01T15:53:58.092Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-01T16:05:37.884Z",
+      "onlineSinceAt": "2026-12-01T16:05:37.884Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -10424,6 +10482,15 @@
       "deviceInfo": "Chrome · macOS",
       "ipAddress": "27.34.73.74",
       "activityLog": [
+        {
+          "at": "2026-12-01T16:05:37.884Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · macOS",
+          "ip": "27.34.73.74"
+        },
         {
           "at": "2026-12-01T15:53:58.092Z",
           "type": "tab_visibility",
