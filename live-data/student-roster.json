@@ -1,6 +1,6 @@
 {
-  "revision": 1382,
-  "lastUpdated": "2026-12-01T14:20:37.519Z",
+  "revision": 1383,
+  "lastUpdated": "2026-12-01T14:23:21.652Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796132826961_siuw",
@@ -154,6 +154,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796135001652_huts",
+      "timestamp": "2026-12-01T14:23:21.652Z",
+      "userId": "usr_3721281e2833",
+      "email": "bipanagodar440@gmail.com",
+      "actor": "Bipana godar (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796134837519_eibi",
       "timestamp": "2026-12-01T14:20:37.519Z",
@@ -1044,18 +1053,67 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "UJJWOL SHARMA: payment BPG-2026-00102 marked FAILED"
-    },
-    {
-      "id": "raud_1795793893973_sepy",
-      "timestamp": "2026-11-27T15:38:13.973Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "ADMIN_PLAN_CHANGE",
-      "details": "Creative Chess Club: plan changed from GOLD to FREE"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_3721281e2833",
+      "name": "Bipana godar",
+      "username": "bipana_godar",
+      "email": "bipanagodar440@gmail.com",
+      "canonicalEmail": "bipanagodar440@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T14:23:21.588Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$16f702cad63b543a95a3ba6b4f944ed0$cb1f2a1cbaaa466781784dec6f8e9eef2f4a2b418ae164e3e745943aac5295bcdec9d28cfa2f53ff7c9c1de78fc9723780527ab7a34f3dc422712b21d7bef882",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T14:23:21.588Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_6d5265baa3d08c803ec6d683",
+      "lastLoginAt": "2026-12-01T14:23:21.588Z",
+      "lastActiveAt": "2026-12-01T14:23:21.588Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "27.34.72.246",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T14:23:21.652Z",
+      "lastModifiedBy": "Bipana godar (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796135001652_4mw2",
+          "timestamp": "2026-12-01T14:23:21.652Z",
+          "actor": "Bipana godar (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_121c46385ce4",
       "name": "Ankita baral",
