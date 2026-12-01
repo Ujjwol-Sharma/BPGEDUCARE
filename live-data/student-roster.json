@@ -1,6 +1,6 @@
 {
-  "revision": 1392,
-  "lastUpdated": "2026-12-01T14:35:58.717Z",
+  "revision": 1393,
+  "lastUpdated": "2026-12-01T14:37:13.586Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796135758716_rlzl",
@@ -173,6 +173,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796135833586_7mid",
+      "timestamp": "2026-12-01T14:37:13.586Z",
+      "userId": "usr_d120aa125c25",
+      "email": "alishbhattarai167@gmail.com",
+      "actor": "Alish Bhattarai (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796135758716_r3w8",
       "timestamp": "2026-12-01T14:35:58.716Z",
@@ -1063,18 +1072,67 @@
       "actor": "Admin Console",
       "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
       "details": "Creative Chess Club: DIAMOND active via verified payment (BPG-2026-00105)"
-    },
-    {
-      "id": "raud_1795796880431_yg2i",
-      "timestamp": "2026-11-27T16:28:00.431Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "ADMIN_PLAN_CHANGE",
-      "details": "Creative Chess Club: plan changed from FREE to DIAMOND"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_d120aa125c25",
+      "name": "Alish Bhattarai",
+      "username": "al_i_sh02",
+      "email": "alishbhattarai167@gmail.com",
+      "canonicalEmail": "alishbhattarai167@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T14:37:13.531Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$c07c3411c7179383eaeed0808fa0e2c7$cec909d2238af5cced3307a78c5f6b4dfc74b75065dc2e4a90be2c04f97aec0ef19b8a28f4633d1ad32e2f3b5a7ddd3049689c165d539e0c3c62eca3561ac891",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T14:37:13.531Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_767748ec3611e71891c04f23",
+      "lastLoginAt": "2026-12-01T14:37:13.531Z",
+      "lastActiveAt": "2026-12-01T14:37:13.531Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.166.100.41",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T14:37:13.586Z",
+      "lastModifiedBy": "Alish Bhattarai (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796135833586_95lo",
+          "timestamp": "2026-12-01T14:37:13.586Z",
+          "actor": "Alish Bhattarai (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_a25d54835a3e",
       "name": "Khushi Rana Magar",
@@ -1374,7 +1432,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_627931f660c0c11e6455effb",
       "lastLoginAt": "2026-12-01T14:35:27.501Z",
-      "lastActiveAt": "2026-12-01T14:35:58.278Z",
+      "lastActiveAt": "2026-12-01T14:36:58.141Z",
       "onlineSinceAt": "2026-12-01T13:18:26.491Z",
       "currentView": "Home",
       "currentDetail": "",
@@ -4523,7 +4581,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_121837efdba531f85c542735",
       "lastLoginAt": "2026-11-29T13:30:13.360Z",
-      "lastActiveAt": "2026-12-01T14:35:21.788Z",
+      "lastActiveAt": "2026-12-01T14:37:01.738Z",
       "onlineSinceAt": "2026-12-01T14:27:35.070Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
