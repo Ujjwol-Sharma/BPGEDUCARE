@@ -1,6 +1,6 @@
 {
-  "revision": 1388,
-  "lastUpdated": "2026-12-01T14:28:30.904Z",
+  "revision": 1389,
+  "lastUpdated": "2026-12-01T14:29:18.670Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796132826961_siuw",
@@ -157,6 +157,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796135358670_omo0",
+      "timestamp": "2026-12-01T14:29:18.670Z",
+      "userId": "usr_a25d54835a3e",
+      "email": "khushiranamg@gmail.com",
+      "actor": "Khushi Rana Magar (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796135310904_ypf0",
       "timestamp": "2026-12-01T14:28:30.904Z",
@@ -1047,18 +1056,67 @@
       "actor": "Creative Chess Club (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795793931321_o53g",
-      "timestamp": "2026-11-27T15:38:51.321Z",
-      "userId": "usr_358b294bfb3b",
-      "email": "bishnupdgautam2@gmail.com",
-      "actor": "Admin Console",
-      "action": "ADMIN_DELETED_STUDENT",
-      "details": "Deleted student account Binisa Gautam (bishnupdgautam2@gmail.com)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_a25d54835a3e",
+      "name": "Khushi Rana Magar",
+      "username": "khusi_18",
+      "email": "khushiranamg@gmail.com",
+      "canonicalEmail": "khushiranamg@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T14:29:18.607Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$d414ee91d5a6979014884d8d510adfe7$4cfc6d307167c2aaf4a531bce76c556140f0cdcedb876a77ca01402e139a965ddcebe6463eac721a7f58746bc5edb55eb5f9864b5086672ed1327c94984f018a",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T14:29:18.607Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_9a87067717b4261399ad9a99",
+      "lastLoginAt": "2026-12-01T14:29:18.607Z",
+      "lastActiveAt": "2026-12-01T14:29:18.607Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.103",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T14:29:18.670Z",
+      "lastModifiedBy": "Khushi Rana Magar (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796135358670_6znp",
+          "timestamp": "2026-12-01T14:29:18.670Z",
+          "actor": "Khushi Rana Magar (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_3721281e2833",
       "name": "Bipana godar",
@@ -4396,10 +4454,10 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_121837efdba531f85c542735",
       "lastLoginAt": "2026-11-29T13:30:13.360Z",
-      "lastActiveAt": "2026-12-01T14:28:30.322Z",
+      "lastActiveAt": "2026-12-01T14:29:05.598Z",
       "onlineSinceAt": "2026-12-01T14:27:35.070Z",
-      "currentView": "PDF Reader · Unit 03 Analytic Geometry",
-      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+      "currentView": "Grade XI → Unit 05 Calculus",
+      "currentDetail": "Sub-Topics & PDFs",
       "currentSection": "Viewing CLASS-11 PDF",
       "isActiveTab": true,
       "suspensionReason": "",
@@ -4410,6 +4468,24 @@
       "deviceInfo": "Edge on Windows",
       "ipAddress": "27.34.72.160",
       "activityLog": [
+        {
+          "at": "2026-12-01T14:29:05.598Z",
+          "type": "view",
+          "view": "Grade XI → Unit 05 Calculus",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing CLASS-11 PDF",
+          "device": "Edge on Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:29:03.098Z",
+          "type": "heartbeat",
+          "view": "Grade XI → Unit 05 Calculus",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XI → Unit 05 Calculus · Sub-Topics & PDFs",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
         {
           "at": "2026-12-01T14:28:30.322Z",
           "type": "view",
