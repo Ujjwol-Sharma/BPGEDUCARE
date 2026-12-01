@@ -1,7 +1,23 @@
 {
-  "revision": 1448,
-  "lastUpdated": "2026-12-01T17:11:38.613Z",
+  "revision": 1449,
+  "lastUpdated": "2026-12-01T17:44:59.462Z",
   "classSwitchRequests": [
+    {
+      "id": "csr_1796147099462_wo1s",
+      "userId": "usr_974c713f29dd",
+      "studentName": "UJJWOL SHARMA",
+      "email": "intumintuchintu76@gmail.com",
+      "canonicalEmail": "intumintuchintu76@gmail.com",
+      "currentClassKey": "class-12",
+      "currentGrade": "Class 12",
+      "requestedClassKey": "class-10",
+      "requestedGrade": "Class 10",
+      "reason": "",
+      "status": "pending",
+      "adminNote": "",
+      "submittedAt": "2026-12-01T17:44:59.462Z",
+      "reviewedAt": ""
+    },
     {
       "id": "csr_1796144077018_5mlv",
       "userId": "usr_fcfe40b5444e",
@@ -242,6 +258,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796147099462_2t4e",
+      "timestamp": "2026-12-01T17:44:59.462Z",
+      "userId": "usr_974c713f29dd",
+      "email": "intumintuchintu76@gmail.com",
+      "actor": "UJJWOL SHARMA (Student)",
+      "action": "CLASS_SWITCH_REQUESTED",
+      "details": "Requested switch from Class 12 to Class 10"
+    },
     {
       "id": "raud_1796145098613_cjbr",
       "timestamp": "2026-12-01T17:11:38.613Z",
@@ -1132,15 +1157,6 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Anish Dhakal: payment BPG-2026-00112 marked FAILED"
-    },
-    {
-      "id": "raud_1795929129828_0m79",
-      "timestamp": "2026-11-29T05:12:09.828Z",
-      "userId": "usr_aac8c3bf4122",
-      "email": "smahato0810@gmail.com",
-      "actor": "Supriya Mahato (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
@@ -1463,8 +1479,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_dcb2b7179be94a66e5dfe8f4",
       "lastLoginAt": "2026-12-01T15:33:18.237Z",
-      "lastActiveAt": "2026-12-01T17:10:44.460Z",
-      "onlineSinceAt": "2026-12-01T17:07:55.639Z",
+      "lastActiveAt": "2026-12-01T17:44:44.430Z",
+      "onlineSinceAt": "2026-12-01T17:42:44.454Z",
       "currentView": "Protection Shield",
       "currentDetail": "Screenshots are restricted on BPG EDUCARE.",
       "currentSection": "Protection Shield · Screenshots are restricted on BPG EDUCARE.",
@@ -1475,7 +1491,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "146.70.243.85",
+      "ipAddress": "111.119.34.177",
       "activityLog": [
         {
           "at": "2026-12-01T17:07:55.639Z",
@@ -3040,8 +3056,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_249528bd5567860cd3c32b50",
       "lastLoginAt": "2026-12-01T16:15:03.764Z",
-      "lastActiveAt": "2026-12-01T17:11:18.208Z",
-      "onlineSinceAt": "2026-12-01T17:08:14.935Z",
+      "lastActiveAt": "2026-12-01T17:44:21.301Z",
+      "onlineSinceAt": "2026-12-01T17:43:20.925Z",
       "currentView": "IOE (Entrance Prep) Mathematics · notes",
       "currentDetail": "",
       "currentSection": "IOE (Entrance Prep) Mathematics · notes",
@@ -11159,9 +11175,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-11-29T16:48:45.737Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-12-01T17:44:59.462Z",
+      "lastModifiedBy": "UJJWOL SHARMA (Student)",
       "auditLog": [
+        {
+          "id": "aud_1796147099462_m6h2",
+          "timestamp": "2026-12-01T17:44:59.462Z",
+          "actor": "UJJWOL SHARMA (Student)",
+          "action": "CLASS_SWITCH_REQUESTED",
+          "details": "Requested switch from Class 12 to Class 10"
+        },
         {
           "id": "aud_1795970925737_gvzk",
           "timestamp": "2026-11-29T16:48:45.737Z",
