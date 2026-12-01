@@ -1,6 +1,6 @@
 {
-  "revision": 1370,
-  "lastUpdated": "2026-12-01T12:26:24.420Z",
+  "revision": 1371,
+  "lastUpdated": "2026-12-01T12:46:36.397Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796127382860_cztr",
@@ -122,6 +122,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796129196397_gpxc",
+      "timestamp": "2026-12-01T12:46:36.397Z",
+      "userId": "usr_858738cd95ed",
+      "email": "baniyakrisha83@gmail.com",
+      "actor": "KRISHA BANIYA (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (IOE)"
+    },
     {
       "id": "raud_1796127984420_7kvd",
       "timestamp": "2026-12-01T12:26:24.420Z",
@@ -1012,18 +1021,67 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Creative Chess Club: payment ORD-1795792476576-A01990 marked FAILED"
-    },
-    {
-      "id": "raud_1795792684343_hmyb",
-      "timestamp": "2026-11-27T15:18:04.343Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
-      "details": "Creative Chess Club: GOLD active via verified payment (ORD-1795792008416-F4CCC5)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_858738cd95ed",
+      "name": "KRISHA BANIYA",
+      "username": "krisha123",
+      "email": "baniyakrisha83@gmail.com",
+      "canonicalEmail": "baniyakrisha83@gmail.com",
+      "grade": "IOE",
+      "classKey": "after-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T12:46:36.341Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$ebb80547a2369dc38c71bbad0fd6c5a9$921601e296eeef3ec26a9977f7f29751dec89faffa8d87b7df9ceeceac279233b499f4f5cfe58c88812c66776d2735a7bf3919504f2bd4b557a33b3e801c8997",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T12:46:36.341Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_3b40bc409583e3af2a663a6e",
+      "lastLoginAt": "2026-12-01T12:46:36.341Z",
+      "lastActiveAt": "2026-12-01T12:46:36.341Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "160.250.254.58",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T12:46:36.396Z",
+      "lastModifiedBy": "KRISHA BANIYA (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796129196397_rx86",
+          "timestamp": "2026-12-01T12:46:36.396Z",
+          "actor": "KRISHA BANIYA (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in IOE"
+        }
+      ]
+    },
     {
       "userId": "usr_95cabdf75a82",
       "name": "Sokiya Bastola",
@@ -5938,20 +5996,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_ae443ea45210701afe10b77c",
       "lastLoginAt": "2026-11-29T02:59:02.283Z",
-      "lastActiveAt": "2026-11-29T02:59:30.102Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-01T12:45:26.629Z",
+      "onlineSinceAt": "2026-12-01T12:45:20.158Z",
+      "currentView": "IOE (Entrance Prep) Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Grade XI Mathematics · mocktests",
-      "isActiveTab": true,
+      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
-      "ipAddress": "113.199.234.74",
+      "deviceInfo": "Chrome · Windows",
+      "ipAddress": "49.244.12.155",
       "activityLog": [
+        {
+          "at": "2026-12-01T12:45:20.158Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "49.244.12.155"
+        },
         {
           "at": "2026-11-29T02:59:30.102Z",
           "section": "Grade XI Mathematics · mocktests",
