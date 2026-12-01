@@ -1,6 +1,6 @@
 {
-  "revision": 1429,
-  "lastUpdated": "2026-12-01T15:54:24.074Z",
+  "revision": 1430,
+  "lastUpdated": "2026-12-01T16:02:27.988Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -1181,11 +1181,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_dcb2b7179be94a66e5dfe8f4",
       "lastLoginAt": "2026-12-01T15:33:18.237Z",
-      "lastActiveAt": "2026-12-01T15:54:19.353Z",
-      "onlineSinceAt": "2026-12-01T15:53:59.700Z",
+      "lastActiveAt": "2026-12-01T16:02:19.366Z",
+      "onlineSinceAt": "2026-12-01T16:02:19.366Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
-      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
-      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 5/5)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 5/5)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -1195,6 +1195,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "111.119.34.177",
       "activityLog": [
+        {
+          "at": "2026-12-01T16:02:19.366Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 5/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 5/5)",
+          "device": "Chrome · Windows",
+          "ip": "111.119.34.177"
+        },
         {
           "at": "2026-12-01T15:53:59.700Z",
           "type": "heartbeat",
@@ -11947,12 +11956,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_de17a4c9abfd303cc79c5f67",
       "lastLoginAt": "2026-11-30T15:44:40.633Z",
-      "lastActiveAt": "2026-12-01T15:54:09.289Z",
-      "onlineSinceAt": "2026-12-01T15:54:09.289Z",
-      "currentView": "Viewing Others · Olympiad Questions",
+      "lastActiveAt": "2026-12-01T16:02:18.705Z",
+      "onlineSinceAt": "2026-12-01T16:02:18.705Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Viewing Others · Olympiad Questions",
-      "isActiveTab": false,
+      "currentSection": "Grade XII Mathematics · live",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -11961,6 +11970,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.177",
       "activityLog": [
+        {
+          "at": "2026-12-01T16:02:18.705Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
         {
           "at": "2026-12-01T15:28:09.472Z",
           "type": "heartbeat",
@@ -12040,7 +12058,8 @@
       "readNotificationIds": [
         "notif_1795630727465",
         "notif_mock_live_mt_1795626947423",
-        "notif_1795797749481"
+        "notif_1795797749481",
+        "notif_1796138851755"
       ],
       "joinedAt": "2026-11-26",
       "updatedAt": "2026-12-01T15:29:44.648Z",
