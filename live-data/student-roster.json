@@ -1,6 +1,6 @@
 {
-  "revision": 1415,
-  "lastUpdated": "2026-12-01T15:21:35.815Z",
+  "revision": 1416,
+  "lastUpdated": "2026-12-01T15:24:02.517Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -191,6 +191,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796138642517_izgx",
+      "timestamp": "2026-12-01T15:24:02.517Z",
+      "userId": "usr_e3ef196c44c8",
+      "email": "wagleabiral7@gmail.com",
+      "actor": "Abiral (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796138368333_jvnm",
       "timestamp": "2026-12-01T15:19:28.333Z",
@@ -1081,18 +1090,67 @@
       "actor": "Anish Dhakal (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795865518828_tbfv",
-      "timestamp": "2026-11-28T11:31:58.828Z",
-      "userId": "usr_8a301e482de2",
-      "email": "sonakshisapkota340@gmail.com",
-      "actor": "suhana sapkota (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_e3ef196c44c8",
+      "name": "Abiral",
+      "username": "abiral",
+      "email": "wagleabiral7@gmail.com",
+      "canonicalEmail": "wagleabiral7@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T15:24:02.461Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$a9c782efa3e7390a2be996f1a57770bd$a386deaefb509c6eacbf4cefa096fcdd055566e8b294c4f3e4e310a6beeb12d72c44c34b4acdcae750f600c9e49ee12cbb55d7cabf87f1467b0c6b92b4592d33",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T15:24:02.461Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_1c0add1ca0bbccfd0d8dba50",
+      "lastLoginAt": "2026-12-01T15:24:02.461Z",
+      "lastActiveAt": "2026-12-01T15:24:02.461Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.166.100.34",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T15:24:02.517Z",
+      "lastModifiedBy": "Abiral (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796138642517_o2vn",
+          "timestamp": "2026-12-01T15:24:02.517Z",
+          "actor": "Abiral (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_87b7bca9143f",
       "name": "Neymar Nba",
@@ -1259,12 +1317,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_264c7cc2de779c804f96d8cb",
       "lastLoginAt": "2026-12-01T14:59:35.141Z",
-      "lastActiveAt": "2026-12-01T15:20:23.990Z",
-      "onlineSinceAt": "2026-12-01T15:20:23.990Z",
+      "lastActiveAt": "2026-12-01T15:23:57.688Z",
+      "onlineSinceAt": "2026-12-01T15:23:48.642Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
-      "isActiveTab": false,
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -1273,6 +1331,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.125",
       "activityLog": [
+        {
+          "at": "2026-12-01T15:23:48.642Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.125"
+        },
         {
           "at": "2026-12-01T15:20:23.990Z",
           "type": "heartbeat",
@@ -5314,8 +5381,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_121837efdba531f85c542735",
       "lastLoginAt": "2026-11-29T13:30:13.360Z",
-      "lastActiveAt": "2026-12-01T15:20:02.189Z",
-      "onlineSinceAt": "2026-12-01T15:20:02.189Z",
+      "lastActiveAt": "2026-12-01T15:24:01.856Z",
+      "onlineSinceAt": "2026-12-01T15:24:01.856Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
       "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
