@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T02:51:19.651Z",
+  "lastUpdated": "2026-12-01T02:52:33.132Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1042,7 +1042,27 @@
                   "title": "1.6 Application of Integration (Area Under the Curve)"
                 }
               ],
-              "pdfs": [],
+              "pdfs": [
+                {
+                  "id": "lpdf_1796093552412_0",
+                  "title": "Limit  practice questions",
+                  "fileName": "Limit  practice questions.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796093552412_0",
+                  "subTopicId": "sub_1796017540444_3",
+                  "subTopicTitle": "1.1 Limit of a function",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-01",
+                  "storageKey": "pdfs/lpdf_1796093552412_0.pdf",
+                  "fileSizeBytes": 800044,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796093552412_0.jpg"
+                }
+              ],
               "videos": []
             },
             {
@@ -3672,7 +3692,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 370,
+  "revision": 371,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
