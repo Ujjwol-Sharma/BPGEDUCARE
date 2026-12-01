@@ -1,6 +1,6 @@
 {
-  "revision": 1393,
-  "lastUpdated": "2026-12-01T14:37:13.586Z",
+  "revision": 1394,
+  "lastUpdated": "2026-12-01T14:38:13.449Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796135758716_rlzl",
@@ -1430,20 +1430,20 @@
       "termsAcceptedAt": "2026-12-01T13:17:32.392Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_627931f660c0c11e6455effb",
-      "lastLoginAt": "2026-12-01T14:35:27.501Z",
-      "lastActiveAt": "2026-12-01T14:36:58.141Z",
+      "activeSessionId": "sid_ebaa37946000ac73040bb188",
+      "lastLoginAt": "2026-12-01T14:38:13.449Z",
+      "lastActiveAt": "2026-12-01T14:38:13.449Z",
       "onlineSinceAt": "2026-12-01T13:18:26.491Z",
       "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "Home",
+      "currentSection": "Signed in (Class 12)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Android",
+      "deviceInfo": "Chrome on Android",
       "ipAddress": "103.166.100.41",
       "activityLog": [
         {
@@ -4581,7 +4581,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_121837efdba531f85c542735",
       "lastLoginAt": "2026-11-29T13:30:13.360Z",
-      "lastActiveAt": "2026-12-01T14:37:01.738Z",
+      "lastActiveAt": "2026-12-01T14:38:01.746Z",
       "onlineSinceAt": "2026-12-01T14:27:35.070Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
