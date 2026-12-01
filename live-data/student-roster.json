@@ -1,6 +1,6 @@
 {
-  "revision": 1409,
-  "lastUpdated": "2026-12-01T15:19:28.333Z",
+  "revision": 1410,
+  "lastUpdated": "2026-12-01T15:19:48.742Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -1336,7 +1336,9 @@
           "ip": "160.250.255.125"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1795797749481"
+      ],
       "joinedAt": "2026-12-01",
       "updatedAt": "2026-12-01T14:59:35.217Z",
       "lastModifiedBy": "elaraa (Email OTP Sign-Up)",
