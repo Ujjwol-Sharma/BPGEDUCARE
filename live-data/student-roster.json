@@ -1,7 +1,23 @@
 {
-  "revision": 1444,
-  "lastUpdated": "2026-12-01T16:52:40.874Z",
+  "revision": 1445,
+  "lastUpdated": "2026-12-01T16:54:37.018Z",
   "classSwitchRequests": [
+    {
+      "id": "csr_1796144077018_5mlv",
+      "userId": "usr_fcfe40b5444e",
+      "studentName": "Muktiram Poudel",
+      "email": "muktirampoudel123@gmail.com",
+      "canonicalEmail": "muktirampoudel123@gmail.com",
+      "currentClassKey": "class-12",
+      "currentGrade": "Class 12",
+      "requestedClassKey": "class-11",
+      "requestedGrade": "Class 11",
+      "reason": "Wrong class",
+      "status": "pending",
+      "adminNote": "",
+      "submittedAt": "2026-12-01T16:54:37.018Z",
+      "reviewedAt": ""
+    },
     {
       "id": "csr_1796143480969_t47l",
       "userId": "usr_21bdd6be31f7",
@@ -223,6 +239,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796144077018_jzz0",
+      "timestamp": "2026-12-01T16:54:37.018Z",
+      "userId": "usr_fcfe40b5444e",
+      "email": "muktirampoudel123@gmail.com",
+      "actor": "Muktiram Poudel (Student)",
+      "action": "CLASS_SWITCH_REQUESTED",
+      "details": "Requested switch from Class 12 to Class 11"
+    },
     {
       "id": "raud_1796143480969_m0dk",
       "timestamp": "2026-12-01T16:44:40.969Z",
@@ -1113,15 +1138,6 @@
       "actor": "Sajina Kunwar (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795924445952_5c1m",
-      "timestamp": "2026-11-29T03:54:05.952Z",
-      "userId": "usr_4b3385bc3869",
-      "email": "prajalsubedi76@gmail.com",
-      "actor": "Prajal Subedi (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
@@ -1444,8 +1460,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_dcb2b7179be94a66e5dfe8f4",
       "lastLoginAt": "2026-12-01T15:33:18.237Z",
-      "lastActiveAt": "2026-12-01T16:51:44.417Z",
-      "onlineSinceAt": "2026-12-01T16:51:44.417Z",
+      "lastActiveAt": "2026-12-01T16:53:44.465Z",
+      "onlineSinceAt": "2026-12-01T16:53:44.465Z",
       "currentView": "Protection Shield",
       "currentDetail": "Screenshots are restricted on BPG EDUCARE.",
       "currentSection": "Protection Shield · Screenshots are restricted on BPG EDUCARE.",
@@ -1723,8 +1739,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_3e56c9836c2bd764836d790e",
       "lastLoginAt": "2026-12-01T15:25:45.492Z",
-      "lastActiveAt": "2026-12-01T16:52:03.313Z",
-      "onlineSinceAt": "2026-12-01T16:52:03.313Z",
+      "lastActiveAt": "2026-12-01T16:54:03.691Z",
+      "onlineSinceAt": "2026-12-01T16:54:03.691Z",
       "currentView": "Grade XI Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XI Mathematics · notes",
@@ -10742,8 +10758,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-12-01T16:52:05.660Z",
-      "onlineSinceAt": "2026-12-01T16:52:05.660Z",
+      "lastActiveAt": "2026-12-01T16:54:05.891Z",
+      "onlineSinceAt": "2026-12-01T16:54:05.891Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -16224,25 +16240,42 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_6bf505aadb7e74fe5c8cbfb0",
       "lastLoginAt": "2026-12-01T16:52:40.874Z",
-      "lastActiveAt": "2026-12-01T16:52:40.874Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-01T16:54:20.800Z",
+      "onlineSinceAt": "2026-12-01T16:53:30.171Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPhone",
+      "deviceInfo": "Safari · iOS",
       "ipAddress": "27.34.72.161",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-01T16:53:30.171Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Safari · iOS",
+          "ip": "27.34.72.161"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-26",
-      "updatedAt": "2026-12-01T16:52:40.874Z",
-      "lastModifiedBy": "Muktiram Poudel (Password Reset)",
+      "updatedAt": "2026-12-01T16:54:37.018Z",
+      "lastModifiedBy": "Muktiram Poudel (Student)",
       "auditLog": [
+        {
+          "id": "aud_1796144077018_cfoo",
+          "timestamp": "2026-12-01T16:54:37.018Z",
+          "actor": "Muktiram Poudel (Student)",
+          "action": "CLASS_SWITCH_REQUESTED",
+          "details": "Requested switch from Class 12 to Class 11"
+        },
         {
           "id": "aud_1796143960874_otri",
           "timestamp": "2026-12-01T16:52:40.874Z",
