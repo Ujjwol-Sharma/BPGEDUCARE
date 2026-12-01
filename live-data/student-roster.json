@@ -1,7 +1,23 @@
 {
-  "revision": 1365,
-  "lastUpdated": "2026-12-01T12:12:30.927Z",
+  "revision": 1366,
+  "lastUpdated": "2026-12-01T12:16:22.861Z",
   "classSwitchRequests": [
+    {
+      "id": "csr_1796127382860_cztr",
+      "userId": "usr_a786d18f0f8c",
+      "studentName": "Smith Kandel",
+      "email": "smithkandel593@gmail.com",
+      "canonicalEmail": "smithkandel593@gmail.com",
+      "currentClassKey": "class-11",
+      "currentGrade": "Class 11",
+      "requestedClassKey": "class-12",
+      "requestedGrade": "Class 12",
+      "reason": "",
+      "status": "pending",
+      "adminNote": "",
+      "submittedAt": "2026-12-01T12:16:22.860Z",
+      "reviewedAt": ""
+    },
     {
       "id": "csr_1796003573484_3gz9",
       "userId": "usr_21bdd6be31f7",
@@ -106,6 +122,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796127382861_eru1",
+      "timestamp": "2026-12-01T12:16:22.861Z",
+      "userId": "usr_a786d18f0f8c",
+      "email": "smithkandel593@gmail.com",
+      "actor": "Smith Kandel (Student)",
+      "action": "CLASS_SWITCH_REQUESTED",
+      "details": "Requested switch from Class 11 to Class 12"
+    },
     {
       "id": "raud_1796111244803_oxc8",
       "timestamp": "2026-12-01T07:47:24.803Z",
@@ -996,15 +1021,6 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Creative Chess Club: payment ORD-1795792476576-A01990 marked FAILED"
-    },
-    {
-      "id": "raud_1795792681992_7q5p",
-      "timestamp": "2026-11-27T15:18:01.992Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Creative Chess Club: payment ORD-1795792661918-BDDE23 marked FAILED"
     }
   ],
   "accounts": [
@@ -10011,25 +10027,96 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_fbf8ec3af8f3f43f5df1e87c",
       "lastLoginAt": "2026-12-01T12:12:30.926Z",
-      "lastActiveAt": "2026-12-01T12:12:30.926Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
+      "lastActiveAt": "2026-12-01T12:16:09.390Z",
+      "onlineSinceAt": "2026-12-01T12:12:43.279Z",
+      "currentView": "Protection Shield",
+      "currentDetail": "Printing and saving study materials are disabled.",
+      "currentSection": "Protection Shield · Printing and saving study materials are disabled.",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.254.96",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-01T12:16:05.985Z",
+          "type": "protection",
+          "view": "Protection Shield",
+          "detail": "Printing and saving study materials are disabled.",
+          "section": "Protection Shield · Printing and saving study materials are disabled.",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        },
+        {
+          "at": "2026-12-01T12:15:08.578Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        },
+        {
+          "at": "2026-12-01T12:14:39.478Z",
+          "type": "tab_visibility",
+          "view": "Viewing Others · Posts (all)",
+          "detail": "",
+          "section": "Viewing Others · Posts (all)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        },
+        {
+          "at": "2026-12-01T12:13:25.737Z",
+          "type": "view",
+          "view": "Viewing Others · Posts (all)",
+          "detail": "",
+          "section": "Viewing Others · Posts (all)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        },
+        {
+          "at": "2026-12-01T12:13:21.215Z",
+          "type": "view",
+          "view": "Viewing Others · Question Bank",
+          "detail": "",
+          "section": "Viewing Others · Question Bank",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        },
+        {
+          "at": "2026-12-01T12:13:05.821Z",
+          "type": "view",
+          "view": "Viewing Others · Olympiad Questions",
+          "detail": "",
+          "section": "Viewing Others · Olympiad Questions",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        },
+        {
+          "at": "2026-12-01T12:12:43.279Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-26",
-      "updatedAt": "2026-12-01T12:12:30.926Z",
-      "lastModifiedBy": "Smith Kandel (Password Reset)",
+      "updatedAt": "2026-12-01T12:16:22.861Z",
+      "lastModifiedBy": "Smith Kandel (Student)",
       "auditLog": [
+        {
+          "id": "aud_1796127382861_76ym",
+          "timestamp": "2026-12-01T12:16:22.861Z",
+          "actor": "Smith Kandel (Student)",
+          "action": "CLASS_SWITCH_REQUESTED",
+          "details": "Requested switch from Class 11 to Class 12"
+        },
         {
           "id": "aud_1796127150926_gjye",
           "timestamp": "2026-12-01T12:12:30.926Z",
