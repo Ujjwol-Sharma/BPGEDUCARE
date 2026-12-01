@@ -1,6 +1,6 @@
 {
-  "revision": 1433,
-  "lastUpdated": "2026-12-01T16:06:06.007Z",
+  "revision": 1434,
+  "lastUpdated": "2026-12-01T16:08:07.408Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -1123,11 +1123,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_fa20d204bb22093fe963aa37",
       "lastLoginAt": "2026-12-01T16:05:51.144Z",
-      "lastActiveAt": "2026-12-01T16:05:58.117Z",
-      "onlineSinceAt": "2026-12-01T16:05:58.117Z",
-      "currentView": "Grade XI Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "Grade XI Mathematics · notes",
+      "lastActiveAt": "2026-12-01T16:08:04.811Z",
+      "onlineSinceAt": "2026-12-01T16:08:04.811Z",
+      "currentView": "PDF Reader · Unit 03 Analytic Geometry",
+      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -1137,6 +1137,15 @@
       "deviceInfo": "Safari · iOS",
       "ipAddress": "27.34.72.217",
       "activityLog": [
+        {
+          "at": "2026-12-01T16:08:04.811Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "device": "Safari · iOS",
+          "ip": "27.34.72.217"
+        },
         {
           "at": "2026-12-01T16:05:58.117Z",
           "type": "heartbeat",
@@ -12031,9 +12040,9 @@
       "termsAcceptedAt": "2026-11-28T12:18:45.081Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_924ec5c62174ec739f8a38a1",
-      "lastLoginAt": "2026-12-01T16:06:06.007Z",
-      "lastActiveAt": "2026-12-01T16:06:06.007Z",
+      "activeSessionId": "sid_a23f91e5ae361b686a2b8711",
+      "lastLoginAt": "2026-12-01T16:08:07.407Z",
+      "lastActiveAt": "2026-12-01T16:08:07.407Z",
       "onlineSinceAt": "2026-12-01T16:05:09.299Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
@@ -12044,7 +12053,7 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome on Windows",
       "ipAddress": "160.250.255.177",
       "activityLog": [
         {
