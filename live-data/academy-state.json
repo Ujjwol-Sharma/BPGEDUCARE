@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T09:16:08.672Z",
+  "lastUpdated": "2026-12-01T14:06:16.775Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -3175,8 +3175,8 @@
   },
   "sectionLocks": {
     "class-11": {
-      "locked": true,
-      "reason": "Temporarily unavailable"
+      "locked": false,
+      "reason": ""
     },
     "class-12": {
       "locked": false,
@@ -3825,7 +3825,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 381,
+  "revision": 382,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
