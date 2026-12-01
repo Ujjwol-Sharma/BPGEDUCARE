@@ -1,6 +1,6 @@
 {
-  "revision": 1450,
-  "lastUpdated": "2026-12-01T17:45:07.657Z",
+  "revision": 1451,
+  "lastUpdated": "2026-12-01T17:49:28.775Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -259,6 +259,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796147368775_ycwl",
+      "timestamp": "2026-12-01T17:49:28.775Z",
+      "userId": "usr_e282235da0b5",
+      "email": "kailashtiwari886@gmail.com",
+      "actor": "Kailash Tiwari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796147107657_u0h2",
       "timestamp": "2026-12-01T17:45:07.657Z",
@@ -1149,18 +1158,67 @@
       "actor": "Jasmine Gurung (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795937459233_frgd",
-      "timestamp": "2026-11-29T07:30:59.233Z",
-      "userId": "usr_063d27744daf",
-      "email": "rushnakarki85@gmail.com",
-      "actor": "Rusna Karki (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_e282235da0b5",
+      "name": "Kailash Tiwari",
+      "username": "kailash",
+      "email": "kailashtiwari886@gmail.com",
+      "canonicalEmail": "kailashtiwari886@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T17:49:28.709Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$c5434fc279adc874d379d8628f28aeec$e509ffa83e728a6f6bb42fdc4527c1db7974b04d10d82955c479480d16436aca619c6be0b721ae6fdc0e8ebcd4e1a330c50ea92d55b0254312dc880e8160d919",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T17:49:28.709Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_881c940a329e372d9e5b8683",
+      "lastLoginAt": "2026-12-01T17:49:28.709Z",
+      "lastActiveAt": "2026-12-01T17:49:28.709Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.124.96.198",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T17:49:28.774Z",
+      "lastModifiedBy": "Kailash Tiwari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796147368774_79x9",
+          "timestamp": "2026-12-01T17:49:28.774Z",
+          "actor": "Kailash Tiwari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_2440c2ed91e1",
       "name": "Ritesh Baral",
@@ -1480,8 +1538,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_dcb2b7179be94a66e5dfe8f4",
       "lastLoginAt": "2026-12-01T15:33:18.237Z",
-      "lastActiveAt": "2026-12-01T17:44:44.430Z",
-      "onlineSinceAt": "2026-12-01T17:42:44.454Z",
+      "lastActiveAt": "2026-12-01T17:48:44.683Z",
+      "onlineSinceAt": "2026-12-01T17:48:44.683Z",
       "currentView": "Protection Shield",
       "currentDetail": "Screenshots are restricted on BPG EDUCARE.",
       "currentSection": "Protection Shield · Screenshots are restricted on BPG EDUCARE.",
@@ -3057,8 +3115,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_249528bd5567860cd3c32b50",
       "lastLoginAt": "2026-12-01T16:15:03.764Z",
-      "lastActiveAt": "2026-12-01T17:44:21.301Z",
-      "onlineSinceAt": "2026-12-01T17:43:20.925Z",
+      "lastActiveAt": "2026-12-01T17:49:20.989Z",
+      "onlineSinceAt": "2026-12-01T17:49:20.989Z",
       "currentView": "IOE (Entrance Prep) Mathematics · notes",
       "currentDetail": "",
       "currentSection": "IOE (Entrance Prep) Mathematics · notes",
