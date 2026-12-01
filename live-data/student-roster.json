@@ -1,6 +1,6 @@
 {
-  "revision": 1367,
-  "lastUpdated": "2026-12-01T12:17:21.653Z",
+  "revision": 1368,
+  "lastUpdated": "2026-12-01T12:17:54.876Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796127382860_cztr",
@@ -2028,16 +2028,16 @@
       "googleSub": "",
       "avatarUrl": "",
       "hasPassword": true,
-      "passkey": "scrypt$cb0f036b8f2762696363f8441b89f7b9$7a0975c6d0d71845950e5dd4a78bd55cd1c8a50d8021ee1ae731a0792f693eecce90f64665fd9af612bb094575448a6dfba2976fca7dce99f26a1933794ca9ed",
+      "passkey": "scrypt$569343e21ca85f2d66520f9620e12925$ec9fa1d0c1d0da887d757602f8b810c6b39e6c0c584f6a6da0d8a1b8cafe64d979423b55bd590a718020514fe5bff05f85cddd7a8c36d83bc43d8477a3dffba5",
       "otpVerified": true,
       "termsAccepted": true,
       "termsVersion": "2026-11-27",
       "termsAcceptedAt": "2026-11-29T16:11:17.625Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "revoked_sid_0a56b47c476a7a2a8db650fa",
-      "lastLoginAt": "2026-11-29T16:11:17.625Z",
-      "lastActiveAt": "2026-12-01T12:17:08.769Z",
+      "activeSessionId": "sid_fb8f6c06564a5ee1dd91c8fb",
+      "lastLoginAt": "2026-12-01T12:17:54.876Z",
+      "lastActiveAt": "2026-12-01T12:17:54.876Z",
       "onlineSinceAt": "2026-12-01T12:17:08.769Z",
       "currentView": "Home",
       "currentDetail": "",
@@ -2048,7 +2048,7 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Android",
+      "deviceInfo": "Chrome on Android",
       "ipAddress": "27.34.72.212",
       "activityLog": [
         {
@@ -2087,9 +2087,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-29",
-      "updatedAt": "2026-11-29T16:11:17.679Z",
-      "lastModifiedBy": "Aayush Bhandari (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-01T12:17:54.875Z",
+      "lastModifiedBy": "Aayush Bhandari (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1796127474876_ylyu",
+          "timestamp": "2026-12-01T12:17:54.875Z",
+          "actor": "Aayush Bhandari (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1795968677679_5jtr",
           "timestamp": "2026-11-29T16:11:17.679Z",
@@ -10036,11 +10043,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_fbf8ec3af8f3f43f5df1e87c",
       "lastLoginAt": "2026-12-01T12:12:30.926Z",
-      "lastActiveAt": "2026-12-01T12:17:18.460Z",
+      "lastActiveAt": "2026-12-01T12:17:44.398Z",
       "onlineSinceAt": "2026-12-01T12:12:43.279Z",
-      "currentView": "Viewing Others · Posts (all)",
+      "currentView": "IOE (Entrance Prep) Mathematics · syllabus",
       "currentDetail": "",
-      "currentSection": "Viewing Others · Posts (all)",
+      "currentSection": "IOE (Entrance Prep) Mathematics · syllabus",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -10050,6 +10057,24 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.254.96",
       "activityLog": [
+        {
+          "at": "2026-12-01T12:17:27.817Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · syllabus",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · syllabus",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        },
+        {
+          "at": "2026-12-01T12:17:27.098Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · mocktests",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · mocktests",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        },
         {
           "at": "2026-12-01T12:17:18.460Z",
           "type": "view",
