@@ -1,6 +1,6 @@
 {
-  "revision": 1380,
-  "lastUpdated": "2026-12-01T13:47:06.961Z",
+  "revision": 1381,
+  "lastUpdated": "2026-12-01T13:54:47.618Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796132826961_siuw",
@@ -154,6 +154,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796133287618_cdfe",
+      "timestamp": "2026-12-01T13:54:47.618Z",
+      "userId": "usr_187bd06b33c7",
+      "email": "aditigautam4466@gmail.com",
+      "actor": "aditi gautam (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796132826961_wcd4",
       "timestamp": "2026-12-01T13:47:06.961Z",
@@ -1044,18 +1053,67 @@
       "actor": "UJJWOL SHARMA (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795793751101_r2b3",
-      "timestamp": "2026-11-27T15:35:51.101Z",
-      "userId": "usr_974c713f29dd",
-      "email": "intumintuchintu76@gmail.com",
-      "actor": "Admin Console",
-      "action": "ADMIN_DELETED_STUDENT",
-      "details": "Deleted student account UJJWOL SHARMA (intumintuchintu76@gmail.com)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_187bd06b33c7",
+      "name": "aditi gautam",
+      "username": "aditi",
+      "email": "aditigautam4466@gmail.com",
+      "canonicalEmail": "aditigautam4466@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T13:54:47.563Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$8fb3037594bddf732c7232157629b6a3$59c5757660828b67311f5f31d97703a370eaa4f431d3a1d65b71143c4ec5c559e1051ad1350be9020512bc9afe2d25bf66283b358fa5a372b902da897cc6515f",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T13:54:47.563Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_db4a3d86f9441399f2f1c361",
+      "lastLoginAt": "2026-12-01T13:54:47.563Z",
+      "lastActiveAt": "2026-12-01T13:54:47.563Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.73.21",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T13:54:47.618Z",
+      "lastModifiedBy": "aditi gautam (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796133287618_03cp",
+          "timestamp": "2026-12-01T13:54:47.618Z",
+          "actor": "aditi gautam (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_cc9729b37a25",
       "name": "Alisha Bhattarai",
@@ -9313,12 +9371,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_71636add3aefafa30b3404a8",
       "lastLoginAt": "2026-12-01T13:46:08.611Z",
-      "lastActiveAt": "2026-12-01T13:46:40.248Z",
+      "lastActiveAt": "2026-12-01T13:47:19.717Z",
       "onlineSinceAt": "2026-12-01T13:46:20.981Z",
-      "currentView": "Viewing Others · Question Bank",
+      "currentView": "IOE (Entrance Prep) Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Viewing Others · Question Bank",
-      "isActiveTab": true,
+      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -9327,6 +9385,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.72.205",
       "activityLog": [
+        {
+          "at": "2026-12-01T13:47:14.285Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.205"
+        },
         {
           "at": "2026-12-01T13:46:40.248Z",
           "type": "view",
@@ -10372,11 +10439,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_fbf8ec3af8f3f43f5df1e87c",
       "lastLoginAt": "2026-12-01T12:12:30.926Z",
-      "lastActiveAt": "2026-12-01T12:24:10.848Z",
-      "onlineSinceAt": "2026-12-01T12:22:10.793Z",
-      "currentView": "IOE (Entrance Prep) → IOE-05 Vectors & 3D (Dot/Cross Product & Skew Lines)",
-      "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "IOE (Entrance Prep) → IOE-05 Vectors & 3D (Dot/Cross Product & Skew Lines) · Sub-Topics & PDFs",
+      "lastActiveAt": "2026-12-01T13:54:10.210Z",
+      "onlineSinceAt": "2026-12-01T13:48:41.226Z",
+      "currentView": "IOE (Entrance Prep) Mathematics · notes",
+      "currentDetail": "",
+      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -10386,6 +10453,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.254.96",
       "activityLog": [
+        {
+          "at": "2026-12-01T13:48:41.226Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.96"
+        },
         {
           "at": "2026-12-01T12:18:08.512Z",
           "type": "view",
