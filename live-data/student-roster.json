@@ -1,7 +1,23 @@
 {
-  "revision": 1442,
-  "lastUpdated": "2026-12-01T16:44:01.422Z",
+  "revision": 1443,
+  "lastUpdated": "2026-12-01T16:44:40.969Z",
   "classSwitchRequests": [
+    {
+      "id": "csr_1796143480969_t47l",
+      "userId": "usr_21bdd6be31f7",
+      "studentName": "Rhythm Karki",
+      "email": "rhythmkrk0987@gmail.com",
+      "canonicalEmail": "rhythmkrk0987@gmail.com",
+      "currentClassKey": "class-12",
+      "currentGrade": "Class 12",
+      "requestedClassKey": "class-11",
+      "requestedGrade": "Class 11",
+      "reason": "",
+      "status": "pending",
+      "adminNote": "",
+      "submittedAt": "2026-12-01T16:44:40.969Z",
+      "reviewedAt": ""
+    },
     {
       "id": "csr_1796141726800_qrl7",
       "userId": "usr_95cabdf75a82",
@@ -207,6 +223,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796143480969_m0dk",
+      "timestamp": "2026-12-01T16:44:40.969Z",
+      "userId": "usr_21bdd6be31f7",
+      "email": "rhythmkrk0987@gmail.com",
+      "actor": "Rhythm Karki (Student)",
+      "action": "CLASS_SWITCH_REQUESTED",
+      "details": "Requested switch from Class 12 to Class 11"
+    },
     {
       "id": "raud_1796143117770_tk5t",
       "timestamp": "2026-12-01T16:38:37.770Z",
@@ -1097,15 +1122,6 @@
       "actor": "Prajal Subedi (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1795923234120_vqa1",
-      "timestamp": "2026-11-29T03:33:54.120Z",
-      "userId": "usr_b2d5b3785889",
-      "email": "adityabaral510@gmail.com",
-      "actor": "Aditya Baral (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
@@ -1139,7 +1155,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_a4c1c54f2c3460c77fb0f617",
       "lastLoginAt": "2026-12-01T16:38:37.685Z",
-      "lastActiveAt": "2026-12-01T16:43:44.470Z",
+      "lastActiveAt": "2026-12-01T16:44:24.509Z",
       "onlineSinceAt": "2026-12-01T16:43:44.470Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 4/5)",
@@ -3651,20 +3667,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_8c2e29e7c89b93fcf1a0487d",
       "lastLoginAt": "2026-12-01T16:44:01.421Z",
-      "lastActiveAt": "2026-12-01T16:44:01.421Z",
+      "lastActiveAt": "2026-12-01T16:44:22.127Z",
       "onlineSinceAt": "2026-11-30T01:52:20.925Z",
-      "currentView": "IOE (Entrance Prep) Mathematics · syllabus",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Signed in (Class 12)",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "113.199.233.216",
       "activityLog": [
+        {
+          "at": "2026-12-01T16:44:06.134Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "113.199.233.216"
+        },
         {
           "at": "2026-11-30T01:52:36.734Z",
           "type": "heartbeat",
@@ -3686,9 +3711,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-30",
-      "updatedAt": "2026-11-30T12:15:53.307Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-12-01T16:44:40.969Z",
+      "lastModifiedBy": "Rhythm Karki (Student)",
       "auditLog": [
+        {
+          "id": "aud_1796143480969_jyrq",
+          "timestamp": "2026-12-01T16:44:40.969Z",
+          "actor": "Rhythm Karki (Student)",
+          "action": "CLASS_SWITCH_REQUESTED",
+          "details": "Requested switch from Class 12 to Class 11"
+        },
         {
           "id": "aud_1796040953307_gaqa",
           "timestamp": "2026-11-30T12:15:53.307Z",
