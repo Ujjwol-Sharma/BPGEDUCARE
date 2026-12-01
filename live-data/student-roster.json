@@ -1,6 +1,6 @@
 {
-  "revision": 1363,
-  "lastUpdated": "2026-12-01T03:06:53.729Z",
+  "revision": 1364,
+  "lastUpdated": "2026-12-01T07:47:24.803Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -106,6 +106,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796111244803_oxc8",
+      "timestamp": "2026-12-01T07:47:24.803Z",
+      "userId": "usr_794327408037",
+      "email": "notbijay07@gmail.com",
+      "actor": "Bijay Poudel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796090301315_rvq5",
       "timestamp": "2026-12-01T01:58:21.315Z",
@@ -996,18 +1005,67 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Creative Chess Club: payment ORD-1795792661918-BDDE23 marked FAILED"
-    },
-    {
-      "id": "raud_1795792471034_2z01",
-      "timestamp": "2026-11-27T15:14:31.034Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Creative Chess Club (Google Sign-In)",
-      "action": "GOOGLE_SIGN_IN",
-      "details": "Signed in with Google (Class 12 · FREE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_794327408037",
+      "name": "Bijay Poudel",
+      "username": "imbijayyyyy",
+      "email": "notbijay07@gmail.com",
+      "canonicalEmail": "notbijay07@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T07:47:24.744Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$02f52d128c3c8e3541762d31618c27b5$2d597c8c3c2f4e4fdd50592aa452c7184ce091a855468186f89997c033267d9a7dba3b57df439208e840493edd97273dc37c0aedb486fe6ab4f06576befba85f",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T07:47:24.744Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_eca43286af00c8975b4274a5",
+      "lastLoginAt": "2026-12-01T07:47:24.744Z",
+      "lastActiveAt": "2026-12-01T07:47:24.744Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "113.199.232.105",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T07:47:24.803Z",
+      "lastModifiedBy": "Bijay Poudel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796111244803_ecng",
+          "timestamp": "2026-12-01T07:47:24.803Z",
+          "actor": "Bijay Poudel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_634c43b475da",
       "name": "Dikshya Subedi",
