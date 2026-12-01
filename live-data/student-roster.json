@@ -1,6 +1,6 @@
 {
-  "revision": 1389,
-  "lastUpdated": "2026-12-01T14:29:18.670Z",
+  "revision": 1390,
+  "lastUpdated": "2026-12-01T14:30:55.438Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796132826961_siuw",
@@ -1087,13 +1087,13 @@
       "termsAcceptedAt": "2026-12-01T14:29:18.607Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_9a87067717b4261399ad9a99",
-      "lastLoginAt": "2026-12-01T14:29:18.607Z",
-      "lastActiveAt": "2026-12-01T14:29:18.607Z",
+      "activeSessionId": "sid_55011ff36ea6438925161ab3",
+      "lastLoginAt": "2026-12-01T14:30:55.438Z",
+      "lastActiveAt": "2026-12-01T14:30:55.438Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Signed in (Class 11)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -4454,20 +4454,164 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_121837efdba531f85c542735",
       "lastLoginAt": "2026-11-29T13:30:13.360Z",
-      "lastActiveAt": "2026-12-01T14:29:05.598Z",
+      "lastActiveAt": "2026-12-01T14:30:51.905Z",
       "onlineSinceAt": "2026-12-01T14:27:35.070Z",
-      "currentView": "Grade XI → Unit 05 Calculus",
-      "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "Viewing CLASS-11 PDF",
+      "currentView": "PDF Reader · Unit 03 Analytic Geometry",
+      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 5/5)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 5/5)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Edge on Windows",
+      "deviceInfo": "Edge · Windows",
       "ipAddress": "27.34.72.160",
       "activityLog": [
+        {
+          "at": "2026-12-01T14:30:51.905Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 5/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 5/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:50.686Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 4/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 4/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:49.280Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:48.711Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 2/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 2/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:47.482Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:28.368Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 4/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 4/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:27.017Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 5/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 5/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:24.881Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 4/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 4/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:22.004Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:17.460Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 4/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 4/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:15.766Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:15.067Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 2/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 2/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:09.266Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:06.777Z",
+          "type": "pdf_view",
+          "view": "Grade XI → Unit 05 Calculus",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing Unit 03 Analytic Geometry → 1.1 Straight line (Practice Questions PDF)",
+          "device": "Edge on Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:06.776Z",
+          "type": "view",
+          "view": "Grade XI → Unit 05 Calculus",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing CLASS-11 PDF",
+          "device": "Edge on Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:30:05.727Z",
+          "type": "view",
+          "view": "Grade XI → Unit 05 Calculus",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing CLASS-11 Lesson",
+          "device": "Edge on Windows",
+          "ip": "27.34.72.160"
+        },
         {
           "at": "2026-12-01T14:29:05.598Z",
           "type": "view",
