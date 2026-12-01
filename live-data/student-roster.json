@@ -1,6 +1,6 @@
 {
-  "revision": 1406,
-  "lastUpdated": "2026-12-01T15:12:34.253Z",
+  "revision": 1407,
+  "lastUpdated": "2026-12-01T15:16:22.474Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -191,6 +191,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796138182473_kux7",
+      "timestamp": "2026-12-01T15:16:22.473Z",
+      "userId": "usr_d9f09159a4f4",
+      "email": "suprimpahari10@gmail.com",
+      "actor": "Suprim (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796137954253_truw",
       "timestamp": "2026-12-01T15:12:34.253Z",
@@ -1081,18 +1090,67 @@
       "actor": "Sagar Ranabhat (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795850926133_2f93",
-      "timestamp": "2026-11-28T07:28:46.133Z",
-      "userId": "usr_4b66f443bc20",
-      "email": "dipsonchhetri596@gmail.com",
-      "actor": "Dipson cheetri (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_d9f09159a4f4",
+      "name": "Suprim",
+      "username": "pahari",
+      "email": "suprimpahari10@gmail.com",
+      "canonicalEmail": "suprimpahari10@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T15:16:22.407Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$9e14d982268449c044a2b7bb4653e74d$21f642bd42e12368cbf72c0ca1d02adce9b520da285cb382d62bd155c8167c935e9e8dc551803f36f3aa67f93b2aaeb344490504955a188fd45063172b76a563",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T15:16:22.407Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_b8c436cc643695fda2c08b96",
+      "lastLoginAt": "2026-12-01T15:16:22.407Z",
+      "lastActiveAt": "2026-12-01T15:16:22.407Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.72.240",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T15:16:22.473Z",
+      "lastModifiedBy": "Suprim (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796138182473_wpit",
+          "timestamp": "2026-12-01T15:16:22.473Z",
+          "actor": "Suprim (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_3bb1fd41dcf7",
       "name": "elaraa",
