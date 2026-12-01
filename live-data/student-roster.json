@@ -1,6 +1,6 @@
 {
-  "revision": 1361,
-  "lastUpdated": "2026-12-01T01:56:07.016Z",
+  "revision": 1362,
+  "lastUpdated": "2026-12-01T01:58:21.316Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -106,6 +106,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796090301315_rvq5",
+      "timestamp": "2026-12-01T01:58:21.315Z",
+      "userId": "usr_634c43b475da",
+      "email": "subedidikshya880@gmail.com",
+      "actor": "Dikshya Subedi (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796082587482_bxc9",
       "timestamp": "2026-11-30T23:49:47.482Z",
@@ -996,18 +1005,67 @@
       "actor": "Creative Chess Club (Google Sign-In)",
       "action": "GOOGLE_SIGN_IN",
       "details": "Signed in with Google (Class 12 · FREE)"
-    },
-    {
-      "id": "raud_1795791944697_w4eg",
-      "timestamp": "2026-11-27T15:05:44.697Z",
-      "userId": "usr_2e57cd27d3d8",
-      "email": "ganeshsharma0224@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Ganesh Sharma: payment ORD-1795791759258-053993 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_634c43b475da",
+      "name": "Dikshya Subedi",
+      "username": "deekshya",
+      "email": "subedidikshya880@gmail.com",
+      "canonicalEmail": "subedidikshya880@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T01:58:21.256Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$5f9ab7a3f934ee51d09ec48d407e2e83$26ac847ea9e464945b1c76e5baff4ee355d7572cc2a0810c696233b4463574273d09a4efce08acd8f5d8f18a90a97b939995e09fb51eed4bc6896ccde94258ae",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T01:58:21.256Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_6fdc7b6ad5e8184b76e2498b",
+      "lastLoginAt": "2026-12-01T01:58:21.256Z",
+      "lastActiveAt": "2026-12-01T01:58:21.256Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.121",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T01:58:21.315Z",
+      "lastModifiedBy": "Dikshya Subedi (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796090301315_4vpt",
+          "timestamp": "2026-12-01T01:58:21.315Z",
+          "actor": "Dikshya Subedi (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_52939f367a94",
       "name": "Salina Baral",
