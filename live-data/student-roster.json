@@ -1,6 +1,6 @@
 {
-  "revision": 1395,
-  "lastUpdated": "2026-12-01T14:43:49.185Z",
+  "revision": 1396,
+  "lastUpdated": "2026-12-01T14:50:53.572Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796135758716_rlzl",
@@ -173,6 +173,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796136653572_7xri",
+      "timestamp": "2026-12-01T14:50:53.572Z",
+      "userId": "usr_81dfb633e03f",
+      "email": "jenithg18@gmail.com",
+      "actor": "Jenith grg (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796135833586_7mid",
       "timestamp": "2026-12-01T14:37:13.586Z",
@@ -1063,18 +1072,67 @@
       "actor": "Super Admin",
       "action": "SUPER_ADMIN_UPDATE",
       "details": "OTP Verified: No"
-    },
-    {
-      "id": "raud_1795796881522_s7b3",
-      "timestamp": "2026-11-27T16:28:01.522Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
-      "details": "Creative Chess Club: DIAMOND active via verified payment (BPG-2026-00105)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_81dfb633e03f",
+      "name": "Jenith grg",
+      "username": "jenithg18",
+      "email": "jenithg18@gmail.com",
+      "canonicalEmail": "jenithg18@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T14:50:53.512Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$f2817711ba56961b84c6f8fe409e70ff$ee57add22f088cbc2c4a27f1e0578c2e9e6f7a4bb47fa1e6dd1c53defdd6d6d91b3818f4f51368a08dcd5be36881b9efe69966c1222151ea71d030c52828f91b",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T14:50:53.512Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_0dd2275c4c6a355b3a8a632a",
+      "lastLoginAt": "2026-12-01T14:50:53.512Z",
+      "lastActiveAt": "2026-12-01T14:50:53.512Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "113.199.232.133",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T14:50:53.572Z",
+      "lastModifiedBy": "Jenith grg (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796136653572_6ilr",
+          "timestamp": "2026-12-01T14:50:53.572Z",
+          "actor": "Jenith grg (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_d120aa125c25",
       "name": "Alish Bhattarai",
@@ -1173,11 +1231,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_55011ff36ea6438925161ab3",
       "lastLoginAt": "2026-12-01T14:30:55.438Z",
-      "lastActiveAt": "2026-12-01T14:32:10.907Z",
-      "onlineSinceAt": "2026-12-01T14:31:47.042Z",
-      "currentView": "Grade XI Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "Grade XI Mathematics · notes",
+      "lastActiveAt": "2026-12-01T14:49:54.185Z",
+      "onlineSinceAt": "2026-12-01T14:49:54.185Z",
+      "currentView": "Grade XI → Unit 03 Analytic Geometry",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XI → Unit 03 Analytic Geometry · Sub-Topics & PDFs",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -1187,6 +1245,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.73.103",
       "activityLog": [
+        {
+          "at": "2026-12-01T14:49:54.185Z",
+          "type": "view",
+          "view": "Grade XI → Unit 03 Analytic Geometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XI → Unit 03 Analytic Geometry · Sub-Topics & PDFs",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.103"
+        },
         {
           "at": "2026-12-01T14:32:10.907Z",
           "type": "heartbeat",
@@ -4591,11 +4658,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_121837efdba531f85c542735",
       "lastLoginAt": "2026-11-29T13:30:13.360Z",
-      "lastActiveAt": "2026-12-01T14:43:41.789Z",
-      "onlineSinceAt": "2026-12-01T14:27:35.070Z",
+      "lastActiveAt": "2026-12-01T14:50:41.844Z",
+      "onlineSinceAt": "2026-12-01T14:50:02.139Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
-      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
-      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -4605,6 +4672,15 @@
       "deviceInfo": "Edge · Windows",
       "ipAddress": "27.34.72.160",
       "activityLog": [
+        {
+          "at": "2026-12-01T14:50:02.139Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
         {
           "at": "2026-12-01T14:42:10.416Z",
           "type": "pdf_page",
@@ -10346,20 +10422,30 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5b3b747e69dc3f42b264063a",
       "lastLoginAt": "2026-12-01T14:43:49.185Z",
-      "lastActiveAt": "2026-12-01T14:43:49.185Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-12-01T14:50:23.659Z",
+      "onlineSinceAt": "2026-12-01T14:50:23.659Z",
+      "currentView": "PDF Reader · Unit 03 Analytic Geometry",
+      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 5/5)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 5/5)",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.73.87",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-01T14:50:23.659Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 5/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 5/5)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.87"
+        }
+      ],
       "readNotificationIds": [
         "notif_1795630727465"
       ],
