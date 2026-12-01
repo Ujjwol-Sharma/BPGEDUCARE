@@ -1,6 +1,6 @@
 {
-  "revision": 1416,
-  "lastUpdated": "2026-12-01T15:24:02.517Z",
+  "revision": 1417,
+  "lastUpdated": "2026-12-01T15:24:13.862Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -1240,16 +1240,16 @@
       "googleSub": "",
       "avatarUrl": "",
       "hasPassword": true,
-      "passkey": "scrypt$9e14d982268449c044a2b7bb4653e74d$21f642bd42e12368cbf72c0ca1d02adce9b520da285cb382d62bd155c8167c935e9e8dc551803f36f3aa67f93b2aaeb344490504955a188fd45063172b76a563",
+      "passkey": "scrypt$caafb93280f84e458063a4279b5d913d$bdf42dd183e429c027dc13317370659d3b31369cc8729f5825a814e085c8fb2dc7aeba9558f68aaea3a41e118bcb638b8a25f9b53c073e7cdc41fd180e629641",
       "otpVerified": true,
       "termsAccepted": true,
       "termsVersion": "2026-11-27",
       "termsAcceptedAt": "2026-12-01T15:16:22.407Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_1662f0b5eba5b8a811340eb6",
-      "lastLoginAt": "2026-12-01T15:21:35.815Z",
-      "lastActiveAt": "2026-12-01T15:21:35.815Z",
+      "activeSessionId": "sid_597b700fc5963546fc95d80b",
+      "lastLoginAt": "2026-12-01T15:24:13.862Z",
+      "lastActiveAt": "2026-12-01T15:24:13.862Z",
       "onlineSinceAt": "2026-12-01T15:16:48.973Z",
       "currentView": "Grade XI Mathematics · mocktests",
       "currentDetail": "",
@@ -1275,9 +1275,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-01",
-      "updatedAt": "2026-12-01T15:16:22.473Z",
-      "lastModifiedBy": "Suprim (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-01T15:24:13.862Z",
+      "lastModifiedBy": "Suprim (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1796138653862_xzks",
+          "timestamp": "2026-12-01T15:24:13.862Z",
+          "actor": "Suprim (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1796138182473_wpit",
           "timestamp": "2026-12-01T15:16:22.473Z",
@@ -1652,12 +1659,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0dd2275c4c6a355b3a8a632a",
       "lastLoginAt": "2026-12-01T14:50:53.512Z",
-      "lastActiveAt": "2026-12-01T15:20:00.118Z",
-      "onlineSinceAt": "2026-12-01T15:19:25.083Z",
+      "lastActiveAt": "2026-12-01T15:24:13.762Z",
+      "onlineSinceAt": "2026-12-01T15:24:10.735Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
-      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
-      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
-      "isActiveTab": false,
+      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -1666,6 +1673,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "113.199.232.133",
       "activityLog": [
+        {
+          "at": "2026-12-01T15:24:13.762Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "device": "Chrome · Android",
+          "ip": "113.199.232.133"
+        },
         {
           "at": "2026-12-01T15:20:00.118Z",
           "type": "tab_visibility",
