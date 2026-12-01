@@ -1,7 +1,23 @@
 {
-  "revision": 1403,
-  "lastUpdated": "2026-12-01T15:06:31.475Z",
+  "revision": 1404,
+  "lastUpdated": "2026-12-01T15:08:20.513Z",
   "classSwitchRequests": [
+    {
+      "id": "csr_1796137700513_sksv",
+      "userId": "usr_858738cd95ed",
+      "studentName": "KRISHA BANIYA",
+      "email": "baniyakrisha83@gmail.com",
+      "canonicalEmail": "baniyakrisha83@gmail.com",
+      "currentClassKey": "class-12",
+      "currentGrade": "Class 12",
+      "requestedClassKey": "class-11",
+      "requestedGrade": "Class 11",
+      "reason": "",
+      "status": "pending",
+      "adminNote": "",
+      "submittedAt": "2026-12-01T15:08:20.513Z",
+      "reviewedAt": ""
+    },
     {
       "id": "csr_1796135758716_rlzl",
       "userId": "usr_cc9729b37a25",
@@ -174,6 +190,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796137700513_m7lc",
+      "timestamp": "2026-12-01T15:08:20.513Z",
+      "userId": "usr_858738cd95ed",
+      "email": "baniyakrisha83@gmail.com",
+      "actor": "KRISHA BANIYA (Student)",
+      "action": "CLASS_SWITCH_REQUESTED",
+      "details": "Requested switch from Class 12 to Class 11"
+    },
     {
       "id": "raud_1796137175217_vf76",
       "timestamp": "2026-12-01T14:59:35.217Z",
@@ -1064,15 +1089,6 @@
       "actor": "Supriya Kafle (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795836516265_rw2i",
-      "timestamp": "2026-11-28T03:28:36.265Z",
-      "userId": "usr_a6e69bf3f811",
-      "email": "sundarusa2025@gmail.com",
-      "actor": "Sundar Raj Shrma (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (IOE)"
     }
   ],
   "accounts": [
@@ -1106,11 +1122,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_264c7cc2de779c804f96d8cb",
       "lastLoginAt": "2026-12-01T14:59:35.141Z",
-      "lastActiveAt": "2026-12-01T15:01:37.511Z",
-      "onlineSinceAt": "2026-12-01T15:01:24.760Z",
-      "currentView": "Grade XII → Unit 05 Calculus",
-      "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "Grade XII → Unit 05 Calculus · Sub-Topics & PDFs",
+      "lastActiveAt": "2026-12-01T15:07:55.607Z",
+      "onlineSinceAt": "2026-12-01T15:07:55.607Z",
+      "currentView": "Home",
+      "currentDetail": "",
+      "currentSection": "Home",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -1120,6 +1136,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.125",
       "activityLog": [
+        {
+          "at": "2026-12-01T15:07:55.607Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.125"
+        },
         {
           "at": "2026-12-01T15:01:37.511Z",
           "type": "tab_visibility",
@@ -1385,8 +1410,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0dd2275c4c6a355b3a8a632a",
       "lastLoginAt": "2026-12-01T14:50:53.512Z",
-      "lastActiveAt": "2026-12-01T14:58:16.396Z",
-      "onlineSinceAt": "2026-12-01T14:58:08.092Z",
+      "lastActiveAt": "2026-12-01T15:08:20.173Z",
+      "onlineSinceAt": "2026-12-01T15:07:55.667Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 2/5)",
       "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 2/5)",
@@ -1399,6 +1424,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "113.199.232.133",
       "activityLog": [
+        {
+          "at": "2026-12-01T15:07:55.667Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 2/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 2/5)",
+          "device": "Chrome · Android",
+          "ip": "113.199.232.133"
+        },
         {
           "at": "2026-12-01T14:58:16.396Z",
           "type": "pdf_page",
@@ -1953,11 +1987,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9f214a23e4897428030f952d",
       "lastLoginAt": "2026-12-01T13:28:12.485Z",
-      "lastActiveAt": "2026-12-01T13:28:45.533Z",
-      "onlineSinceAt": "2026-12-01T12:47:31.680Z",
-      "currentView": "Viewing Others · Question Bank",
+      "lastActiveAt": "2026-12-01T15:08:10.880Z",
+      "onlineSinceAt": "2026-12-01T15:07:58.900Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Viewing Others · Question Bank",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -1967,6 +2001,51 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "160.250.254.58",
       "activityLog": [
+        {
+          "at": "2026-12-01T15:08:10.880Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "160.250.254.58"
+        },
+        {
+          "at": "2026-12-01T15:08:10.242Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Android",
+          "ip": "160.250.254.58"
+        },
+        {
+          "at": "2026-12-01T15:08:09.636Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · mocktests",
+          "detail": "",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome · Android",
+          "ip": "160.250.254.58"
+        },
+        {
+          "at": "2026-12-01T15:08:07.360Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "160.250.254.58"
+        },
+        {
+          "at": "2026-12-01T15:07:58.900Z",
+          "type": "view",
+          "view": "Viewing Others · Question Bank",
+          "detail": "",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Chrome on Android",
+          "ip": "160.250.254.58"
+        },
         {
           "at": "2026-12-01T13:28:45.533Z",
           "type": "view",
@@ -2024,9 +2103,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-01",
-      "updatedAt": "2026-12-01T14:28:23.168Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-12-01T15:08:20.513Z",
+      "lastModifiedBy": "KRISHA BANIYA (Student)",
       "auditLog": [
+        {
+          "id": "aud_1796137700513_gz4b",
+          "timestamp": "2026-12-01T15:08:20.513Z",
+          "actor": "KRISHA BANIYA (Student)",
+          "action": "CLASS_SWITCH_REQUESTED",
+          "details": "Requested switch from Class 12 to Class 11"
+        },
         {
           "id": "aud_1796135303168_vdcx",
           "timestamp": "2026-12-01T14:28:23.168Z",
@@ -5018,8 +5104,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_121837efdba531f85c542735",
       "lastLoginAt": "2026-11-29T13:30:13.360Z",
-      "lastActiveAt": "2026-12-01T15:01:22.079Z",
-      "onlineSinceAt": "2026-12-01T15:01:22.079Z",
+      "lastActiveAt": "2026-12-01T15:08:01.795Z",
+      "onlineSinceAt": "2026-12-01T15:08:01.795Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
       "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
@@ -6873,20 +6959,74 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_a0a387e30b21e5ce03d82407",
       "lastLoginAt": "2026-11-29T03:54:05.892Z",
-      "lastActiveAt": "2026-11-29T03:54:55.217Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-01T15:08:16.448Z",
+      "onlineSinceAt": "2026-12-01T15:07:46.742Z",
+      "currentView": "Viewing Others · Posts (all)",
       "currentDetail": "",
-      "currentSection": "IOE (Entrance Prep) Mathematics · syllabus",
+      "currentSection": "Viewing Others · Posts (all)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
-      "ipAddress": "27.34.73.67",
+      "deviceInfo": "Chrome · Android",
+      "ipAddress": "27.34.73.45",
       "activityLog": [
+        {
+          "at": "2026-12-01T15:08:16.448Z",
+          "type": "view",
+          "view": "Viewing Others · Posts (all)",
+          "detail": "",
+          "section": "Viewing Others · Posts (all)",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.45"
+        },
+        {
+          "at": "2026-12-01T15:08:13.897Z",
+          "type": "view",
+          "view": "Viewing Others · Question Bank",
+          "detail": "",
+          "section": "Viewing Others · Question Bank",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.45"
+        },
+        {
+          "at": "2026-12-01T15:08:10.339Z",
+          "type": "view",
+          "view": "Viewing Others · Olympiad Questions",
+          "detail": "",
+          "section": "Viewing Others · Olympiad Questions",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.45"
+        },
+        {
+          "at": "2026-12-01T15:07:59.535Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.45"
+        },
+        {
+          "at": "2026-12-01T15:07:50.153Z",
+          "type": "view",
+          "view": "Grade XI → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XI → Unit 01 Algebra · Sub-Topics & PDFs",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.45"
+        },
+        {
+          "at": "2026-12-01T15:07:46.742Z",
+          "type": "view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing CLASS-11 Lesson",
+          "device": "Chrome on Android",
+          "ip": "27.34.73.45"
+        },
         {
           "at": "2026-11-29T03:54:55.217Z",
           "section": "IOE (Entrance Prep) Mathematics · syllabus",
