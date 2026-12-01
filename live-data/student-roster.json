@@ -1,6 +1,6 @@
 {
-  "revision": 1384,
-  "lastUpdated": "2026-12-01T14:27:23.986Z",
+  "revision": 1385,
+  "lastUpdated": "2026-12-01T14:28:14.766Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796132826961_siuw",
@@ -13,10 +13,11 @@
       "requestedClassKey": "class-12",
       "requestedGrade": "Class 12",
       "reason": "",
-      "status": "pending",
+      "status": "approved",
       "adminNote": "",
       "submittedAt": "2026-12-01T13:47:06.961Z",
-      "reviewedAt": ""
+      "reviewedAt": "2026-12-01T14:28:14.765Z",
+      "reviewedBy": "Admin Console"
     },
     {
       "id": "csr_1796131743192_mmpu",
@@ -154,6 +155,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796135294766_wqag",
+      "timestamp": "2026-12-01T14:28:14.766Z",
+      "userId": "usr_437be9c554cc",
+      "email": "abhimanyupoudel24@gmail.com",
+      "actor": "Admin Console",
+      "action": "CLASS_SWITCH_APPROVED",
+      "details": "Abhimanyu Poudel: switch approved IOE -> Class 12"
+    },
     {
       "id": "raud_1796135001652_huts",
       "timestamp": "2026-12-01T14:23:21.652Z",
@@ -1044,15 +1054,6 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Creative Chess Club: payment BPG-2026-00101 marked FAILED"
-    },
-    {
-      "id": "raud_1795793906959_q9b8",
-      "timestamp": "2026-11-27T15:38:26.959Z",
-      "userId": "usr_974c713f29dd",
-      "email": "intumintuchintu76@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "UJJWOL SHARMA: payment BPG-2026-00102 marked FAILED"
     }
   ],
   "accounts": [
@@ -4386,20 +4387,101 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_121837efdba531f85c542735",
       "lastLoginAt": "2026-11-29T13:30:13.360Z",
-      "lastActiveAt": "2026-11-29T13:51:54.748Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "Grade XI Mathematics · notes",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-12-01T14:28:14.725Z",
+      "onlineSinceAt": "2026-12-01T14:27:35.070Z",
+      "currentView": "PDF Reader · Unit 03 Analytic Geometry",
+      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Edge on Windows",
+      "deviceInfo": "Edge · Windows",
       "ipAddress": "27.34.72.160",
       "activityLog": [
+        {
+          "at": "2026-12-01T14:28:10.894Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:28:09.355Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 2/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 2/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:28:06.073Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:27:51.461Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:27:48.642Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 2/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 2/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:27:40.545Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:27:38.743Z",
+          "type": "pdf_view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing Unit 03 Analytic Geometry → 1.1 Straight line (Practice Questions PDF)",
+          "device": "Edge on Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:27:38.742Z",
+          "type": "view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing CLASS-11 PDF",
+          "device": "Edge on Windows",
+          "ip": "27.34.72.160"
+        },
+        {
+          "at": "2026-12-01T14:27:35.070Z",
+          "type": "view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing CLASS-11 Lesson",
+          "device": "Edge on Windows",
+          "ip": "27.34.72.160"
+        },
         {
           "at": "2026-11-29T13:51:54.748Z",
           "section": "Grade XI Mathematics · notes",
@@ -9467,8 +9549,8 @@
       "username": "abhimanyupoudel24",
       "email": "abhimanyupoudel24@gmail.com",
       "canonicalEmail": "abhimanyupoudel24@gmail.com",
-      "grade": "IOE",
-      "classKey": "after-12",
+      "grade": "Class 12",
+      "classKey": "class-12",
       "plan": "free",
       "planExpiresAt": "",
       "planExplicitlySet": false,
@@ -9544,9 +9626,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-12-01T13:47:06.961Z",
-      "lastModifiedBy": "Abhimanyu Poudel (Student)",
+      "updatedAt": "2026-12-01T14:28:14.766Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1796135294766_ajqp",
+          "timestamp": "2026-12-01T14:28:14.766Z",
+          "actor": "Admin Console",
+          "action": "CLASS_SWITCH_APPROVED",
+          "details": "Approved class switch from IOE to Class 12"
+        },
         {
           "id": "aud_1796132826961_wwg2",
           "timestamp": "2026-12-01T13:47:06.961Z",
