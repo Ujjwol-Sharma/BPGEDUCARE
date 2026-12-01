@@ -1,6 +1,6 @@
 {
-  "revision": 1387,
-  "lastUpdated": "2026-12-01T14:28:30.303Z",
+  "revision": 1388,
+  "lastUpdated": "2026-12-01T14:28:30.904Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796132826961_siuw",
@@ -50,7 +50,7 @@
       "status": "approved",
       "adminNote": "",
       "submittedAt": "2026-12-01T12:16:22.860Z",
-      "reviewedAt": "2026-12-01T14:28:30.303Z",
+      "reviewedAt": "2026-12-01T14:28:30.904Z",
       "reviewedBy": "Admin Console"
     },
     {
@@ -157,6 +157,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796135310904_ypf0",
+      "timestamp": "2026-12-01T14:28:30.904Z",
+      "userId": "usr_a786d18f0f8c",
+      "email": "smithkandel593@gmail.com",
+      "actor": "Admin Console",
+      "action": "CLASS_SWITCH_APPROVED",
+      "details": "Smith Kandel: switch approved Class 12 -> Class 12"
+    },
     {
       "id": "raud_1796135310303_6dvw",
       "timestamp": "2026-12-01T14:28:30.303Z",
@@ -1047,15 +1056,6 @@
       "actor": "Admin Console",
       "action": "ADMIN_DELETED_STUDENT",
       "details": "Deleted student account Binisa Gautam (bishnupdgautam2@gmail.com)"
-    },
-    {
-      "id": "raud_1795793926295_v89d",
-      "timestamp": "2026-11-27T15:38:46.295Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "ADMIN_DELETED_STUDENT",
-      "details": "Deleted student account Creative Chess Club (creativechessclub01@gmail.com)"
     }
   ],
   "accounts": [
@@ -4396,11 +4396,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_121837efdba531f85c542735",
       "lastLoginAt": "2026-11-29T13:30:13.360Z",
-      "lastActiveAt": "2026-12-01T14:28:28.636Z",
+      "lastActiveAt": "2026-12-01T14:28:30.322Z",
       "onlineSinceAt": "2026-12-01T14:27:35.070Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
-      "currentSection": "Viewing CLASS-11 Lesson",
+      "currentSection": "Viewing CLASS-11 PDF",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -4410,6 +4410,15 @@
       "deviceInfo": "Edge on Windows",
       "ipAddress": "27.34.72.160",
       "activityLog": [
+        {
+          "at": "2026-12-01T14:28:30.322Z",
+          "type": "view",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "Viewing CLASS-11 PDF",
+          "device": "Edge on Windows",
+          "ip": "27.34.72.160"
+        },
         {
           "at": "2026-12-01T14:28:28.636Z",
           "type": "view",
@@ -10818,9 +10827,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-26",
-      "updatedAt": "2026-12-01T14:28:30.303Z",
+      "updatedAt": "2026-12-01T14:28:30.904Z",
       "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1796135310904_xusv",
+          "timestamp": "2026-12-01T14:28:30.904Z",
+          "actor": "Admin Console",
+          "action": "CLASS_SWITCH_APPROVED",
+          "details": "Approved class switch from Class 12 to Class 12"
+        },
         {
           "id": "aud_1796135310303_tqtv",
           "timestamp": "2026-12-01T14:28:30.303Z",
