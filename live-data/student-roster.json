@@ -1,6 +1,6 @@
 {
-  "revision": 1446,
-  "lastUpdated": "2026-12-01T17:10:24.555Z",
+  "revision": 1447,
+  "lastUpdated": "2026-12-01T17:10:26.782Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796144077018_5mlv",
@@ -30,10 +30,11 @@
       "requestedClassKey": "class-11",
       "requestedGrade": "Class 11",
       "reason": "",
-      "status": "pending",
+      "status": "approved",
       "adminNote": "",
       "submittedAt": "2026-12-01T16:44:40.969Z",
-      "reviewedAt": ""
+      "reviewedAt": "2026-12-01T17:10:26.782Z",
+      "reviewedBy": "Admin Console"
     },
     {
       "id": "csr_1796141726800_qrl7",
@@ -240,6 +241,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796145026782_ftpl",
+      "timestamp": "2026-12-01T17:10:26.782Z",
+      "userId": "usr_21bdd6be31f7",
+      "email": "rhythmkrk0987@gmail.com",
+      "actor": "Admin Console",
+      "action": "CLASS_SWITCH_APPROVED",
+      "details": "Rhythm Karki: switch approved Class 12 -> Class 11"
+    },
     {
       "id": "raud_1796145024555_ywb4",
       "timestamp": "2026-12-01T17:10:24.555Z",
@@ -1130,15 +1140,6 @@
       "actor": "Sangam Chhetri (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1795927381144_j4an",
-      "timestamp": "2026-11-29T04:43:01.144Z",
-      "userId": "usr_aebc9011493d",
-      "email": "suyenagautam@gmail.com",
-      "actor": "Suyena Gautam (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
@@ -3669,8 +3670,8 @@
       "username": "rhythm",
       "email": "rhythmkrk0987@gmail.com",
       "canonicalEmail": "rhythmkrk0987@gmail.com",
-      "grade": "Class 12",
-      "classKey": "class-12",
+      "grade": "Class 11",
+      "classKey": "class-11",
       "plan": "free",
       "planExpiresAt": "",
       "planExplicitlySet": false,
@@ -3746,9 +3747,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-30",
-      "updatedAt": "2026-12-01T16:44:40.969Z",
-      "lastModifiedBy": "Rhythm Karki (Student)",
+      "updatedAt": "2026-12-01T17:10:26.782Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1796145026782_lv3g",
+          "timestamp": "2026-12-01T17:10:26.782Z",
+          "actor": "Admin Console",
+          "action": "CLASS_SWITCH_APPROVED",
+          "details": "Approved class switch from Class 12 to Class 11"
+        },
         {
           "id": "aud_1796143480969_jyrq",
           "timestamp": "2026-12-01T16:44:40.969Z",
