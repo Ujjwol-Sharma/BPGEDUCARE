@@ -1,6 +1,6 @@
 {
-  "revision": 1451,
-  "lastUpdated": "2026-12-01T17:49:28.775Z",
+  "revision": 1452,
+  "lastUpdated": "2026-12-01T22:50:28.708Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -259,6 +259,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796165428708_fyao",
+      "timestamp": "2026-12-01T22:50:28.708Z",
+      "userId": "usr_88ea105c85e4",
+      "email": "alishakunwar042@gmail.com",
+      "actor": "Alisha (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796147368775_ycwl",
       "timestamp": "2026-12-01T17:49:28.775Z",
@@ -1149,18 +1158,67 @@
       "actor": "Garima Sharma (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795938741026_zz4j",
-      "timestamp": "2026-11-29T07:52:21.026Z",
-      "userId": "usr_5178d1460698",
-      "email": "jasminegrg84@gmail.com",
-      "actor": "Jasmine Gurung (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_88ea105c85e4",
+      "name": "Alisha",
+      "username": "alisha",
+      "email": "alishakunwar042@gmail.com",
+      "canonicalEmail": "alishakunwar042@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T22:50:28.643Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$faa8b257a045f80d886a50a6b72ef91d$47a3cc606b215de96ad70fd3f3b18e8973066dd72bd2f661d6428dedf3069f0b6944d0a98d408af0098986f2cb1f9150995b4a21526400d3743221530dcd5b59",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T22:50:28.643Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_713285d64aa1ca5b76469615",
+      "lastLoginAt": "2026-12-01T22:50:28.643Z",
+      "lastActiveAt": "2026-12-01T22:50:28.643Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.129.134.239",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T22:50:28.708Z",
+      "lastModifiedBy": "Alisha (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796165428708_vvdk",
+          "timestamp": "2026-12-01T22:50:28.708Z",
+          "actor": "Alisha (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_e282235da0b5",
       "name": "Kailash Tiwari",
