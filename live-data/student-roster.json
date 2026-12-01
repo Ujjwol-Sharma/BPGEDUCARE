@@ -1,6 +1,6 @@
 {
-  "revision": 1427,
-  "lastUpdated": "2026-12-01T15:30:23.838Z",
+  "revision": 1428,
+  "lastUpdated": "2026-12-01T15:33:18.291Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -191,6 +191,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796139198291_v1gl",
+      "timestamp": "2026-12-01T15:33:18.291Z",
+      "userId": "usr_436f678f5845",
+      "email": "gwayushkc@gmail.com",
+      "actor": "Ayush Kc (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796139003342_0w0y",
       "timestamp": "2026-12-01T15:30:03.342Z",
@@ -1081,18 +1090,67 @@
       "actor": "Sarthak Adhikari (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1795881966972_4ypy",
-      "timestamp": "2026-11-28T16:06:06.972Z",
-      "userId": "usr_8deb53e87d3e",
-      "email": "dhunganag098@gmail.com",
-      "actor": "Gaurab Dhungana (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_436f678f5845",
+      "name": "Ayush Kc",
+      "username": "ayush",
+      "email": "gwayushkc@gmail.com",
+      "canonicalEmail": "gwayushkc@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T15:33:18.237Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$5cabe59ccf3af0e94656cd7ff27462b2$9cc219a09535702aaed448bf12a60d7c0818b6aa1f1d17e32d917a410df55fb5cd63d71682ffdbb9082e869f32170c2f26a7f043713897c48933ecf79a5abe42",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T15:33:18.237Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_dcb2b7179be94a66e5dfe8f4",
+      "lastLoginAt": "2026-12-01T15:33:18.237Z",
+      "lastActiveAt": "2026-12-01T15:33:18.237Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "111.119.34.177",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T15:33:18.291Z",
+      "lastModifiedBy": "Ayush Kc (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796139198291_1m5b",
+          "timestamp": "2026-12-01T15:33:18.291Z",
+          "actor": "Ayush Kc (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_c31d5b817e5e",
       "name": "Aayush kc",
@@ -1751,12 +1809,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0dd2275c4c6a355b3a8a632a",
       "lastLoginAt": "2026-12-01T14:50:53.512Z",
-      "lastActiveAt": "2026-12-01T15:29:48.610Z",
-      "onlineSinceAt": "2026-12-01T15:28:00.287Z",
+      "lastActiveAt": "2026-12-01T15:33:17.573Z",
+      "onlineSinceAt": "2026-12-01T15:33:17.573Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
       "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
-      "isActiveTab": false,
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -1765,6 +1823,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "113.199.232.133",
       "activityLog": [
+        {
+          "at": "2026-12-01T15:33:17.573Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "device": "Chrome · Android",
+          "ip": "113.199.232.133"
+        },
         {
           "at": "2026-12-01T15:29:48.610Z",
           "type": "tab_visibility",
@@ -9567,8 +9634,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-12-01T15:29:54.937Z",
-      "onlineSinceAt": "2026-12-01T15:27:52.659Z",
+      "lastActiveAt": "2026-12-01T15:33:12.154Z",
+      "onlineSinceAt": "2026-12-01T15:33:12.154Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -9581,6 +9648,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.155",
       "activityLog": [
+        {
+          "at": "2026-12-01T15:33:12.154Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.155"
+        },
         {
           "at": "2026-12-01T15:28:12.805Z",
           "type": "heartbeat",
@@ -10107,13 +10183,6 @@
           "at": "2026-11-29T17:02:05.822Z",
           "type": "heartbeat",
           "section": "Grade XII Mathematics · notes",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:01:16.412Z",
-          "type": "view",
-          "section": "Viewing CLASS-12 Lesson",
           "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
