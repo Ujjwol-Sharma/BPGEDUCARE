@@ -1,6 +1,6 @@
 {
-  "revision": 1408,
-  "lastUpdated": "2026-12-01T15:16:52.594Z",
+  "revision": 1409,
+  "lastUpdated": "2026-12-01T15:19:28.333Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796137700513_sksv",
@@ -191,6 +191,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796138368333_jvnm",
+      "timestamp": "2026-12-01T15:19:28.333Z",
+      "userId": "usr_87b7bca9143f",
+      "email": "ecripse65@gmail.com",
+      "actor": "Neymar Nba (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796138182473_kux7",
       "timestamp": "2026-12-01T15:16:22.473Z",
@@ -1081,18 +1090,67 @@
       "actor": "suhana sapkota (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795858547637_0xi9",
-      "timestamp": "2026-11-28T09:35:47.637Z",
-      "userId": "usr_0aa0aaeac7db",
-      "email": "ranabhatsagar206@gmail.com",
-      "actor": "Sagar Ranabhat (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_87b7bca9143f",
+      "name": "Neymar Nba",
+      "username": "ney",
+      "email": "ecripse65@gmail.com",
+      "canonicalEmail": "ecripse65@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T15:19:28.276Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$489074a39374db3a8857122dea52128c$be8cc2f47cb38e584c6c8f252f36f013be86dfcb71218e02f12458b341c98a0d5a200d85a88e2ed080e9c56214666f82e8a4bed998dccad94035b3dd50556bba",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T15:19:28.276Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_1b9e5f96de304acdbca4b52e",
+      "lastLoginAt": "2026-12-01T15:19:28.276Z",
+      "lastActiveAt": "2026-12-01T15:19:28.276Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "103.166.100.35",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T15:19:28.333Z",
+      "lastModifiedBy": "Neymar Nba (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796138368333_9b7d",
+          "timestamp": "2026-12-01T15:19:28.333Z",
+          "actor": "Neymar Nba (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_d9f09159a4f4",
       "name": "Suprim",
@@ -1506,12 +1564,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0dd2275c4c6a355b3a8a632a",
       "lastLoginAt": "2026-12-01T14:50:53.512Z",
-      "lastActiveAt": "2026-12-01T15:16:44.442Z",
-      "onlineSinceAt": "2026-12-01T15:16:44.442Z",
+      "lastActiveAt": "2026-12-01T15:19:25.083Z",
+      "onlineSinceAt": "2026-12-01T15:19:25.083Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 2/5)",
       "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 2/5)",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
