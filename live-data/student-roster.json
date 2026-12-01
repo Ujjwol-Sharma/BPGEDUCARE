@@ -1,6 +1,6 @@
 {
-  "revision": 1449,
-  "lastUpdated": "2026-12-01T17:44:59.462Z",
+  "revision": 1450,
+  "lastUpdated": "2026-12-01T17:45:07.657Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -13,10 +13,11 @@
       "requestedClassKey": "class-10",
       "requestedGrade": "Class 10",
       "reason": "",
-      "status": "pending",
+      "status": "approved",
       "adminNote": "",
       "submittedAt": "2026-12-01T17:44:59.462Z",
-      "reviewedAt": ""
+      "reviewedAt": "2026-12-01T17:45:07.657Z",
+      "reviewedBy": "Admin Console"
     },
     {
       "id": "csr_1796144077018_5mlv",
@@ -258,6 +259,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796147107657_u0h2",
+      "timestamp": "2026-12-01T17:45:07.657Z",
+      "userId": "usr_974c713f29dd",
+      "email": "intumintuchintu76@gmail.com",
+      "actor": "Admin Console",
+      "action": "CLASS_SWITCH_APPROVED",
+      "details": "UJJWOL SHARMA: switch approved Class 12 -> Class 10"
+    },
     {
       "id": "raud_1796147099462_2t4e",
       "timestamp": "2026-12-01T17:44:59.462Z",
@@ -1148,15 +1158,6 @@
       "actor": "Rusna Karki (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795934576493_gpi8",
-      "timestamp": "2026-11-29T06:42:56.493Z",
-      "userId": "usr_b6ecedc3642d",
-      "email": "dhakalanish601@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Anish Dhakal: payment BPG-2026-00112 marked FAILED"
     }
   ],
   "accounts": [
@@ -10776,8 +10777,8 @@
       "username": "ujjwol",
       "email": "intumintuchintu76@gmail.com",
       "canonicalEmail": "intumintuchintu76@gmail.com",
-      "grade": "Class 12",
-      "classKey": "class-12",
+      "grade": "Class 10",
+      "classKey": "class-10",
       "plan": "diamond",
       "planExpiresAt": "",
       "planExplicitlySet": true,
@@ -10800,11 +10801,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-12-01T17:10:41.247Z",
-      "onlineSinceAt": "2026-12-01T17:09:41.518Z",
-      "currentView": "Grade XII Mathematics · live",
+      "lastActiveAt": "2026-12-01T17:45:03.811Z",
+      "onlineSinceAt": "2026-12-01T17:45:03.811Z",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · live",
+      "currentSection": "Home",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -10814,6 +10815,15 @@
       "deviceInfo": "Chrome · macOS",
       "ipAddress": "27.34.73.74",
       "activityLog": [
+        {
+          "at": "2026-12-01T17:45:03.811Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · macOS",
+          "ip": "27.34.73.74"
+        },
         {
           "at": "2026-12-01T16:05:37.884Z",
           "type": "heartbeat",
@@ -11175,9 +11185,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-12-01T17:44:59.462Z",
-      "lastModifiedBy": "UJJWOL SHARMA (Student)",
+      "updatedAt": "2026-12-01T17:45:07.657Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1796147107657_41lb",
+          "timestamp": "2026-12-01T17:45:07.657Z",
+          "actor": "Admin Console",
+          "action": "CLASS_SWITCH_APPROVED",
+          "details": "Approved class switch from Class 12 to Class 10"
+        },
         {
           "id": "aud_1796147099462_m6h2",
           "timestamp": "2026-12-01T17:44:59.462Z",
