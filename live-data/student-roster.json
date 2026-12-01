@@ -1,6 +1,6 @@
 {
-  "revision": 1398,
-  "lastUpdated": "2026-12-01T14:53:39.810Z",
+  "revision": 1399,
+  "lastUpdated": "2026-12-01T14:57:15.784Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796135758716_rlzl",
@@ -173,6 +173,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796137035784_vv56",
+      "timestamp": "2026-12-01T14:57:15.784Z",
+      "userId": "usr_cdf8b337733a",
+      "email": "sameeplavaju@gmail.com",
+      "actor": "Sameep Lavaju (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796136819810_6k38",
       "timestamp": "2026-12-01T14:53:39.810Z",
@@ -1063,18 +1072,67 @@
       "actor": "king blood (Student)",
       "action": "CLASS_SWITCH_REQUESTED",
       "details": "Requested switch from IOE to Class 11"
-    },
-    {
-      "id": "raud_1795800586811_81wl",
-      "timestamp": "2026-11-27T17:29:46.811Z",
-      "userId": "usr_7deaad37efc0",
-      "email": "bloodk395@gmail.com",
-      "actor": "king blood (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (IOE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_cdf8b337733a",
+      "name": "Sameep Lavaju",
+      "username": "sameep",
+      "email": "sameeplavaju@gmail.com",
+      "canonicalEmail": "sameeplavaju@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-01T14:57:15.725Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$367873582369e4506d66d1e09d78e258$dfa4a0f85f436bbb07f41067ccc167d45f15eccccfe7c58de24ba6c8f6c91c0e85e48d647a3b46974ffa2cd4081648153b3533fc8971cd0d1b218729fd3c0374",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-01T14:57:15.725Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_96bdd4f6160001224e6db8be",
+      "lastLoginAt": "2026-12-01T14:57:15.725Z",
+      "lastActiveAt": "2026-12-01T14:57:15.725Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.74",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T14:57:15.784Z",
+      "lastModifiedBy": "Sameep Lavaju (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796137035784_vmmk",
+          "timestamp": "2026-12-01T14:57:15.784Z",
+          "actor": "Sameep Lavaju (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_7de4ad1bb018",
       "name": "Bindesh Bastola",
@@ -1105,11 +1163,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_3ab8ce6b00689a3547b9ded6",
       "lastLoginAt": "2026-12-01T14:53:39.757Z",
-      "lastActiveAt": "2026-12-01T14:53:39.757Z",
-      "onlineSinceAt": "",
+      "lastActiveAt": "2026-12-01T14:57:09.755Z",
+      "onlineSinceAt": "2026-12-01T14:57:09.755Z",
       "currentView": "",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Viewing CLASS-11 Lesson",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -1118,7 +1176,17 @@
       "fraudFlagged": false,
       "deviceInfo": "Chrome on Windows",
       "ipAddress": "113.199.234.139",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-01T14:57:09.755Z",
+          "type": "view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing CLASS-11 Lesson",
+          "device": "Chrome on Windows",
+          "ip": "113.199.234.139"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-01",
       "updatedAt": "2026-12-01T14:53:39.810Z",
