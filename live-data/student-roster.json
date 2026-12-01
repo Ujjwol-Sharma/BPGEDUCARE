@@ -1,6 +1,6 @@
 {
-  "revision": 1445,
-  "lastUpdated": "2026-12-01T16:54:37.018Z",
+  "revision": 1446,
+  "lastUpdated": "2026-12-01T17:10:24.555Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796144077018_5mlv",
@@ -13,10 +13,11 @@
       "requestedClassKey": "class-11",
       "requestedGrade": "Class 11",
       "reason": "Wrong class",
-      "status": "pending",
+      "status": "approved",
       "adminNote": "",
       "submittedAt": "2026-12-01T16:54:37.018Z",
-      "reviewedAt": ""
+      "reviewedAt": "2026-12-01T17:10:24.555Z",
+      "reviewedBy": "Admin Console"
     },
     {
       "id": "csr_1796143480969_t47l",
@@ -239,6 +240,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796145024555_ywb4",
+      "timestamp": "2026-12-01T17:10:24.555Z",
+      "userId": "usr_fcfe40b5444e",
+      "email": "muktirampoudel123@gmail.com",
+      "actor": "Admin Console",
+      "action": "CLASS_SWITCH_APPROVED",
+      "details": "Muktiram Poudel: switch approved Class 12 -> Class 11"
+    },
     {
       "id": "raud_1796144077018_jzz0",
       "timestamp": "2026-12-01T16:54:37.018Z",
@@ -1129,15 +1139,6 @@
       "actor": "Suyena Gautam (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795926166486_on2h",
-      "timestamp": "2026-11-29T04:22:46.486Z",
-      "userId": "usr_e02f2c3d290c",
-      "email": "sajeenakunwar@gmail.com",
-      "actor": "Sajina Kunwar (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
@@ -1460,8 +1461,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_dcb2b7179be94a66e5dfe8f4",
       "lastLoginAt": "2026-12-01T15:33:18.237Z",
-      "lastActiveAt": "2026-12-01T16:53:44.465Z",
-      "onlineSinceAt": "2026-12-01T16:53:44.465Z",
+      "lastActiveAt": "2026-12-01T17:09:45.594Z",
+      "onlineSinceAt": "2026-12-01T17:07:55.639Z",
       "currentView": "Protection Shield",
       "currentDetail": "Screenshots are restricted on BPG EDUCARE.",
       "currentSection": "Protection Shield · Screenshots are restricted on BPG EDUCARE.",
@@ -1472,8 +1473,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "111.119.34.177",
+      "ipAddress": "146.70.243.85",
       "activityLog": [
+        {
+          "at": "2026-12-01T17:07:55.639Z",
+          "type": "tab_visibility",
+          "view": "Protection Shield",
+          "detail": "Screenshots are restricted on BPG EDUCARE.",
+          "section": "Protection Shield · Screenshots are restricted on BPG EDUCARE.",
+          "device": "Chrome · Windows",
+          "ip": "189.1.171.170"
+        },
         {
           "at": "2026-12-01T16:14:45.948Z",
           "type": "protection",
@@ -1739,8 +1749,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_3e56c9836c2bd764836d790e",
       "lastLoginAt": "2026-12-01T15:25:45.492Z",
-      "lastActiveAt": "2026-12-01T16:54:03.691Z",
-      "onlineSinceAt": "2026-12-01T16:54:03.691Z",
+      "lastActiveAt": "2026-12-01T17:10:03.393Z",
+      "onlineSinceAt": "2026-12-01T17:08:03.395Z",
       "currentView": "Grade XI Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XI Mathematics · notes",
@@ -3028,8 +3038,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_249528bd5567860cd3c32b50",
       "lastLoginAt": "2026-12-01T16:15:03.764Z",
-      "lastActiveAt": "2026-12-01T16:16:28.573Z",
-      "onlineSinceAt": "2026-12-01T16:13:28.546Z",
+      "lastActiveAt": "2026-12-01T17:10:17.346Z",
+      "onlineSinceAt": "2026-12-01T17:08:14.935Z",
       "currentView": "IOE (Entrance Prep) Mathematics · notes",
       "currentDetail": "",
       "currentSection": "IOE (Entrance Prep) Mathematics · notes",
@@ -10068,8 +10078,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_73762dbfe33de94c430943ac",
       "lastLoginAt": "2026-11-27T16:29:41.339Z",
-      "lastActiveAt": "2026-12-01T16:32:46.701Z",
-      "onlineSinceAt": "2026-12-01T16:16:46.418Z",
+      "lastActiveAt": "2026-12-01T17:10:18.417Z",
+      "onlineSinceAt": "2026-12-01T17:08:46.026Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -10758,8 +10768,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-12-01T16:54:05.891Z",
-      "onlineSinceAt": "2026-12-01T16:54:05.891Z",
+      "lastActiveAt": "2026-12-01T17:09:41.518Z",
+      "onlineSinceAt": "2026-12-01T17:09:41.518Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -16216,8 +16226,8 @@
       "username": "muktirampoudel123",
       "email": "muktirampoudel123@gmail.com",
       "canonicalEmail": "muktirampoudel123@gmail.com",
-      "grade": "Class 12",
-      "classKey": "class-12",
+      "grade": "Class 11",
+      "classKey": "class-11",
       "plan": "free",
       "planExpiresAt": "",
       "planExplicitlySet": false,
@@ -16266,9 +16276,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-26",
-      "updatedAt": "2026-12-01T16:54:37.018Z",
-      "lastModifiedBy": "Muktiram Poudel (Student)",
+      "updatedAt": "2026-12-01T17:10:24.555Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1796145024555_dzp4",
+          "timestamp": "2026-12-01T17:10:24.555Z",
+          "actor": "Admin Console",
+          "action": "CLASS_SWITCH_APPROVED",
+          "details": "Approved class switch from Class 12 to Class 11"
+        },
         {
           "id": "aud_1796144077018_cfoo",
           "timestamp": "2026-12-01T16:54:37.018Z",
