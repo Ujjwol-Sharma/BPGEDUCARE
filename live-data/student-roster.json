@@ -1,6 +1,6 @@
 {
-  "revision": 1385,
-  "lastUpdated": "2026-12-01T14:28:14.766Z",
+  "revision": 1386,
+  "lastUpdated": "2026-12-01T14:28:23.168Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796132826961_siuw",
@@ -30,10 +30,11 @@
       "requestedClassKey": "class-12",
       "requestedGrade": "Class 12",
       "reason": "",
-      "status": "pending",
+      "status": "approved",
       "adminNote": "",
       "submittedAt": "2026-12-01T13:29:03.192Z",
-      "reviewedAt": ""
+      "reviewedAt": "2026-12-01T14:28:23.168Z",
+      "reviewedBy": "Admin Console"
     },
     {
       "id": "csr_1796127382860_cztr",
@@ -155,6 +156,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796135303168_s7rg",
+      "timestamp": "2026-12-01T14:28:23.168Z",
+      "userId": "usr_858738cd95ed",
+      "email": "baniyakrisha83@gmail.com",
+      "actor": "Admin Console",
+      "action": "CLASS_SWITCH_APPROVED",
+      "details": "KRISHA BANIYA: switch approved IOE -> Class 12"
+    },
     {
       "id": "raud_1796135294766_wqag",
       "timestamp": "2026-12-01T14:28:14.766Z",
@@ -1045,15 +1055,6 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Creative Chess Club: payment ORD-1795793355983-BD0A1F marked FAILED"
-    },
-    {
-      "id": "raud_1795793909047_vizh",
-      "timestamp": "2026-11-27T15:38:29.047Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_FAILED",
-      "details": "Creative Chess Club: payment BPG-2026-00101 marked FAILED"
     }
   ],
   "accounts": [
@@ -1305,8 +1306,8 @@
       "username": "krisha123",
       "email": "baniyakrisha83@gmail.com",
       "canonicalEmail": "baniyakrisha83@gmail.com",
-      "grade": "IOE",
-      "classKey": "after-12",
+      "grade": "Class 12",
+      "classKey": "class-12",
       "plan": "free",
       "planExpiresAt": "",
       "planExplicitlySet": false,
@@ -1400,9 +1401,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-01",
-      "updatedAt": "2026-12-01T13:29:03.192Z",
-      "lastModifiedBy": "KRISHA BANIYA (Student)",
+      "updatedAt": "2026-12-01T14:28:23.168Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1796135303168_vdcx",
+          "timestamp": "2026-12-01T14:28:23.168Z",
+          "actor": "Admin Console",
+          "action": "CLASS_SWITCH_APPROVED",
+          "details": "Approved class switch from IOE to Class 12"
+        },
         {
           "id": "aud_1796131743192_g2cb",
           "timestamp": "2026-12-01T13:29:03.192Z",
