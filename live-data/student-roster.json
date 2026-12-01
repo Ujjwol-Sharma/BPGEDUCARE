@@ -1,6 +1,6 @@
 {
-  "revision": 1362,
-  "lastUpdated": "2026-12-01T01:58:21.316Z",
+  "revision": 1363,
+  "lastUpdated": "2026-12-01T03:06:53.729Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796003573484_3gz9",
@@ -4276,9 +4276,9 @@
       "termsAcceptedAt": "2026-11-29T11:12:12.992Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_56bffabc50bfa9575d6f346b",
-      "lastLoginAt": "2026-12-01T01:56:07.016Z",
-      "lastActiveAt": "2026-12-01T01:56:07.016Z",
+      "activeSessionId": "sid_a976681b31859ffc48cd449f",
+      "lastLoginAt": "2026-12-01T03:06:53.728Z",
+      "lastActiveAt": "2026-12-01T03:06:53.728Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
@@ -4289,8 +4289,8 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Browser on iPhone",
-      "ipAddress": "120.89.104.178",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.73.82",
       "activityLog": [
         {
           "at": "2026-11-29T11:12:56.771Z",
