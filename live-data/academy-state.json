@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:47:54.783Z",
+  "lastUpdated": "2026-12-02T15:48:21.708Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2511,6 +2511,10 @@
                 {
                   "id": "sub_1796226476620_4",
                   "title": "1.4 Parabola"
+                },
+                {
+                  "id": "sub_1796226503604_5",
+                  "title": "1.5 Ellipse and Hyperbola"
                 }
               ],
               "pdfs": [],
@@ -4129,7 +4133,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 443,
+  "revision": 444,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
