@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:20:19.320Z",
+  "lastUpdated": "2026-12-02T15:21:08.441Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2406,7 +2406,12 @@
               "title": "Set, Logic and Functions ( 1.1 Set, real number system, intervals, absolute value, logic, connectives, laws of logic 1.2 Function, types of functions injective, surjective, bijective, algebraic, trigonometric, exponential and logarithmic; Inverse of function, composite functions)",
               "hours": "",
               "marks": "16 Marks",
-              "subTopics": [],
+              "subTopics": [
+                {
+                  "id": "sub_1796224870187_1",
+                  "title": "1.1 set"
+                }
+              ],
               "pdfs": [],
               "videos": []
             },
@@ -4032,7 +4037,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 409,
+  "revision": 410,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
