@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:52:15.465Z",
+  "lastUpdated": "2026-12-02T23:46:43.785Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2556,7 +2556,27 @@
                   "title": "1.5 Application of Integration"
                 }
               ],
-              "pdfs": [],
+              "pdfs": [
+                {
+                  "id": "lpdf_1796255205311_0",
+                  "title": "Derivative Tricks +MCQ's",
+                  "fileName": "Derivative Tricks +MCQ's.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796255205311_0",
+                  "subTopicId": "sub_1796225489036_2",
+                  "subTopicTitle": "1.2 Derivatives",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "note",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-02",
+                  "storageKey": "pdfs/lpdf_1796255205311_0.pdf",
+                  "fileSizeBytes": 447905,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796255205311_0.jpg"
+                }
+              ],
               "videos": []
             },
             {
@@ -4163,7 +4183,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 452,
+  "revision": 453,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
