@@ -1,6 +1,6 @@
 {
-  "revision": 1457,
-  "lastUpdated": "2026-12-02T00:28:22.251Z",
+  "revision": 1458,
+  "lastUpdated": "2026-12-02T00:31:20.182Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -2279,8 +2279,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_987ebb14fa6542cd6dc43f13",
       "lastLoginAt": "2026-12-02T00:24:55.179Z",
-      "lastActiveAt": "2026-12-02T00:28:17.568Z",
-      "onlineSinceAt": "2026-12-01T23:52:49.019Z",
+      "lastActiveAt": "2026-12-02T00:31:17.780Z",
+      "onlineSinceAt": "2026-12-02T00:31:17.780Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
       "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
@@ -17586,22 +17586,49 @@
       "termsAcceptedAt": "2026-11-28T16:09:05.959Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_85eeecd46a218672c9f7c1dd",
+      "activeSessionId": "revoked_sid_e56d75b8e880fc1335c56a58",
       "lastLoginAt": "2026-12-02T00:22:06.955Z",
-      "lastActiveAt": "2026-12-02T00:28:15.319Z",
-      "onlineSinceAt": "2026-12-02T00:22:37.915Z",
-      "currentView": "PDF Reader · Unit 03 Analytic Geometry",
-      "currentDetail": "1.1 Circle · Concept PDF (Page 6/6)",
-      "currentSection": "Viewing CLASS-12 Lesson",
+      "lastActiveAt": "2026-12-02T00:30:57.139Z",
+      "onlineSinceAt": "2026-12-02T00:30:35.356Z",
+      "currentView": "Grade XII Mathematics · notes",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-12-02T00:30:57.139Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.165"
+        },
+        {
+          "at": "2026-12-02T00:30:52.882Z",
+          "type": "view",
+          "view": "Viewing Others · Question Bank",
+          "detail": "",
+          "section": "Viewing Others · Question Bank",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.165"
+        },
+        {
+          "at": "2026-12-02T00:30:47.774Z",
+          "type": "view",
+          "view": "Viewing Others · Olympiad Questions",
+          "detail": "",
+          "section": "Viewing Others · Olympiad Questions",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-12-02T00:28:15.319Z",
           "type": "view",
@@ -18112,33 +18139,6 @@
           "view": "PDF Reader · Unit 01 Algebra",
           "detail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
           "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
-          "device": "Chrome · Android",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-12-02T00:22:44.453Z",
-          "type": "pdf_page",
-          "view": "PDF Reader · Unit 01 Algebra",
-          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
-          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
-          "device": "Chrome · Android",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-12-02T00:22:44.427Z",
-          "type": "pdf_page",
-          "view": "PDF Reader · Unit 01 Algebra",
-          "detail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
-          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
-          "device": "Chrome · Android",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-12-02T00:22:44.372Z",
-          "type": "pdf_page",
-          "view": "PDF Reader · Unit 01 Algebra",
-          "detail": "1.1 Permutation and Combination · Concept PDF (Page 4/25)",
-          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 4/25)",
           "device": "Chrome · Android",
           "ip": "27.34.72.165"
         }
