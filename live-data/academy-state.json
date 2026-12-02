@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:36:32.851Z",
+  "lastUpdated": "2026-12-02T15:37:09.290Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2441,6 +2441,10 @@
                 {
                   "id": "sub_1796225794466_2",
                   "title": "2.2 Complex Numbers"
+                },
+                {
+                  "id": "sub_1796225831046_3",
+                  "title": "2.3 Polynomial Equations"
                 }
               ],
               "pdfs": [],
@@ -4079,7 +4083,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 431,
+  "revision": 432,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
