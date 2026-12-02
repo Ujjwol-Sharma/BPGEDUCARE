@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:38:16.095Z",
+  "lastUpdated": "2026-12-02T15:39:20.315Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2453,6 +2453,10 @@
                 {
                   "id": "sub_1796225897900_5",
                   "title": "1.5 Permutation and Combination"
+                },
+                {
+                  "id": "sub_1796225961874_6",
+                  "title": "1.6 Binomial Expansion, Exponential Series and Logarithmic Series"
                 }
               ],
               "pdfs": [],
@@ -4091,7 +4095,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 435,
+  "revision": 436,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
