@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:24:05.237Z",
+  "lastUpdated": "2026-12-02T15:24:28.746Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2088,11 +2088,11 @@
         },
         {
           "code": "IOE-03",
-          "name": "Trigonometry 3.1 Trigonometric equations and general values 3.2 Inverse trigonometric functions, principal value 3.3 Properties of triangles, in-centre, ortho-centre and circum-centre, solution of triangles",
+          "name": "Trigonometry",
           "hours": "28 hrs",
           "marks": "12 Marks",
           "focus": "8×1M + 2×2M CBT MCQs (-0.25 Neg. Marking)",
-          "domain": "Trigonometry 3.1 Trigonometric equations and general values 3.2 Inverse trigonometric functions, principal value 3.3 Properties of triangles, in-centre, ortho-centre and circum-centre, solution of triangles",
+          "domain": "Trigonometry",
           "weightage": "8×1M + 2×2M CBT MCQs (-0.25 Neg. Marking)"
         },
         {
@@ -2440,7 +2440,7 @@
             {
               "id": "after-12-math-l3",
               "code": "IOE-03",
-              "title": "Trigonometry 3.1 Trigonometric equations and general values 3.2 Inverse trigonometric functions, principal value 3.3 Properties of triangles, in-centre, ortho-centre and circum-centre, solution of triangles",
+              "title": "Trigonometry",
               "hours": "28 hrs",
               "marks": "12 Marks",
               "subTopics": [],
@@ -4049,7 +4049,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 415,
+  "revision": 416,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
