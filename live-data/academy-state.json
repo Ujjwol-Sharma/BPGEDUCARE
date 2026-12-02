@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:24:59.272Z",
+  "lastUpdated": "2026-12-02T15:25:16.632Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2115,8 +2115,8 @@
         },
         {
           "code": "Unit 06",
-          "name": "6. Vectors and their Products 6.1 Vectors in plane and space, algebra of vectors, linear combination of vectors, linearly dependent and independent set of vectors 6.2 Product of two vectors, scalar and vector product of two vectors, scalar triple product",
-          "domain": "6. Vectors and their Products 6.1 Vectors in plane and space, algebra of vectors, linear combination of vectors, linearly dependent and independent set of vectors 6.2 Product of two vectors, scalar and vector product of two vectors, scalar triple product",
+          "name": "6. Vectors and their Products",
+          "domain": "6. Vectors and their Products",
           "hours": "16 hrs",
           "marks": "10 Marks",
           "focus": "Structured syllabus unit",
@@ -2470,7 +2470,7 @@
             {
               "id": "after-12-mathematics-l1796224781560",
               "code": "Unit 06",
-              "title": "6. Vectors and their Products 6.1 Vectors in plane and space, algebra of vectors, linear combination of vectors, linearly dependent and independent set of vectors 6.2 Product of two vectors, scalar and vector product of two vectors, scalar triple product",
+              "title": "6. Vectors and their Products",
               "hours": "16 hrs",
               "marks": "10 Marks",
               "subTopics": [],
@@ -4049,7 +4049,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 418,
+  "revision": 419,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
