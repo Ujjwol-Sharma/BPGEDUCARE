@@ -1,6 +1,6 @@
 {
-  "revision": 1455,
-  "lastUpdated": "2026-12-02T00:24:55.179Z",
+  "revision": 1456,
+  "lastUpdated": "2026-12-02T00:26:32.927Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -2279,20 +2279,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_987ebb14fa6542cd6dc43f13",
       "lastLoginAt": "2026-12-02T00:24:55.179Z",
-      "lastActiveAt": "2026-12-02T00:24:55.179Z",
+      "lastActiveAt": "2026-12-02T00:26:32.580Z",
       "onlineSinceAt": "2026-12-01T23:52:49.019Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
-      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 5/5)",
-      "currentSection": "Signed in (Class 11)",
-      "isActiveTab": true,
+      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Opera on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "113.199.235.175",
       "activityLog": [
+        {
+          "at": "2026-12-02T00:26:12.519Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "device": "Chrome · Windows",
+          "ip": "113.199.235.175"
+        },
         {
           "at": "2026-12-01T23:52:49.019Z",
           "type": "pdf_page",
@@ -2979,11 +2988,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9f214a23e4897428030f952d",
       "lastLoginAt": "2026-12-01T13:28:12.485Z",
-      "lastActiveAt": "2026-12-02T00:24:55.078Z",
+      "lastActiveAt": "2026-12-02T00:26:26.605Z",
       "onlineSinceAt": "2026-12-02T00:24:55.078Z",
-      "currentView": "Grade XI Mathematics · notes",
+      "currentView": "Grade XI Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Grade XI Mathematics · notes",
+      "currentSection": "Grade XI Mathematics · live",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -2993,6 +3002,33 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "160.250.255.36",
       "activityLog": [
+        {
+          "at": "2026-12-02T00:26:26.605Z",
+          "type": "heartbeat",
+          "view": "Grade XI Mathematics · live",
+          "detail": "",
+          "section": "Grade XI Mathematics · live",
+          "device": "Chrome · Android",
+          "ip": "160.250.255.36"
+        },
+        {
+          "at": "2026-12-02T00:26:20.992Z",
+          "type": "heartbeat",
+          "view": "Grade XI Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XI Mathematics · syllabus",
+          "device": "Chrome · Android",
+          "ip": "160.250.255.36"
+        },
+        {
+          "at": "2026-12-02T00:26:14.943Z",
+          "type": "view",
+          "view": "Grade XI → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XI → Unit 01 Algebra · Sub-Topics & PDFs",
+          "device": "Chrome · Android",
+          "ip": "160.250.255.36"
+        },
         {
           "at": "2026-12-02T00:24:55.078Z",
           "type": "heartbeat",
@@ -17523,11 +17559,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_85eeecd46a218672c9f7c1dd",
       "lastLoginAt": "2026-12-02T00:22:06.955Z",
-      "lastActiveAt": "2026-12-02T00:24:54.483Z",
+      "lastActiveAt": "2026-12-02T00:26:30.079Z",
       "onlineSinceAt": "2026-12-02T00:22:37.915Z",
-      "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 2/8)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 2/8)",
+      "currentView": "Grade XII Mathematics · notes",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -17537,6 +17573,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-12-02T00:26:11.290Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-12-02T00:24:54.483Z",
           "type": "pdf_page",
@@ -18067,19 +18112,12 @@
           "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 6/25)",
           "device": "Chrome · Android",
           "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-12-02T00:22:44.284Z",
-          "type": "pdf_page",
-          "view": "PDF Reader · Unit 01 Algebra",
-          "detail": "1.1 Permutation and Combination · Concept PDF (Page 7/25)",
-          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 7/25)",
-          "device": "Chrome · Android",
-          "ip": "27.34.72.165"
         }
       ],
       "readNotificationIds": [
-        "notif_1795622839468"
+        "notif_1795622839468",
+        "notif_1796138851755",
+        "notif_1795797749481"
       ],
       "joinedAt": "2026-11-25",
       "updatedAt": "2026-11-28T16:09:05.959Z",
