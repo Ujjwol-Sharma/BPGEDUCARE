@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:11:00.943Z",
+  "lastUpdated": "2026-12-02T15:13:52.305Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2070,11 +2070,11 @@
       "syllabusRows": [
         {
           "code": "IOE-01",
-          "name": "Calculus (Limits and Continuity, Derivatives, Antiderivatives , Application of Derivatives , Applications of Antiderivatives, Differential Equations",
+          "name": "Set, Logic and Functions 1.1 Set, real number system, intervals, absolute value, logic, connectives, laws of logic 1.2 Function, types of functions injective, surjective, bijective, algebraic, trigonometric, exponential and logarithmic; Inverse of function, composite functions",
           "hours": "",
           "marks": "16 Marks",
           "focus": "10×1M + 3×2M CBT MCQs (-0.25 Neg. Marking)",
-          "domain": "Calculus (Limits and Continuity, Derivatives, Antiderivatives , Application of Derivatives , Applications of Antiderivatives, Differential Equations",
+          "domain": "Set, Logic and Functions 1.1 Set, real number system, intervals, absolute value, logic, connectives, laws of logic 1.2 Function, types of functions injective, surjective, bijective, algebraic, trigonometric, exponential and logarithmic; Inverse of function, composite functions",
           "weightage": "10×1M + 3×2M CBT MCQs (-0.25 Neg. Marking)"
         },
         {
@@ -2379,7 +2379,7 @@
             {
               "id": "after-12-math-l1",
               "code": "IOE-01",
-              "title": "Calculus (Limits and Continuity, Derivatives, Antiderivatives , Application of Derivatives , Applications of Antiderivatives, Differential Equations",
+              "title": "Set, Logic and Functions 1.1 Set, real number system, intervals, absolute value, logic, connectives, laws of logic 1.2 Function, types of functions injective, surjective, bijective, algebraic, trigonometric, exponential and logarithmic; Inverse of function, composite functions",
               "hours": "",
               "marks": "16 Marks",
               "subTopics": [],
@@ -3988,7 +3988,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 399,
+  "revision": 400,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
