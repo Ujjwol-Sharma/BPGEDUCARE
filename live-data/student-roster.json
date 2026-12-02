@@ -1,6 +1,6 @@
 {
-  "revision": 1463,
-  "lastUpdated": "2026-12-02T00:33:29.517Z",
+  "revision": 1464,
+  "lastUpdated": "2026-12-02T00:33:39.305Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -17595,22 +17595,40 @@
       "termsAcceptedAt": "2026-11-28T16:09:05.959Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_6ec38ca63ecfe5148dcdf603",
+      "activeSessionId": "revoked_sid_26294a19195d8f90c1361af8",
       "lastLoginAt": "2026-12-02T00:33:29.517Z",
-      "lastActiveAt": "2026-12-02T00:33:29.517Z",
+      "lastActiveAt": "2026-12-02T00:33:34.362Z",
       "onlineSinceAt": "2026-12-02T00:30:35.356Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Signed in (Class 12)",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-12-02T00:33:34.362Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.165"
+        },
+        {
+          "at": "2026-12-02T00:33:34.241Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-12-02T00:30:57.139Z",
           "type": "heartbeat",
@@ -18130,24 +18148,6 @@
           "view": "PDF Reader · Unit 01 Algebra",
           "detail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
           "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
-          "device": "Chrome · Android",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-12-02T00:22:57.561Z",
-          "type": "pdf_page",
-          "view": "PDF Reader · Unit 01 Algebra",
-          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
-          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
-          "device": "Chrome · Android",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-12-02T00:22:44.468Z",
-          "type": "pdf_page",
-          "view": "PDF Reader · Unit 01 Algebra",
-          "detail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
-          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
           "device": "Chrome · Android",
           "ip": "27.34.72.165"
         }
