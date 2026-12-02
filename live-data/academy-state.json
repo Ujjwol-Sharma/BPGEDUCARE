@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T12:05:39.527Z",
+  "lastUpdated": "2026-12-02T12:05:48.663Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1711,7 +1711,7 @@
                   "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1795575932606_0",
                   "subTopicId": "sub_1795572869294_4",
                   "subTopicTitle": "1.4 Sequence and Series",
-                  "minPlan": "diamond",
+                  "minPlan": "note",
                   "adminAssignedPlan": true,
                   "uploadedAt": "2026-11-25",
                   "storageKey": "pdfs/lpdf_1795575932606_0.pdf",
@@ -3984,7 +3984,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 395,
+  "revision": 396,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
