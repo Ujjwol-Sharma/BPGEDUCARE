@@ -1,6 +1,6 @@
 {
-  "revision": 1489,
-  "lastUpdated": "2026-12-02T16:31:04.906Z",
+  "revision": 1490,
+  "lastUpdated": "2026-12-02T23:58:03.960Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -276,6 +276,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796255883959_yykh",
+      "timestamp": "2026-12-02T23:58:03.959Z",
+      "userId": "usr_b09a8d74aa4a",
+      "email": "prakashpahari042@gmail.com",
+      "actor": "Yssue (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796228998948_zy1u",
       "timestamp": "2026-12-02T16:29:58.948Z",
@@ -1166,18 +1175,67 @@
       "actor": "Bisheshta Tiwari (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795962371470_wdo7",
-      "timestamp": "2026-11-29T14:26:11.470Z",
-      "userId": "usr_e83041bba0cd",
-      "email": "burjamagarriyaz@gmail.com",
-      "actor": "Riyaz Thapa Magar (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_b09a8d74aa4a",
+      "name": "Yssue",
+      "username": "d6urf",
+      "email": "prakashpahari042@gmail.com",
+      "canonicalEmail": "prakashpahari042@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-02T23:58:03.895Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$4bd5aa68c404c9b1d13486fac57a2838$2a66fd3ad96679652d375f286872470dd69b04555bfba207f35124f6be8b57d49e1ae68df92439758772dc5178dcd0785f36b207ab8c92430b58cd6c9bb44b98",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-02T23:58:03.895Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_e8cb77ff827b009c0fd06bdb",
+      "lastLoginAt": "2026-12-02T23:58:03.895Z",
+      "lastActiveAt": "2026-12-02T23:58:03.895Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "113.199.235.114",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T23:58:03.959Z",
+      "lastModifiedBy": "Yssue (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796255883959_y62x",
+          "timestamp": "2026-12-02T23:58:03.959Z",
+          "actor": "Yssue (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_0ce80f2d5909",
       "name": "Swaroop Raj Kandel",
