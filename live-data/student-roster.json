@@ -1,6 +1,6 @@
 {
-  "revision": 1474,
-  "lastUpdated": "2026-12-02T02:22:06.532Z",
+  "revision": 1475,
+  "lastUpdated": "2026-12-02T03:15:52.258Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -259,6 +259,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796181352258_j8pp",
+      "timestamp": "2026-12-02T03:15:52.258Z",
+      "userId": "usr_65ce34f44842",
+      "email": "thapakasis21@gmail.com",
+      "actor": "Kasis Thapa (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796178126532_705s",
       "timestamp": "2026-12-02T02:22:06.532Z",
@@ -1149,18 +1158,67 @@
       "actor": "Lesly (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795951724195_b5zs",
-      "timestamp": "2026-11-29T11:28:44.195Z",
-      "userId": "usr_29ec8bc96277",
-      "email": "randomsignin10@gmail.com",
-      "actor": "Sampanna Adhikari (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_65ce34f44842",
+      "name": "Kasis Thapa",
+      "username": "k.t_aarav__25",
+      "email": "thapakasis21@gmail.com",
+      "canonicalEmail": "thapakasis21@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-02T03:15:52.197Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$f68cf0135a095e22073625894e09232a$ed3f39e1256be2fc5ef253111f2baa0758321ca3c01af774b630f580b5adc5d5424ac4af7623d05d93486cc6fc566a68fd67f4e40e09344eed2757f5e7e459fa",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-02T03:15:52.197Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_13051c104136c21ba36fc741",
+      "lastLoginAt": "2026-12-02T03:15:52.197Z",
+      "lastActiveAt": "2026-12-02T03:15:52.197Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.72",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T03:15:52.257Z",
+      "lastModifiedBy": "Kasis Thapa (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796181352257_496q",
+          "timestamp": "2026-12-02T03:15:52.257Z",
+          "actor": "Kasis Thapa (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_7b1262f8c534",
       "name": "Binaya",
@@ -2753,12 +2811,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0dd2275c4c6a355b3a8a632a",
       "lastLoginAt": "2026-12-01T14:50:53.512Z",
-      "lastActiveAt": "2026-12-01T15:33:17.573Z",
-      "onlineSinceAt": "2026-12-01T15:33:17.573Z",
+      "lastActiveAt": "2026-12-02T03:01:37.789Z",
+      "onlineSinceAt": "2026-12-02T02:59:44.312Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
-      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
-      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
-      "isActiveTab": true,
+      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 2/5)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 2/5)",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -2767,6 +2825,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "113.199.232.133",
       "activityLog": [
+        {
+          "at": "2026-12-02T02:59:44.312Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 2/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 2/5)",
+          "device": "Chrome · Android",
+          "ip": "113.199.232.133"
+        },
         {
           "at": "2026-12-01T15:33:17.573Z",
           "type": "pdf_page",
@@ -12555,11 +12622,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5b3b747e69dc3f42b264063a",
       "lastLoginAt": "2026-12-01T14:43:49.185Z",
-      "lastActiveAt": "2026-12-02T02:21:23.114Z",
-      "onlineSinceAt": "2026-12-02T02:18:23.392Z",
-      "currentView": "Grade XI Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "Grade XI Mathematics · notes",
+      "lastActiveAt": "2026-12-02T03:12:31.100Z",
+      "onlineSinceAt": "2026-12-02T02:59:29.950Z",
+      "currentView": "PDF Reader · Unit 03 Analytic Geometry",
+      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -12569,6 +12636,24 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.73.87",
       "activityLog": [
+        {
+          "at": "2026-12-02T03:12:31.100Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.87"
+        },
+        {
+          "at": "2026-12-02T02:59:29.950Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 3/5)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.87"
+        },
         {
           "at": "2026-12-02T02:16:23.171Z",
           "type": "heartbeat",
