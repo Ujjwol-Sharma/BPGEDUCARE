@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:50:19.791Z",
+  "lastUpdated": "2026-12-02T15:50:57.268Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2579,6 +2579,10 @@
                 {
                   "id": "sub_1796226621594_1",
                   "title": "7.1 Measure of Central Tendency"
+                },
+                {
+                  "id": "sub_1796226659121_2",
+                  "title": "7.2 Correlation and Regression"
                 }
               ],
               "pdfs": [],
@@ -4146,7 +4150,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 448,
+  "revision": 449,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
