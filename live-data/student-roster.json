@@ -1,6 +1,6 @@
 {
-  "revision": 1453,
-  "lastUpdated": "2026-12-02T00:06:03.997Z",
+  "revision": 1454,
+  "lastUpdated": "2026-12-02T00:22:06.955Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -17512,13 +17512,13 @@
       "termsAcceptedAt": "2026-11-28T16:09:05.959Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "revoked_sid_8304f4486133cb4812b86908",
-      "lastLoginAt": "2026-11-29T15:11:31.491Z",
-      "lastActiveAt": "2026-11-29T15:11:35.879Z",
+      "activeSessionId": "sid_85eeecd46a218672c9f7c1dd",
+      "lastLoginAt": "2026-12-02T00:22:06.955Z",
+      "lastActiveAt": "2026-12-02T00:22:06.955Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Signed in (Class 12)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -17526,7 +17526,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome on Android",
-      "ipAddress": "27.34.72.185",
+      "ipAddress": "27.34.72.165",
       "activityLog": [
         {
           "at": "2026-11-29T15:11:35.879Z",
