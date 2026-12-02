@@ -1,6 +1,6 @@
 {
-  "revision": 1490,
-  "lastUpdated": "2026-12-02T23:58:03.960Z",
+  "revision": 1491,
+  "lastUpdated": "2026-12-02T23:58:32.463Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -1208,21 +1208,42 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_e8cb77ff827b009c0fd06bdb",
       "lastLoginAt": "2026-12-02T23:58:03.895Z",
-      "lastActiveAt": "2026-12-02T23:58:03.895Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-02T23:58:27.369Z",
+      "onlineSinceAt": "2026-12-02T23:58:19.418Z",
+      "currentView": "Grade XI Mathematics · live",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XI Mathematics · live",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "113.199.235.114",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2026-12-02T23:58:27.369Z",
+          "type": "heartbeat",
+          "view": "Grade XI Mathematics · live",
+          "detail": "",
+          "section": "Grade XI Mathematics · live",
+          "device": "Chrome · Android",
+          "ip": "113.199.235.114"
+        },
+        {
+          "at": "2026-12-02T23:58:19.418Z",
+          "type": "heartbeat",
+          "view": "Grade XI Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XI Mathematics · syllabus",
+          "device": "Chrome · Android",
+          "ip": "113.199.235.114"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1795797749481"
+      ],
       "joinedAt": "2026-12-02",
       "updatedAt": "2026-12-02T23:58:03.959Z",
       "lastModifiedBy": "Yssue (Email OTP Sign-Up)",
