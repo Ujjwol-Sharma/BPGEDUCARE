@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T23:55:34.947Z",
+  "lastUpdated": "2026-12-02T23:56:24.982Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2651,6 +2651,25 @@
                   "fileSizeBytes": 874375,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796255735333_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796255786139_0",
+                  "title": "Area under the curve mcq's",
+                  "fileName": "Area under the curve mcq's.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796255786139_0",
+                  "subTopicId": "sub_1796225615291_5",
+                  "subTopicTitle": "1.5 Application of Integration",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "diamond",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-02",
+                  "storageKey": "pdfs/lpdf_1796255786139_0.pdf",
+                  "fileSizeBytes": 1148162,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796255786139_0.jpg"
                 }
               ],
               "videos": []
@@ -4259,7 +4278,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 457,
+  "revision": 458,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
