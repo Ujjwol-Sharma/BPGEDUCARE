@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:37:09.290Z",
+  "lastUpdated": "2026-12-02T15:37:29.733Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2445,6 +2445,10 @@
                 {
                   "id": "sub_1796225831046_3",
                   "title": "2.3 Polynomial Equations"
+                },
+                {
+                  "id": "sub_1796225851383_4",
+                  "title": "1.4 Sequance and Series"
                 }
               ],
               "pdfs": [],
@@ -4083,7 +4087,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 432,
+  "revision": 433,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
