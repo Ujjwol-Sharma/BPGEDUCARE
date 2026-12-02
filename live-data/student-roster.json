@@ -1,6 +1,6 @@
 {
-  "revision": 1480,
-  "lastUpdated": "2026-12-02T14:01:19.029Z",
+  "revision": 1481,
+  "lastUpdated": "2026-12-02T14:21:31.628Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -6484,20 +6484,56 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_f5cd85b262e2ff338b05dd35",
       "lastLoginAt": "2026-11-29T15:07:38.466Z",
-      "lastActiveAt": "2026-11-29T15:18:05.118Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-02T14:21:25.016Z",
+      "onlineSinceAt": "2026-12-02T14:20:57.121Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Viewing CLASS-12 Lesson",
+      "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on macOS",
-      "ipAddress": "27.34.73.24",
+      "deviceInfo": "Chrome · macOS",
+      "ipAddress": "27.34.73.55",
       "activityLog": [
+        {
+          "at": "2026-12-02T14:21:25.016Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · macOS",
+          "ip": "27.34.73.55"
+        },
+        {
+          "at": "2026-12-02T14:21:24.104Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · macOS",
+          "ip": "27.34.73.55"
+        },
+        {
+          "at": "2026-12-02T14:21:06.731Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · macOS",
+          "ip": "27.34.73.55"
+        },
+        {
+          "at": "2026-12-02T14:20:57.121Z",
+          "type": "view",
+          "view": "Grade XII → Unit 02 Trigonometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
+          "device": "Chrome · macOS",
+          "ip": "27.34.73.55"
+        },
         {
           "at": "2026-11-29T15:18:05.118Z",
           "section": "Viewing CLASS-12 Lesson",
@@ -6560,7 +6596,8 @@
         }
       ],
       "readNotificationIds": [
-        "notif_1795797749481"
+        "notif_1795797749481",
+        "notif_1796138851755"
       ],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T15:07:38.523Z",
