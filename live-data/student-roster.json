@@ -1,6 +1,6 @@
 {
-  "revision": 1486,
-  "lastUpdated": "2026-12-02T16:11:30.833Z",
+  "revision": 1487,
+  "lastUpdated": "2026-12-02T16:29:58.948Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -276,6 +276,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796228998948_zy1u",
+      "timestamp": "2026-12-02T16:29:58.948Z",
+      "userId": "usr_0ce80f2d5909",
+      "email": "swarooprajkandel@gmail.com",
+      "actor": "Swaroop Raj Kandel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796227890833_21z5",
       "timestamp": "2026-12-02T16:11:30.833Z",
@@ -1166,18 +1175,67 @@
       "actor": "Riyaz Thapa Magar (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795959638307_siqw",
-      "timestamp": "2026-11-29T13:40:38.307Z",
-      "userId": "usr_741f7d1e5a5b",
-      "email": "pratiksapkota1290p@gmail.com",
-      "actor": "Pratik Sapkota (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_0ce80f2d5909",
+      "name": "Swaroop Raj Kandel",
+      "username": "swaroop",
+      "email": "swarooprajkandel@gmail.com",
+      "canonicalEmail": "swarooprajkandel@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-02T16:29:58.887Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$7124de924b6a28bd8546c1202d78c4e7$b969dcba73f21e4f59e59bcc863a4c96289d4bbac4e8c08b624bdcc97eddbbae96157c916eca696ff5b8fc5760f5c01cd7bb961193daa771fe812464fb47c00d",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-02T16:29:58.887Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_7b0d0356bad906949f1e0567",
+      "lastLoginAt": "2026-12-02T16:29:58.887Z",
+      "lastActiveAt": "2026-12-02T16:29:58.887Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on macOS",
+      "ipAddress": "203.9.211.73",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T16:29:58.947Z",
+      "lastModifiedBy": "Swaroop Raj Kandel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796228998947_ujzd",
+          "timestamp": "2026-12-02T16:29:58.947Z",
+          "actor": "Swaroop Raj Kandel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_3cd4e95b5a08",
       "name": "ronismn_86",
@@ -2549,8 +2607,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_3e56c9836c2bd764836d790e",
       "lastLoginAt": "2026-12-01T15:25:45.492Z",
-      "lastActiveAt": "2026-12-02T16:11:02.216Z",
-      "onlineSinceAt": "2026-12-02T16:09:02.197Z",
+      "lastActiveAt": "2026-12-02T16:29:02.226Z",
+      "onlineSinceAt": "2026-12-02T16:19:02.590Z",
       "currentView": "Grade XI Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XI Mathematics · notes",
