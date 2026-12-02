@@ -1,6 +1,6 @@
 {
-  "revision": 1461,
-  "lastUpdated": "2026-12-02T00:32:48.956Z",
+  "revision": 1462,
+  "lastUpdated": "2026-12-02T00:33:05.189Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -2279,7 +2279,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_987ebb14fa6542cd6dc43f13",
       "lastLoginAt": "2026-12-02T00:24:55.179Z",
-      "lastActiveAt": "2026-12-02T00:31:17.780Z",
+      "lastActiveAt": "2026-12-02T00:32:54.499Z",
       "onlineSinceAt": "2026-12-02T00:31:17.780Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
@@ -2293,6 +2293,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "113.199.235.175",
       "activityLog": [
+        {
+          "at": "2026-12-02T00:32:52.737Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "device": "Chrome · Windows",
+          "ip": "113.199.235.175"
+        },
         {
           "at": "2026-12-02T00:26:12.519Z",
           "type": "heartbeat",
@@ -17586,9 +17595,9 @@
       "termsAcceptedAt": "2026-11-28T16:09:05.959Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_f0361067441aa75083a59e56",
-      "lastLoginAt": "2026-12-02T00:32:48.956Z",
-      "lastActiveAt": "2026-12-02T00:32:48.956Z",
+      "activeSessionId": "sid_14cbe187329e2b513241fd6f",
+      "lastLoginAt": "2026-12-02T00:33:05.189Z",
+      "lastActiveAt": "2026-12-02T00:33:05.189Z",
       "onlineSinceAt": "2026-12-02T00:30:35.356Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
