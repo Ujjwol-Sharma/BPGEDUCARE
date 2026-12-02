@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:32:12.427Z",
+  "lastUpdated": "2026-12-02T15:32:42.393Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2475,6 +2475,10 @@
                 {
                   "id": "sub_1796225520472_3",
                   "title": "1.3 Applications of Derivatives"
+                },
+                {
+                  "id": "sub_1796225564141_4",
+                  "title": "1.4 Anti-derivatives ( integration)"
                 }
               ],
               "pdfs": [],
@@ -4062,7 +4066,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 426,
+  "revision": 427,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
