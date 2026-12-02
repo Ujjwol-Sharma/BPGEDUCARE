@@ -1,6 +1,6 @@
 {
-  "revision": 1467,
-  "lastUpdated": "2026-12-02T01:15:06.366Z",
+  "revision": 1468,
+  "lastUpdated": "2026-12-02T01:24:26.416Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -1191,20 +1191,30 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9b22781bb61350fb6152d158",
       "lastLoginAt": "2026-12-02T01:15:06.298Z",
-      "lastActiveAt": "2026-12-02T01:15:06.298Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-02T01:24:22.555Z",
+      "onlineSinceAt": "2026-12-02T01:24:22.555Z",
+      "currentView": "Grade XI Mathematics · syllabus",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XI Mathematics · syllabus",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "113.199.235.247",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-02T01:24:22.555Z",
+          "type": "heartbeat",
+          "view": "Grade XI Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XI Mathematics · syllabus",
+          "device": "Chrome · Windows",
+          "ip": "113.199.235.247"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-02",
       "updatedAt": "2026-12-02T01:15:06.366Z",
@@ -15235,12 +15245,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_90088ca27679848a9dba2dc2",
       "lastLoginAt": "2026-12-01T15:01:38.562Z",
-      "lastActiveAt": "2026-12-02T01:14:16.997Z",
-      "onlineSinceAt": "2026-12-02T00:50:17.013Z",
+      "lastActiveAt": "2026-12-02T01:24:22.539Z",
+      "onlineSinceAt": "2026-12-02T01:24:22.539Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
-      "isActiveTab": false,
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -15249,6 +15259,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "49.244.31.209",
       "activityLog": [
+        {
+          "at": "2026-12-02T01:24:22.539Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "49.244.31.209"
+        },
         {
           "at": "2026-12-02T00:50:17.013Z",
           "type": "heartbeat",
@@ -15269,7 +15288,8 @@
         }
       ],
       "readNotificationIds": [
-        "notif_mock_live_mt_1795626947423"
+        "notif_mock_live_mt_1795626947423",
+        "notif_1796138851755"
       ],
       "joinedAt": "2026-11-26",
       "updatedAt": "2026-11-26T12:19:31.453Z",
