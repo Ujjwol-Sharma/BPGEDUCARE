@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:48:59.539Z",
+  "lastUpdated": "2026-12-02T15:49:18.347Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2519,6 +2519,10 @@
                 {
                   "id": "sub_1796226528345_6",
                   "title": "1.6 Co-ordinates in Space"
+                },
+                {
+                  "id": "sub_1796226560146_7",
+                  "title": "1.7 Plane"
                 }
               ],
               "pdfs": [],
@@ -4137,7 +4141,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 446,
+  "revision": 447,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
