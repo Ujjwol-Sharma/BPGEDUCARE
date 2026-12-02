@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:50:57.268Z",
+  "lastUpdated": "2026-12-02T15:51:24.550Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2583,6 +2583,10 @@
                 {
                   "id": "sub_1796226659121_2",
                   "title": "7.2 Correlation and Regression"
+                },
+                {
+                  "id": "sub_1796226686204_3",
+                  "title": "7.3 Probability"
                 }
               ],
               "pdfs": [],
@@ -4150,7 +4154,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 449,
+  "revision": 450,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
