@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:51:52.396Z",
+  "lastUpdated": "2026-12-02T15:52:15.465Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2569,6 +2569,10 @@
                 {
                   "id": "sub_1796226714028_1",
                   "title": "6.1 Basic Vector"
+                },
+                {
+                  "id": "sub_1796226737299_2",
+                  "title": "6.2 Product of Vectors"
                 }
               ],
               "pdfs": [],
@@ -4159,7 +4163,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 451,
+  "revision": 452,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
