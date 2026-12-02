@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T12:05:36.816Z",
+  "lastUpdated": "2026-12-02T12:05:39.527Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1728,7 +1728,7 @@
                   "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1795598980094_0",
                   "subTopicId": "sub_1795572837330_3",
                   "subTopicTitle": "1.3 Complex Number",
-                  "minPlan": "diamond",
+                  "minPlan": "note",
                   "adminAssignedPlan": true,
                   "uploadedAt": "2026-11-25",
                   "storageKey": "pdfs/lpdf_1795598980094_0.pdf",
@@ -3984,7 +3984,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 394,
+  "revision": 395,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
