@@ -1,6 +1,6 @@
 {
-  "revision": 1487,
-  "lastUpdated": "2026-12-02T16:29:58.948Z",
+  "revision": 1488,
+  "lastUpdated": "2026-12-02T16:31:03.504Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -1208,21 +1208,114 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_7b0d0356bad906949f1e0567",
       "lastLoginAt": "2026-12-02T16:29:58.887Z",
-      "lastActiveAt": "2026-12-02T16:29:58.887Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-12-02T16:30:59.049Z",
+      "onlineSinceAt": "2026-12-02T16:30:37.859Z",
+      "currentView": "PDF Reader · Unit 01 Algebra",
+      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on macOS",
+      "deviceInfo": "Safari · macOS",
       "ipAddress": "203.9.211.73",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2026-12-02T16:30:59.049Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "device": "Safari · macOS",
+          "ip": "203.9.211.73"
+        },
+        {
+          "at": "2026-12-02T16:30:51.016Z",
+          "type": "view",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Safari on macOS",
+          "ip": "203.9.211.73"
+        },
+        {
+          "at": "2026-12-02T16:30:48.197Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "device": "Safari · macOS",
+          "ip": "203.9.211.73"
+        },
+        {
+          "at": "2026-12-02T16:30:47.056Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+          "device": "Safari · macOS",
+          "ip": "203.9.211.73"
+        },
+        {
+          "at": "2026-12-02T16:30:45.344Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Safari · macOS",
+          "ip": "203.9.211.73"
+        },
+        {
+          "at": "2026-12-02T16:30:42.972Z",
+          "type": "pdf_view",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
+          "device": "Safari on macOS",
+          "ip": "203.9.211.73"
+        },
+        {
+          "at": "2026-12-02T16:30:42.970Z",
+          "type": "view",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Safari on macOS",
+          "ip": "203.9.211.73"
+        },
+        {
+          "at": "2026-12-02T16:30:38.431Z",
+          "type": "view",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Safari on macOS",
+          "ip": "203.9.211.73"
+        },
+        {
+          "at": "2026-12-02T16:30:38.087Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Safari · macOS",
+          "ip": "203.9.211.73"
+        },
+        {
+          "at": "2026-12-02T16:30:37.859Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · mocktests",
+          "detail": "",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Safari · macOS",
+          "ip": "203.9.211.73"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1796138851755"
+      ],
       "joinedAt": "2026-12-02",
       "updatedAt": "2026-12-02T16:29:58.947Z",
       "lastModifiedBy": "Swaroop Raj Kandel (Email OTP Sign-Up)",
@@ -2607,8 +2700,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_3e56c9836c2bd764836d790e",
       "lastLoginAt": "2026-12-01T15:25:45.492Z",
-      "lastActiveAt": "2026-12-02T16:29:02.226Z",
-      "onlineSinceAt": "2026-12-02T16:19:02.590Z",
+      "lastActiveAt": "2026-12-02T16:31:02.328Z",
+      "onlineSinceAt": "2026-12-02T16:31:02.328Z",
       "currentView": "Grade XI Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XI Mathematics · notes",
