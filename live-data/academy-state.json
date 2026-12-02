@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:49:18.347Z",
+  "lastUpdated": "2026-12-02T15:50:19.791Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2575,7 +2575,12 @@
               "title": "7. Statistics and Probability",
               "hours": "16 hrs",
               "marks": "10 Marks",
-              "subTopics": [],
+              "subTopics": [
+                {
+                  "id": "sub_1796226621594_1",
+                  "title": "7.1 Measure of Central Tendency"
+                }
+              ],
               "pdfs": [],
               "videos": []
             }
@@ -4141,7 +4146,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 447,
+  "revision": 448,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
