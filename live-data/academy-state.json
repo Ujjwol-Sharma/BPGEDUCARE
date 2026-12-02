@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T23:55:33.792Z",
+  "lastUpdated": "2026-12-02T23:55:34.947Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2615,6 +2615,25 @@
                   "coverStorageKey": "covers/lpdf_1796255685804_0.jpg"
                 },
                 {
+                  "id": "lpdf_1796255736649_0",
+                  "title": "Integration Complete MCQ's with Key points",
+                  "fileName": "Integration Complete MCQ's with Key points.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796255736649_0",
+                  "subTopicId": "sub_1796225564141_4",
+                  "subTopicTitle": "1.4 Anti-derivatives ( integration)",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "diamond",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-02",
+                  "storageKey": "pdfs/lpdf_1796255736649_0.pdf",
+                  "fileSizeBytes": 874375,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796255736649_0.jpg"
+                },
+                {
                   "id": "lpdf_1796255735333_0",
                   "title": "Integration Complete MCQ's with Key points",
                   "fileName": "Integration Complete MCQ's with Key points.pdf",
@@ -4240,7 +4259,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 456,
+  "revision": 457,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
