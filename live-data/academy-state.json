@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:42:49.539Z",
+  "lastUpdated": "2026-12-02T15:43:27.411Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2495,7 +2495,12 @@
               "title": "Coordinate Geometry",
               "hours": "16 hrs",
               "marks": "6 Marks",
-              "subTopics": [],
+              "subTopics": [
+                {
+                  "id": "sub_1796226209194_1",
+                  "title": "1.1 Straight Line"
+                }
+              ],
               "pdfs": [],
               "videos": []
             },
