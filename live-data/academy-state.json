@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:31:40.807Z",
+  "lastUpdated": "2026-12-02T15:31:58.781Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2471,6 +2471,10 @@
                 {
                   "id": "sub_1796225489036_2",
                   "title": "1.2 Derivatives"
+                },
+                {
+                  "id": "sub_1796225520472_3",
+                  "title": "Applications of Derivatives"
                 }
               ],
               "pdfs": [],
@@ -4058,7 +4062,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 424,
+  "revision": 425,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
