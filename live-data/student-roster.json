@@ -1,6 +1,6 @@
 {
-  "revision": 1479,
-  "lastUpdated": "2026-12-02T13:59:37.456Z",
+  "revision": 1480,
+  "lastUpdated": "2026-12-02T14:01:19.029Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -1207,20 +1207,48 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_498ac9dc8cb65931280bdce8",
       "lastLoginAt": "2026-12-02T13:59:37.396Z",
-      "lastActiveAt": "2026-12-02T13:59:37.396Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-02T14:00:49.778Z",
+      "onlineSinceAt": "2026-12-02T14:00:37.954Z",
+      "currentView": "Grade XII Mathematics · mocktests",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XII Mathematics · mocktests",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "165.99.60.206",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-02T14:00:49.778Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · mocktests",
+          "detail": "",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome · Android",
+          "ip": "165.99.60.206"
+        },
+        {
+          "at": "2026-12-02T14:00:46.454Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Android",
+          "ip": "165.99.60.206"
+        },
+        {
+          "at": "2026-12-02T14:00:37.954Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Android",
+          "ip": "165.99.60.206"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-02",
       "updatedAt": "2026-12-02T13:59:37.456Z",
@@ -5925,8 +5953,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_2cbe63b8ac68d5432508e30e",
       "lastLoginAt": "2026-11-29T15:16:54.019Z",
-      "lastActiveAt": "2026-11-29T15:18:38.391Z",
-      "onlineSinceAt": "",
+      "lastActiveAt": "2026-12-02T14:00:39.849Z",
+      "onlineSinceAt": "2026-12-02T14:00:39.849Z",
       "currentView": "",
       "currentDetail": "",
       "currentSection": "Viewing CLASS-12 Lesson",
@@ -5937,7 +5965,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome on Android",
-      "ipAddress": "103.166.100.37",
+      "ipAddress": "103.166.100.54",
       "activityLog": [
         {
           "at": "2026-11-29T15:18:38.391Z",
@@ -5976,7 +6004,9 @@
           "ip": "103.166.100.37"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1796138851755"
+      ],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T15:16:54.077Z",
       "lastModifiedBy": "Sachin Adhikari (Email OTP Sign-Up)",
