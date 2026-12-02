@@ -1,6 +1,6 @@
 {
-  "revision": 1475,
-  "lastUpdated": "2026-12-02T03:15:52.258Z",
+  "revision": 1476,
+  "lastUpdated": "2026-12-02T11:42:14.024Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -259,6 +259,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796211734024_onpq",
+      "timestamp": "2026-12-02T11:42:14.024Z",
+      "userId": "usr_aff3918adc05",
+      "email": "brabimsubedi2066@gmail.com",
+      "actor": "Brabim Subedi (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796181352258_j8pp",
       "timestamp": "2026-12-02T03:15:52.258Z",
@@ -1149,18 +1158,67 @@
       "actor": "Admin Console",
       "action": "PAYMENT_FAILED",
       "details": "Creative Chess Club: payment BPG-2026-00115 marked FAILED"
-    },
-    {
-      "id": "raud_1795953881898_b6px",
-      "timestamp": "2026-11-29T12:04:41.898Z",
-      "userId": "usr_1bec555c36a4",
-      "email": "godarlesly@gmail.com",
-      "actor": "Lesly (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_aff3918adc05",
+      "name": "Brabim Subedi",
+      "username": "brabim",
+      "email": "brabimsubedi2066@gmail.com",
+      "canonicalEmail": "brabimsubedi2066@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-02T11:42:13.958Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$2847b773677f337d3a10e2cc9c28fc19$dfddd56e0694837b2da97b03ef473c59827bde89eaf8a8ff1c531c9e81bac0df0802448db9fc8f3b900fe50b06c0b2a57f2d7a9435743be0d6714c935b70904f",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-02T11:42:13.958Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_2ada3b1380a33681957d4e37",
+      "lastLoginAt": "2026-12-02T11:42:13.958Z",
+      "lastActiveAt": "2026-12-02T11:42:13.958Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.73.86",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T11:42:14.024Z",
+      "lastModifiedBy": "Brabim Subedi (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796211734024_qfvy",
+          "timestamp": "2026-12-02T11:42:14.024Z",
+          "actor": "Brabim Subedi (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_65ce34f44842",
       "name": "Kasis Thapa",
