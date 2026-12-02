@@ -1,6 +1,6 @@
 {
-  "revision": 1481,
-  "lastUpdated": "2026-12-02T14:21:31.628Z",
+  "revision": 1482,
+  "lastUpdated": "2026-12-02T15:04:14.756Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -13,10 +13,11 @@
       "requestedClassKey": "class-11",
       "requestedGrade": "Class 11",
       "reason": "",
-      "status": "pending",
+      "status": "approved",
       "adminNote": "",
       "submittedAt": "2026-12-02T13:12:29.158Z",
-      "reviewedAt": ""
+      "reviewedAt": "2026-12-02T15:04:14.755Z",
+      "reviewedBy": "Admin Console"
     },
     {
       "id": "csr_1796147099462_wo1s",
@@ -275,6 +276,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796223854755_4vqt",
+      "timestamp": "2026-12-02T15:04:14.755Z",
+      "userId": "usr_a786d18f0f8c",
+      "email": "smithkandel593@gmail.com",
+      "actor": "Admin Console",
+      "action": "CLASS_SWITCH_APPROVED",
+      "details": "Smith Kandel: switch approved Class 12 -> Class 11"
+    },
     {
       "id": "raud_1796219977456_grlv",
       "timestamp": "2026-12-02T13:59:37.456Z",
@@ -1165,15 +1175,6 @@
       "actor": "Aayush Lama (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1795958679207_ho1h",
-      "timestamp": "2026-11-29T13:24:39.207Z",
-      "userId": "usr_e48e0f386f06",
-      "email": "lamichhaneanup83@gmail.com",
-      "actor": "Anup Lamichhane (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
@@ -1593,8 +1594,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9b22781bb61350fb6152d158",
       "lastLoginAt": "2026-12-02T01:15:06.298Z",
-      "lastActiveAt": "2026-12-02T02:21:12.064Z",
-      "onlineSinceAt": "2026-12-02T02:16:12.166Z",
+      "lastActiveAt": "2026-12-02T15:04:04.883Z",
+      "onlineSinceAt": "2026-12-02T15:04:04.883Z",
       "currentView": "Grade XI Mathematics · syllabus",
       "currentDetail": "",
       "currentSection": "Grade XI Mathematics · syllabus",
@@ -13396,11 +13397,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-02T02:04:07.650Z",
-      "onlineSinceAt": "2026-12-02T01:51:07.922Z",
-      "currentView": "Grade XII Mathematics · live",
-      "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · live",
+      "lastActiveAt": "2026-12-02T15:04:05.703Z",
+      "onlineSinceAt": "2026-12-02T15:04:05.703Z",
+      "currentView": "Grade XII → Unit 05 Calculus",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 05 Calculus · Sub-Topics & PDFs",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -13410,6 +13411,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.177",
       "activityLog": [
+        {
+          "at": "2026-12-02T15:04:05.703Z",
+          "type": "heartbeat",
+          "view": "Grade XII → Unit 05 Calculus",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 05 Calculus · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
         {
           "at": "2026-12-02T01:51:07.922Z",
           "type": "heartbeat",
@@ -13734,8 +13744,8 @@
       "username": "smithkandel593",
       "email": "smithkandel593@gmail.com",
       "canonicalEmail": "smithkandel593@gmail.com",
-      "grade": "Class 12",
-      "classKey": "class-12",
+      "grade": "Class 11",
+      "classKey": "class-11",
       "plan": "free",
       "planExpiresAt": "",
       "planExplicitlySet": false,
@@ -13928,9 +13938,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-26",
-      "updatedAt": "2026-12-02T13:12:29.158Z",
-      "lastModifiedBy": "Smith Kandel (Student)",
+      "updatedAt": "2026-12-02T15:04:14.755Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1796223854755_h6z2",
+          "timestamp": "2026-12-02T15:04:14.755Z",
+          "actor": "Admin Console",
+          "action": "CLASS_SWITCH_APPROVED",
+          "details": "Approved class switch from Class 12 to Class 11"
+        },
         {
           "id": "aud_1796217149158_fc8n",
           "timestamp": "2026-12-02T13:12:29.158Z",
