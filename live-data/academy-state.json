@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:08:45.974Z",
+  "lastUpdated": "2026-12-02T15:11:00.943Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2079,10 +2079,12 @@
         },
         {
           "code": "IOE-02",
-          "name": "Coordinate Geometry (Lines, Circle, Conics & 3D Planes)",
-          "hours": "28 hrs",
+          "name": "Coordinate Geometry ( Straight Line, Pair of lines, Circle, Parabola, Ellipse & Hyperbola, Co-ordinate in Space , Plane ))",
+          "hours": "",
           "marks": "10 Marks",
-          "focus": "6×1M + 2×2M CBT MCQs (-0.25 Neg. Marking)"
+          "focus": "6×1M + 2×2M CBT MCQs (-0.25 Neg. Marking)",
+          "domain": "Coordinate Geometry ( Straight Line, Pair of lines, Circle, Parabola, Ellipse & Hyperbola, Co-ordinate in Space , Plane ))",
+          "weightage": "6×1M + 2×2M CBT MCQs (-0.25 Neg. Marking)"
         },
         {
           "code": "IOE-03",
@@ -2387,8 +2389,8 @@
             {
               "id": "after-12-math-l2",
               "code": "IOE-02",
-              "title": "Coordinate Geometry (Lines, Circle, Conics & 3D Planes)",
-              "hours": "28 hrs",
+              "title": "Coordinate Geometry ( Straight Line, Pair of lines, Circle, Parabola, Ellipse & Hyperbola, Co-ordinate in Space , Plane ))",
+              "hours": "",
               "marks": "10 Marks",
               "subTopics": [],
               "pdfs": [],
@@ -3986,7 +3988,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 398,
+  "revision": 399,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
