@@ -1,6 +1,6 @@
 {
-  "revision": 1471,
-  "lastUpdated": "2026-12-02T02:00:36.942Z",
+  "revision": 1472,
+  "lastUpdated": "2026-12-02T02:04:52.294Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -259,6 +259,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796177092294_ce55",
+      "timestamp": "2026-12-02T02:04:52.294Z",
+      "userId": "usr_a7787c605731",
+      "email": "tsafal393@gmail.com",
+      "actor": "Sadikshya Thapa (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796175192233_jthh",
       "timestamp": "2026-12-02T01:33:12.233Z",
@@ -1149,18 +1158,67 @@
       "actor": "Binisa Gautam (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795945721924_lka7",
-      "timestamp": "2026-11-29T09:48:41.924Z",
-      "userId": "usr_cd98a6eb0ac2",
-      "email": "promaxgunu19@gmail.com",
-      "actor": "GUNU DHAKAL (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_a7787c605731",
+      "name": "Sadikshya Thapa",
+      "username": "sadikshya_88",
+      "email": "tsafal393@gmail.com",
+      "canonicalEmail": "tsafal393@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-02T02:04:52.226Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$e6b44664c2d1e369bdbdc00b1df50025$4fc5e959c06e9a4d761c050bc9c66cffa6634a0e4581cf7ee972edfc4378102e9fd0bf485f5a394f3958863b7a20185ffe8c304ec6900c1eea5ca54af700052a",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-02T02:04:52.226Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_d5ac5f5c4cda1ee029978a3e",
+      "lastLoginAt": "2026-12-02T02:04:52.226Z",
+      "lastActiveAt": "2026-12-02T02:04:52.226Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.73.71",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T02:04:52.294Z",
+      "lastModifiedBy": "Sadikshya Thapa (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796177092294_92s8",
+          "timestamp": "2026-12-02T02:04:52.294Z",
+          "actor": "Sadikshya Thapa (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_9fbf360bf4df",
       "name": "Yashasvi Gautam",
@@ -1249,7 +1307,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9b22781bb61350fb6152d158",
       "lastLoginAt": "2026-12-02T01:15:06.298Z",
-      "lastActiveAt": "2026-12-02T02:00:11.927Z",
+      "lastActiveAt": "2026-12-02T02:04:11.870Z",
       "onlineSinceAt": "2026-12-02T01:51:11.935Z",
       "currentView": "Grade XI Mathematics · syllabus",
       "currentDetail": "",
@@ -12429,12 +12487,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5b3b747e69dc3f42b264063a",
       "lastLoginAt": "2026-12-01T14:43:49.185Z",
-      "lastActiveAt": "2026-12-01T15:30:23.726Z",
-      "onlineSinceAt": "2026-12-01T15:30:23.726Z",
+      "lastActiveAt": "2026-12-02T02:04:46.505Z",
+      "onlineSinceAt": "2026-12-02T02:00:42.721Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
-      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 5/5)",
-      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 5/5)",
-      "isActiveTab": false,
+      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 4/5)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 4/5)",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -12443,6 +12501,96 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.73.87",
       "activityLog": [
+        {
+          "at": "2026-12-02T02:04:46.505Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 4/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 4/5)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.87"
+        },
+        {
+          "at": "2026-12-02T02:04:40.814Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 5/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 5/5)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.87"
+        },
+        {
+          "at": "2026-12-02T02:04:40.352Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 4/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 4/5)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.87"
+        },
+        {
+          "at": "2026-12-02T02:04:37.673Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.87"
+        },
+        {
+          "at": "2026-12-02T02:00:52.120Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.87"
+        },
+        {
+          "at": "2026-12-02T02:00:50.052Z",
+          "type": "pdf_view",
+          "view": "Grade XI → Unit 03 Analytic Geometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing Unit 03 Analytic Geometry → 1.1 Straight line (Practice Questions PDF)",
+          "device": "Chrome on Windows",
+          "ip": "27.34.73.87"
+        },
+        {
+          "at": "2026-12-02T02:00:50.051Z",
+          "type": "view",
+          "view": "Grade XI → Unit 03 Analytic Geometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing CLASS-11 PDF",
+          "device": "Chrome on Windows",
+          "ip": "27.34.73.87"
+        },
+        {
+          "at": "2026-12-02T02:00:45.104Z",
+          "type": "view",
+          "view": "Grade XI → Unit 03 Analytic Geometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XI → Unit 03 Analytic Geometry · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.87"
+        },
+        {
+          "at": "2026-12-02T02:00:44.817Z",
+          "type": "view",
+          "view": "Grade XI Mathematics · notes",
+          "detail": "",
+          "section": "Viewing CLASS-11 Lesson",
+          "device": "Chrome on Windows",
+          "ip": "27.34.73.87"
+        },
+        {
+          "at": "2026-12-02T02:00:42.721Z",
+          "type": "heartbeat",
+          "view": "Grade XI Mathematics · notes",
+          "detail": "",
+          "section": "Grade XI Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.87"
+        },
         {
           "at": "2026-12-01T14:50:23.659Z",
           "type": "heartbeat",
@@ -12869,7 +13017,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-02T02:00:07.661Z",
+      "lastActiveAt": "2026-12-02T02:04:07.650Z",
       "onlineSinceAt": "2026-12-02T01:51:07.922Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
