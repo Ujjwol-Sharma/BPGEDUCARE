@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:48:21.708Z",
+  "lastUpdated": "2026-12-02T15:48:46.574Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2515,6 +2515,10 @@
                 {
                   "id": "sub_1796226503604_5",
                   "title": "1.5 Ellipse and Hyperbola"
+                },
+                {
+                  "id": "sub_1796226528345_6",
+                  "title": "Co-ordinates in Space"
                 }
               ],
               "pdfs": [],
@@ -4133,7 +4137,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 444,
+  "revision": 445,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
