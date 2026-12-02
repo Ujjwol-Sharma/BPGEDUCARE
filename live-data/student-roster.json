@@ -1,6 +1,6 @@
 {
-  "revision": 1456,
-  "lastUpdated": "2026-12-02T00:26:32.927Z",
+  "revision": 1457,
+  "lastUpdated": "2026-12-02T00:28:22.251Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -2279,7 +2279,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_987ebb14fa6542cd6dc43f13",
       "lastLoginAt": "2026-12-02T00:24:55.179Z",
-      "lastActiveAt": "2026-12-02T00:26:32.580Z",
+      "lastActiveAt": "2026-12-02T00:28:17.568Z",
       "onlineSinceAt": "2026-12-01T23:52:49.019Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
@@ -2988,20 +2988,47 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9f214a23e4897428030f952d",
       "lastLoginAt": "2026-12-01T13:28:12.485Z",
-      "lastActiveAt": "2026-12-02T00:26:26.605Z",
+      "lastActiveAt": "2026-12-02T00:27:53.522Z",
       "onlineSinceAt": "2026-12-02T00:24:55.078Z",
-      "currentView": "Grade XI Mathematics · live",
+      "currentView": "Grade XI Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Grade XI Mathematics · live",
+      "currentSection": "Viewing CLASS-11 Lesson",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Android",
+      "deviceInfo": "Chrome on Android",
       "ipAddress": "160.250.255.36",
       "activityLog": [
+        {
+          "at": "2026-12-02T00:27:53.522Z",
+          "type": "view",
+          "view": "Grade XI Mathematics · notes",
+          "detail": "",
+          "section": "Viewing CLASS-11 Lesson",
+          "device": "Chrome on Android",
+          "ip": "160.250.255.36"
+        },
+        {
+          "at": "2026-12-02T00:27:51.614Z",
+          "type": "heartbeat",
+          "view": "Grade XI Mathematics · notes",
+          "detail": "",
+          "section": "Grade XI Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "160.250.255.36"
+        },
+        {
+          "at": "2026-12-02T00:27:50.861Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Android",
+          "ip": "160.250.255.36"
+        },
         {
           "at": "2026-12-02T00:26:26.605Z",
           "type": "heartbeat",
@@ -3156,7 +3183,9 @@
           "ip": "160.250.254.58"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1795797749481"
+      ],
       "joinedAt": "2026-12-01",
       "updatedAt": "2026-12-01T15:12:34.253Z",
       "lastModifiedBy": "Admin Console",
@@ -17559,20 +17588,38 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_85eeecd46a218672c9f7c1dd",
       "lastLoginAt": "2026-12-02T00:22:06.955Z",
-      "lastActiveAt": "2026-12-02T00:26:30.079Z",
+      "lastActiveAt": "2026-12-02T00:28:15.319Z",
       "onlineSinceAt": "2026-12-02T00:22:37.915Z",
-      "currentView": "Grade XII Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentView": "PDF Reader · Unit 03 Analytic Geometry",
+      "currentDetail": "1.1 Circle · Concept PDF (Page 6/6)",
+      "currentSection": "Viewing CLASS-12 Lesson",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Android",
+      "deviceInfo": "Chrome on Android",
       "ipAddress": "27.34.72.165",
       "activityLog": [
+        {
+          "at": "2026-12-02T00:28:15.319Z",
+          "type": "view",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Circle · Concept PDF (Page 6/6)",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Chrome on Android",
+          "ip": "27.34.72.165"
+        },
+        {
+          "at": "2026-12-02T00:27:50.508Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Circle · Concept PDF (Page 6/6)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Circle · Concept PDF (Page 6/6)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.165"
+        },
         {
           "at": "2026-12-02T00:26:11.290Z",
           "type": "heartbeat",
@@ -18092,24 +18139,6 @@
           "view": "PDF Reader · Unit 01 Algebra",
           "detail": "1.1 Permutation and Combination · Concept PDF (Page 4/25)",
           "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 4/25)",
-          "device": "Chrome · Android",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-12-02T00:22:44.350Z",
-          "type": "pdf_page",
-          "view": "PDF Reader · Unit 01 Algebra",
-          "detail": "1.1 Permutation and Combination · Concept PDF (Page 5/25)",
-          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 5/25)",
-          "device": "Chrome · Android",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-12-02T00:22:44.304Z",
-          "type": "pdf_page",
-          "view": "PDF Reader · Unit 01 Algebra",
-          "detail": "1.1 Permutation and Combination · Concept PDF (Page 6/25)",
-          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 6/25)",
           "device": "Chrome · Android",
           "ip": "27.34.72.165"
         }
