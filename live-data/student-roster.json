@@ -1,6 +1,6 @@
 {
-  "revision": 1483,
-  "lastUpdated": "2026-12-02T15:19:06.650Z",
+  "revision": 1484,
+  "lastUpdated": "2026-12-02T15:35:21.964Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -10008,7 +10008,9 @@
           "ip": "103.129.134.197"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1796138851755"
+      ],
       "joinedAt": "2026-11-28",
       "updatedAt": "2026-11-28T14:57:26.929Z",
       "lastModifiedBy": "Sushanta Subedi (Email OTP Sign-Up)",
