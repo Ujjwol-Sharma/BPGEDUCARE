@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:21:08.441Z",
+  "lastUpdated": "2026-12-02T15:21:54.865Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2410,6 +2410,10 @@
                 {
                   "id": "sub_1796224870187_1",
                   "title": "1.1 set"
+                },
+                {
+                  "id": "sub_1796224916569_2",
+                  "title": "1.2 logic"
                 }
               ],
               "pdfs": [],
@@ -4037,7 +4041,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 410,
+  "revision": 411,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
