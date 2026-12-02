@@ -1,6 +1,6 @@
 {
-  "revision": 1469,
-  "lastUpdated": "2026-12-02T01:24:35.039Z",
+  "revision": 1470,
+  "lastUpdated": "2026-12-02T01:33:12.233Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -259,6 +259,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796175192233_jthh",
+      "timestamp": "2026-12-02T01:33:12.233Z",
+      "userId": "usr_9fbf360bf4df",
+      "email": "yashasvigtm28@gmail.com",
+      "actor": "Yashasvi Gautam (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796174106366_v0qq",
       "timestamp": "2026-12-02T01:15:06.366Z",
@@ -1149,18 +1158,67 @@
       "actor": "GUNU DHAKAL (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795942095061_i7x2",
-      "timestamp": "2026-11-29T08:48:15.061Z",
-      "userId": "usr_2c93e19bac25",
-      "email": "paudelsujal07@gmail.com",
-      "actor": "Sujal Paudel (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (IOE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_9fbf360bf4df",
+      "name": "Yashasvi Gautam",
+      "username": "yashasvi_404",
+      "email": "yashasvigtm28@gmail.com",
+      "canonicalEmail": "yashasvigtm28@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-02T01:33:12.174Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$75794a22a596b0209ca7cebf8635c41e$a3be201f0923c59e98a18f1f683528f92b74bf5a028ba5ee07c32ba8a2baaaa6c148b16e3dbfdb47d2b52bbf55ed9c98f5115634d1297bca578138f4f1ecccc3",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-02T01:33:12.174Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_852acfcb2411a4da8a574c7c",
+      "lastLoginAt": "2026-12-02T01:33:12.174Z",
+      "lastActiveAt": "2026-12-02T01:33:12.174Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "49.244.47.18",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T01:33:12.233Z",
+      "lastModifiedBy": "Yashasvi Gautam (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796175192233_sfj7",
+          "timestamp": "2026-12-02T01:33:12.233Z",
+          "actor": "Yashasvi Gautam (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_9dc40bfef63f",
       "name": "aayam poudel",
@@ -1191,8 +1249,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9b22781bb61350fb6152d158",
       "lastLoginAt": "2026-12-02T01:15:06.298Z",
-      "lastActiveAt": "2026-12-02T01:24:22.555Z",
-      "onlineSinceAt": "2026-12-02T01:24:22.555Z",
+      "lastActiveAt": "2026-12-02T01:33:02.575Z",
+      "onlineSinceAt": "2026-12-02T01:31:02.547Z",
       "currentView": "Grade XI Mathematics · syllabus",
       "currentDetail": "",
       "currentSection": "Grade XI Mathematics · syllabus",
@@ -8765,11 +8823,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_ae443ea45210701afe10b77c",
       "lastLoginAt": "2026-11-29T02:59:02.283Z",
-      "lastActiveAt": "2026-12-01T12:45:26.629Z",
-      "onlineSinceAt": "2026-12-01T12:45:20.158Z",
-      "currentView": "IOE (Entrance Prep) Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
+      "lastActiveAt": "2026-12-02T01:31:42.496Z",
+      "onlineSinceAt": "2026-12-02T01:31:11.622Z",
+      "currentView": "PDF Reader · Unit 03 Analytic Geometry",
+      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -8777,8 +8835,26 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "49.244.12.155",
+      "ipAddress": "113.199.232.58",
       "activityLog": [
+        {
+          "at": "2026-12-02T01:31:42.496Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "device": "Chrome · Windows",
+          "ip": "113.199.232.58"
+        },
+        {
+          "at": "2026-12-02T01:31:11.622Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "device": "Chrome · Windows",
+          "ip": "113.199.232.58"
+        },
         {
           "at": "2026-12-01T12:45:20.158Z",
           "type": "heartbeat",
