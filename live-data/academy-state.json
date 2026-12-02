@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:33:33.493Z",
+  "lastUpdated": "2026-12-02T15:35:56.898Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2433,7 +2433,12 @@
               "title": "Algebra",
               "hours": "",
               "marks": "10 Marks",
-              "subTopics": [],
+              "subTopics": [
+                {
+                  "id": "sub_1796225758658_1",
+                  "title": "2.1 Matrix and DEterminants"
+                }
+              ],
               "pdfs": [],
               "videos": []
             },
@@ -4070,7 +4075,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 428,
+  "revision": 429,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
