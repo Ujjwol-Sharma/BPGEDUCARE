@@ -1,6 +1,6 @@
 {
-  "revision": 1465,
-  "lastUpdated": "2026-12-02T00:36:35.733Z",
+  "revision": 1466,
+  "lastUpdated": "2026-12-02T00:42:11.182Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -259,6 +259,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796172131182_1d93",
+      "timestamp": "2026-12-02T00:42:11.182Z",
+      "userId": "usr_fc8ee13293ce",
+      "email": "adhikarisanket419@gmail.com",
+      "actor": "Sanket Adhikari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796171795733_4wku",
       "timestamp": "2026-12-02T00:36:35.733Z",
@@ -1149,18 +1158,67 @@
       "actor": "Biswas poudel (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795940306838_lb99",
-      "timestamp": "2026-11-29T08:18:26.838Z",
-      "userId": "usr_63a9a97f73b1",
-      "email": "bishalchhetri0396@gmail.com",
-      "actor": "Bishal chhetri (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_fc8ee13293ce",
+      "name": "Sanket Adhikari",
+      "username": "same",
+      "email": "adhikarisanket419@gmail.com",
+      "canonicalEmail": "adhikarisanket419@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-02T00:42:11.121Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$b1a362080291f42a52c38f6e0da2b3f8$1038538d80b353a5654ae475902022e811fb49579d9965e7aa371464f3e691685d26007f897870006ac56676d385c8c2162a4ba5745f1c4e01f886f0e1c35838",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-02T00:42:11.121Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_aa2821e63ba73fe0c04ecb93",
+      "lastLoginAt": "2026-12-02T00:42:11.121Z",
+      "lastActiveAt": "2026-12-02T00:42:11.121Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "203.9.211.220",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T00:42:11.182Z",
+      "lastModifiedBy": "Sanket Adhikari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796172131182_ao0j",
+          "timestamp": "2026-12-02T00:42:11.182Z",
+          "actor": "Sanket Adhikari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_1527db917c9b",
       "name": "Ganesh Sharma",
@@ -1191,20 +1249,30 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_e5719a89170b77b18e091549",
       "lastLoginAt": "2026-12-02T00:36:35.680Z",
-      "lastActiveAt": "2026-12-02T00:36:35.680Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-02T00:41:12.399Z",
+      "onlineSinceAt": "2026-12-02T00:41:12.399Z",
+      "currentView": "Grade XI Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XI Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Browser on iPhone",
+      "deviceInfo": "Browser · iOS",
       "ipAddress": "49.244.24.48",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-02T00:41:12.399Z",
+          "type": "tab_visibility",
+          "view": "Grade XI Mathematics · notes",
+          "detail": "",
+          "section": "Grade XI Mathematics · notes",
+          "device": "Browser · iOS",
+          "ip": "49.244.24.48"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-02",
       "updatedAt": "2026-12-02T00:36:35.733Z",
