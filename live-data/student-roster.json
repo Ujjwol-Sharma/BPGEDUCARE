@@ -1,6 +1,6 @@
 {
-  "revision": 1464,
-  "lastUpdated": "2026-12-02T00:33:39.305Z",
+  "revision": 1465,
+  "lastUpdated": "2026-12-02T00:36:35.733Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796147099462_wo1s",
@@ -259,6 +259,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796171795733_4wku",
+      "timestamp": "2026-12-02T00:36:35.733Z",
+      "userId": "usr_1527db917c9b",
+      "email": "ganesh970sharma@gmail.com",
+      "actor": "Ganesh Sharma (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796165428708_fyao",
       "timestamp": "2026-12-01T22:50:28.708Z",
@@ -1149,18 +1158,67 @@
       "actor": "Bishal chhetri (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795939955645_y2c5",
-      "timestamp": "2026-11-29T08:12:35.645Z",
-      "userId": "usr_cbfbff9ae680",
-      "email": "garimasharmaa66@gmail.com",
-      "actor": "Garima Sharma (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_1527db917c9b",
+      "name": "Ganesh Sharma",
+      "username": "ganesh_18",
+      "email": "ganesh970sharma@gmail.com",
+      "canonicalEmail": "ganesh970sharma@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-02T00:36:35.680Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$678066f5b088261b790dfc2f0a59d246$b0e682b3b4154d915c75bc796f8ff636118192f6c2a39e2ff3187bbcba4c2087047d8cd8aabb494fb50e979f001df902c3cad03c1957842fdb3d2a72594d1099",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-02T00:36:35.680Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_e5719a89170b77b18e091549",
+      "lastLoginAt": "2026-12-02T00:36:35.680Z",
+      "lastActiveAt": "2026-12-02T00:36:35.680Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Browser on iPhone",
+      "ipAddress": "49.244.24.48",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T00:36:35.733Z",
+      "lastModifiedBy": "Ganesh Sharma (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796171795733_e3h2",
+          "timestamp": "2026-12-02T00:36:35.733Z",
+          "actor": "Ganesh Sharma (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_88ea105c85e4",
       "name": "Alisha",
