@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:37:45.516Z",
+  "lastUpdated": "2026-12-02T15:38:16.095Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2449,6 +2449,10 @@
                 {
                   "id": "sub_1796225851383_4",
                   "title": "1.4 Sequence and Series"
+                },
+                {
+                  "id": "sub_1796225897900_5",
+                  "title": "1.5 Permutation and Combination"
                 }
               ],
               "pdfs": [],
@@ -4087,7 +4091,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 434,
+  "revision": 435,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
