@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:31:06.601Z",
+  "lastUpdated": "2026-12-02T15:31:27.333Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2467,6 +2467,10 @@
                 {
                   "id": "sub_1796225468344_1",
                   "title": "1.1 Limit and Continuity"
+                },
+                {
+                  "id": "sub_1796225489036_2",
+                  "title": "1.1 Derivatives"
                 }
               ],
               "pdfs": [],
@@ -4054,7 +4058,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 422,
+  "revision": 423,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
