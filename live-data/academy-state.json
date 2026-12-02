@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:24:28.746Z",
+  "lastUpdated": "2026-12-02T15:24:46.238Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2097,11 +2097,11 @@
         },
         {
           "code": "IOE-04",
-          "name": "Coordinate Geometry 4.1 Straight lines, pair of lines 4.2 Circles, equations of circle in different forms, tangent and normal 4.3 Conic sections: Parabola, Ellipse and Hyperbola, standard equations and simple properties 4.4 Coordinates in space, Plane and its equation",
+          "name": "Coordinate Geometry",
           "hours": "16 hrs",
           "marks": "6 Marks",
           "focus": "4×1M + 1×2M CBT MCQs (-0.25 Neg. Marking)",
-          "domain": "Coordinate Geometry 4.1 Straight lines, pair of lines 4.2 Circles, equations of circle in different forms, tangent and normal 4.3 Conic sections: Parabola, Ellipse and Hyperbola, standard equations and simple properties 4.4 Coordinates in space, Plane and its equation",
+          "domain": "Coordinate Geometry",
           "weightage": "4×1M + 1×2M CBT MCQs (-0.25 Neg. Marking)"
         },
         {
@@ -2450,7 +2450,7 @@
             {
               "id": "after-12-math-l4",
               "code": "IOE-04",
-              "title": "Coordinate Geometry 4.1 Straight lines, pair of lines 4.2 Circles, equations of circle in different forms, tangent and normal 4.3 Conic sections: Parabola, Ellipse and Hyperbola, standard equations and simple properties 4.4 Coordinates in space, Plane and its equation",
+              "title": "Coordinate Geometry",
               "hours": "16 hrs",
               "marks": "6 Marks",
               "subTopics": [],
@@ -4049,7 +4049,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 416,
+  "revision": 417,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
