@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:14:41.594Z",
+  "lastUpdated": "2026-12-02T15:15:31.683Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2079,11 +2079,11 @@
         },
         {
           "code": "IOE-02",
-          "name": "Coordinate Geometry ( Straight Line, Pair of lines, Circle, Parabola, Ellipse & Hyperbola, Co-ordinate in Space , Plane ))",
+          "name": "Algebra 2.1 Matrices and determinants, types and properties, inverse of a matrix 2.2 Complex numbers and Polynomial equations 2.3 Sequence and series, Permutation and Combination 2.4 Binomial theorem, exponential and logarithmic series",
           "hours": "",
           "marks": "10 Marks",
           "focus": "6×1M + 2×2M CBT MCQs (-0.25 Neg. Marking)",
-          "domain": "Coordinate Geometry ( Straight Line, Pair of lines, Circle, Parabola, Ellipse & Hyperbola, Co-ordinate in Space , Plane ))",
+          "domain": "Algebra 2.1 Matrices and determinants, types and properties, inverse of a matrix 2.2 Complex numbers and Polynomial equations 2.3 Sequence and series, Permutation and Combination 2.4 Binomial theorem, exponential and logarithmic series",
           "weightage": "6×1M + 2×2M CBT MCQs (-0.25 Neg. Marking)"
         },
         {
@@ -2389,7 +2389,7 @@
             {
               "id": "after-12-math-l2",
               "code": "IOE-02",
-              "title": "Coordinate Geometry ( Straight Line, Pair of lines, Circle, Parabola, Ellipse & Hyperbola, Co-ordinate in Space , Plane ))",
+              "title": "Algebra 2.1 Matrices and determinants, types and properties, inverse of a matrix 2.2 Complex numbers and Polynomial equations 2.3 Sequence and series, Permutation and Combination 2.4 Binomial theorem, exponential and logarithmic series",
               "hours": "",
               "marks": "10 Marks",
               "subTopics": [],
@@ -3988,7 +3988,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 403,
+  "revision": 404,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
