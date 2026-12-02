@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:39:20.315Z",
+  "lastUpdated": "2026-12-02T15:40:20.134Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2468,7 +2468,12 @@
               "title": "Trigonometry",
               "hours": "28 hrs",
               "marks": "12 Marks",
-              "subTopics": [],
+              "subTopics": [
+                {
+                  "id": "sub_1796226021953_1",
+                  "title": "1.1 Basic Trigonometry"
+                }
+              ],
               "pdfs": [],
               "videos": []
             },
@@ -4095,7 +4100,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 436,
+  "revision": 437,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
