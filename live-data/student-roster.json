@@ -1,6 +1,6 @@
 {
-  "revision": 1488,
-  "lastUpdated": "2026-12-02T16:31:03.504Z",
+  "revision": 1489,
+  "lastUpdated": "2026-12-02T16:31:04.906Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -1314,7 +1314,8 @@
         }
       ],
       "readNotificationIds": [
-        "notif_1796138851755"
+        "notif_1796138851755",
+        "notif_1795797749481"
       ],
       "joinedAt": "2026-12-02",
       "updatedAt": "2026-12-02T16:29:58.947Z",
