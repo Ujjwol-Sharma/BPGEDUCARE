@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:25:29.764Z",
+  "lastUpdated": "2026-12-02T15:25:49.879Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2124,8 +2124,8 @@
         },
         {
           "code": "Unit 07",
-          "name": "7. Statistics and Probability 7.1 Measures of location and measures of dispersion 7.2 Correlation and regression 7.3 Basic terms of probability, conditional and compound probability, additive and multiplicative rules, Bayes' theorem, binomial distribution",
-          "domain": "7. Statistics and Probability 7.1 Measures of location and measures of dispersion 7.2 Correlation and regression 7.3 Basic terms of probability, conditional and compound probability, additive and multiplicative rules, Bayes' theorem, binomial distribution",
+          "name": "7. Statistics and Probability",
+          "domain": "7. Statistics and Probability",
           "hours": "16 hrs",
           "marks": "10 Marks",
           "focus": "Structured syllabus unit",
@@ -2480,7 +2480,7 @@
             {
               "id": "after-12-mathematics-l1796224820091",
               "code": "Unit 07",
-              "title": "7. Statistics and Probability 7.1 Measures of location and measures of dispersion 7.2 Correlation and regression 7.3 Basic terms of probability, conditional and compound probability, additive and multiplicative rules, Bayes' theorem, binomial distribution",
+              "title": "7. Statistics and Probability",
               "hours": "16 hrs",
               "marks": "10 Marks",
               "subTopics": [],
@@ -4049,7 +4049,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 420,
+  "revision": 421,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
