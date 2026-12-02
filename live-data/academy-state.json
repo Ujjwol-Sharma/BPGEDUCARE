@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:24:46.238Z",
+  "lastUpdated": "2026-12-02T15:24:59.272Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2106,11 +2106,11 @@
         },
         {
           "code": "IOE-05",
-          "name": "Calculus 5.1 Limit and continuity of functions, indeterminate forms, L'Hospital's rule 5.2 Derivatives, rules of derivatives, geometrical & physical meanings, higher order derivatives, Applications of derivative: tangent and normal, rate of change, maxima and minima 5.3 Integration, linear properties, rules of integration, standard integrals, definite integral, Applications of definite integral: area under a curve and area between two curves 5.4 Differential equations: definition, order and degree, differential equation of first order and first degree: variable separable method, homogeneous, linear and exact differential equations, integrating factor",
+          "name": "Calculus",
           "hours": "16 hrs",
           "marks": "6 Marks",
           "focus": "4×1M + 1×2M CBT MCQs (-0.25 Neg. Marking)",
-          "domain": "Calculus 5.1 Limit and continuity of functions, indeterminate forms, L'Hospital's rule 5.2 Derivatives, rules of derivatives, geometrical & physical meanings, higher order derivatives, Applications of derivative: tangent and normal, rate of change, maxima and minima 5.3 Integration, linear properties, rules of integration, standard integrals, definite integral, Applications of definite integral: area under a curve and area between two curves 5.4 Differential equations: definition, order and degree, differential equation of first order and first degree: variable separable method, homogeneous, linear and exact differential equations, integrating factor",
+          "domain": "Calculus",
           "weightage": "4×1M + 1×2M CBT MCQs (-0.25 Neg. Marking)"
         },
         {
@@ -2460,7 +2460,7 @@
             {
               "id": "after-12-math-l5",
               "code": "IOE-05",
-              "title": "Calculus 5.1 Limit and continuity of functions, indeterminate forms, L'Hospital's rule 5.2 Derivatives, rules of derivatives, geometrical & physical meanings, higher order derivatives, Applications of derivative: tangent and normal, rate of change, maxima and minima 5.3 Integration, linear properties, rules of integration, standard integrals, definite integral, Applications of definite integral: area under a curve and area between two curves 5.4 Differential equations: definition, order and degree, differential equation of first order and first degree: variable separable method, homogeneous, linear and exact differential equations, integrating factor",
+              "title": "Calculus",
               "hours": "16 hrs",
               "marks": "6 Marks",
               "subTopics": [],
@@ -4049,7 +4049,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 417,
+  "revision": 418,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
