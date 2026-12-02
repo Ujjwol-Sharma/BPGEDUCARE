@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T15:25:49.879Z",
+  "lastUpdated": "2026-12-02T15:31:06.601Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2463,7 +2463,12 @@
               "title": "Calculus",
               "hours": "16 hrs",
               "marks": "6 Marks",
-              "subTopics": [],
+              "subTopics": [
+                {
+                  "id": "sub_1796225468344_1",
+                  "title": "1.1 Limit and Continuity"
+                }
+              ],
               "pdfs": [],
               "videos": []
             },
@@ -4049,7 +4054,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 421,
+  "revision": 422,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
