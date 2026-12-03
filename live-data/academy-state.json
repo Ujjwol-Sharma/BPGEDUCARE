@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T03:10:03.523Z",
+  "lastUpdated": "2026-12-03T03:11:19.810Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -721,7 +721,27 @@
               "hours": "16 hrs",
               "marks": "10 Marks",
               "subTopics": [],
-              "pdfs": [],
+              "pdfs": [
+                {
+                  "id": "lpdf_1796267476628_0",
+                  "title": "Angle between two lines",
+                  "fileName": "Angle between two lines.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796267476628_0",
+                  "subTopicId": "",
+                  "subTopicTitle": "",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-03",
+                  "storageKey": "pdfs/lpdf_1796267476628_0.pdf",
+                  "fileSizeBytes": 838677,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796267476628_0.jpg"
+                }
+              ],
               "videos": []
             },
             {
@@ -4586,7 +4606,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 493,
+  "revision": 494,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
