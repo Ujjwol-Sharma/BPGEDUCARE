@@ -1,6 +1,6 @@
 {
-  "revision": 1510,
-  "lastUpdated": "2026-12-03T15:47:33.561Z",
+  "revision": 1511,
+  "lastUpdated": "2026-12-03T15:47:41.639Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -12619,8 +12619,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-12-03T15:42:40.228Z",
-      "onlineSinceAt": "2026-12-03T15:38:40.205Z",
+      "lastActiveAt": "2026-12-03T15:47:40.247Z",
+      "onlineSinceAt": "2026-12-03T15:47:40.247Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -14437,7 +14437,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-03T15:47:20.467Z",
+      "lastActiveAt": "2026-12-03T15:47:40.537Z",
       "onlineSinceAt": "2026-12-03T15:47:20.467Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
@@ -18481,20 +18481,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_dca424e27a2c972123855f11",
       "lastLoginAt": "2026-12-03T15:43:28.458Z",
-      "lastActiveAt": "2026-12-03T15:47:16.775Z",
+      "lastActiveAt": "2026-12-03T15:47:37.596Z",
       "onlineSinceAt": "2026-12-03T15:47:16.775Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Viewing CLASS-12 Lesson",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari · iOS",
+      "deviceInfo": "Safari on iPhone",
       "ipAddress": "111.119.35.2",
       "activityLog": [
+        {
+          "at": "2026-12-03T15:47:37.596Z",
+          "type": "view",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Safari on iPhone",
+          "ip": "111.119.35.2"
+        },
         {
           "at": "2026-12-03T15:47:16.775Z",
           "type": "heartbeat",
@@ -18506,7 +18515,8 @@
         }
       ],
       "readNotificationIds": [
-        "notif_1796138851755"
+        "notif_1796138851755",
+        "notif_1795797749481"
       ],
       "joinedAt": "2026-11-26",
       "updatedAt": "2026-11-26T02:50:14.535Z",
