@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:46:30.836Z",
+  "lastUpdated": "2026-12-03T02:46:46.096Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -181,10 +181,12 @@
         },
         {
           "code": "Unit 05",
-          "name": "Geometry (Circle Theorems & Unseen Riders)",
+          "name": "Vectors",
           "hours": "28 hrs",
           "marks": "13 Marks",
-          "focus": "Theoretical Proof + Unseen Rider"
+          "focus": "Theoretical Proof + Unseen Rider",
+          "domain": "Vectors",
+          "weightage": "Theoretical Proof + Unseen Rider"
         },
         {
           "code": "Unit 06",
@@ -512,7 +514,7 @@
             {
               "id": "class-10-math-l5",
               "code": "Unit 05",
-              "title": "Geometry (Circle Theorems & Unseen Riders)",
+              "title": "Vectors",
               "hours": "28 hrs",
               "marks": "13 Marks",
               "subTopics": [],
@@ -4351,7 +4353,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 467,
+  "revision": 468,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
