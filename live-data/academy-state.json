@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T03:03:59.953Z",
+  "lastUpdated": "2026-12-03T03:04:48.568Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -634,7 +634,27 @@
               "hours": "16 hrs",
               "marks": "10 Marks",
               "subTopics": [],
-              "pdfs": [],
+              "pdfs": [
+                {
+                  "id": "lpdf_1796267085379_0",
+                  "title": "Compound Angle  formulae (final)",
+                  "fileName": "Compound Angle  formulae (final).pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796267085379_0",
+                  "subTopicId": "",
+                  "subTopicTitle": "",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-03",
+                  "storageKey": "pdfs/lpdf_1796267085379_0.pdf",
+                  "fileSizeBytes": 693387,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796267085379_0.jpg"
+                }
+              ],
               "videos": []
             },
             {
@@ -4509,7 +4529,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 489,
+  "revision": 490,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
