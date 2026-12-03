@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T03:11:19.810Z",
+  "lastUpdated": "2026-12-03T03:12:36.300Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -740,6 +740,25 @@
                   "fileSizeBytes": 838677,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796267476628_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796267554085_0",
+                  "title": "Conic section (final)",
+                  "fileName": "Conic section (final).pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796267554085_0",
+                  "subTopicId": "",
+                  "subTopicTitle": "",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-03",
+                  "storageKey": "pdfs/lpdf_1796267554085_0.pdf",
+                  "fileSizeBytes": 750903,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796267554085_0.jpg"
                 }
               ],
               "videos": []
@@ -4606,7 +4625,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 494,
+  "revision": 495,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
