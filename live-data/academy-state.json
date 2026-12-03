@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:58:01.305Z",
+  "lastUpdated": "2026-12-03T02:58:20.984Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -199,8 +199,8 @@
         },
         {
           "code": "Unit 07",
-          "name": "Coordinate Geometry",
-          "domain": "Coordinate Geometry",
+          "name": "Trigonometry",
+          "domain": "Trigonometry",
           "hours": "16 hrs",
           "marks": "10 Marks",
           "focus": "Structured syllabus unit",
@@ -581,7 +581,7 @@
             {
               "id": "class-10-mathematics-l1796266549193",
               "code": "Unit 07",
-              "title": "Coordinate Geometry",
+              "title": "Trigonometry",
               "hours": "16 hrs",
               "marks": "10 Marks",
               "subTopics": [],
@@ -4450,7 +4450,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 482,
+  "revision": 483,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
