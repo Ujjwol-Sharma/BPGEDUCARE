@@ -1,6 +1,6 @@
 {
-  "revision": 1497,
-  "lastUpdated": "2026-12-03T12:08:55.059Z",
+  "revision": 1498,
+  "lastUpdated": "2026-12-03T12:09:12.561Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -14986,11 +14986,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_3295e95294f10db433889dbc",
       "lastLoginAt": "2026-12-03T12:08:55.058Z",
-      "lastActiveAt": "2026-12-03T12:08:55.058Z",
-      "onlineSinceAt": "",
+      "lastActiveAt": "2026-12-03T12:09:11.225Z",
+      "onlineSinceAt": "2026-12-03T12:09:11.225Z",
       "currentView": "",
       "currentDetail": "",
-      "currentSection": "Grade XI Mathematics · live",
+      "currentSection": "Viewing CLASS-11 Lesson",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -15000,6 +15000,15 @@
       "deviceInfo": "Chrome on Android",
       "ipAddress": "150.107.107.50",
       "activityLog": [
+        {
+          "at": "2026-12-03T12:09:11.225Z",
+          "type": "view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing CLASS-11 Lesson",
+          "device": "Chrome on Android",
+          "ip": "150.107.107.50"
+        },
         {
           "at": "2026-11-29T07:31:00.374Z",
           "section": "Grade XI Mathematics · live",
@@ -15020,7 +15029,8 @@
         }
       ],
       "readNotificationIds": [
-        "notif_1795630727465"
+        "notif_1795630727465",
+        "notif_1795797749481"
       ],
       "joinedAt": "2026-11-26",
       "updatedAt": "2026-12-03T12:08:55.058Z",
