@@ -1,6 +1,6 @@
 {
-  "revision": 1498,
-  "lastUpdated": "2026-12-03T12:09:12.561Z",
+  "revision": 1499,
+  "lastUpdated": "2026-12-03T12:56:06.159Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -13907,8 +13907,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-03T12:08:02.735Z",
-      "onlineSinceAt": "2026-12-03T11:29:23.302Z",
+      "lastActiveAt": "2026-12-03T12:52:02.702Z",
+      "onlineSinceAt": "2026-12-03T12:10:02.769Z",
       "currentView": "Grade XII Mathematics · syllabus",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · syllabus",
@@ -14984,13 +14984,13 @@
       "termsAcceptedAt": "2026-11-29T07:30:30.071Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_3295e95294f10db433889dbc",
-      "lastLoginAt": "2026-12-03T12:08:55.058Z",
-      "lastActiveAt": "2026-12-03T12:09:11.225Z",
+      "activeSessionId": "sid_628b13da7a3ebe44ed42fd3a",
+      "lastLoginAt": "2026-12-03T12:56:06.159Z",
+      "lastActiveAt": "2026-12-03T12:56:06.159Z",
       "onlineSinceAt": "2026-12-03T12:09:11.225Z",
-      "currentView": "",
+      "currentView": "Grade XI Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Viewing CLASS-11 Lesson",
+      "currentSection": "Signed in (Class 11)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -15000,6 +15000,51 @@
       "deviceInfo": "Chrome on Android",
       "ipAddress": "150.107.107.50",
       "activityLog": [
+        {
+          "at": "2026-12-03T12:09:38.828Z",
+          "type": "heartbeat",
+          "view": "Grade XI Mathematics · notes",
+          "detail": "",
+          "section": "Grade XI Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "150.107.107.50"
+        },
+        {
+          "at": "2026-12-03T12:09:30.948Z",
+          "type": "view",
+          "view": "Viewing Others · Question Bank",
+          "detail": "",
+          "section": "Viewing Others · Question Bank",
+          "device": "Chrome · Android",
+          "ip": "150.107.107.50"
+        },
+        {
+          "at": "2026-12-03T12:09:28.505Z",
+          "type": "view",
+          "view": "Viewing Others · Posts (all)",
+          "detail": "",
+          "section": "Viewing Others · Posts (all)",
+          "device": "Chrome · Android",
+          "ip": "150.107.107.50"
+        },
+        {
+          "at": "2026-12-03T12:09:20.356Z",
+          "type": "view",
+          "view": "Viewing Others · Olympiad Questions",
+          "detail": "",
+          "section": "Viewing Others · Olympiad Questions",
+          "device": "Chrome · Android",
+          "ip": "150.107.107.50"
+        },
+        {
+          "at": "2026-12-03T12:09:14.611Z",
+          "type": "heartbeat",
+          "view": "Grade XI Mathematics · notes",
+          "detail": "",
+          "section": "Grade XI Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "150.107.107.50"
+        },
         {
           "at": "2026-12-03T12:09:11.225Z",
           "type": "view",
