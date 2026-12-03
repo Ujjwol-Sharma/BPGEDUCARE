@@ -1,6 +1,6 @@
 {
-  "revision": 1493,
-  "lastUpdated": "2026-12-03T01:58:28.972Z",
+  "revision": 1494,
+  "lastUpdated": "2026-12-03T04:59:26.336Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -276,6 +276,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796273966335_gz0h",
+      "timestamp": "2026-12-03T04:59:26.335Z",
+      "userId": "usr_3c48c539020f",
+      "email": "preritbhattarai90@gmail.com",
+      "actor": "Pratap Singh Rathod (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796263108972_st79",
       "timestamp": "2026-12-03T01:58:28.972Z",
@@ -1166,18 +1175,67 @@
       "actor": "Kriti gautam (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795964858523_vphw",
-      "timestamp": "2026-11-29T15:07:38.523Z",
-      "userId": "usr_db24e89da5fa",
-      "email": "pragyarijal52@gmail.com",
-      "actor": "pragya (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_3c48c539020f",
+      "name": "Pratap Singh Rathod",
+      "username": "prerit.b",
+      "email": "preritbhattarai90@gmail.com",
+      "canonicalEmail": "preritbhattarai90@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-03T04:59:26.276Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$d53c2f682721fff70b1a9b5115a533b5$c66216e83681a523bb5ac5fd0b221c8cf2a775179efcf9152a37174a4587d0843783b1a8c7b0ac7be6a5dbf2b43e6a0e2b5d10025c0f0184c551778f260d89cd",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-03T04:59:26.276Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_268dd31b66047dc998095138",
+      "lastLoginAt": "2026-12-03T04:59:26.276Z",
+      "lastActiveAt": "2026-12-03T04:59:26.276Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "150.107.107.22",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-03",
+      "updatedAt": "2026-12-03T04:59:26.335Z",
+      "lastModifiedBy": "Pratap Singh Rathod (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796273966335_q3ze",
+          "timestamp": "2026-12-03T04:59:26.335Z",
+          "actor": "Pratap Singh Rathod (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_66a9e6792fb8",
       "name": "Dikshyaa Pokhrel",
