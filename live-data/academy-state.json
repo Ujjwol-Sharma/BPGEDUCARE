@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T00:22:40.087Z",
+  "lastUpdated": "2026-12-03T00:23:15.399Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2478,6 +2478,25 @@
                   "fileSizeBytes": 1024594,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796257357985_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796257393173_0",
+                  "title": "Binomial expansion",
+                  "fileName": "Binomial expansion.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796257393173_0",
+                  "subTopicId": "sub_1796225961874_6",
+                  "subTopicTitle": "1.6 Binomial Expansion, Exponential Series and Logarithmic Series",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "diamond",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-03",
+                  "storageKey": "pdfs/lpdf_1796257393173_0.pdf",
+                  "fileSizeBytes": 958050,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796257393173_0.jpg"
                 }
               ],
               "videos": []
@@ -4300,7 +4319,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 460,
+  "revision": 461,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
