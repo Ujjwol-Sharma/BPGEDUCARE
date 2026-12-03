@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:46:11.671Z",
+  "lastUpdated": "2026-12-03T02:46:30.836Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -172,10 +172,12 @@
         },
         {
           "code": "Unit 04",
-          "name": "Algebra (Indices, Expressions & Quadratics)",
+          "name": "Trigonometry",
           "hours": "30 hrs",
           "marks": "15 Marks",
-          "focus": "Simplification + Word Problem"
+          "focus": "Simplification + Word Problem",
+          "domain": "Trigonometry",
+          "weightage": "Simplification + Word Problem"
         },
         {
           "code": "Unit 05",
@@ -500,7 +502,7 @@
             {
               "id": "class-10-math-l4",
               "code": "Unit 04",
-              "title": "Algebra (Indices, Expressions & Quadratics)",
+              "title": "Trigonometry",
               "hours": "30 hrs",
               "marks": "15 Marks",
               "subTopics": [],
@@ -4349,7 +4351,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 466,
+  "revision": 467,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
