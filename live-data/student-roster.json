@@ -1,6 +1,6 @@
 {
-  "revision": 1503,
-  "lastUpdated": "2026-12-03T15:02:56.678Z",
+  "revision": 1504,
+  "lastUpdated": "2026-12-03T15:06:41.696Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796310401695_lnau",
+      "timestamp": "2026-12-03T15:06:41.695Z",
+      "userId": "usr_e5880fde6d95",
+      "email": "ishantpaudel0@gmail.com",
+      "actor": "Equal Paudel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1796310176677_hnrn",
       "timestamp": "2026-12-03T15:02:56.677Z",
@@ -1183,18 +1192,67 @@
       "actor": "Gagan Subedi (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795965999794_o3l8",
-      "timestamp": "2026-11-29T15:26:39.794Z",
-      "userId": "usr_8166013926ed",
-      "email": "suprimpariyar426@gmail.com",
-      "actor": "Suprim Pariyar (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_e5880fde6d95",
+      "name": "Equal Paudel",
+      "username": "icyy",
+      "email": "ishantpaudel0@gmail.com",
+      "canonicalEmail": "ishantpaudel0@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-03T15:06:41.635Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$b2f6ad95de415d2979baccb15bb7aec8$9a3e84e35331598bf02bcc7a4a5b1e8dba17f4c9e5dd1ca2718588b8dafc712dab06a0e831f8da40d212f3e16a6172033a1e34bd3683724c458a4089aaa27f18",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-03T15:06:41.635Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_434927e5a46e14f8f7e4786d",
+      "lastLoginAt": "2026-12-03T15:06:41.635Z",
+      "lastActiveAt": "2026-12-03T15:06:41.635Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.73.9",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-03",
+      "updatedAt": "2026-12-03T15:06:41.695Z",
+      "lastModifiedBy": "Equal Paudel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796310401695_82ou",
+          "timestamp": "2026-12-03T15:06:41.695Z",
+          "actor": "Equal Paudel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_7b91cc834ca2",
       "name": "Saurav Thapa",
@@ -12344,12 +12402,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-12-03T15:02:25.979Z",
+      "lastActiveAt": "2026-12-03T15:03:51.341Z",
       "onlineSinceAt": "2026-12-03T15:02:17.440Z",
-      "currentView": "PDF Reader · Unit 01 Function",
-      "currentDetail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
-      "currentSection": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
-      "isActiveTab": true,
+      "currentView": "Grade XII Mathematics · live",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · live",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -12358,6 +12416,24 @@
       "deviceInfo": "Chrome · macOS",
       "ipAddress": "27.34.73.85",
       "activityLog": [
+        {
+          "at": "2026-12-03T15:03:37.679Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · macOS",
+          "ip": "27.34.73.85"
+        },
+        {
+          "at": "2026-12-03T15:03:34.060Z",
+          "type": "view",
+          "view": "Grade XII → Unit 07 Statistics and Probability",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 07 Statistics and Probability · Sub-Topics & PDFs",
+          "device": "Chrome · macOS",
+          "ip": "27.34.73.85"
+        },
         {
           "at": "2026-12-03T15:02:25.979Z",
           "type": "pdf_page",
@@ -14144,8 +14220,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-03T14:58:01.508Z",
-      "onlineSinceAt": "2026-12-03T14:42:14.708Z",
+      "lastActiveAt": "2026-12-03T15:06:01.609Z",
+      "onlineSinceAt": "2026-12-03T15:04:01.849Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
