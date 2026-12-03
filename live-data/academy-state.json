@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:53:56.759Z",
+  "lastUpdated": "2026-12-03T02:54:26.441Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -172,11 +172,11 @@
         },
         {
           "code": "Unit 04",
-          "name": "Trigonometry",
+          "name": "Surd",
           "hours": "30 hrs",
           "marks": "15 Marks",
           "focus": "Simplification + Word Problem",
-          "domain": "Trigonometry",
+          "domain": "Surd",
           "weightage": "Simplification + Word Problem"
         },
         {
@@ -506,7 +506,7 @@
             {
               "id": "class-10-math-l4",
               "code": "Unit 04",
-              "title": "Trigonometry",
+              "title": "Surd",
               "hours": "30 hrs",
               "marks": "15 Marks",
               "subTopics": [],
@@ -4355,7 +4355,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 472,
+  "revision": 473,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
