@@ -1,6 +1,6 @@
 {
-  "revision": 1496,
-  "lastUpdated": "2026-12-03T06:11:11.975Z",
+  "revision": 1497,
+  "lastUpdated": "2026-12-03T12:08:55.059Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -13907,11 +13907,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-03T01:58:04.632Z",
-      "onlineSinceAt": "2026-12-03T01:47:44.257Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-03T12:08:02.735Z",
+      "onlineSinceAt": "2026-12-03T11:29:23.302Z",
+      "currentView": "Grade XII Mathematics · syllabus",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Grade XII Mathematics · syllabus",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -13921,6 +13921,42 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.177",
       "activityLog": [
+        {
+          "at": "2026-12-03T11:32:41.748Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T11:32:26.144Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T11:32:23.508Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T11:32:15.856Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
         {
           "at": "2026-12-03T01:47:44.257Z",
           "type": "heartbeat",
@@ -14940,17 +14976,17 @@
       "googleLinked": true,
       "googleSub": "gsub_131d502f669bf388",
       "avatarUrl": "",
-      "hasPassword": false,
-      "passkey": "scrypt$7ae0f5f4c6733acb912100c249ced08d$06b6d9d2389a39a5a3e604bd3acfcb956a07be369ca36f131600a9369a81df9622c8b8b6147bbdcaa81d80698915b479f05015103c71c8e6f86645fd122c6fdf",
+      "hasPassword": true,
+      "passkey": "scrypt$16a993be6c65689b998ee8710fbd402f$66447561bd01b342e58910029c6bb28fe31e4535fd779a114a2a9333af3016e7cf4a984f7cbd0fd515c1f0f06fae957cf6fa2dc93353041702a07a733d201d71",
       "otpVerified": true,
       "termsAccepted": true,
       "termsVersion": "2026-11-27",
       "termsAcceptedAt": "2026-11-29T07:30:30.071Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_7bac4484fb256365ecce8877",
-      "lastLoginAt": "2026-11-29T07:30:30.071Z",
-      "lastActiveAt": "2026-11-29T07:31:00.374Z",
+      "activeSessionId": "sid_3295e95294f10db433889dbc",
+      "lastLoginAt": "2026-12-03T12:08:55.058Z",
+      "lastActiveAt": "2026-12-03T12:08:55.058Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
@@ -14962,7 +14998,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome on Android",
-      "ipAddress": "120.89.104.237",
+      "ipAddress": "150.107.107.50",
       "activityLog": [
         {
           "at": "2026-11-29T07:31:00.374Z",
@@ -14987,9 +15023,16 @@
         "notif_1795630727465"
       ],
       "joinedAt": "2026-11-26",
-      "updatedAt": "2026-11-27T02:13:37.901Z",
-      "lastModifiedBy": "Shubham (Google Sign-In)",
+      "updatedAt": "2026-12-03T12:08:55.058Z",
+      "lastModifiedBy": "Shubham (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1796299735058_ikzv",
+          "timestamp": "2026-12-03T12:08:55.058Z",
+          "actor": "Shubham (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1795745617901_mfyt",
           "timestamp": "2026-11-27T02:13:37.901Z",
