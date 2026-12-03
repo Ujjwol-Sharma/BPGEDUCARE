@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:59:26.736Z",
+  "lastUpdated": "2026-12-03T02:59:58.397Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -237,6 +237,15 @@
           "code": "Unit 11",
           "name": "Statistics",
           "domain": "Statistics",
+          "hours": "16 hrs",
+          "marks": "10 Marks",
+          "focus": "Structured syllabus unit",
+          "weightage": "Structured syllabus unit"
+        },
+        {
+          "code": "Unit 12",
+          "name": "Continuity",
+          "domain": "Continuity",
           "hours": "16 hrs",
           "marks": "10 Marks",
           "focus": "Structured syllabus unit",
@@ -622,6 +631,16 @@
               "id": "class-10-mathematics-l1796266651465",
               "code": "Unit 10",
               "title": "Vector",
+              "hours": "16 hrs",
+              "marks": "10 Marks",
+              "subTopics": [],
+              "pdfs": [],
+              "videos": []
+            },
+            {
+              "id": "class-10-mathematics-l1796266797414",
+              "code": "Unit 12",
+              "title": "Continuity",
               "hours": "16 hrs",
               "marks": "10 Marks",
               "subTopics": [],
@@ -4450,7 +4469,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 486,
+  "revision": 487,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
