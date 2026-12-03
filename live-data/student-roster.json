@@ -1,6 +1,6 @@
 {
-  "revision": 1494,
-  "lastUpdated": "2026-12-03T04:59:26.336Z",
+  "revision": 1495,
+  "lastUpdated": "2026-12-03T05:00:18.847Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -1222,7 +1222,9 @@
       "deviceInfo": "Chrome on Android",
       "ipAddress": "150.107.107.22",
       "activityLog": [],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1795797749481"
+      ],
       "joinedAt": "2026-12-03",
       "updatedAt": "2026-12-03T04:59:26.335Z",
       "lastModifiedBy": "Pratap Singh Rathod (Email OTP Sign-Up)",
