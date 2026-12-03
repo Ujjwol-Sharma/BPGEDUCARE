@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:57:32.443Z",
+  "lastUpdated": "2026-12-03T02:58:01.305Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -190,11 +190,11 @@
         },
         {
           "code": "Unit 06",
-          "name": "Trigonometry",
+          "name": "Matrix and Determinant",
           "hours": "26 hrs",
           "marks": "15 Marks",
           "focus": "Elevation/Depression + Median/Ogive",
-          "domain": "Trigonometry",
+          "domain": "Matrix and Determinant",
           "weightage": "Elevation/Depression + Median/Ogive"
         },
         {
@@ -571,7 +571,7 @@
             {
               "id": "class-10-math-l6",
               "code": "Unit 06",
-              "title": "Trigonometry",
+              "title": "Matrix and Determinant",
               "hours": "26 hrs",
               "marks": "15 Marks",
               "subTopics": [],
@@ -4450,7 +4450,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 481,
+  "revision": 482,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
