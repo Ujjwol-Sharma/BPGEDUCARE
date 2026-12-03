@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T03:15:12.240Z",
+  "lastUpdated": "2026-12-03T03:16:27.265Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -808,6 +808,25 @@
                   "fileSizeBytes": 761103,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796267709754_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796267784738_0",
+                  "title": "Combination of Transformation1",
+                  "fileName": "Combination of Transformation1.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796267784738_0",
+                  "subTopicId": "",
+                  "subTopicTitle": "",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-03",
+                  "storageKey": "pdfs/lpdf_1796267784738_0.pdf",
+                  "fileSizeBytes": 943536,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796267784738_0.jpg"
                 }
               ],
               "videos": []
@@ -4664,7 +4683,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 497,
+  "revision": 498,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
