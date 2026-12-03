@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:56:41.463Z",
+  "lastUpdated": "2026-12-03T02:57:22.304Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -181,11 +181,11 @@
         },
         {
           "code": "Unit 05",
-          "name": "Matrix and Determinant",
+          "name": "Quadratic Function",
           "hours": "28 hrs",
           "marks": "13 Marks",
           "focus": "Theoretical Proof + Unseen Rider",
-          "domain": "Matrix and Determinant",
+          "domain": "Quadratic Function",
           "weightage": "Theoretical Proof + Unseen Rider"
         },
         {
@@ -552,7 +552,7 @@
             {
               "id": "class-10-math-l5",
               "code": "Unit 05",
-              "title": "Matrix and Determinant",
+              "title": "Quadratic Function",
               "hours": "28 hrs",
               "marks": "13 Marks",
               "subTopics": [],
@@ -4431,7 +4431,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 479,
+  "revision": 480,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
