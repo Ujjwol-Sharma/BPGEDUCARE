@@ -1,6 +1,6 @@
 {
-  "revision": 1502,
-  "lastUpdated": "2026-12-03T15:02:37.379Z",
+  "revision": 1503,
+  "lastUpdated": "2026-12-03T15:02:56.678Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -13,10 +13,11 @@
       "requestedClassKey": "class-12",
       "requestedGrade": "Class 12",
       "reason": "",
-      "status": "pending",
+      "status": "approved",
       "adminNote": "",
       "submittedAt": "2026-12-03T15:02:37.378Z",
-      "reviewedAt": ""
+      "reviewedAt": "2026-12-03T15:02:56.677Z",
+      "reviewedBy": "Admin Console"
     },
     {
       "id": "csr_1796217149158_nbmq",
@@ -292,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796310176677_hnrn",
+      "timestamp": "2026-12-03T15:02:56.677Z",
+      "userId": "usr_974c713f29dd",
+      "email": "intumintuchintu76@gmail.com",
+      "actor": "Admin Console",
+      "action": "CLASS_SWITCH_APPROVED",
+      "details": "UJJWOL SHARMA: switch approved Class 10 -> Class 12"
+    },
     {
       "id": "raud_1796310157378_ra39",
       "timestamp": "2026-12-03T15:02:37.378Z",
@@ -1180,15 +1190,6 @@
       "userId": "usr_8166013926ed",
       "email": "suprimpariyar426@gmail.com",
       "actor": "Suprim Pariyar (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795965414078_twzg",
-      "timestamp": "2026-11-29T15:16:54.078Z",
-      "userId": "usr_34b4cd03314e",
-      "email": "adhikarichandra88@gmail.com",
-      "actor": "Sachin Adhikari (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
     }
@@ -12319,8 +12320,8 @@
       "username": "ujjwol",
       "email": "intumintuchintu76@gmail.com",
       "canonicalEmail": "intumintuchintu76@gmail.com",
-      "grade": "Class 10",
-      "classKey": "class-10",
+      "grade": "Class 12",
+      "classKey": "class-12",
       "plan": "diamond",
       "planExpiresAt": "",
       "planExplicitlySet": true,
@@ -12817,9 +12818,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-12-03T15:02:37.378Z",
-      "lastModifiedBy": "UJJWOL SHARMA (Student)",
+      "updatedAt": "2026-12-03T15:02:56.677Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1796310176677_31xg",
+          "timestamp": "2026-12-03T15:02:56.677Z",
+          "actor": "Admin Console",
+          "action": "CLASS_SWITCH_APPROVED",
+          "details": "Approved class switch from Class 10 to Class 12"
+        },
         {
           "id": "aud_1796310157378_8dps",
           "timestamp": "2026-12-03T15:02:37.378Z",
