@@ -1,6 +1,6 @@
 {
-  "revision": 1491,
-  "lastUpdated": "2026-12-02T23:58:32.463Z",
+  "revision": 1492,
+  "lastUpdated": "2026-12-03T00:21:13.829Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -276,6 +276,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796257273829_iail",
+      "timestamp": "2026-12-03T00:21:13.829Z",
+      "userId": "usr_21bdd6be31f7",
+      "email": "rhythmkrk0987@gmail.com",
+      "actor": "Admin Console (Provider Status Check)",
+      "action": "PAYMENT_FAILED",
+      "details": "Rhythm Karki: payment BPG-2026-00101 marked FAILED"
+    },
     {
       "id": "raud_1796255883959_yykh",
       "timestamp": "2026-12-02T23:58:03.959Z",
@@ -1166,15 +1175,6 @@
       "actor": "Basanta Chapagain (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795963354362_rd7o",
-      "timestamp": "2026-11-29T14:42:34.362Z",
-      "userId": "usr_7e97c69cda43",
-      "email": "tiwaribinu2020@gmail.com",
-      "actor": "Bisheshta Tiwari (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
@@ -1208,12 +1208,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_e8cb77ff827b009c0fd06bdb",
       "lastLoginAt": "2026-12-02T23:58:03.895Z",
-      "lastActiveAt": "2026-12-02T23:58:27.369Z",
+      "lastActiveAt": "2026-12-03T00:00:23.303Z",
       "onlineSinceAt": "2026-12-02T23:58:19.418Z",
       "currentView": "Grade XI Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XI Mathematics · live",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -1222,6 +1222,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "113.199.235.114",
       "activityLog": [
+        {
+          "at": "2026-12-03T00:00:23.303Z",
+          "type": "tab_visibility",
+          "view": "Grade XI Mathematics · live",
+          "detail": "",
+          "section": "Grade XI Mathematics · live",
+          "device": "Chrome · Android",
+          "ip": "113.199.235.114"
+        },
         {
           "at": "2026-12-02T23:58:27.369Z",
           "type": "heartbeat",
@@ -4834,7 +4843,7 @@
       "planExplicitlySet": false,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "none",
+      "paymentStatus": "failed",
       "emailVerified": true,
       "verifiedAt": "2026-11-30T01:51:20.012Z",
       "verificationMethod": "email_otp",
@@ -4904,9 +4913,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-30",
-      "updatedAt": "2026-12-01T17:10:26.782Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-12-03T00:21:13.829Z",
+      "lastModifiedBy": "Admin Console (Provider Status Check)",
       "auditLog": [
+        {
+          "id": "aud_1796257273829_ua2k",
+          "timestamp": "2026-12-03T00:21:13.829Z",
+          "actor": "Admin Console (Provider Status Check)",
+          "action": "PAYMENT_FAILED",
+          "details": "Order BPG-2026-00101 marked FAILED (Provider returned NOT_FOUND (NPR 2999).)"
+        },
         {
           "id": "aud_1796145026782_lv3g",
           "timestamp": "2026-12-01T17:10:26.782Z",
