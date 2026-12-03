@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:45:28.428Z",
+  "lastUpdated": "2026-12-03T02:45:51.099Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -154,10 +154,12 @@
         },
         {
           "code": "Unit 02",
-          "name": "Arithmetic (Compound Interest & Money Exchange)",
+          "name": "Limit and Continuity",
           "hours": "24 hrs",
           "marks": "13 Marks",
-          "focus": "3 Structured Problems"
+          "focus": "3 Structured Problems",
+          "domain": "Limit and Continuity",
+          "weightage": "3 Structured Problems"
         },
         {
           "code": "Unit 03",
@@ -476,7 +478,7 @@
             {
               "id": "class-10-math-l2",
               "code": "Unit 02",
-              "title": "Arithmetic (Compound Interest & Money Exchange)",
+              "title": "Limit and Continuity",
               "hours": "24 hrs",
               "marks": "13 Marks",
               "subTopics": [],
@@ -4345,7 +4347,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 464,
+  "revision": 465,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
