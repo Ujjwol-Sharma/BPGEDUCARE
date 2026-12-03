@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T03:12:36.300Z",
+  "lastUpdated": "2026-12-03T03:14:37.308Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -759,6 +759,25 @@
                   "fileSizeBytes": 750903,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796267554085_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796267674555_0",
+                  "title": "Circle-2082",
+                  "fileName": "Circle-2082.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796267674555_0",
+                  "subTopicId": "",
+                  "subTopicTitle": "",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-03",
+                  "storageKey": "pdfs/lpdf_1796267674555_0.pdf",
+                  "fileSizeBytes": 1118354,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796267674555_0.jpg"
                 }
               ],
               "videos": []
@@ -4625,7 +4644,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 495,
+  "revision": 496,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
