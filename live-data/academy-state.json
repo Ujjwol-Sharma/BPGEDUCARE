@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:54:51.918Z",
+  "lastUpdated": "2026-12-03T02:55:13.631Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -190,11 +190,11 @@
         },
         {
           "code": "Unit 06",
-          "name": "Statistics",
+          "name": "Trigonometry",
           "hours": "26 hrs",
           "marks": "15 Marks",
           "focus": "Elevation/Depression + Median/Ogive",
-          "domain": "Statistics",
+          "domain": "Trigonometry",
           "weightage": "Elevation/Depression + Median/Ogive"
         }
       ],
@@ -526,7 +526,7 @@
             {
               "id": "class-10-math-l6",
               "code": "Unit 06",
-              "title": "Statistics",
+              "title": "Trigonometry",
               "hours": "26 hrs",
               "marks": "15 Marks",
               "subTopics": [],
@@ -4355,7 +4355,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 474,
+  "revision": 475,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
