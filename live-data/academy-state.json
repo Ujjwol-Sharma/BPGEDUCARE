@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:44:53.076Z",
+  "lastUpdated": "2026-12-03T02:45:28.428Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -145,10 +145,12 @@
       "syllabusRows": [
         {
           "code": "Unit 01",
-          "name": "Sets, Venn Diagrams & Cardinality Applications",
+          "name": "Algebra",
           "hours": "12 hrs",
           "marks": "6 Marks",
-          "focus": "1 Full Set Problem (4M + 2M)"
+          "focus": "1 Full Set Problem (4M + 2M)",
+          "domain": "Algebra",
+          "weightage": "1 Full Set Problem (4M + 2M)"
         },
         {
           "code": "Unit 02",
@@ -464,7 +466,7 @@
             {
               "id": "class-10-math-l1",
               "code": "Unit 01",
-              "title": "Sets, Venn Diagrams & Cardinality Applications",
+              "title": "Algebra",
               "hours": "12 hrs",
               "marks": "6 Marks",
               "subTopics": [],
@@ -4343,7 +4345,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 463,
+  "revision": 464,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
