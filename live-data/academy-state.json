@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:53:12.605Z",
+  "lastUpdated": "2026-12-03T02:53:31.372Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -154,11 +154,11 @@
         },
         {
           "code": "Unit 02",
-          "name": "Limit and Continuity",
+          "name": "polynomials",
           "hours": "24 hrs",
           "marks": "13 Marks",
           "focus": "3 Structured Problems",
-          "domain": "Limit and Continuity",
+          "domain": "polynomials",
           "weightage": "3 Structured Problems"
         },
         {
@@ -486,7 +486,7 @@
             {
               "id": "class-10-math-l2",
               "code": "Unit 02",
-              "title": "Limit and Continuity",
+              "title": "polynomials",
               "hours": "24 hrs",
               "marks": "13 Marks",
               "subTopics": [],
@@ -4355,7 +4355,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 470,
+  "revision": 471,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
