@@ -1,6 +1,6 @@
 {
-  "revision": 1499,
-  "lastUpdated": "2026-12-03T12:56:06.159Z",
+  "revision": 1500,
+  "lastUpdated": "2026-12-03T13:18:52.852Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -276,6 +276,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796303932851_iklk",
+      "timestamp": "2026-12-03T13:18:52.851Z",
+      "userId": "usr_47aa1ddc039e",
+      "email": "anjalgiri311@gmail.com",
+      "actor": "Anjal Giri (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796278271975_hnb3",
       "timestamp": "2026-12-03T06:11:11.975Z",
@@ -1166,18 +1175,67 @@
       "actor": "Swastika Sapkota (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795964924403_xzrz",
-      "timestamp": "2026-11-29T15:08:44.403Z",
-      "userId": "usr_8b53205a2ff4",
-      "email": "snehajaisii0220@gmail.com",
-      "actor": "Sneha Jaisi (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_47aa1ddc039e",
+      "name": "Anjal Giri",
+      "username": "anjal",
+      "email": "anjalgiri311@gmail.com",
+      "canonicalEmail": "anjalgiri311@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-03T13:18:52.786Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$058010d09ad281fd73c677d3fcd0a201$e9c897068e3d90e5c588584f59238bc3cd7a334f5c6ccc1d7b0286008ddcc16e8fb959d9523d8da3893769cb2f1f573c2338eba9e580bec8511a635bbdfec212",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-03T13:18:52.786Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_b8439e1b993c20b93f9a2ad8",
+      "lastLoginAt": "2026-12-03T13:18:52.786Z",
+      "lastActiveAt": "2026-12-03T13:18:52.786Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.72.164",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-03",
+      "updatedAt": "2026-12-03T13:18:52.851Z",
+      "lastModifiedBy": "Anjal Giri (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796303932851_oh6c",
+          "timestamp": "2026-12-03T13:18:52.851Z",
+          "actor": "Anjal Giri (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_ad7ffae74de0",
       "name": "Pawan Pokhrel",
