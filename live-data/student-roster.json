@@ -1,6 +1,6 @@
 {
-  "revision": 1508,
-  "lastUpdated": "2026-12-03T15:43:28.458Z",
+  "revision": 1509,
+  "lastUpdated": "2026-12-03T15:47:24.409Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -14437,11 +14437,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-03T15:43:01.709Z",
-      "onlineSinceAt": "2026-12-03T15:38:35.577Z",
-      "currentView": "PDF Reader · Unit 05 Calculus",
-      "currentDetail": "2.1  Integration · Concept PDF (Page 12/12)",
-      "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 12/12)",
+      "lastActiveAt": "2026-12-03T15:47:20.467Z",
+      "onlineSinceAt": "2026-12-03T15:47:20.467Z",
+      "currentView": "Grade XII Mathematics · notes",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -14451,6 +14451,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.177",
       "activityLog": [
+        {
+          "at": "2026-12-03T15:47:20.467Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
         {
           "at": "2026-12-03T15:35:02.166Z",
           "type": "pdf_page",
@@ -18472,21 +18481,33 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_dca424e27a2c972123855f11",
       "lastLoginAt": "2026-12-03T15:43:28.458Z",
-      "lastActiveAt": "2026-12-03T15:43:28.458Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-03T15:47:16.775Z",
+      "onlineSinceAt": "2026-12-03T15:47:16.775Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPhone",
+      "deviceInfo": "Safari · iOS",
       "ipAddress": "111.119.35.2",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2026-12-03T15:47:16.775Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Safari · iOS",
+          "ip": "111.119.35.2"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1796138851755"
+      ],
       "joinedAt": "2026-11-26",
       "updatedAt": "2026-11-26T02:50:14.535Z",
       "lastModifiedBy": "Divya Bhandari (Email OTP Sign-Up)",
