@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T03:03:25.789Z",
+  "lastUpdated": "2026-12-03T03:03:59.953Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -564,7 +564,27 @@
               "hours": "24 hrs",
               "marks": "13 Marks",
               "subTopics": [],
-              "pdfs": [],
+              "pdfs": [
+                {
+                  "id": "lpdf_1796267036690_0",
+                  "title": "Polynomial Practice Questions",
+                  "fileName": "Polynomial Practice Questions.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796267036690_0",
+                  "subTopicId": "",
+                  "subTopicTitle": "",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-03",
+                  "storageKey": "pdfs/lpdf_1796267036690_0.pdf",
+                  "fileSizeBytes": 895154,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796267036690_0.jpg"
+                }
+              ],
               "videos": []
             },
             {
@@ -4489,7 +4509,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 488,
+  "revision": 489,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
