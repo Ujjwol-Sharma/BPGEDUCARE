@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T00:23:46.382Z",
+  "lastUpdated": "2026-12-03T02:44:53.076Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -522,6 +522,11 @@
               "videos": []
             }
           ]
+        },
+        {
+          "id": "opt-mathematics-1796265892289",
+          "name": "Opt. Mathematics",
+          "lessons": []
         }
       ]
     },
@@ -4338,7 +4343,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 462,
+  "revision": 463,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
