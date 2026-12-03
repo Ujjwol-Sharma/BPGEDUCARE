@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T03:17:09.749Z",
+  "lastUpdated": "2026-12-03T05:01:18.384Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4490,6 +4490,48 @@
   ],
   "payments": [
     {
+      "id": "pay_1796274078384_84ad",
+      "orderId": "BPG-2026-00106",
+      "verifyToken": "VRF-BRLETB",
+      "userId": "usr_3c48c539020f",
+      "studentName": "Pratap Singh Rathod",
+      "fullName": "Pratap Singh Rathod",
+      "username": "prerit.b",
+      "email": "preritbhattarai90@gmail.com",
+      "canonicalEmail": "preritbhattarai90@gmail.com",
+      "classKey": "class-11",
+      "className": "Class 11",
+      "planKey": "note",
+      "planId": "note",
+      "planLabel": "Note",
+      "planName": "Note",
+      "isUpgrade": false,
+      "upgradeFromLabel": "",
+      "baseAmount": 500,
+      "discountAmount": 0,
+      "promoCode": "",
+      "finalAmount": 500,
+      "expectedAmount": 500,
+      "amount": "Rs. 500",
+      "currency": "NPR",
+      "wallet": "eSewa",
+      "method": "eSewa",
+      "txCode": "",
+      "transactionId": "",
+      "senderInfo": "",
+      "receiptImage": "",
+      "flaggedFake": false,
+      "orderSignature": "6afc50627b4855519af14d6ade9ad1f2d7a6e6bebcf4cce3c9af4737ba865e78",
+      "status": "created",
+      "rejectionReason": "",
+      "verifiedBy": "",
+      "verifiedAt": "",
+      "adminNote": "Order created on server; awaiting QR payment and transaction code.",
+      "createdAt": "2026-12-03T05:01:18.384Z",
+      "updatedAt": "2026-12-03T05:01:18.384Z",
+      "reviewedAt": ""
+    },
+    {
       "id": "pay_1796135927912_p52c",
       "orderId": "BPG-2026-00105",
       "verifyToken": "VRF-2FE6QE",
@@ -4702,7 +4744,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 499,
+  "revision": 500,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
