@@ -1,6 +1,6 @@
 {
-  "revision": 1492,
-  "lastUpdated": "2026-12-03T00:21:13.829Z",
+  "revision": 1493,
+  "lastUpdated": "2026-12-03T01:58:28.972Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -276,6 +276,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796263108972_st79",
+      "timestamp": "2026-12-03T01:58:28.972Z",
+      "userId": "usr_66a9e6792fb8",
+      "email": "dikshyaapokhrel6@gmail.com",
+      "actor": "Dikshyaa Pokhrel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796257273829_iail",
       "timestamp": "2026-12-03T00:21:13.829Z",
@@ -1166,18 +1175,67 @@
       "actor": "pragya (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795964792426_zexj",
-      "timestamp": "2026-11-29T15:06:32.426Z",
-      "userId": "usr_229f997e25e9",
-      "email": "basantachapagain72@gmail.com",
-      "actor": "Basanta Chapagain (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_66a9e6792fb8",
+      "name": "Dikshyaa Pokhrel",
+      "username": "dikshyaapokhrel06",
+      "email": "dikshyaapokhrel6@gmail.com",
+      "canonicalEmail": "dikshyaapokhrel6@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-03T01:58:28.911Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$4240f088c2b319bb1a084d9927805125$483f27c1f46de6a02fba147d557bc2a3bba05c4222bf4451337d1b8e696a9b65008584c81cab5255b64adb461216b32c6a1b9743d3350ccc9d3dd4f0ace067c7",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-03T01:58:28.911Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_46bed291a5b590f28d05ecd1",
+      "lastLoginAt": "2026-12-03T01:58:28.911Z",
+      "lastActiveAt": "2026-12-03T01:58:28.911Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "160.250.255.34",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-03",
+      "updatedAt": "2026-12-03T01:58:28.972Z",
+      "lastModifiedBy": "Dikshyaa Pokhrel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796263108972_dfmr",
+          "timestamp": "2026-12-03T01:58:28.972Z",
+          "actor": "Dikshyaa Pokhrel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_b09a8d74aa4a",
       "name": "Yssue",
@@ -2789,8 +2847,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_3e56c9836c2bd764836d790e",
       "lastLoginAt": "2026-12-01T15:25:45.492Z",
-      "lastActiveAt": "2026-12-02T16:31:02.328Z",
-      "onlineSinceAt": "2026-12-02T16:31:02.328Z",
+      "lastActiveAt": "2026-12-03T01:52:03.059Z",
+      "onlineSinceAt": "2026-12-03T01:52:03.059Z",
       "currentView": "Grade XI Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XI Mathematics · notes",
@@ -13731,11 +13789,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-02T15:19:05.479Z",
-      "onlineSinceAt": "2026-12-02T15:19:05.479Z",
-      "currentView": "Grade XII → Unit 05 Calculus",
-      "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "Grade XII → Unit 05 Calculus · Sub-Topics & PDFs",
+      "lastActiveAt": "2026-12-03T01:58:04.632Z",
+      "onlineSinceAt": "2026-12-03T01:47:44.257Z",
+      "currentView": "Grade XII Mathematics · notes",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -13745,6 +13803,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.177",
       "activityLog": [
+        {
+          "at": "2026-12-03T01:47:44.257Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
         {
           "at": "2026-12-02T15:04:05.703Z",
           "type": "heartbeat",
