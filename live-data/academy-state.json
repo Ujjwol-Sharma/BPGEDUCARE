@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T00:21:13.829Z",
+  "lastUpdated": "2026-12-03T00:22:40.087Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2459,7 +2459,27 @@
                   "title": "1.6 Binomial Expansion, Exponential Series and Logarithmic Series"
                 }
               ],
-              "pdfs": [],
+              "pdfs": [
+                {
+                  "id": "lpdf_1796257357985_0",
+                  "title": "Permutations and combinations slides",
+                  "fileName": "Permutations and combinations slides.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796257357985_0",
+                  "subTopicId": "sub_1796225897900_5",
+                  "subTopicTitle": "1.5 Permutation and Combination",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-03",
+                  "storageKey": "pdfs/lpdf_1796257357985_0.pdf",
+                  "fileSizeBytes": 1024594,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796257357985_0.jpg"
+                }
+              ],
               "videos": []
             },
             {
@@ -4280,7 +4300,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 459,
+  "revision": 460,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
