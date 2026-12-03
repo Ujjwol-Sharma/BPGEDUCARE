@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:47:05.413Z",
+  "lastUpdated": "2026-12-03T02:53:12.605Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -145,11 +145,11 @@
       "syllabusRows": [
         {
           "code": "Unit 01",
-          "name": "Algebra",
+          "name": "Function",
           "hours": "12 hrs",
           "marks": "6 Marks",
           "focus": "1 Full Set Problem (4M + 2M)",
-          "domain": "Algebra",
+          "domain": "Function",
           "weightage": "1 Full Set Problem (4M + 2M)"
         },
         {
@@ -476,7 +476,7 @@
             {
               "id": "class-10-math-l1",
               "code": "Unit 01",
-              "title": "Algebra",
+              "title": "Function",
               "hours": "12 hrs",
               "marks": "6 Marks",
               "subTopics": [],
@@ -4355,7 +4355,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 469,
+  "revision": 470,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
