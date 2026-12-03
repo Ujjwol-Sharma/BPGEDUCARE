@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:57:22.304Z",
+  "lastUpdated": "2026-12-03T02:57:32.443Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -226,6 +226,15 @@
         },
         {
           "code": "Unit 10",
+          "name": "Statistics",
+          "domain": "Statistics",
+          "hours": "16 hrs",
+          "marks": "10 Marks",
+          "focus": "Structured syllabus unit",
+          "weightage": "Structured syllabus unit"
+        },
+        {
+          "code": "Unit 11",
           "name": "Statistics",
           "domain": "Statistics",
           "hours": "16 hrs",
@@ -602,6 +611,16 @@
             {
               "id": "class-10-mathematics-l1796266600523",
               "code": "Unit 10",
+              "title": "Statistics",
+              "hours": "16 hrs",
+              "marks": "10 Marks",
+              "subTopics": [],
+              "pdfs": [],
+              "videos": []
+            },
+            {
+              "id": "class-10-mathematics-l1796266651465",
+              "code": "Unit 11",
               "title": "Statistics",
               "hours": "16 hrs",
               "marks": "10 Marks",
@@ -4431,7 +4450,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 480,
+  "revision": 481,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
