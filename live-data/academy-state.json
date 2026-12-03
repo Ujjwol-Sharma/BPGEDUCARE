@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T03:16:27.265Z",
+  "lastUpdated": "2026-12-03T03:17:09.749Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -827,6 +827,25 @@
                   "fileSizeBytes": 943536,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796267784738_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796267827319_0",
+                  "title": "inversion tran",
+                  "fileName": "inversion tran.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796267827319_0",
+                  "subTopicId": "",
+                  "subTopicTitle": "",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-03",
+                  "storageKey": "pdfs/lpdf_1796267827319_0.pdf",
+                  "fileSizeBytes": 808930,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796267827319_0.jpg"
                 }
               ],
               "videos": []
@@ -4683,7 +4702,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 498,
+  "revision": 499,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
