@@ -1,6 +1,6 @@
 {
-  "revision": 1505,
-  "lastUpdated": "2026-12-03T15:12:46.409Z",
+  "revision": 1506,
+  "lastUpdated": "2026-12-03T15:36:48.580Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796312208580_ple7",
+      "timestamp": "2026-12-03T15:36:48.580Z",
+      "userId": "usr_d8bb9eca3281",
+      "email": "pathakaasutosh16@gmail.com",
+      "actor": "Aasutosh Pathak (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1796310766409_qima",
       "timestamp": "2026-12-03T15:12:46.409Z",
@@ -1183,18 +1192,67 @@
       "actor": "Abhiskar Acharya (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1795966564627_snll",
-      "timestamp": "2026-11-29T15:36:04.627Z",
-      "userId": "usr_8850ce2abd5d",
-      "email": "sawalshreeacharya31@gmail.com",
-      "actor": "Sawal (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_d8bb9eca3281",
+      "name": "Aasutosh Pathak",
+      "username": "aasutosh_sinr",
+      "email": "pathakaasutosh16@gmail.com",
+      "canonicalEmail": "pathakaasutosh16@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-03T15:36:48.525Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$ccb7332a142d36707b35bc419619af83$bfb0444f4d451dfecbd7c9ed9e182f048ce73ef83b573bb2fc93e8608b1449f046946c4aad2e3befe251a83b895315f5534aa34a0acd6b12c30ee87cbc9f9a3e",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-03T15:36:48.525Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_d467a1d0e86f2151758d49e1",
+      "lastLoginAt": "2026-12-03T15:36:48.525Z",
+      "lastActiveAt": "2026-12-03T15:36:48.525Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Edge on Windows",
+      "ipAddress": "27.34.72.159",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-03",
+      "updatedAt": "2026-12-03T15:36:48.580Z",
+      "lastModifiedBy": "Aasutosh Pathak (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796312208580_pabb",
+          "timestamp": "2026-12-03T15:36:48.580Z",
+          "actor": "Aasutosh Pathak (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_d809f503c448",
       "name": "Aayog Subedi",
@@ -1283,8 +1341,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_434927e5a46e14f8f7e4786d",
       "lastLoginAt": "2026-12-03T15:06:41.635Z",
-      "lastActiveAt": "2026-12-03T15:12:41.712Z",
-      "onlineSinceAt": "2026-12-03T15:11:51.945Z",
+      "lastActiveAt": "2026-12-03T15:36:15.827Z",
+      "onlineSinceAt": "2026-12-03T15:32:15.780Z",
       "currentView": "PDF Reader · Unit 02 polynomials",
       "currentDetail": "Polynomial Practice Questions · Practice Questions PDF (Page 1/1)",
       "currentSection": "PDF Reader · Unit 02 polynomials · Polynomial Practice Questions · Practice Questions PDF (Page 1/1)",
@@ -12470,8 +12528,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eae41804ab2a856216e6af09",
       "lastLoginAt": "2026-11-29T12:17:42.081Z",
-      "lastActiveAt": "2026-12-03T15:12:19.736Z",
-      "onlineSinceAt": "2026-12-03T15:11:50.307Z",
+      "lastActiveAt": "2026-12-03T15:36:40.115Z",
+      "onlineSinceAt": "2026-12-03T15:31:41.160Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -14288,11 +14346,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-03T15:12:01.437Z",
-      "onlineSinceAt": "2026-12-03T15:12:01.437Z",
-      "currentView": "Grade XII Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-03T15:36:35.411Z",
+      "onlineSinceAt": "2026-12-03T15:31:32.857Z",
+      "currentView": "PDF Reader · Unit 05 Calculus",
+      "currentDetail": "2.1  Integration · Concept PDF (Page 12/12)",
+      "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 12/12)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -14302,6 +14360,168 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.177",
       "activityLog": [
+        {
+          "at": "2026-12-03T15:35:02.166Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 12/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 12/12)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:34:58.634Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 11/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 11/12)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:34:54.554Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 10/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 10/12)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:34:49.792Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 9/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 9/12)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:34:31.733Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 8/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 8/12)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:34:28.974Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 7/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 7/12)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:34:11.585Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 6/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 6/12)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:33:50.017Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 5/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 5/12)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:33:33.932Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 4/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 4/12)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:32:52.736Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 3/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 3/12)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:32:40.127Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 2/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 2/12)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:31:54.765Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 1/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 1/12)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:31:54.686Z",
+          "type": "heartbeat",
+          "view": "Grade XII → Unit 05 Calculus",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 05 Calculus · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:31:41.591Z",
+          "type": "pdf_view",
+          "view": "Grade XII → Unit 05 Calculus",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing Unit 05 Calculus → 2.1  Integration (Concept PDF)",
+          "device": "Chrome on Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:31:41.589Z",
+          "type": "view",
+          "view": "Grade XII → Unit 05 Calculus",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:31:37.714Z",
+          "type": "view",
+          "view": "Grade XII → Unit 05 Calculus",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 05 Calculus · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:31:34.478Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-03T15:31:32.857Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · mocktests",
+          "detail": "",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
         {
           "at": "2026-12-03T14:42:14.708Z",
           "type": "heartbeat",
