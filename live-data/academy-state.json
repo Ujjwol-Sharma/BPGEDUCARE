@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T03:07:49.449Z",
+  "lastUpdated": "2026-12-03T03:10:03.523Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -691,6 +691,25 @@
                   "fileSizeBytes": 683502,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796267266605_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796267401069_0",
+                  "title": "Height and Distance",
+                  "fileName": "Height and Distance.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796267401069_0",
+                  "subTopicId": "",
+                  "subTopicTitle": "",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-03",
+                  "storageKey": "pdfs/lpdf_1796267401069_0.pdf",
+                  "fileSizeBytes": 519052,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796267401069_0.jpg"
                 }
               ],
               "videos": []
@@ -4567,7 +4586,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 492,
+  "revision": 493,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
