@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:56:09.346Z",
+  "lastUpdated": "2026-12-03T02:56:25.171Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -210,6 +210,15 @@
           "code": "Unit 08",
           "name": "Transformation",
           "domain": "Transformation",
+          "hours": "16 hrs",
+          "marks": "10 Marks",
+          "focus": "Structured syllabus unit",
+          "weightage": "Structured syllabus unit"
+        },
+        {
+          "code": "Unit 09",
+          "name": "Vector",
+          "domain": "Vector",
           "hours": "16 hrs",
           "marks": "10 Marks",
           "focus": "Structured syllabus unit",
@@ -565,6 +574,16 @@
               "id": "class-10-mathematics-l1796266568641",
               "code": "Unit 08",
               "title": "Transformation",
+              "hours": "16 hrs",
+              "marks": "10 Marks",
+              "subTopics": [],
+              "pdfs": [],
+              "videos": []
+            },
+            {
+              "id": "class-10-mathematics-l1796266584319",
+              "code": "Unit 09",
+              "title": "Vector",
               "hours": "16 hrs",
               "marks": "10 Marks",
               "subTopics": [],
@@ -4393,7 +4412,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 477,
+  "revision": 478,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
