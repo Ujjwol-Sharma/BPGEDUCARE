@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T03:07:22.859Z",
+  "lastUpdated": "2026-12-03T03:07:49.449Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -672,6 +672,25 @@
                   "fileSizeBytes": 786010,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796267239969_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796267266605_0",
+                  "title": "Multiple angle (Complete practice set)",
+                  "fileName": "Multiple angle (Complete practice set).pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796267266605_0",
+                  "subTopicId": "",
+                  "subTopicTitle": "",
+                  "pdfSlot": "concept",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-03",
+                  "storageKey": "pdfs/lpdf_1796267266605_0.pdf",
+                  "fileSizeBytes": 683502,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796267266605_0.jpg"
                 }
               ],
               "videos": []
@@ -4548,7 +4567,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 491,
+  "revision": 492,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
