@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:53:31.372Z",
+  "lastUpdated": "2026-12-03T02:53:56.759Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -163,11 +163,11 @@
         },
         {
           "code": "Unit 03",
-          "name": "Coordinate Geometry",
+          "name": "Linear Programming",
           "hours": "24 hrs",
           "marks": "13 Marks",
           "focus": "2 Structured + 1 High-Order Rider",
-          "domain": "Coordinate Geometry",
+          "domain": "Linear Programming",
           "weightage": "2 Structured + 1 High-Order Rider"
         },
         {
@@ -496,7 +496,7 @@
             {
               "id": "class-10-math-l3",
               "code": "Unit 03",
-              "title": "Coordinate Geometry",
+              "title": "Linear Programming",
               "hours": "24 hrs",
               "marks": "13 Marks",
               "subTopics": [],
@@ -4355,7 +4355,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 471,
+  "revision": 472,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
