@@ -1,6 +1,6 @@
 {
-  "revision": 1500,
-  "lastUpdated": "2026-12-03T13:18:52.852Z",
+  "revision": 1501,
+  "lastUpdated": "2026-12-03T14:58:59.371Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796217149158_nbmq",
@@ -276,6 +276,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796309939371_gs9k",
+      "timestamp": "2026-12-03T14:58:59.371Z",
+      "userId": "usr_7b91cc834ca2",
+      "email": "thapasaurav568@gmail.com",
+      "actor": "Saurav Thapa (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1796303932851_iklk",
       "timestamp": "2026-12-03T13:18:52.851Z",
@@ -1166,18 +1175,67 @@
       "actor": "Sonam (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795964932304_oeng",
-      "timestamp": "2026-11-29T15:08:52.304Z",
-      "userId": "usr_f68f2b73b1ca",
-      "email": "swastikasapkota2009@gmail.com",
-      "actor": "Swastika Sapkota (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_7b91cc834ca2",
+      "name": "Saurav Thapa",
+      "username": "saurav",
+      "email": "thapasaurav568@gmail.com",
+      "canonicalEmail": "thapasaurav568@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-03T14:58:59.304Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$9167728001e3b58bc2fda528e95a149d$f7ad0489bc2d40a30bed36ea43a52b15c6649d3711172308728fe5d5eb24624d5ba87e7193bdf57a61de0615777ebf642c86cc7a517d25423661c4d99782117c",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-03T14:58:59.304Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_653b01a6dda025f531b0c3eb",
+      "lastLoginAt": "2026-12-03T14:58:59.304Z",
+      "lastActiveAt": "2026-12-03T14:58:59.304Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.213",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-03",
+      "updatedAt": "2026-12-03T14:58:59.371Z",
+      "lastModifiedBy": "Saurav Thapa (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796309939371_060d",
+          "timestamp": "2026-12-03T14:58:59.371Z",
+          "actor": "Saurav Thapa (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_47aa1ddc039e",
       "name": "Anjal Giri",
@@ -13965,11 +14023,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-03T12:52:02.702Z",
-      "onlineSinceAt": "2026-12-03T12:10:02.769Z",
-      "currentView": "Grade XII Mathematics · syllabus",
+      "lastActiveAt": "2026-12-03T14:58:01.508Z",
+      "onlineSinceAt": "2026-12-03T14:42:14.708Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · syllabus",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -13979,6 +14037,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.177",
       "activityLog": [
+        {
+          "at": "2026-12-03T14:42:14.708Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
         {
           "at": "2026-12-03T11:32:41.748Z",
           "type": "tab_visibility",
@@ -15266,20 +15333,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_88e98837c77a30d874c3cdac",
       "lastLoginAt": "2026-11-29T07:20:54.051Z",
-      "lastActiveAt": "2026-11-29T08:56:31.181Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-03T14:51:35.756Z",
+      "onlineSinceAt": "2026-12-03T14:39:49.468Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
-      "ipAddress": "113.199.232.22",
+      "deviceInfo": "Chrome · Windows",
+      "ipAddress": "49.244.22.42",
       "activityLog": [
+        {
+          "at": "2026-12-03T14:39:49.468Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "49.244.22.42"
+        },
         {
           "at": "2026-11-29T08:56:31.181Z",
           "section": "Grade XII Mathematics · live",
