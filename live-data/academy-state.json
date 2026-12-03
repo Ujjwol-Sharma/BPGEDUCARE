@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:54:26.441Z",
+  "lastUpdated": "2026-12-03T02:54:51.918Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -181,11 +181,11 @@
         },
         {
           "code": "Unit 05",
-          "name": "Vectors",
+          "name": "Matrix and Determinant",
           "hours": "28 hrs",
           "marks": "13 Marks",
           "focus": "Theoretical Proof + Unseen Rider",
-          "domain": "Vectors",
+          "domain": "Matrix and Determinant",
           "weightage": "Theoretical Proof + Unseen Rider"
         },
         {
@@ -516,7 +516,7 @@
             {
               "id": "class-10-math-l5",
               "code": "Unit 05",
-              "title": "Vectors",
+              "title": "Matrix and Determinant",
               "hours": "28 hrs",
               "marks": "13 Marks",
               "subTopics": [],
@@ -4355,7 +4355,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 473,
+  "revision": 474,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
