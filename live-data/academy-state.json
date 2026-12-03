@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T00:23:15.399Z",
+  "lastUpdated": "2026-12-03T00:23:46.382Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2497,6 +2497,25 @@
                   "fileSizeBytes": 958050,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796257393173_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796257424660_0",
+                  "title": "Complex Numbers final",
+                  "fileName": "Complex Numbers final.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796257424660_0",
+                  "subTopicId": "sub_1796225794466_2",
+                  "subTopicTitle": "2.2 Complex Numbers",
+                  "pdfSlot": "concept",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-03",
+                  "storageKey": "pdfs/lpdf_1796257424660_0.pdf",
+                  "fileSizeBytes": 653698,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796257424660_0.jpg"
                 }
               ],
               "videos": []
@@ -4319,7 +4338,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 461,
+  "revision": 462,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
