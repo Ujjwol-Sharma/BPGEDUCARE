@@ -1,6 +1,6 @@
 {
-  "revision": 1511,
-  "lastUpdated": "2026-12-03T15:47:41.639Z",
+  "revision": 1512,
+  "lastUpdated": "2026-12-04T01:36:26.822Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796348186822_46nq",
+      "timestamp": "2026-12-04T01:36:26.822Z",
+      "userId": "usr_8cfa5bcf098f",
+      "email": "hyperlegacy007@gmail.com",
+      "actor": "Sudip Lamichhane_11 (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796312208580_ple7",
       "timestamp": "2026-12-03T15:36:48.580Z",
@@ -1183,18 +1192,67 @@
       "actor": "Sudha thapa (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795967266720_p804",
-      "timestamp": "2026-11-29T15:47:46.720Z",
-      "userId": "usr_98825f27f918",
-      "email": "abhiskaracharya277@gmail.com",
-      "actor": "Abhiskar Acharya (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_8cfa5bcf098f",
+      "name": "Sudip Lamichhane_11",
+      "username": "sudip",
+      "email": "hyperlegacy007@gmail.com",
+      "canonicalEmail": "hyperlegacy007@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-04T01:36:26.762Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$68564ff5abff1669d1495df7dbf76bb6$689405b8a8eeb69a47971bf69de5d2b9ba3c86744b5110bf0f9275b0ffa770766b057007b87b7137e2d2d64b0c75265aabc8743afaa4cb5e52cd530ac6ab6085",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-04T01:36:26.762Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_fc7417a0ad575199fea06a81",
+      "lastLoginAt": "2026-12-04T01:36:26.762Z",
+      "lastActiveAt": "2026-12-04T01:36:26.762Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "160.250.254.9",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-04",
+      "updatedAt": "2026-12-04T01:36:26.822Z",
+      "lastModifiedBy": "Sudip Lamichhane_11 (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796348186822_4u5w",
+          "timestamp": "2026-12-04T01:36:26.822Z",
+          "actor": "Sudip Lamichhane_11 (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_d8bb9eca3281",
       "name": "Aasutosh Pathak",
