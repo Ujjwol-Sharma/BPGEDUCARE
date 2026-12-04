@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T15:03:17.316Z",
+  "lastUpdated": "2026-12-04T13:07:15.828Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4066,11 +4066,11 @@
       "body": "BPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐",
       "category": "Class Alert",
       "scope": "class-12",
-      "published": true,
+      "published": false,
       "publishStatus": "published",
       "publishAt": "",
       "createdAt": "2026-12-01T15:27:31.755Z",
-      "updatedAt": "2026-12-01T15:27:31.755Z"
+      "updatedAt": "2026-12-04T13:07:16.469Z"
     },
     {
       "id": "notif_1795797749481",
@@ -4811,7 +4811,7 @@
       "lastProviderStatus": "NOT_FOUND"
     }
   ],
-  "revision": 503,
+  "revision": 504,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
