@@ -1,6 +1,6 @@
 {
-  "revision": 1517,
-  "lastUpdated": "2026-12-04T15:12:12.553Z",
+  "revision": 1518,
+  "lastUpdated": "2026-12-04T16:57:09.243Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796403429242_unoi",
+      "timestamp": "2026-12-04T16:57:09.242Z",
+      "userId": "usr_2e8f0de5bd0f",
+      "email": "1000physicshours@gmail.com",
+      "actor": "Kismat Sharma (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (IOE)"
+    },
     {
       "id": "raud_1796395830739_4hbm",
       "timestamp": "2026-12-04T14:50:30.739Z",
@@ -1183,18 +1192,67 @@
       "actor": "Sonakshi Thapa (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795967528088_i04n",
-      "timestamp": "2026-11-29T15:52:08.088Z",
-      "userId": "usr_64140f0f0780",
-      "email": "jahaanjig@gmail.com",
-      "actor": "Jahaan Upadhya (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_2e8f0de5bd0f",
+      "name": "Kismat Sharma",
+      "username": "kis",
+      "email": "1000physicshours@gmail.com",
+      "canonicalEmail": "1000physicshours@gmail.com",
+      "grade": "IOE",
+      "classKey": "after-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-04T16:57:09.181Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$cf38d3173a96244e34a216fb1d495be3$00c8773b79b6f89af8f197087164504f245f1df42200ffe5a295d4b5d2297739cedc4db10bb6ebb8e08f440e5ca98084427ad10670c38b89b0ad5fff675771ea",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-04T16:57:09.181Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_94091c7bf3d3f2cf3d947d95",
+      "lastLoginAt": "2026-12-04T16:57:09.181Z",
+      "lastActiveAt": "2026-12-04T16:57:09.181Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Linux",
+      "ipAddress": "27.34.73.86",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-04",
+      "updatedAt": "2026-12-04T16:57:09.242Z",
+      "lastModifiedBy": "Kismat Sharma (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796403429242_c40m",
+          "timestamp": "2026-12-04T16:57:09.242Z",
+          "actor": "Kismat Sharma (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in IOE"
+        }
+      ]
+    },
     {
       "userId": "usr_a346a14afa60",
       "name": "Nitisha Gautam",
@@ -14553,11 +14611,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-03T15:47:40.537Z",
-      "onlineSinceAt": "2026-12-03T15:47:20.467Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-04T16:49:37.357Z",
+      "onlineSinceAt": "2026-12-04T16:49:33.352Z",
+      "currentView": "Grade XII Mathematics · mocktests",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Grade XII Mathematics · mocktests",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -14567,6 +14625,24 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.177",
       "activityLog": [
+        {
+          "at": "2026-12-04T16:49:37.357Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · mocktests",
+          "detail": "",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
+        {
+          "at": "2026-12-04T16:49:33.352Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.177"
+        },
         {
           "at": "2026-12-03T15:47:20.467Z",
           "type": "heartbeat",
