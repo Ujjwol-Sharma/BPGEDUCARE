@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T16:57:19.174Z",
+  "lastUpdated": "2026-12-04T16:58:13.905Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4473,6 +4473,48 @@
   ],
   "payments": [
     {
+      "id": "pay_1796403493905_1u7b",
+      "orderId": "BPG-2026-00112",
+      "verifyToken": "VRF-MWFCWW",
+      "userId": "usr_2e8f0de5bd0f",
+      "studentName": "Kismat Sharma",
+      "fullName": "Kismat Sharma",
+      "username": "kis",
+      "email": "1000physicshours@gmail.com",
+      "canonicalEmail": "1000physicshours@gmail.com",
+      "classKey": "after-12",
+      "className": "IOE",
+      "planKey": "diamond",
+      "planId": "diamond",
+      "planLabel": "Topper",
+      "planName": "Topper",
+      "isUpgrade": false,
+      "upgradeFromLabel": "",
+      "baseAmount": 2999,
+      "discountAmount": 0,
+      "promoCode": "",
+      "finalAmount": 2999,
+      "expectedAmount": 2999,
+      "amount": "Rs. 2,999",
+      "currency": "NPR",
+      "wallet": "eSewa",
+      "method": "eSewa",
+      "txCode": "",
+      "transactionId": "",
+      "senderInfo": "",
+      "receiptImage": "",
+      "flaggedFake": false,
+      "orderSignature": "d581f0b81972e75ff66f9e6de89b8971644e149c31213045efe101661e456315",
+      "status": "created",
+      "rejectionReason": "",
+      "verifiedBy": "",
+      "verifiedAt": "",
+      "adminNote": "Order created on server; awaiting QR payment and transaction code.",
+      "createdAt": "2026-12-04T16:58:13.905Z",
+      "updatedAt": "2026-12-04T16:58:13.905Z",
+      "reviewedAt": ""
+    },
+    {
       "id": "pay_1796403439174_bzi0",
       "orderId": "BPG-2026-00111",
       "verifyToken": "VRF-H7FG86",
@@ -4893,7 +4935,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 509,
+  "revision": 510,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
