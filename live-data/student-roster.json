@@ -1,6 +1,6 @@
 {
-  "revision": 1514,
-  "lastUpdated": "2026-12-04T12:58:44.380Z",
+  "revision": 1515,
+  "lastUpdated": "2026-12-04T14:50:30.740Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796395830739_4hbm",
+      "timestamp": "2026-12-04T14:50:30.739Z",
+      "userId": "usr_a346a14afa60",
+      "email": "nitishagautam08@gmail.com",
+      "actor": "Nitisha Gautam (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1796348186822_46nq",
       "timestamp": "2026-12-04T01:36:26.822Z",
@@ -1183,18 +1192,67 @@
       "actor": "Jahaan Upadhya (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1795967312711_udk9",
-      "timestamp": "2026-11-29T15:48:32.711Z",
-      "userId": "usr_162cc8ac2d54",
-      "email": "sudhathapa462@gmail.com",
-      "actor": "Sudha thapa (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_a346a14afa60",
+      "name": "Nitisha Gautam",
+      "username": "nitisha",
+      "email": "nitishagautam08@gmail.com",
+      "canonicalEmail": "nitishagautam08@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-04T14:50:30.679Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$cb605911dc8f3c01c3000ba77d242ef6$f04118110333a9b5c2de0a7be94c482d0e5a4b5f099131b7df11351b676a8392a01d3cd3d0239bc792cefa9b396ba0ac26e7ad70e4c591393beec20426f4a793",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-04T14:50:30.679Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_65641ca070c89632523d9109",
+      "lastLoginAt": "2026-12-04T14:50:30.679Z",
+      "lastActiveAt": "2026-12-04T14:50:30.679Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "113.199.233.10",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-04",
+      "updatedAt": "2026-12-04T14:50:30.739Z",
+      "lastModifiedBy": "Nitisha Gautam (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796395830739_pc9l",
+          "timestamp": "2026-12-04T14:50:30.739Z",
+          "actor": "Nitisha Gautam (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_8cfa5bcf098f",
       "name": "Sudip Lamichhane_11",
