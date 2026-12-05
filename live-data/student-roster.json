@@ -1,6 +1,6 @@
 {
-  "revision": 1529,
-  "lastUpdated": "2026-12-05T09:01:48.752Z",
+  "revision": 1530,
+  "lastUpdated": "2026-12-05T11:01:29.831Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796468489831_o6ry",
+      "timestamp": "2026-12-05T11:01:29.831Z",
+      "userId": "usr_ea741db04718",
+      "email": "timilsinasuwash@gmail.com",
+      "actor": "Subash Timilsina (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796461308752_wxs1",
       "timestamp": "2026-12-05T09:01:48.752Z",
@@ -1183,18 +1192,67 @@
       "actor": "Shivam (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795974034309_xnt2",
-      "timestamp": "2026-11-29T17:40:34.309Z",
-      "userId": "usr_ec98142645fa",
-      "email": "sigdelanusha6@gmail.com",
-      "actor": "Anusha Sigdel (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_ea741db04718",
+      "name": "Subash Timilsina",
+      "username": "subash",
+      "email": "timilsinasuwash@gmail.com",
+      "canonicalEmail": "timilsinasuwash@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-05T11:01:29.760Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$ee358d20655fc66da48fbd9b6d44ecea$84889136c6cbcc71e79463d8730925b62555c1a7861115b54494b592787c126a19be4c027f0759e48e839f9ce6a8cf18201aeeb0c4b1ec88e49cb10a78a352ba",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-05T11:01:29.760Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_ee0ac792b51c5d80d51bdbb1",
+      "lastLoginAt": "2026-12-05T11:01:29.760Z",
+      "lastActiveAt": "2026-12-05T11:01:29.760Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on iPhone",
+      "ipAddress": "27.34.73.48",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-05",
+      "updatedAt": "2026-12-05T11:01:29.831Z",
+      "lastModifiedBy": "Subash Timilsina (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796468489831_od6r",
+          "timestamp": "2026-12-05T11:01:29.831Z",
+          "actor": "Subash Timilsina (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_8fb95dfd599c",
       "name": "Prakriti Ayrahca",
