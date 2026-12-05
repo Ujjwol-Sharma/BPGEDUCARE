@@ -1,6 +1,6 @@
 {
-  "revision": 1527,
-  "lastUpdated": "2026-12-05T06:44:26.094Z",
+  "revision": 1528,
+  "lastUpdated": "2026-12-05T07:51:43.980Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796457103980_lkkj",
+      "timestamp": "2026-12-05T07:51:43.980Z",
+      "userId": "usr_c7475630e686",
+      "email": "kamalagahatraj8@gmail.com",
+      "actor": "Ajiliya Gahatraj (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1796451928503_n1lb",
       "timestamp": "2026-12-05T06:25:28.503Z",
@@ -1183,18 +1192,67 @@
       "actor": "Admin Console",
       "action": "ADMIN_PLAN_CHANGE",
       "details": "UJJWOL SHARMA: plan changed from FREE to DIAMOND"
-    },
-    {
-      "id": "raud_1795970852670_bwxn",
-      "timestamp": "2026-11-29T16:47:32.670Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_REFUNDED",
-      "details": "Creative Chess Club: payment refunded; plan set to FREE"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_c7475630e686",
+      "name": "Ajiliya Gahatraj",
+      "username": "ajiliya",
+      "email": "kamalagahatraj8@gmail.com",
+      "canonicalEmail": "kamalagahatraj8@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-05T07:51:43.923Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$f89eb23e5c994121110c6e6801212fe4$93a7677e324a3c86fcc70210c34f193e1c055f7ba6709a0dd548c296320f8a64b6a42529a99b3e7c5b41fd32b008bd88ad01c2928ccf6c54e74171ab33475ca5",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-05T07:51:43.923Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_41f30d6bfd75153ef186e281",
+      "lastLoginAt": "2026-12-05T07:51:43.923Z",
+      "lastActiveAt": "2026-12-05T07:51:43.923Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "27.34.73.88",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-05",
+      "updatedAt": "2026-12-05T07:51:43.980Z",
+      "lastModifiedBy": "Ajiliya Gahatraj (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796457103980_iho5",
+          "timestamp": "2026-12-05T07:51:43.980Z",
+          "actor": "Ajiliya Gahatraj (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_fcea9558879f",
       "name": "Kajal Magar",
@@ -8025,20 +8083,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_f5cd85b262e2ff338b05dd35",
       "lastLoginAt": "2026-11-29T15:07:38.466Z",
-      "lastActiveAt": "2026-12-02T15:35:29.119Z",
-      "onlineSinceAt": "2026-12-02T15:35:29.119Z",
-      "currentView": "Grade XII Mathematics · syllabus",
-      "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · syllabus",
-      "isActiveTab": false,
+      "lastActiveAt": "2026-12-05T07:51:15.587Z",
+      "onlineSinceAt": "2026-12-05T07:51:15.587Z",
+      "currentView": "PDF Reader · Unit 01 Algebra",
+      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · macOS",
-      "ipAddress": "27.34.73.55",
+      "ipAddress": "27.34.73.39",
       "activityLog": [
+        {
+          "at": "2026-12-05T07:51:15.587Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+          "device": "Chrome · macOS",
+          "ip": "27.34.73.39"
+        },
         {
           "at": "2026-12-02T15:35:29.119Z",
           "type": "heartbeat",
