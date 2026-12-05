@@ -1,6 +1,6 @@
 {
-  "revision": 1530,
-  "lastUpdated": "2026-12-05T11:01:29.831Z",
+  "revision": 1531,
+  "lastUpdated": "2026-12-05T11:01:45.470Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796468505469_6w74",
+      "timestamp": "2026-12-05T11:01:45.469Z",
+      "userId": "usr_5e7aca2606c1",
+      "email": "sabinatiwari320@gmail.com",
+      "actor": "Sabina Tiwari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796468489831_o6ry",
       "timestamp": "2026-12-05T11:01:29.831Z",
@@ -1183,18 +1192,67 @@
       "actor": "Arjap Karki (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796001979207_wngn",
-      "timestamp": "2026-11-30T01:26:19.207Z",
-      "userId": "usr_0c1a15e3c135",
-      "email": "shivamzayswal001@gmail.com",
-      "actor": "Shivam (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_5e7aca2606c1",
+      "name": "Sabina Tiwari",
+      "username": "sabina",
+      "email": "sabinatiwari320@gmail.com",
+      "canonicalEmail": "sabinatiwari320@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-05T11:01:45.400Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$8d7a84b4c7e05dbf972ae863fea883e6$e7d0b61b01cf5f4ffa43a1d4523316e87ab47b75054dbbd0b526cf61056e2bb9d31cd8fd85f02c32d6b09ad1daa51d1966f9ae1b88b811f50bf8f2315aa8d441",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-05T11:01:45.400Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_0f030d16e9f8e2cf101f2bcd",
+      "lastLoginAt": "2026-12-05T11:01:45.400Z",
+      "lastActiveAt": "2026-12-05T11:01:45.400Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "49.244.24.252",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-05",
+      "updatedAt": "2026-12-05T11:01:45.469Z",
+      "lastModifiedBy": "Sabina Tiwari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796468505469_yynf",
+          "timestamp": "2026-12-05T11:01:45.469Z",
+          "actor": "Sabina Tiwari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_ea741db04718",
       "name": "Subash Timilsina",
@@ -1225,11 +1283,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_ee0ac792b51c5d80d51bdbb1",
       "lastLoginAt": "2026-12-05T11:01:29.760Z",
-      "lastActiveAt": "2026-12-05T11:01:29.760Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
+      "lastActiveAt": "2026-12-05T11:01:43.702Z",
+      "onlineSinceAt": "2026-12-05T11:01:33.451Z",
+      "currentView": "Grade XII → Unit 01 Algebra",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -1238,7 +1296,44 @@
       "fraudFlagged": false,
       "deviceInfo": "Chrome on iPhone",
       "ipAddress": "27.34.73.48",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-05T11:01:43.702Z",
+          "type": "pdf_view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
+          "device": "Chrome on iPhone",
+          "ip": "27.34.73.48"
+        },
+        {
+          "at": "2026-12-05T11:01:43.699Z",
+          "type": "view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on iPhone",
+          "ip": "27.34.73.48"
+        },
+        {
+          "at": "2026-12-05T11:01:38.063Z",
+          "type": "view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.48"
+        },
+        {
+          "at": "2026-12-05T11:01:33.451Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.48"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-05",
       "updatedAt": "2026-12-05T11:01:29.831Z",
