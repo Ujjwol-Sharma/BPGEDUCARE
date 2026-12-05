@@ -1,6 +1,6 @@
 {
-  "revision": 1531,
-  "lastUpdated": "2026-12-05T11:01:45.470Z",
+  "revision": 1532,
+  "lastUpdated": "2026-12-05T11:01:54.765Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796468514765_8231",
+      "timestamp": "2026-12-05T11:01:54.765Z",
+      "userId": "usr_3fdb4cb9942a",
+      "email": "shishirtimilsina66@gmail.com",
+      "actor": "Shishir Timilsina (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796468505469_6w74",
       "timestamp": "2026-12-05T11:01:45.469Z",
@@ -1183,18 +1192,67 @@
       "actor": "Rhythm Karki (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (IOE)"
-    },
-    {
-      "id": "raud_1796003062729_mmiy",
-      "timestamp": "2026-11-30T01:44:22.729Z",
-      "userId": "usr_3bb624d1061b",
-      "email": "arjupkarki6@gmail.com",
-      "actor": "Arjap Karki (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_3fdb4cb9942a",
+      "name": "Shishir Timilsina",
+      "username": "shishir",
+      "email": "shishirtimilsina66@gmail.com",
+      "canonicalEmail": "shishirtimilsina66@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-05T11:01:54.709Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$e13e5969f9bf53e7da4c6a613e7ba1e6$32618e9f85641558158612ffafbc86d54f32a59cf7951d7207c3c57619f022cc26b2b4bceac0cfef43657b68ba9e00e2cadd224b4e2bcff2f4bafbc52a1868cb",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-05T11:01:54.709Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_1d7c5ed30f637cf6adb7d3f7",
+      "lastLoginAt": "2026-12-05T11:01:54.709Z",
+      "lastActiveAt": "2026-12-05T11:01:54.709Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.48",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-05",
+      "updatedAt": "2026-12-05T11:01:54.765Z",
+      "lastModifiedBy": "Shishir Timilsina (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796468514765_yfpo",
+          "timestamp": "2026-12-05T11:01:54.765Z",
+          "actor": "Shishir Timilsina (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_5e7aca2606c1",
       "name": "Sabina Tiwari",
@@ -1225,20 +1283,30 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0f030d16e9f8e2cf101f2bcd",
       "lastLoginAt": "2026-12-05T11:01:45.400Z",
-      "lastActiveAt": "2026-12-05T11:01:45.400Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-05T11:01:49.848Z",
+      "onlineSinceAt": "2026-12-05T11:01:49.848Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "49.244.24.252",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-05T11:01:49.848Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "49.244.24.252"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-05",
       "updatedAt": "2026-12-05T11:01:45.469Z",
