@@ -1,6 +1,6 @@
 {
-  "revision": 1525,
-  "lastUpdated": "2026-12-05T06:04:12.223Z",
+  "revision": 1526,
+  "lastUpdated": "2026-12-05T06:25:28.503Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796451928503_n1lb",
+      "timestamp": "2026-12-05T06:25:28.503Z",
+      "userId": "usr_fcea9558879f",
+      "email": "aananshreesmgr@gmail.com",
+      "actor": "Kajal Magar (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1796450652223_j34s",
       "timestamp": "2026-12-05T06:04:12.223Z",
@@ -1183,18 +1192,67 @@
       "actor": "Admin Console",
       "action": "PAYMENT_REFUNDED",
       "details": "Creative Chess Club: payment refunded; plan set to FREE"
-    },
-    {
-      "id": "raud_1795970838833_qx0z",
-      "timestamp": "2026-11-29T16:47:18.833Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
-      "details": "Creative Chess Club: DIAMOND active via verified payment (12222020)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_fcea9558879f",
+      "name": "Kajal Magar",
+      "username": "sooa_333_555-2009",
+      "email": "aananshreesmgr@gmail.com",
+      "canonicalEmail": "aananshreesmgr@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-05T06:25:28.438Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$92ea3011ceeb01143426469e33473d5b$fa0658ff484172e158f9619cae889da963e623173bdfb34a7e8c7d6cf61cacfb8d224e9d1ab32b9ebd3bc66c72a0c9631c9714714c03c9640f592c1387bec9b3",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-05T06:25:28.438Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_4716c103ec32a839402d9d41",
+      "lastLoginAt": "2026-12-05T06:25:28.438Z",
+      "lastActiveAt": "2026-12-05T06:25:28.438Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "160.250.255.136",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-05",
+      "updatedAt": "2026-12-05T06:25:28.503Z",
+      "lastModifiedBy": "Kajal Magar (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796451928503_1md7",
+          "timestamp": "2026-12-05T06:25:28.503Z",
+          "actor": "Kajal Magar (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_304a4e4d2f51",
       "name": "Ashim Adhikari",
