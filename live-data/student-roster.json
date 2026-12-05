@@ -1,6 +1,6 @@
 {
-  "revision": 1526,
-  "lastUpdated": "2026-12-05T06:25:28.503Z",
+  "revision": 1527,
+  "lastUpdated": "2026-12-05T06:44:26.094Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -1623,20 +1623,20 @@
       "termsAcceptedAt": "2026-12-05T00:59:27.062Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_e4ad24776f57c7158dc71530",
-      "lastLoginAt": "2026-12-05T00:59:27.062Z",
-      "lastActiveAt": "2026-12-05T04:47:33.074Z",
+      "activeSessionId": "sid_f23adeeea217220dd4aa1736",
+      "lastLoginAt": "2026-12-05T06:44:26.093Z",
+      "lastActiveAt": "2026-12-05T06:44:26.093Z",
       "onlineSinceAt": "2026-12-05T04:46:33.449Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Signed in (Class 12)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Edge · Windows",
+      "deviceInfo": "Opera on Windows",
       "ipAddress": "103.166.100.42",
       "activityLog": [
         {
