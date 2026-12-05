@@ -1,6 +1,6 @@
 {
-  "revision": 1524,
-  "lastUpdated": "2026-12-05T05:54:02.206Z",
+  "revision": 1525,
+  "lastUpdated": "2026-12-05T06:04:12.223Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796450652223_j34s",
+      "timestamp": "2026-12-05T06:04:12.223Z",
+      "userId": "usr_304a4e4d2f51",
+      "email": "adhikariashim2066@gmail.com",
+      "actor": "Ashim Adhikari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (IOE)"
+    },
     {
       "id": "raud_1796450042206_8ymp",
       "timestamp": "2026-12-05T05:54:02.206Z",
@@ -1183,18 +1192,67 @@
       "actor": "Admin Console",
       "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
       "details": "Creative Chess Club: DIAMOND active via verified payment (12222020)"
-    },
-    {
-      "id": "raud_1795970517736_084s",
-      "timestamp": "2026-11-29T16:41:57.736Z",
-      "userId": "",
-      "email": "",
-      "actor": "Super Admin",
-      "action": "PURGE_ALL_PAYMENTS",
-      "details": "Purged 57 historical payment request(s) for a clean slate (student accounts & active plans untouched)."
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_304a4e4d2f51",
+      "name": "Ashim Adhikari",
+      "username": "adk",
+      "email": "adhikariashim2066@gmail.com",
+      "canonicalEmail": "adhikariashim2066@gmail.com",
+      "grade": "IOE",
+      "classKey": "after-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-05T06:04:12.163Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$d1bf91edbcf84f4bad355b2ae9e1cdbf$a655bd7aca3f19d18889c3c68936398caf089c1a8255a84c86a0e9bed4c9d8d38fce480b434b973b3f9c420ca38f87050d2671990e690d9a28894a9cdc135aec",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-05T06:04:12.163Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_d3735273674f1d30bbf6a068",
+      "lastLoginAt": "2026-12-05T06:04:12.163Z",
+      "lastActiveAt": "2026-12-05T06:04:12.163Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.73.222",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-05",
+      "updatedAt": "2026-12-05T06:04:12.223Z",
+      "lastModifiedBy": "Ashim Adhikari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796450652223_m235",
+          "timestamp": "2026-12-05T06:04:12.223Z",
+          "actor": "Ashim Adhikari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in IOE"
+        }
+      ]
+    },
     {
       "userId": "usr_40f1b3500364",
       "name": "Ajiliya Gahatraj",
@@ -1225,20 +1283,57 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_971d85f8b4ae094247d8c3c1",
       "lastLoginAt": "2026-12-05T05:54:02.145Z",
-      "lastActiveAt": "2026-12-05T05:54:02.145Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-05T05:54:50.033Z",
+      "onlineSinceAt": "2026-12-05T05:54:22.240Z",
+      "currentView": "Grade X Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade X Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.73.88",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-05T05:54:50.033Z",
+          "type": "heartbeat",
+          "view": "Grade X Mathematics · notes",
+          "detail": "",
+          "section": "Grade X Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.88"
+        },
+        {
+          "at": "2026-12-05T05:54:24.293Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.88"
+        },
+        {
+          "at": "2026-12-05T05:54:22.243Z",
+          "type": "pdf_view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing Unit 01 Function → Function Practice Questions (Practice Questions PDF)",
+          "device": "Chrome on Windows",
+          "ip": "27.34.73.88"
+        },
+        {
+          "at": "2026-12-05T05:54:22.240Z",
+          "type": "view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing CLASS-10 PDF",
+          "device": "Chrome on Windows",
+          "ip": "27.34.73.88"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-05",
       "updatedAt": "2026-12-05T05:54:02.206Z",
