@@ -1,6 +1,6 @@
 {
-  "revision": 1528,
-  "lastUpdated": "2026-12-05T07:51:43.980Z",
+  "revision": 1529,
+  "lastUpdated": "2026-12-05T09:01:48.752Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796461308752_wxs1",
+      "timestamp": "2026-12-05T09:01:48.752Z",
+      "userId": "usr_8fb95dfd599c",
+      "email": "acharyaprakrity461@gmail.com",
+      "actor": "Prakriti Ayrahca (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796457103980_lkkj",
       "timestamp": "2026-12-05T07:51:43.980Z",
@@ -1183,18 +1192,67 @@
       "actor": "Anusha Sigdel (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795970925737_cpm0",
-      "timestamp": "2026-11-29T16:48:45.737Z",
-      "userId": "usr_974c713f29dd",
-      "email": "intumintuchintu76@gmail.com",
-      "actor": "Admin Console",
-      "action": "ADMIN_PLAN_CHANGE",
-      "details": "UJJWOL SHARMA: plan changed from FREE to DIAMOND"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_8fb95dfd599c",
+      "name": "Prakriti Ayrahca",
+      "username": "prakriti14",
+      "email": "acharyaprakrity461@gmail.com",
+      "canonicalEmail": "acharyaprakrity461@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-05T09:01:48.685Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$61b0659d9bf5f6171d4fd5236257b3e4$31aadee62909593a14ae290a3a3273a29ee779d292970338a748ebe0e007db4f8612026a6b3b6997a5787c57cbcd1ee3f4283c0f2709122dc04358d8b088ae6f",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-05T09:01:48.685Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_989708f35f59fcae6e61ed0f",
+      "lastLoginAt": "2026-12-05T09:01:48.685Z",
+      "lastActiveAt": "2026-12-05T09:01:48.685Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.58",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-05",
+      "updatedAt": "2026-12-05T09:01:48.752Z",
+      "lastModifiedBy": "Prakriti Ayrahca (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796461308752_uml8",
+          "timestamp": "2026-12-05T09:01:48.752Z",
+          "actor": "Prakriti Ayrahca (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_c7475630e686",
       "name": "Ajiliya Gahatraj",
@@ -1683,20 +1741,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_f23adeeea217220dd4aa1736",
       "lastLoginAt": "2026-12-05T06:44:26.093Z",
-      "lastActiveAt": "2026-12-05T06:44:26.093Z",
-      "onlineSinceAt": "2026-12-05T04:46:33.449Z",
-      "currentView": "Grade XII Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "Signed in (Class 12)",
+      "lastActiveAt": "2026-12-05T09:01:24.947Z",
+      "onlineSinceAt": "2026-12-05T08:58:39.045Z",
+      "currentView": "PDF Reader · Unit 01 Algebra",
+      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 4/25)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 4/25)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Opera on Windows",
-      "ipAddress": "103.166.100.42",
+      "deviceInfo": "Chrome · Windows",
+      "ipAddress": "103.166.100.43",
       "activityLog": [
+        {
+          "at": "2026-12-05T08:58:39.045Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 4/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 4/25)",
+          "device": "Chrome · Windows",
+          "ip": "103.166.100.43"
+        },
         {
           "at": "2026-12-05T04:46:33.449Z",
           "type": "heartbeat",
