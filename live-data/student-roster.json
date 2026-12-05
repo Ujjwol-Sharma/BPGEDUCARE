@@ -1,6 +1,6 @@
 {
-  "revision": 1521,
-  "lastUpdated": "2026-12-05T03:29:05.590Z",
+  "revision": 1522,
+  "lastUpdated": "2026-12-05T04:45:55.561Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796445955560_7vem",
+      "timestamp": "2026-12-05T04:45:55.560Z",
+      "userId": "usr_a33eb32e28f7",
+      "email": "mahadevparajuli77@gmail.com",
+      "actor": "dev parajuli (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796441345590_2r89",
       "timestamp": "2026-12-05T03:29:05.590Z",
@@ -1183,18 +1192,67 @@
       "actor": "Kinjal Pokhrel (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1795968677679_qpju",
-      "timestamp": "2026-11-29T16:11:17.679Z",
-      "userId": "usr_350c3efab5ef",
-      "email": "bhandariiaayushh@gmail.com",
-      "actor": "Aayush Bhandari (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_a33eb32e28f7",
+      "name": "dev parajuli",
+      "username": "dev",
+      "email": "mahadevparajuli77@gmail.com",
+      "canonicalEmail": "mahadevparajuli77@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-05T04:45:55.489Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$6a6dc38f1c21665a30b859e87456a1ab$aaf22b08d67cdac3991f4d34b278faa2d746f36a50786b98e319a846150f89824e463dbb1e11b9f25614ce4dd519cc65c46783a9055b0b0a4fc938252d1aec77",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-05T04:45:55.489Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_3670302e1c0fff59fcec4d97",
+      "lastLoginAt": "2026-12-05T04:45:55.489Z",
+      "lastActiveAt": "2026-12-05T04:45:55.489Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "103.124.96.185",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-05",
+      "updatedAt": "2026-12-05T04:45:55.560Z",
+      "lastModifiedBy": "dev parajuli (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796445955560_7ulu",
+          "timestamp": "2026-12-05T04:45:55.560Z",
+          "actor": "dev parajuli (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_992bb963bc42",
       "name": "sneha jaisi",
