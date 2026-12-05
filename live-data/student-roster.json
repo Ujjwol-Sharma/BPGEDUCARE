@@ -1,6 +1,6 @@
 {
-  "revision": 1523,
-  "lastUpdated": "2026-12-05T04:47:55.027Z",
+  "revision": 1524,
+  "lastUpdated": "2026-12-05T05:54:02.206Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796450042206_8ymp",
+      "timestamp": "2026-12-05T05:54:02.206Z",
+      "userId": "usr_40f1b3500364",
+      "email": "gahatrajajiliya@gmail.com",
+      "actor": "Ajiliya Gahatraj (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1796445955560_7vem",
       "timestamp": "2026-12-05T04:45:55.560Z",
@@ -1183,18 +1192,67 @@
       "actor": "Super Admin",
       "action": "PURGE_ALL_PAYMENTS",
       "details": "Purged 57 historical payment request(s) for a clean slate (student accounts & active plans untouched)."
-    },
-    {
-      "id": "raud_1795969783077_t7vy",
-      "timestamp": "2026-11-29T16:29:43.077Z",
-      "userId": "usr_478974071e31",
-      "email": "kinjalpokhrel85@gmail.com",
-      "actor": "Kinjal Pokhrel (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_40f1b3500364",
+      "name": "Ajiliya Gahatraj",
+      "username": "ajiliya_5",
+      "email": "gahatrajajiliya@gmail.com",
+      "canonicalEmail": "gahatrajajiliya@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-05T05:54:02.145Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$6bcc0497841704420e829a0bb616bbbe$212116c3172315affb3619b5ec67688062602eab6180360418c0142a2e6299e24863b276a7e08ce2d541aa6f5e1e7cd53ce5441e4c1cb0eca8f8558909fdd6ea",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-05T05:54:02.145Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_971d85f8b4ae094247d8c3c1",
+      "lastLoginAt": "2026-12-05T05:54:02.145Z",
+      "lastActiveAt": "2026-12-05T05:54:02.145Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.73.88",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-05",
+      "updatedAt": "2026-12-05T05:54:02.206Z",
+      "lastModifiedBy": "Ajiliya Gahatraj (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796450042206_cxll",
+          "timestamp": "2026-12-05T05:54:02.206Z",
+          "actor": "Ajiliya Gahatraj (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_a33eb32e28f7",
       "name": "dev parajuli",
