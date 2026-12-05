@@ -1,6 +1,6 @@
 {
-  "revision": 1520,
-  "lastUpdated": "2026-12-05T03:01:32.430Z",
+  "revision": 1521,
+  "lastUpdated": "2026-12-05T03:29:05.590Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796441345590_2r89",
+      "timestamp": "2026-12-05T03:29:05.590Z",
+      "userId": "usr_992bb963bc42",
+      "email": "snehajaisii7@gmail.com",
+      "actor": "sneha jaisi (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796432367122_2mhn",
       "timestamp": "2026-12-05T00:59:27.122Z",
@@ -1183,18 +1192,67 @@
       "actor": "Aayush Bhandari (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1795968453449_516o",
-      "timestamp": "2026-11-29T16:07:33.449Z",
-      "userId": "usr_e2a4e23c0df6",
-      "email": "dipashabhattarai35@gmail.com",
-      "actor": "Dipasha Bhattarai (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_992bb963bc42",
+      "name": "sneha jaisi",
+      "username": "rosneha_12",
+      "email": "snehajaisii7@gmail.com",
+      "canonicalEmail": "snehajaisii7@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-05T03:29:05.510Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$621735a1b91fc6d49e3666ad712965e0$62f89f2adc0db9443f22f7e8bce556805f76e6c8db70165df0db44a3810233f025865fff833e8ef42e7d764f1ff833e553ee2b291dad1729f9d138ca70aab048",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-05T03:29:05.510Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_906a03b896615b829acb4cb1",
+      "lastLoginAt": "2026-12-05T03:29:05.510Z",
+      "lastActiveAt": "2026-12-05T03:29:05.510Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Edge on Windows",
+      "ipAddress": "27.34.72.168",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-05",
+      "updatedAt": "2026-12-05T03:29:05.590Z",
+      "lastModifiedBy": "sneha jaisi (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796441345590_peka",
+          "timestamp": "2026-12-05T03:29:05.590Z",
+          "actor": "sneha jaisi (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_e599f0ed949d",
       "name": "aayusha baral",
