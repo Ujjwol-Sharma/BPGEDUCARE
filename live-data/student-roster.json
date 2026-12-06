@@ -1,6 +1,6 @@
 {
-  "revision": 1549,
-  "lastUpdated": "2026-12-06T14:24:12.230Z",
+  "revision": 1550,
+  "lastUpdated": "2026-12-06T14:47:57.173Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796568477173_u7l1",
+      "timestamp": "2026-12-06T14:47:57.173Z",
+      "userId": "usr_f2e10398f56b",
+      "email": "koiralaspandan40@gmail.com",
+      "actor": "Spandan (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796567052229_bdak",
       "timestamp": "2026-12-06T14:24:12.229Z",
@@ -1183,18 +1192,67 @@
       "actor": "Susmita Baral (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796052464791_z1vd",
-      "timestamp": "2026-11-30T15:27:44.791Z",
-      "userId": "usr_c4bcf7771dc5",
-      "email": "icchhasubedi15@gmail.com",
-      "actor": "Super Admin",
-      "action": "SEND_LIVE_ALERT",
-      "details": "Live alert to @icchha_01: \"Notice from BPG EDUCARE Admin\" — Enjoy Learning with us !"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_f2e10398f56b",
+      "name": "Spandan",
+      "username": "spandan133",
+      "email": "koiralaspandan40@gmail.com",
+      "canonicalEmail": "koiralaspandan40@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-06T14:47:57.107Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$8410fd36abe6fbb1d1a96b9d361c1878$c0b6d58af634bb6b4dfbfc709fda5c0ceefd0bb5a6348375f85299da2502e8028682df640e127f903f838ed07b131f3148091e6a1403859d2598e856f6f40f10",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-06T14:47:57.107Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_1304eb29d69177b4f7279c20",
+      "lastLoginAt": "2026-12-06T14:47:57.107Z",
+      "lastActiveAt": "2026-12-06T14:47:57.107Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.66.60",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-06",
+      "updatedAt": "2026-12-06T14:47:57.173Z",
+      "lastModifiedBy": "Spandan (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796568477173_xs8e",
+          "timestamp": "2026-12-06T14:47:57.173Z",
+          "actor": "Spandan (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_21a50ef209c4",
       "name": "Aashish Karki",
@@ -4310,11 +4368,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_aa2821e63ba73fe0c04ecb93",
       "lastLoginAt": "2026-12-02T00:42:11.121Z",
-      "lastActiveAt": "2026-12-02T00:49:25.821Z",
-      "onlineSinceAt": "2026-12-02T00:49:25.821Z",
+      "lastActiveAt": "2026-12-06T14:47:00.494Z",
+      "onlineSinceAt": "2026-12-06T14:47:00.494Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
-      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 2/5)",
-      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 2/5)",
+      "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -4322,8 +4380,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Android",
-      "ipAddress": "203.9.211.220",
+      "ipAddress": "203.9.211.13",
       "activityLog": [
+        {
+          "at": "2026-12-06T14:47:00.494Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Straight line · Practice Questions PDF (Page 1/5)",
+          "device": "Chrome · Android",
+          "ip": "203.9.211.13"
+        },
         {
           "at": "2026-12-02T00:49:25.821Z",
           "type": "heartbeat",
@@ -13740,8 +13807,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_204303c9852484f209cffbec",
       "lastLoginAt": "2026-12-06T14:11:21.512Z",
-      "lastActiveAt": "2026-12-06T14:23:54.357Z",
-      "onlineSinceAt": "2026-12-06T14:20:35.474Z",
+      "lastActiveAt": "2026-12-06T14:47:54.339Z",
+      "onlineSinceAt": "2026-12-06T14:47:14.431Z",
       "currentView": "Home",
       "currentDetail": "",
       "currentSection": "Home",
