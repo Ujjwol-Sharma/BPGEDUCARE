@@ -1,6 +1,6 @@
 {
-  "revision": 1538,
-  "lastUpdated": "2026-12-06T13:35:27.960Z",
+  "revision": 1539,
+  "lastUpdated": "2026-12-06T13:35:28.231Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796564128231_fl45",
+      "timestamp": "2026-12-06T13:35:28.231Z",
+      "userId": "usr_45acbcba65a9",
+      "email": "juneshgharti10@gmail.com",
+      "actor": "junesh gharti (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796564127959_m7y0",
       "timestamp": "2026-12-06T13:35:27.959Z",
@@ -1183,18 +1192,67 @@
       "actor": "Mandip (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (IOE)"
-    },
-    {
-      "id": "raud_1796043055978_365r",
-      "timestamp": "2026-11-30T12:50:55.978Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Super Admin",
-      "action": "SEND_LIVE_ALERT",
-      "details": "Live alert to @prachan: \"Notice from BPG EDUCARE Admin\" — aa"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_45acbcba65a9",
+      "name": "junesh gharti",
+      "username": "juneshgharti",
+      "email": "juneshgharti10@gmail.com",
+      "canonicalEmail": "juneshgharti10@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-06T13:35:28.170Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$f4c6f13cdea7427fda0c9adf52307e34$e5e47604af9befa4ba90e217db244530f6404b03d75269c5577dacc7a07e9b15121be45fb98cc0aa4431e7f72ad2a557bfcef74028ad4913de790840bdc05bf0",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-06T13:35:28.170Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_511d48978681f1882915c449",
+      "lastLoginAt": "2026-12-06T13:35:28.170Z",
+      "lastActiveAt": "2026-12-06T13:35:28.170Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "160.250.255.34",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-06",
+      "updatedAt": "2026-12-06T13:35:28.231Z",
+      "lastModifiedBy": "junesh gharti (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796564128231_lmdt",
+          "timestamp": "2026-12-06T13:35:28.231Z",
+          "actor": "junesh gharti (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_ef8171faca11",
       "name": "Prashamsha Gautam",
