@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T13:07:05.346Z",
+  "lastUpdated": "2026-12-06T14:11:25.165Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4473,6 +4473,48 @@
   ],
   "payments": [
     {
+      "id": "pay_1796566285165_91m9",
+      "orderId": "BPG-2026-00116",
+      "verifyToken": "VRF-R5ZXLD",
+      "userId": "usr_25e888886ae4",
+      "studentName": "Creative Chess Club",
+      "fullName": "Creative Chess Club",
+      "username": "prachan",
+      "email": "creativechessclub01@gmail.com",
+      "canonicalEmail": "creativechessclub01@gmail.com",
+      "classKey": "class-12",
+      "className": "Class 12",
+      "planKey": "gold",
+      "planId": "gold",
+      "planLabel": "Padandas",
+      "planName": "Padandas",
+      "isUpgrade": false,
+      "upgradeFromLabel": "",
+      "baseAmount": 1999,
+      "discountAmount": 0,
+      "promoCode": "",
+      "finalAmount": 1999,
+      "expectedAmount": 1999,
+      "amount": "Rs. 1,999",
+      "currency": "NPR",
+      "wallet": "eSewa",
+      "method": "eSewa",
+      "txCode": "",
+      "transactionId": "",
+      "senderInfo": "",
+      "receiptImage": "",
+      "flaggedFake": false,
+      "orderSignature": "330373756facc79172f111b027b87ac7f8370b87e1d0ed93304b6f416552f605",
+      "status": "created",
+      "rejectionReason": "",
+      "verifiedBy": "",
+      "verifiedAt": "",
+      "adminNote": "Order created on server; awaiting QR payment and transaction code.",
+      "createdAt": "2026-12-06T14:11:25.165Z",
+      "updatedAt": "2026-12-06T14:11:25.165Z",
+      "reviewedAt": ""
+    },
+    {
       "id": "pay_1796562425346_vts5",
       "orderId": "BPG-2026-00115",
       "verifyToken": "VRF-V8JS2V",
@@ -5061,7 +5103,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 514,
+  "revision": 515,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
