@@ -1,6 +1,6 @@
 {
-  "revision": 1543,
-  "lastUpdated": "2026-12-06T13:55:24.149Z",
+  "revision": 1544,
+  "lastUpdated": "2026-12-06T13:55:33.324Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -1225,11 +1225,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_7e65364d115d4176f0c73719",
       "lastLoginAt": "2026-12-06T13:54:24.698Z",
-      "lastActiveAt": "2026-12-06T13:55:19.958Z",
+      "lastActiveAt": "2026-12-06T13:55:28.580Z",
       "onlineSinceAt": "2026-12-06T13:55:16.167Z",
-      "currentView": "Grade X → Unit 01 Function",
-      "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "Grade X → Unit 01 Function · Sub-Topics & PDFs",
+      "currentView": "PDF Reader · Unit 01 Function",
+      "currentDetail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+      "currentSection": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -1239,6 +1239,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.73.116",
       "activityLog": [
+        {
+          "at": "2026-12-06T13:55:28.580Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.116"
+        },
         {
           "at": "2026-12-06T13:55:19.958Z",
           "type": "view",
@@ -21619,9 +21628,9 @@
       "termsAcceptedAt": "2026-11-28T16:09:05.959Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_57ad6fe85685460d7c03f6f2",
-      "lastLoginAt": "2026-12-06T13:55:24.149Z",
-      "lastActiveAt": "2026-12-06T13:55:24.149Z",
+      "activeSessionId": "sid_d0cee0d27f9de23bd5b05816",
+      "lastLoginAt": "2026-12-06T13:55:33.324Z",
+      "lastActiveAt": "2026-12-06T13:55:33.324Z",
       "onlineSinceAt": "2026-12-02T00:30:35.356Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
