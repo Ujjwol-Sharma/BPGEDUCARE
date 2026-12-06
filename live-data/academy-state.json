@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:49:42.022Z",
+  "lastUpdated": "2026-12-06T15:57:06.605Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2367,6 +2367,25 @@
                   "fileSizeBytes": 466853,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796572180672_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796572625288_0",
+                  "title": "Concept of hyperbolic functions",
+                  "fileName": "Concept of hyperbolic functions.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796572625288_0",
+                  "subTopicId": "sub_1795620559358_1",
+                  "subTopicTitle": "1.1 Derivative of hyperbolic functions",
+                  "pdfSlot": "concept",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-06",
+                  "storageKey": "pdfs/lpdf_1796572625288_0.pdf",
+                  "fileSizeBytes": 589381,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796572625288_0.jpg"
                 }
               ],
               "videos": []
