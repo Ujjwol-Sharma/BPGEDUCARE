@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T14:18:51.828Z",
+  "lastUpdated": "2026-12-06T15:49:42.022Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -2348,6 +2348,25 @@
                   "hasFile": true,
                   "pdfSlot": "concept",
                   "coverStorageKey": "covers/lpdf_1795622695234_0.jpg"
+                },
+                {
+                  "id": "lpdf_1796572180672_0",
+                  "title": "Hyperbolic Function Complete",
+                  "fileName": "Hyperbolic Function Complete.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1796572180672_0",
+                  "subTopicId": "sub_1795620559358_1",
+                  "subTopicTitle": "1.1 Derivative of hyperbolic functions",
+                  "pdfSlot": "practice_questions",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-06",
+                  "storageKey": "pdfs/lpdf_1796572180672_0.pdf",
+                  "fileSizeBytes": 466853,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1796572180672_0.jpg"
                 }
               ],
               "videos": []
@@ -5229,7 +5248,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 518,
+  "revision": 519,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
