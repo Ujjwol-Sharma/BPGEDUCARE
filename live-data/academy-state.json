@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:02:07.697Z",
+  "lastUpdated": "2026-12-06T16:04:16.697Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -5286,7 +5286,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 520,
+  "revision": 521,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
@@ -5304,7 +5304,27 @@
     }
   ],
   "adminUsers": [],
-  "olympiadQuestions": [],
+  "olympiadQuestions": [
+    {
+      "id": "olym_1796573055131",
+      "title": "25 Model set Practice Questions",
+      "topic": "All",
+      "difficulty": "Medium",
+      "description": "",
+      "minPlan": "diamond",
+      "fileName": "25 Model sets of Mathemtices (Grade-12).pdf",
+      "fileUrl": "",
+      "storageKey": "pdfs/olym_1796573055131.pdf",
+      "hasFile": true,
+      "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=olym_1796573055131",
+      "publishStatus": "published",
+      "publishAt": "",
+      "createdAt": "2026-12-06T16:04:15.131Z",
+      "updatedAt": "2026-12-06T16:04:15.131Z",
+      "fileSizeBytes": 1276590,
+      "coverStorageKey": "covers/olym_1796573055131.jpg"
+    }
+  ],
   "questionBank": [],
   "explicitSafeDelete": true,
   "adminAuditLog": [
