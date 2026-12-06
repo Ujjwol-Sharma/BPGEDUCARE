@@ -1,6 +1,6 @@
 {
-  "revision": 1537,
-  "lastUpdated": "2026-12-06T13:08:31.596Z",
+  "revision": 1538,
+  "lastUpdated": "2026-12-06T13:35:27.960Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796564127959_m7y0",
+      "timestamp": "2026-12-06T13:35:27.959Z",
+      "userId": "usr_ef8171faca11",
+      "email": "prashamshagautam01@gmail.com",
+      "actor": "Prashamsha Gautam (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1796562511595_jwm8",
       "timestamp": "2026-12-06T13:08:31.595Z",
@@ -1183,18 +1192,67 @@
       "actor": "Super Admin",
       "action": "SEND_LIVE_ALERT",
       "details": "Live alert to @prachan: \"Notice from BPG EDUCARE Admin\" — aa"
-    },
-    {
-      "id": "raud_1796043027667_w5rn",
-      "timestamp": "2026-11-30T12:50:27.667Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Super Admin",
-      "action": "SEND_LIVE_ALERT",
-      "details": "Live alert to @prachan: \"Notice from BPG EDUCARE Admin\" — aa"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_ef8171faca11",
+      "name": "Prashamsha Gautam",
+      "username": "gautamprashamsa10",
+      "email": "prashamshagautam01@gmail.com",
+      "canonicalEmail": "prashamshagautam01@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-06T13:35:27.897Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$8c27f27e49905b027c2d3106b932af8f$34a4a16a64aa20f89c23f16fb0d0e51aa38055a8d77c6efa229a64486db78febbf6bdb78ea4c3244667cee0e12a8916939bb84f0d49c107fca3a670c51a59b25",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-06T13:35:27.897Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_49fddb3654dcbbcfcb58d362",
+      "lastLoginAt": "2026-12-06T13:35:27.897Z",
+      "lastActiveAt": "2026-12-06T13:35:27.897Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.129.134.204",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-06",
+      "updatedAt": "2026-12-06T13:35:27.959Z",
+      "lastModifiedBy": "Prashamsha Gautam (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796564127959_mja1",
+          "timestamp": "2026-12-06T13:35:27.959Z",
+          "actor": "Prashamsha Gautam (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_39c8387f3687",
       "name": "Nabya Giri",
@@ -1225,20 +1283,39 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_db6cfb1985084197f9e68e9e",
       "lastLoginAt": "2026-12-06T13:08:31.522Z",
-      "lastActiveAt": "2026-12-06T13:08:31.522Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-12-06T13:19:51.629Z",
+      "onlineSinceAt": "2026-12-06T13:19:39.406Z",
+      "currentView": "PDF Reader · Unit 01 Function",
+      "currentDetail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+      "currentSection": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPhone",
+      "deviceInfo": "Safari · iOS",
       "ipAddress": "27.34.73.17",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-06T13:19:51.629Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.17"
+        },
+        {
+          "at": "2026-12-06T13:19:39.406Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.17"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-06",
       "updatedAt": "2026-12-06T13:08:31.595Z",
