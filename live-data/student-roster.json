@@ -1,6 +1,6 @@
 {
-  "revision": 1541,
-  "lastUpdated": "2026-12-06T13:47:44.620Z",
+  "revision": 1542,
+  "lastUpdated": "2026-12-06T13:54:24.763Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796565264763_wcs6",
+      "timestamp": "2026-12-06T13:54:24.763Z",
+      "userId": "usr_063c8f7b38f2",
+      "email": "anushkapahari17@gmail.com",
+      "actor": "Anushka Pahari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1796564864620_8px9",
       "timestamp": "2026-12-06T13:47:44.620Z",
@@ -1183,18 +1192,67 @@
       "actor": "Icchha subedi (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796046821067_bs6l",
-      "timestamp": "2026-11-30T13:53:41.067Z",
-      "userId": "usr_0a03684c1307",
-      "email": "anmol.adh8@gmail.com",
-      "actor": "Super Admin",
-      "action": "SEND_LIVE_ALERT",
-      "details": "Live alert to @adhx.8: \"Notice from BPG EDUCARE Admin\" — Enjoy Reading and Understanding !"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_063c8f7b38f2",
+      "name": "Anushka Pahari",
+      "username": "anuya_",
+      "email": "anushkapahari17@gmail.com",
+      "canonicalEmail": "anushkapahari17@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-06T13:54:24.698Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$7a9a541de44988ff5b9f63c3a00b9052$87c8f64adc5a9dab1cf5b970b33b4869734da7089ddce433169986d66d511a7d0fe69565f644550381d5eb30f3a131287e1222cb876f07d1c573da9aa0752421",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-06T13:54:24.698Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_7e65364d115d4176f0c73719",
+      "lastLoginAt": "2026-12-06T13:54:24.698Z",
+      "lastActiveAt": "2026-12-06T13:54:24.698Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.116",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-06",
+      "updatedAt": "2026-12-06T13:54:24.763Z",
+      "lastModifiedBy": "Anushka Pahari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796565264763_mhq7",
+          "timestamp": "2026-12-06T13:54:24.763Z",
+          "actor": "Anushka Pahari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_f3f1bb48a7bc",
       "name": "Shristi bhatta",
