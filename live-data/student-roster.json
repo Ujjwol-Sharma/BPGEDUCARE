@@ -1,6 +1,6 @@
 {
-  "revision": 1539,
-  "lastUpdated": "2026-12-06T13:35:28.231Z",
+  "revision": 1540,
+  "lastUpdated": "2026-12-06T13:39:45.760Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796564385760_pxhb",
+      "timestamp": "2026-12-06T13:39:45.760Z",
+      "userId": "usr_27b4bcb3d607",
+      "email": "dikshyabhusal820@gmail.com",
+      "actor": "Dikshya Bhusal (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796564128231_fl45",
       "timestamp": "2026-12-06T13:35:28.231Z",
@@ -1183,18 +1192,67 @@
       "actor": "Anmol Adhikari (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (IOE)"
-    },
-    {
-      "id": "raud_1796045107319_qq8i",
-      "timestamp": "2026-11-30T13:25:07.319Z",
-      "userId": "usr_edac32c06417",
-      "email": "mandipprop@gmail.com",
-      "actor": "Mandip (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (IOE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_27b4bcb3d607",
+      "name": "Dikshya Bhusal",
+      "username": "dikshya_09",
+      "email": "dikshyabhusal820@gmail.com",
+      "canonicalEmail": "dikshyabhusal820@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-06T13:39:45.700Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$d66e4441a566ea9ba832ccb15e3a1cc5$32a67d2d83d80c3bae18294420c25ff46946cce3d756063914291350f6e7a560b140eba328646f9e0461461110e15f1f533126294642fcd8e301c31b2033c10a",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-06T13:39:45.700Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_61a075efd9932d0cf5edcaff",
+      "lastLoginAt": "2026-12-06T13:39:45.700Z",
+      "lastActiveAt": "2026-12-06T13:39:45.700Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.129.135.170",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-06",
+      "updatedAt": "2026-12-06T13:39:45.760Z",
+      "lastModifiedBy": "Dikshya Bhusal (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796564385760_ke18",
+          "timestamp": "2026-12-06T13:39:45.760Z",
+          "actor": "Dikshya Bhusal (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_45acbcba65a9",
       "name": "junesh gharti",
@@ -1283,20 +1341,30 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_49fddb3654dcbbcfcb58d362",
       "lastLoginAt": "2026-12-06T13:35:27.897Z",
-      "lastActiveAt": "2026-12-06T13:35:27.897Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-12-06T13:37:33.663Z",
+      "onlineSinceAt": "2026-12-06T13:37:30.331Z",
+      "currentView": "PDF Reader · Unit 01 Function",
+      "currentDetail": "Function Practice Questions · Practice Questions PDF (Page 2/2)",
+      "currentSection": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 2/2)",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "103.129.134.204",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-06T13:37:30.331Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "device": "Chrome · Android",
+          "ip": "103.129.134.204"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-06",
       "updatedAt": "2026-12-06T13:35:27.959Z",
