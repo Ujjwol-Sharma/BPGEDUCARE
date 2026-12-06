@@ -1,6 +1,6 @@
 {
-  "revision": 1536,
-  "lastUpdated": "2026-12-06T07:20:31.073Z",
+  "revision": 1537,
+  "lastUpdated": "2026-12-06T13:08:31.596Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796562511595_jwm8",
+      "timestamp": "2026-12-06T13:08:31.595Z",
+      "userId": "usr_39c8387f3687",
+      "email": "bindugiri2083@gmail.com",
+      "actor": "Nabya Giri (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1796528336823_ioac",
       "timestamp": "2026-12-06T03:38:56.823Z",
@@ -1183,18 +1192,67 @@
       "actor": "Super Admin",
       "action": "SEND_LIVE_ALERT",
       "details": "Live alert to @prachan: \"Notice from BPG EDUCARE Admin\" — aa"
-    },
-    {
-      "id": "raud_1796040953307_aw21",
-      "timestamp": "2026-11-30T12:15:53.307Z",
-      "userId": "usr_21bdd6be31f7",
-      "email": "rhythmkrk0987@gmail.com",
-      "actor": "Admin Console",
-      "action": "CLASS_SWITCH_APPROVED",
-      "details": "Rhythm Karki: switch approved IOE -> Class 12"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_39c8387f3687",
+      "name": "Nabya Giri",
+      "username": "giri123",
+      "email": "bindugiri2083@gmail.com",
+      "canonicalEmail": "bindugiri2083@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-06T13:08:31.522Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$fbd326ded0a9f6db2c88f7596daeef4c$0796a69444ac8cca246340f844af5f6cf23438c1b5e2b59e565a5a0ab61fb5affb9cbaffe76b163781c7472ed98bce8ab4d3d940846140c4b86d5068c9995ab1",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-06T13:08:31.522Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_db6cfb1985084197f9e68e9e",
+      "lastLoginAt": "2026-12-06T13:08:31.522Z",
+      "lastActiveAt": "2026-12-06T13:08:31.522Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "27.34.73.17",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-06",
+      "updatedAt": "2026-12-06T13:08:31.595Z",
+      "lastModifiedBy": "Nabya Giri (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796562511595_5gds",
+          "timestamp": "2026-12-06T13:08:31.595Z",
+          "actor": "Nabya Giri (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_f22a66d7a3cf",
       "name": "Happydaze..",
