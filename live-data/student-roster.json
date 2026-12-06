@@ -1,6 +1,6 @@
 {
-  "revision": 1540,
-  "lastUpdated": "2026-12-06T13:39:45.760Z",
+  "revision": 1541,
+  "lastUpdated": "2026-12-06T13:47:44.620Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796564864620_8px9",
+      "timestamp": "2026-12-06T13:47:44.620Z",
+      "userId": "usr_f3f1bb48a7bc",
+      "email": "shristi.bhatta2020@gmail.com",
+      "actor": "Shristi bhatta (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (IOE)"
+    },
     {
       "id": "raud_1796564385760_pxhb",
       "timestamp": "2026-12-06T13:39:45.760Z",
@@ -1183,18 +1192,67 @@
       "actor": "Super Admin",
       "action": "SEND_LIVE_ALERT",
       "details": "Live alert to @adhx.8: \"Notice from BPG EDUCARE Admin\" — Enjoy Reading and Understanding !"
-    },
-    {
-      "id": "raud_1796046475341_qu52",
-      "timestamp": "2026-11-30T13:47:55.341Z",
-      "userId": "usr_0a03684c1307",
-      "email": "anmol.adh8@gmail.com",
-      "actor": "Anmol Adhikari (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (IOE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_f3f1bb48a7bc",
+      "name": "Shristi bhatta",
+      "username": "shristi",
+      "email": "shristi.bhatta2020@gmail.com",
+      "canonicalEmail": "shristibhatta2020@gmail.com",
+      "grade": "IOE",
+      "classKey": "after-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-06T13:47:44.564Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$79f570dd9efc587ec4829d27d95c7765$10cfb12ab726bd9cb1917fc1c7523d7a4c592c9d771eb76131b3ca669d7f3451207fe1ef1640aab3aadb3d839f85dc13ddf9e767c84e1fde899597515c3ac59a",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-06T13:47:44.564Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_8cfcec4cb40887d1ba7e9128",
+      "lastLoginAt": "2026-12-06T13:47:44.564Z",
+      "lastActiveAt": "2026-12-06T13:47:44.564Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "202.51.69.50",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-06",
+      "updatedAt": "2026-12-06T13:47:44.620Z",
+      "lastModifiedBy": "Shristi bhatta (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796564864620_8rs4",
+          "timestamp": "2026-12-06T13:47:44.620Z",
+          "actor": "Shristi bhatta (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in IOE"
+        }
+      ]
+    },
     {
       "userId": "usr_27b4bcb3d607",
       "name": "Dikshya Bhusal",
@@ -1225,20 +1283,156 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_61a075efd9932d0cf5edcaff",
       "lastLoginAt": "2026-12-06T13:39:45.700Z",
-      "lastActiveAt": "2026-12-06T13:39:45.700Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
+      "lastActiveAt": "2026-12-06T13:40:44.492Z",
+      "onlineSinceAt": "2026-12-06T13:40:35.798Z",
+      "currentView": "PDF Reader · Unit 01 Algebra",
+      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 16/25)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 16/25)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "103.129.135.170",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-06T13:40:42.526Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 16/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 16/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:42.431Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 12/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 12/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:42.422Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 11/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 11/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:42.372Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 14/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 14/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:42.122Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 10/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 10/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:42.055Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 9/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 9/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:42.007Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 8/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 8/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:41.929Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 7/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 7/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:41.884Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 5/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 5/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:41.843Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 6/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 6/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:41.761Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 4/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 4/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:41.684Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 5/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 5/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:41.585Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:41.556Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 4/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 4/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        },
+        {
+          "at": "2026-12-06T13:40:35.798Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "device": "Chrome · Android",
+          "ip": "103.129.135.170"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-06",
       "updatedAt": "2026-12-06T13:39:45.760Z",
