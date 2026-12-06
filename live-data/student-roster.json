@@ -1,6 +1,6 @@
 {
-  "revision": 1533,
-  "lastUpdated": "2026-12-05T12:51:06.078Z",
+  "revision": 1534,
+  "lastUpdated": "2026-12-06T03:35:22.367Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796528122367_oje6",
+      "timestamp": "2026-12-06T03:35:22.367Z",
+      "userId": "usr_8cad905221ef",
+      "email": "kripaadhikari44@gmail.com",
+      "actor": "Kripa Adhikari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796468514765_8231",
       "timestamp": "2026-12-05T11:01:54.765Z",
@@ -1183,18 +1192,67 @@
       "actor": "Rhythm Karki (Student)",
       "action": "CLASS_SWITCH_REQUESTED",
       "details": "Requested switch from IOE to Class 12"
-    },
-    {
-      "id": "raud_1796003480087_8qpr",
-      "timestamp": "2026-11-30T01:51:20.087Z",
-      "userId": "usr_21bdd6be31f7",
-      "email": "rhythmkrk0987@gmail.com",
-      "actor": "Rhythm Karki (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (IOE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_8cad905221ef",
+      "name": "Kripa Adhikari",
+      "username": "kripaa",
+      "email": "kripaadhikari44@gmail.com",
+      "canonicalEmail": "kripaadhikari44@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-06T03:35:22.307Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$241587ab3526ef71eb5333b89be02aea$500b48170498dd6e7699a2e28c352ae744366731f7bb8d34ec266835c732a0159ef208e869fd6d9b7ecae1afd8cd0e3c2db5edf925ab6b65bef4e634a5d2ffae",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-06T03:35:22.307Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_d00fdf223a7f785d43fac1d4",
+      "lastLoginAt": "2026-12-06T03:35:22.307Z",
+      "lastActiveAt": "2026-12-06T03:35:22.307Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "103.129.134.227",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-06",
+      "updatedAt": "2026-12-06T03:35:22.366Z",
+      "lastModifiedBy": "Kripa Adhikari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796528122366_q8gy",
+          "timestamp": "2026-12-06T03:35:22.366Z",
+          "actor": "Kripa Adhikari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_3fdb4cb9942a",
       "name": "Shishir Timilsina",
@@ -1904,8 +1962,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_906a03b896615b829acb4cb1",
       "lastLoginAt": "2026-12-05T03:29:05.510Z",
-      "lastActiveAt": "2026-12-05T12:50:11.672Z",
-      "onlineSinceAt": "2026-12-05T12:34:42.835Z",
+      "lastActiveAt": "2026-12-06T03:22:07.430Z",
+      "onlineSinceAt": "2026-12-06T03:07:13.719Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
@@ -1918,6 +1976,15 @@
       "deviceInfo": "Edge · Windows",
       "ipAddress": "27.34.72.168",
       "activityLog": [
+        {
+          "at": "2026-12-06T03:07:16.840Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.168"
+        },
         {
           "at": "2026-12-05T12:35:13.127Z",
           "type": "tab_visibility",
@@ -15453,11 +15520,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-05T03:00:57.745Z",
-      "onlineSinceAt": "2026-12-05T02:59:57.763Z",
-      "currentView": "PDF Reader · Unit 05 Calculus",
-      "currentDetail": "2.1  Integration · Concept PDF (Page 1/12)",
-      "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 1/12)",
+      "lastActiveAt": "2026-12-06T03:34:54.336Z",
+      "onlineSinceAt": "2026-12-06T03:07:54.345Z",
+      "currentView": "Grade XII Mathematics · live",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -15465,8 +15532,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "160.250.255.38",
+      "ipAddress": "160.250.254.226",
       "activityLog": [
+        {
+          "at": "2026-12-06T03:07:54.345Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.226"
+        },
         {
           "at": "2026-12-05T02:59:57.763Z",
           "type": "heartbeat",
