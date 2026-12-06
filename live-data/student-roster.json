@@ -1,6 +1,6 @@
 {
-  "revision": 1548,
-  "lastUpdated": "2026-12-06T14:11:21.513Z",
+  "revision": 1549,
+  "lastUpdated": "2026-12-06T14:24:12.230Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796567052229_bdak",
+      "timestamp": "2026-12-06T14:24:12.229Z",
+      "userId": "usr_21a50ef209c4",
+      "email": "karkiaashish835@gmail.com",
+      "actor": "Aashish Karki (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796565264763_wcs6",
       "timestamp": "2026-12-06T13:54:24.763Z",
@@ -1183,18 +1192,67 @@
       "actor": "Super Admin",
       "action": "SEND_LIVE_ALERT",
       "details": "Live alert to @icchha_01: \"Notice from BPG EDUCARE Admin\" — Enjoy Learning with us !"
-    },
-    {
-      "id": "raud_1796052362890_rr74",
-      "timestamp": "2026-11-30T15:26:02.890Z",
-      "userId": "usr_c4bcf7771dc5",
-      "email": "icchhasubedi15@gmail.com",
-      "actor": "Icchha subedi (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_21a50ef209c4",
+      "name": "Aashish Karki",
+      "username": "aash12",
+      "email": "karkiaashish835@gmail.com",
+      "canonicalEmail": "karkiaashish835@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-06T14:24:12.169Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$70191910cc900dfb01d0b0d10f58fc1a$8dd1a07b29e963ac9ed1d67c3788aade54fb80d8fb07bfd8cdf61920c0085b16e3a649d7cf83b3e84930cb954241c93ec4c0340c16307e52c0eaf1c6497b0b35",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-06T14:24:12.169Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_0dba483ae7cc1ca32a9550f8",
+      "lastLoginAt": "2026-12-06T14:24:12.169Z",
+      "lastActiveAt": "2026-12-06T14:24:12.169Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "103.166.100.69",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-06",
+      "updatedAt": "2026-12-06T14:24:12.229Z",
+      "lastModifiedBy": "Aashish Karki (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796567052229_i120",
+          "timestamp": "2026-12-06T14:24:12.229Z",
+          "actor": "Aashish Karki (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_063c8f7b38f2",
       "name": "Anushka Pahari",
@@ -13682,20 +13740,56 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_204303c9852484f209cffbec",
       "lastLoginAt": "2026-12-06T14:11:21.512Z",
-      "lastActiveAt": "2026-12-06T14:11:21.512Z",
-      "onlineSinceAt": "2026-12-01T17:08:46.026Z",
-      "currentView": "Grade XII Mathematics · live",
+      "lastActiveAt": "2026-12-06T14:23:54.357Z",
+      "onlineSinceAt": "2026-12-06T14:20:35.474Z",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "Signed in (Class 12)",
-      "isActiveTab": false,
+      "currentSection": "Home",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "182.54.156.134",
       "activityLog": [
+        {
+          "at": "2026-12-06T14:21:14.399Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "182.54.156.134"
+        },
+        {
+          "at": "2026-12-06T14:20:55.092Z",
+          "type": "heartbeat",
+          "view": "On Checkout (Padandas)",
+          "detail": "",
+          "section": "On Checkout (Padandas)",
+          "device": "Chrome · Windows",
+          "ip": "182.54.156.134"
+        },
+        {
+          "at": "2026-12-06T14:20:54.352Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "182.54.156.134"
+        },
+        {
+          "at": "2026-12-06T14:20:35.474Z",
+          "type": "heartbeat",
+          "view": "On Checkout (Padandas)",
+          "detail": "",
+          "section": "On Checkout (Padandas)",
+          "device": "Chrome · Windows",
+          "ip": "182.54.156.134"
+        },
         {
           "at": "2026-12-01T15:33:12.154Z",
           "type": "tab_visibility",
@@ -14198,40 +14292,6 @@
           "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
           "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
           "device": "Chrome · Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:34:06.768Z",
-          "type": "pdf_view",
-          "view": "Grade XII Mathematics · notes",
-          "detail": "",
-          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:34:06.753Z",
-          "type": "view",
-          "view": "Grade XII Mathematics · notes",
-          "detail": "",
-          "section": "Viewing CLASS-12 PDF",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:34:01.772Z",
-          "type": "view",
-          "view": "Grade XII Mathematics · notes",
-          "detail": "",
-          "section": "Viewing CLASS-12 Lesson",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:02:05.822Z",
-          "type": "heartbeat",
-          "section": "Grade XII Mathematics · notes",
-          "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
       ],
