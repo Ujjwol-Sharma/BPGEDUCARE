@@ -1,6 +1,6 @@
 {
-  "revision": 1560,
-  "lastUpdated": "2026-12-07T15:38:55.460Z",
+  "revision": 1561,
+  "lastUpdated": "2026-12-07T15:42:52.561Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -1225,7 +1225,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_026153a542b50969997505ad",
       "lastLoginAt": "2026-12-07T15:02:08.039Z",
-      "lastActiveAt": "2026-12-07T15:38:37.621Z",
+      "lastActiveAt": "2026-12-07T15:40:37.666Z",
       "onlineSinceAt": "2026-12-07T15:38:37.621Z",
       "currentView": "PDF Reader · Unit 05 Calculus",
       "currentDetail": "1.1 Derivative of hyperbolic functions · Concept PDF (Page 6/8)",
@@ -1239,6 +1239,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "103.129.135.200",
       "activityLog": [
+        {
+          "at": "2026-12-07T15:39:20.195Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "1.1 Derivative of hyperbolic functions · Concept PDF (Page 6/8)",
+          "section": "PDF Reader · Unit 05 Calculus · 1.1 Derivative of hyperbolic functions · Concept PDF (Page 6/8)",
+          "device": "Chrome · Windows",
+          "ip": "103.129.135.200"
+        },
         {
           "at": "2026-12-07T15:38:37.621Z",
           "type": "heartbeat",
@@ -5578,16 +5587,16 @@
       "googleSub": "",
       "avatarUrl": "",
       "hasPassword": true,
-      "passkey": "scrypt$49ea4842bd70937350f92a68468a3624$e246352e12338e4c82c5c19fc95d4eb5a0c64a3b141a4d7d7c7861d3c502ff910c26104ee4b78e87bfb91cc0825629d84460b385cdd6a5950c295bbbfabfda34",
+      "passkey": "scrypt$05e9112f71444a9582d861b307958644$32fff82afa4abc4a09e64fa38ed2c7e9bc9c1401e0f366531ca6b20c4d8dd7ac402d5ccaf321672cbab8e502f4f9a8d572b1431e7c5dfd7b7a305bc3516ff62c",
       "otpVerified": true,
       "termsAccepted": true,
       "termsVersion": "2026-11-27",
       "termsAcceptedAt": "2026-12-01T14:59:35.141Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_c0e0e15ba3d9e08406047b47",
-      "lastLoginAt": "2026-12-07T15:38:55.460Z",
-      "lastActiveAt": "2026-12-07T15:38:55.460Z",
+      "activeSessionId": "sid_0b83547b5487640f3637de6a",
+      "lastLoginAt": "2026-12-07T15:42:52.561Z",
+      "lastActiveAt": "2026-12-07T15:42:52.561Z",
       "onlineSinceAt": "2026-12-01T15:28:04.652Z",
       "currentView": "PDF Reader · Unit 05 Calculus",
       "currentDetail": "2.1  Integration · Concept PDF (Page 1/12)",
@@ -5705,9 +5714,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-12-01",
-      "updatedAt": "2026-12-01T15:30:03.342Z",
-      "lastModifiedBy": "Super Admin",
+      "updatedAt": "2026-12-07T15:42:52.561Z",
+      "lastModifiedBy": "elaraa (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1796658172561_xwps",
+          "timestamp": "2026-12-07T15:42:52.561Z",
+          "actor": "elaraa (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1796139003342_4nyv",
           "timestamp": "2026-12-01T15:30:03.342Z",
@@ -9495,7 +9511,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_f5cd85b262e2ff338b05dd35",
       "lastLoginAt": "2026-11-29T15:07:38.466Z",
-      "lastActiveAt": "2026-12-07T15:38:41.692Z",
+      "lastActiveAt": "2026-12-07T15:42:41.797Z",
       "onlineSinceAt": "2026-12-07T15:38:41.692Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 1/8)",
@@ -16632,7 +16648,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-07T15:38:46.421Z",
+      "lastActiveAt": "2026-12-07T15:42:46.683Z",
       "onlineSinceAt": "2026-12-07T15:38:46.421Z",
       "currentView": "PDF Reader · Unit 05 Calculus",
       "currentDetail": "2.1  Integration · Concept PDF (Page 1/12)",
