@@ -1,6 +1,6 @@
 {
-  "revision": 1555,
-  "lastUpdated": "2026-12-07T09:48:11.791Z",
+  "revision": 1556,
+  "lastUpdated": "2026-12-07T13:09:19.374Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -18617,17 +18617,17 @@
       "googleLinked": true,
       "googleSub": "gsub_0edbe94bc0810f12",
       "avatarUrl": "",
-      "hasPassword": false,
-      "passkey": "scrypt$6476e2fcf72d2099bbb46e2130d29556$a44d1fda43aab30ef3c54bfc0a0868f6e9506cd3d0c391668304d1a630572f2bb123d231b9e82b9bb5c33d305fac50656185b93c7f94edfc98cd698feae19b10",
-      "otpVerified": false,
-      "termsAccepted": false,
-      "termsVersion": "",
-      "termsAcceptedAt": "",
+      "hasPassword": true,
+      "passkey": "scrypt$1ef37cadcc2fac207cc1b5bc7ac00cfe$77360093f676ee08719508fef14194e22d1181c5147d35762b8f419995fa12a617ffdefe99fc35dfc4d3004bee057cee2b5b611f24140e3a2f8eb42b378c3ba2",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-07T13:09:19.373Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "",
-      "lastLoginAt": "",
-      "lastActiveAt": "",
+      "activeSessionId": "sid_7e86c844e25d6a31d2008438",
+      "lastLoginAt": "2026-12-07T13:09:19.374Z",
+      "lastActiveAt": "2026-12-07T13:09:19.374Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
@@ -18638,16 +18638,23 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "",
-      "ipAddress": "",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "160.250.255.187",
       "activityLog": [],
       "readNotificationIds": [
         "notif_mock_live_mt_1795626947423"
       ],
       "joinedAt": "2026-11-26",
-      "updatedAt": "2026-11-27T11:02:34.687Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-12-07T13:09:19.373Z",
+      "lastModifiedBy": "Rebika Thapa (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1796648959374_p472",
+          "timestamp": "2026-12-07T13:09:19.373Z",
+          "actor": "Rebika Thapa (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1795777354687_hzxg",
           "timestamp": "2026-11-27T11:02:34.687Z",
