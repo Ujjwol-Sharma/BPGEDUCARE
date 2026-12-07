@@ -1,6 +1,6 @@
 {
-  "revision": 1562,
-  "lastUpdated": "2026-12-07T16:40:35.103Z",
+  "revision": 1563,
+  "lastUpdated": "2026-12-07T20:55:06.008Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -3135,9 +3135,9 @@
       "termsAcceptedAt": "2026-12-05T00:59:27.062Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_0b7d39fd52d9635bf33317f9",
-      "lastLoginAt": "2026-12-05T12:51:06.078Z",
-      "lastActiveAt": "2026-12-05T12:51:06.078Z",
+      "activeSessionId": "sid_4df0012edfb2d3559b3bf0a1",
+      "lastLoginAt": "2026-12-07T20:55:06.008Z",
+      "lastActiveAt": "2026-12-07T20:55:06.008Z",
       "onlineSinceAt": "2026-12-05T12:34:25.287Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 4/25)",
@@ -3148,8 +3148,8 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Edge on Windows",
-      "ipAddress": "103.166.100.43",
+      "deviceInfo": "Opera on Windows",
+      "ipAddress": "103.166.100.49",
       "activityLog": [
         {
           "at": "2026-12-05T08:58:39.045Z",
