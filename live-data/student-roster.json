@@ -1,6 +1,6 @@
 {
-  "revision": 1552,
-  "lastUpdated": "2026-12-07T04:01:20.317Z",
+  "revision": 1553,
+  "lastUpdated": "2026-12-07T04:54:50.969Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -10529,9 +10529,9 @@
       "termsAcceptedAt": "2026-11-29T11:12:12.992Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_a976681b31859ffc48cd449f",
-      "lastLoginAt": "2026-12-01T03:06:53.728Z",
-      "lastActiveAt": "2026-12-01T03:06:53.728Z",
+      "activeSessionId": "sid_aacb993af9772d5f2ade620b",
+      "lastLoginAt": "2026-12-07T04:54:50.968Z",
+      "lastActiveAt": "2026-12-07T04:54:50.968Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
@@ -10542,8 +10542,8 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
-      "ipAddress": "27.34.73.82",
+      "deviceInfo": "Chrome on Linux",
+      "ipAddress": "113.199.234.77",
       "activityLog": [
         {
           "at": "2026-11-29T11:12:56.771Z",
