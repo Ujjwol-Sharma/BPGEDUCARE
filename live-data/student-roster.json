@@ -1,6 +1,6 @@
 {
-  "revision": 1556,
-  "lastUpdated": "2026-12-07T13:09:19.374Z",
+  "revision": 1557,
+  "lastUpdated": "2026-12-07T14:28:59.147Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796653739147_5wke",
+      "timestamp": "2026-12-07T14:28:59.147Z",
+      "userId": "usr_a39e38fd578c",
+      "email": "veshpra2@gmail.com",
+      "actor": "Pravesh Thapa (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1796616080317_524g",
       "timestamp": "2026-12-07T04:01:20.317Z",
@@ -1183,18 +1192,67 @@
       "actor": "Dikshya Subedi (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796082587482_bxc9",
-      "timestamp": "2026-11-30T23:49:47.482Z",
-      "userId": "usr_52939f367a94",
-      "email": "saraswatib371@gmail.com",
-      "actor": "Salina Baral (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_a39e38fd578c",
+      "name": "Pravesh Thapa",
+      "username": "vesh2",
+      "email": "veshpra2@gmail.com",
+      "canonicalEmail": "veshpra2@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-07T14:28:59.081Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$acb0466335856f7ae01731bd3bda1286$fae2c7d6be47c0d35a75354af801850fd4e40f022e1ef08f0aadffc5da4d8a7924dbbf92aa2a7240efff203fa700b646555d6c74360d360f83fe00f7b25ca438",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-07T14:28:59.081Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_4f4016db1f14914c08c9ea6d",
+      "lastLoginAt": "2026-12-07T14:28:59.081Z",
+      "lastActiveAt": "2026-12-07T14:28:59.081Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.72.246",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-07",
+      "updatedAt": "2026-12-07T14:28:59.147Z",
+      "lastModifiedBy": "Pravesh Thapa (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796653739147_zjmw",
+          "timestamp": "2026-12-07T14:28:59.147Z",
+          "actor": "Pravesh Thapa (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_9b77cefbba3f",
       "name": "Sworup Adhikari",
@@ -18627,20 +18685,93 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_7e86c844e25d6a31d2008438",
       "lastLoginAt": "2026-12-07T13:09:19.374Z",
-      "lastActiveAt": "2026-12-07T13:09:19.374Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-07T14:28:11.618Z",
+      "onlineSinceAt": "2026-12-07T13:09:24.547Z",
+      "currentView": "Viewing Others · Posts (all)",
       "currentDetail": "",
-      "currentSection": "",
-      "isActiveTab": true,
+      "currentSection": "Viewing Others · Posts (all)",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.187",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-07T13:10:05.235Z",
+          "type": "view",
+          "view": "Viewing Others · Posts (all)",
+          "detail": "",
+          "section": "Viewing Others · Posts (all)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.187"
+        },
+        {
+          "at": "2026-12-07T13:10:01.444Z",
+          "type": "view",
+          "view": "Viewing Others · Question Bank",
+          "detail": "",
+          "section": "Viewing Others · Question Bank",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.187"
+        },
+        {
+          "at": "2026-12-07T13:09:57.262Z",
+          "type": "view",
+          "view": "Viewing Others · Olympiad Questions",
+          "detail": "",
+          "section": "Viewing Others · Olympiad Questions",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.187"
+        },
+        {
+          "at": "2026-12-07T13:09:36.696Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.187"
+        },
+        {
+          "at": "2026-12-07T13:09:35.539Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.187"
+        },
+        {
+          "at": "2026-12-07T13:09:30.386Z",
+          "type": "view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.187"
+        },
+        {
+          "at": "2026-12-07T13:09:30.381Z",
+          "type": "view",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Chrome on Windows",
+          "ip": "160.250.255.187"
+        },
+        {
+          "at": "2026-12-07T13:09:24.547Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.187"
+        }
+      ],
       "readNotificationIds": [
         "notif_mock_live_mt_1795626947423"
       ],
