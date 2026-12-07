@@ -1,6 +1,6 @@
 {
-  "revision": 1558,
-  "lastUpdated": "2026-12-07T14:35:58.658Z",
+  "revision": 1559,
+  "lastUpdated": "2026-12-07T15:02:08.102Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796655728102_lsjy",
+      "timestamp": "2026-12-07T15:02:08.102Z",
+      "userId": "usr_c136ad13edf5",
+      "email": "spandantripathi12@gmail.com",
+      "actor": "spandan (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796653739147_5wke",
       "timestamp": "2026-12-07T14:28:59.147Z",
@@ -1183,18 +1192,67 @@
       "actor": "Bijay Poudel (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796090301315_rvq5",
-      "timestamp": "2026-12-01T01:58:21.315Z",
-      "userId": "usr_634c43b475da",
-      "email": "subedidikshya880@gmail.com",
-      "actor": "Dikshya Subedi (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_c136ad13edf5",
+      "name": "spandan",
+      "username": "spandan",
+      "email": "spandantripathi12@gmail.com",
+      "canonicalEmail": "spandantripathi12@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-07T15:02:08.039Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$914947e4a3037d17542c2a94ddd3f139$f8cfd9ed30107706c2555f9e406ed994765ea71dd5fba36cc6ce548cfb7005b5c9691eeaebaec04a400e01046ff5b2e562c3d30c4d4a699bfb33138272e587d7",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-07T15:02:08.039Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_026153a542b50969997505ad",
+      "lastLoginAt": "2026-12-07T15:02:08.039Z",
+      "lastActiveAt": "2026-12-07T15:02:08.039Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "103.129.135.200",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-07",
+      "updatedAt": "2026-12-07T15:02:08.102Z",
+      "lastModifiedBy": "spandan (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796655728102_g1u2",
+          "timestamp": "2026-12-07T15:02:08.102Z",
+          "actor": "spandan (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_a39e38fd578c",
       "name": "Pravesh Thapa",
