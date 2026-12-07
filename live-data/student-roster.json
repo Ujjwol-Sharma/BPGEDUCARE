@@ -1,6 +1,6 @@
 {
-  "revision": 1554,
-  "lastUpdated": "2026-12-07T08:08:37.776Z",
+  "revision": 1555,
+  "lastUpdated": "2026-12-07T09:48:11.791Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -10529,22 +10529,58 @@
       "termsAcceptedAt": "2026-11-29T11:12:12.992Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_7ebb25ba6c7a093bc6152004",
-      "lastLoginAt": "2026-12-07T08:08:37.775Z",
-      "lastActiveAt": "2026-12-07T08:08:37.775Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "activeSessionId": "sid_87493bbace874c1475440df0",
+      "lastLoginAt": "2026-12-07T09:48:11.791Z",
+      "lastActiveAt": "2026-12-07T09:48:11.791Z",
+      "onlineSinceAt": "2026-12-07T09:16:54.901Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Signed in (Class 12)",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
-      "ipAddress": "150.107.107.4",
+      "deviceInfo": "Chrome on Linux",
+      "ipAddress": "49.244.23.137",
       "activityLog": [
+        {
+          "at": "2026-12-07T09:19:00.143Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "49.244.23.137"
+        },
+        {
+          "at": "2026-12-07T09:18:17.263Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "49.244.23.137"
+        },
+        {
+          "at": "2026-12-07T09:17:27.245Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "49.244.23.137"
+        },
+        {
+          "at": "2026-12-07T09:16:54.901Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "49.244.23.137"
+        },
         {
           "at": "2026-11-29T11:12:56.771Z",
           "section": "Viewing CLASS-12 PDF",
