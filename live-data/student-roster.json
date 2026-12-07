@@ -1,6 +1,6 @@
 {
-  "revision": 1550,
-  "lastUpdated": "2026-12-06T14:47:57.173Z",
+  "revision": 1551,
+  "lastUpdated": "2026-12-07T03:01:49.758Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796612509757_6l7u",
+      "timestamp": "2026-12-07T03:01:49.757Z",
+      "userId": "usr_bb0af9e9b49b",
+      "email": "mndlucky123@gmail.com",
+      "actor": "Lucky Mandal (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796568477173_u7l1",
       "timestamp": "2026-12-06T14:47:57.173Z",
@@ -1183,18 +1192,67 @@
       "actor": "Bibek Sigdel (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796057954807_xsxe",
-      "timestamp": "2026-11-30T16:59:14.807Z",
-      "userId": "usr_a9a403fa933d",
-      "email": "susmitabaral544@gmail.com",
-      "actor": "Susmita Baral (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_bb0af9e9b49b",
+      "name": "Lucky Mandal",
+      "username": "lucky_123",
+      "email": "mndlucky123@gmail.com",
+      "canonicalEmail": "mndlucky123@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-07T03:01:49.698Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$f3e1aeddeef48803647d89b1c2daab85$9dffc35ad5cdc1f8ba20b89236a7f24c77b94919fa2768fbb75204e465e2989013623b2a83a8c932d8a0987310e89326e3dd8631b65e4fff0ebbaefa8894b428",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-07T03:01:49.698Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_e6b6b1987eab2493167088b2",
+      "lastLoginAt": "2026-12-07T03:01:49.698Z",
+      "lastActiveAt": "2026-12-07T03:01:49.698Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.64.89",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-07",
+      "updatedAt": "2026-12-07T03:01:49.757Z",
+      "lastModifiedBy": "Lucky Mandal (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796612509757_pmeu",
+          "timestamp": "2026-12-07T03:01:49.757Z",
+          "actor": "Lucky Mandal (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_f2e10398f56b",
       "name": "Spandan",
