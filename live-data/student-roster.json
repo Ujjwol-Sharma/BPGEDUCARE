@@ -1,6 +1,6 @@
 {
-  "revision": 1561,
-  "lastUpdated": "2026-12-07T15:42:52.561Z",
+  "revision": 1562,
+  "lastUpdated": "2026-12-07T16:40:35.103Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796661635102_hbq1",
+      "timestamp": "2026-12-07T16:40:35.102Z",
+      "userId": "usr_728675d78db9",
+      "email": "pprakritipoudel@gmail.com",
+      "actor": "Prakriti Poudel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796655728102_lsjy",
       "timestamp": "2026-12-07T15:02:08.102Z",
@@ -1183,18 +1192,67 @@
       "actor": "Smith Kandel (Student)",
       "action": "CLASS_SWITCH_REQUESTED",
       "details": "Requested switch from Class 11 to Class 12"
-    },
-    {
-      "id": "raud_1796111244803_oxc8",
-      "timestamp": "2026-12-01T07:47:24.803Z",
-      "userId": "usr_794327408037",
-      "email": "notbijay07@gmail.com",
-      "actor": "Bijay Poudel (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_728675d78db9",
+      "name": "Prakriti Poudel",
+      "username": "prakriti",
+      "email": "pprakritipoudel@gmail.com",
+      "canonicalEmail": "pprakritipoudel@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-07T16:40:35.042Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$e19c836b8325984be9e3376f1c459eec$1c23279c93297be23d7a8e8deb14797c6cfa1ad64cf8666afad4d6b8683614a126a8aa1e2465d18745aac639a04529ed7d9474e4d485c66504db65783d16e8eb",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-07T16:40:35.042Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_920e451a8bac73334d78f0c5",
+      "lastLoginAt": "2026-12-07T16:40:35.042Z",
+      "lastActiveAt": "2026-12-07T16:40:35.042Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "111.119.48.79",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-07",
+      "updatedAt": "2026-12-07T16:40:35.102Z",
+      "lastModifiedBy": "Prakriti Poudel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796661635102_3gp8",
+          "timestamp": "2026-12-07T16:40:35.102Z",
+          "actor": "Prakriti Poudel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_c136ad13edf5",
       "name": "spandan",
@@ -9511,8 +9569,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_f5cd85b262e2ff338b05dd35",
       "lastLoginAt": "2026-11-29T15:07:38.466Z",
-      "lastActiveAt": "2026-12-07T15:42:41.797Z",
-      "onlineSinceAt": "2026-12-07T15:38:41.692Z",
+      "lastActiveAt": "2026-12-07T16:39:41.707Z",
+      "onlineSinceAt": "2026-12-07T16:36:41.777Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 1/8)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 1/8)",
@@ -16648,11 +16706,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-07T15:42:46.683Z",
-      "onlineSinceAt": "2026-12-07T15:38:46.421Z",
+      "lastActiveAt": "2026-12-07T16:39:46.360Z",
+      "onlineSinceAt": "2026-12-07T16:36:46.364Z",
       "currentView": "PDF Reader · Unit 05 Calculus",
-      "currentDetail": "2.1  Integration · Concept PDF (Page 1/12)",
-      "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 1/12)",
+      "currentDetail": "2.1  Integration · Concept PDF (Page 6/12)",
+      "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 6/12)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -16662,6 +16720,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.254.62",
       "activityLog": [
+        {
+          "at": "2026-12-07T16:36:46.364Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 6/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 6/12)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.62"
+        },
         {
           "at": "2026-12-07T15:38:46.421Z",
           "type": "heartbeat",
