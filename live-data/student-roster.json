@@ -1,6 +1,6 @@
 {
-  "revision": 1567,
-  "lastUpdated": "2026-12-08T12:48:04.270Z",
+  "revision": 1568,
+  "lastUpdated": "2026-12-08T13:16:50.988Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796735810988_71f8",
+      "timestamp": "2026-12-08T13:16:50.988Z",
+      "userId": "usr_2afb2091ef8c",
+      "email": "samipthapa2227@gmail.com",
+      "actor": "Samip Thapa (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796688567272_149u",
       "timestamp": "2026-12-08T00:09:27.272Z",
@@ -1183,18 +1192,67 @@
       "actor": "KRISHA BANIYA (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (IOE)"
-    },
-    {
-      "id": "raud_1796127984420_7kvd",
-      "timestamp": "2026-12-01T12:26:24.420Z",
-      "userId": "usr_95cabdf75a82",
-      "email": "sokiyabastola@gmail.com",
-      "actor": "Sokiya Bastola (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (IOE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_2afb2091ef8c",
+      "name": "Samip Thapa",
+      "username": "ghost",
+      "email": "samipthapa2227@gmail.com",
+      "canonicalEmail": "samipthapa2227@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-08T13:16:50.928Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$d9a6b8a8c3f0c88229327928621b18f7$3fbb901f5cdcec0986c24f913ece5938e4843f292cff0e4b13c5166fb09a251219b753a3dc8708afc19d8b35dcf9b0270e8aed66bf4b3614d496f0fbc8e92e09",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-08T13:16:50.928Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_2d779f28a3678787a4ec131b",
+      "lastLoginAt": "2026-12-08T13:16:50.928Z",
+      "lastActiveAt": "2026-12-08T13:16:50.928Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "203.9.211.151",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-08",
+      "updatedAt": "2026-12-08T13:16:50.988Z",
+      "lastModifiedBy": "Samip Thapa (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796735810988_p4yw",
+          "timestamp": "2026-12-08T13:16:50.988Z",
+          "actor": "Samip Thapa (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_386f6cae6a42",
       "name": "aarnav nagila",
