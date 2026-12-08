@@ -1,6 +1,6 @@
 {
-  "revision": 1565,
-  "lastUpdated": "2026-12-08T11:04:00.723Z",
+  "revision": 1566,
+  "lastUpdated": "2026-12-08T12:29:44.465Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -21352,21 +21352,21 @@
       "termsAcceptedAt": "2026-11-28T10:00:27.828Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_d5cbc95486d3ee778f6575d6",
-      "lastLoginAt": "2026-11-28T10:01:07.922Z",
-      "lastActiveAt": "2026-11-28T10:02:20.693Z",
+      "activeSessionId": "sid_b7db1726e69b86b4838256f9",
+      "lastLoginAt": "2026-12-08T12:29:44.465Z",
+      "lastActiveAt": "2026-12-08T12:29:44.465Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
-      "currentSection": "Viewing CLASS-12 PDF",
+      "currentSection": "Signed in (Class 12)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
-      "ipAddress": "103.124.99.232",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "103.124.96.179",
       "activityLog": [
         {
           "at": "2026-11-28T10:02:20.693Z",
