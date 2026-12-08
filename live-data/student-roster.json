@@ -1,6 +1,6 @@
 {
-  "revision": 1563,
-  "lastUpdated": "2026-12-07T20:55:06.008Z",
+  "revision": 1564,
+  "lastUpdated": "2026-12-08T00:09:27.272Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796688567272_149u",
+      "timestamp": "2026-12-08T00:09:27.272Z",
+      "userId": "usr_386f6cae6a42",
+      "email": "aarnavnagila001@gmail.com",
+      "actor": "aarnav nagila (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796661635102_hbq1",
       "timestamp": "2026-12-07T16:40:35.102Z",
@@ -1183,18 +1192,67 @@
       "actor": "Sokiya Bastola (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (IOE)"
-    },
-    {
-      "id": "raud_1796127382861_eru1",
-      "timestamp": "2026-12-01T12:16:22.861Z",
-      "userId": "usr_a786d18f0f8c",
-      "email": "smithkandel593@gmail.com",
-      "actor": "Smith Kandel (Student)",
-      "action": "CLASS_SWITCH_REQUESTED",
-      "details": "Requested switch from Class 11 to Class 12"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_386f6cae6a42",
+      "name": "aarnav nagila",
+      "username": "aarnav",
+      "email": "aarnavnagila001@gmail.com",
+      "canonicalEmail": "aarnavnagila001@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-08T00:09:27.212Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$94deadaaa6a41bd196dc32abc31e88f1$9d2ad18d9861be95ef8009e26c8884d22cfe8e19b9a8ada2e0402f02a56d1dbb6106f0404a244133b88fc7c4a564bd167a9cc905403b6d32b1d0ab516d5d8d6d",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-08T00:09:27.212Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_330895cca3fa3f80ef2ce080",
+      "lastLoginAt": "2026-12-08T00:09:27.212Z",
+      "lastActiveAt": "2026-12-08T00:09:27.212Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on macOS",
+      "ipAddress": "160.30.32.130",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-08",
+      "updatedAt": "2026-12-08T00:09:27.272Z",
+      "lastModifiedBy": "aarnav nagila (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796688567272_am9h",
+          "timestamp": "2026-12-08T00:09:27.272Z",
+          "actor": "aarnav nagila (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_728675d78db9",
       "name": "Prakriti Poudel",
