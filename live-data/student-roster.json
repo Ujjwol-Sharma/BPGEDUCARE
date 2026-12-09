@@ -1,6 +1,6 @@
 {
-  "revision": 1578,
-  "lastUpdated": "2026-12-09T13:01:09.028Z",
+  "revision": 1579,
+  "lastUpdated": "2026-12-09T13:40:46.604Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796823646604_gvk4",
+      "timestamp": "2026-12-09T13:40:46.604Z",
+      "userId": "usr_1d539adabdef",
+      "email": "sandeshchhetri078@gmail.com",
+      "actor": "Sandesh Chhetri (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796780695875_il84",
       "timestamp": "2026-12-09T01:44:55.875Z",
@@ -1183,18 +1192,67 @@
       "actor": "Abhimanyu Poudel (Student)",
       "action": "CLASS_SWITCH_REQUESTED",
       "details": "Requested switch from IOE to Class 12"
-    },
-    {
-      "id": "raud_1796131743192_vs9d",
-      "timestamp": "2026-12-01T13:29:03.192Z",
-      "userId": "usr_858738cd95ed",
-      "email": "baniyakrisha83@gmail.com",
-      "actor": "KRISHA BANIYA (Student)",
-      "action": "CLASS_SWITCH_REQUESTED",
-      "details": "Requested switch from IOE to Class 12"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_1d539adabdef",
+      "name": "Sandesh Chhetri",
+      "username": "sandesh",
+      "email": "sandeshchhetri078@gmail.com",
+      "canonicalEmail": "sandeshchhetri078@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-09T13:40:46.549Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$0f2a312b1bc1311250f7a8b132c4d03a$e372eef6f78dca6f5d8d8e4f12e0af3659113f8179e86fa10ac3e376ba8977f8f83a07fe26158d9a0f8abcc333ddc63863b549514c1f0a25124568df0377cc35",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-09T13:40:46.549Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_c722ea4bb00a100e97722ecf",
+      "lastLoginAt": "2026-12-09T13:40:46.549Z",
+      "lastActiveAt": "2026-12-09T13:40:46.549Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "111.119.48.72",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-09",
+      "updatedAt": "2026-12-09T13:40:46.604Z",
+      "lastModifiedBy": "Sandesh Chhetri (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796823646604_ng4s",
+          "timestamp": "2026-12-09T13:40:46.604Z",
+          "actor": "Sandesh Chhetri (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_7c1e89fd8c95",
       "name": "Praktisha Ranabhat",
