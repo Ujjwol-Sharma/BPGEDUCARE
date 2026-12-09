@@ -1,6 +1,6 @@
 {
-  "revision": 1573,
-  "lastUpdated": "2026-12-09T12:42:40.887Z",
+  "revision": 1574,
+  "lastUpdated": "2026-12-09T13:00:17.996Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -1399,8 +1399,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_330895cca3fa3f80ef2ce080",
       "lastLoginAt": "2026-12-08T00:09:27.212Z",
-      "lastActiveAt": "2026-12-09T01:44:00.300Z",
-      "onlineSinceAt": "2026-12-09T01:14:22.851Z",
+      "lastActiveAt": "2026-12-09T13:00:02.211Z",
+      "onlineSinceAt": "2026-12-09T12:57:52.595Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 5/8)",
@@ -1413,6 +1413,15 @@
       "deviceInfo": "Chrome · macOS",
       "ipAddress": "160.30.33.225",
       "activityLog": [
+        {
+          "at": "2026-12-09T12:57:52.595Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+          "device": "Chrome · macOS",
+          "ip": "160.30.33.225"
+        },
         {
           "at": "2026-12-09T01:14:22.851Z",
           "type": "tab_visibility",
@@ -21599,21 +21608,21 @@
       "termsAcceptedAt": "2026-11-28T10:00:27.828Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "revoked_sid_eb24fae3e489acd2ec4f740f",
-      "lastLoginAt": "2026-12-09T03:46:04.767Z",
-      "lastActiveAt": "2026-12-09T03:46:41.104Z",
+      "activeSessionId": "sid_308537521975bb148e820d67",
+      "lastLoginAt": "2026-12-09T13:00:17.995Z",
+      "lastActiveAt": "2026-12-09T13:00:17.995Z",
       "onlineSinceAt": "2026-12-09T03:46:08.967Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Signed in (Class 12)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Windows",
-      "ipAddress": "124.41.220.149",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "103.124.96.182",
       "activityLog": [
         {
           "at": "2026-12-09T03:46:08.967Z",
