@@ -1,6 +1,6 @@
 {
-  "revision": 1569,
-  "lastUpdated": "2026-12-09T00:31:25.259Z",
+  "revision": 1570,
+  "lastUpdated": "2026-12-09T01:44:55.876Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796780695875_il84",
+      "timestamp": "2026-12-09T01:44:55.875Z",
+      "userId": "usr_7c1e89fd8c95",
+      "email": "pratikshyarana497@gmail.com",
+      "actor": "Praktisha Ranabhat (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796776285259_wmlf",
       "timestamp": "2026-12-09T00:31:25.259Z",
@@ -1183,18 +1192,67 @@
       "actor": "KRISHA BANIYA (Student)",
       "action": "CLASS_SWITCH_REQUESTED",
       "details": "Requested switch from IOE to Class 12"
-    },
-    {
-      "id": "raud_1796131052448_heks",
-      "timestamp": "2026-12-01T13:17:32.448Z",
-      "userId": "usr_cc9729b37a25",
-      "email": "alishabhattarai67@gmail.com",
-      "actor": "Alisha Bhattarai (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_7c1e89fd8c95",
+      "name": "Praktisha Ranabhat",
+      "username": "praktisha",
+      "email": "pratikshyarana497@gmail.com",
+      "canonicalEmail": "pratikshyarana497@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-09T01:44:55.813Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$e84aa3b2f76f3a3f7c8fb8e9574b26f7$c02904b0f0948a2085ed34eeea8ac1d88a38bdc0e6a002aff9cc47b205372e9015760062928e96c1963cc0be3dcb46778e3e618ce7d12c5b5f1488f5ebe65f55",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-09T01:44:55.813Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_9908d36ff42ddca54df01aff",
+      "lastLoginAt": "2026-12-09T01:44:55.813Z",
+      "lastActiveAt": "2026-12-09T01:44:55.813Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "49.244.16.23",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-09",
+      "updatedAt": "2026-12-09T01:44:55.875Z",
+      "lastModifiedBy": "Praktisha Ranabhat (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796780695875_oxac",
+          "timestamp": "2026-12-09T01:44:55.875Z",
+          "actor": "Praktisha Ranabhat (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_8c1e4fdf0974",
       "name": "Ankit Thapa",
@@ -1341,12 +1399,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_330895cca3fa3f80ef2ce080",
       "lastLoginAt": "2026-12-08T00:09:27.212Z",
-      "lastActiveAt": "2026-12-09T00:31:14.633Z",
-      "onlineSinceAt": "2026-12-09T00:11:24.460Z",
+      "lastActiveAt": "2026-12-09T01:44:00.300Z",
+      "onlineSinceAt": "2026-12-09T01:14:22.851Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 4/8)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 4/8)",
-      "isActiveTab": true,
+      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -1355,6 +1413,15 @@
       "deviceInfo": "Chrome · macOS",
       "ipAddress": "160.30.33.225",
       "activityLog": [
+        {
+          "at": "2026-12-09T01:14:22.851Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+          "device": "Chrome · macOS",
+          "ip": "160.30.33.225"
+        },
         {
           "at": "2026-12-09T00:16:51.090Z",
           "type": "pdf_page",
