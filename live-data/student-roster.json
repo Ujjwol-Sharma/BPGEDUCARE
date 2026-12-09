@@ -1,6 +1,6 @@
 {
-  "revision": 1580,
-  "lastUpdated": "2026-12-09T13:43:25.548Z",
+  "revision": 1581,
+  "lastUpdated": "2026-12-09T13:49:50.253Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -293,6 +293,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796824190253_288d",
+      "timestamp": "2026-12-09T13:49:50.253Z",
+      "userId": "usr_b567bf5c8cbb",
+      "email": "prashanthonii7@gmail.com",
+      "actor": "Prabhash Gautam (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796823805547_bugk",
       "timestamp": "2026-12-09T13:43:25.547Z",
@@ -1183,18 +1192,67 @@
       "actor": "Ankita baral (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796133287618_cdfe",
-      "timestamp": "2026-12-01T13:54:47.618Z",
-      "userId": "usr_187bd06b33c7",
-      "email": "aditigautam4466@gmail.com",
-      "actor": "aditi gautam (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_b567bf5c8cbb",
+      "name": "Prabhash Gautam",
+      "username": "prabhashgautam",
+      "email": "prashanthonii7@gmail.com",
+      "canonicalEmail": "prashanthonii7@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-09T13:49:50.193Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$bfd07cc2ca9a716bdea3f8f94828a4c1$d214eca2a3e0adc88a003a7fa73b067c54d52db66c3448c4bae2f7a35ee52cdfe5ef06003ff7eef965596b2f200fce3d4b421a64ac633fdc0aa12ed2be609324",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-09T13:49:50.193Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_d1dd4b92794143b043f5f262",
+      "lastLoginAt": "2026-12-09T13:49:50.193Z",
+      "lastActiveAt": "2026-12-09T13:49:50.193Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "160.250.255.167",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-09",
+      "updatedAt": "2026-12-09T13:49:50.253Z",
+      "lastModifiedBy": "Prabhash Gautam (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796824190253_znaz",
+          "timestamp": "2026-12-09T13:49:50.253Z",
+          "actor": "Prabhash Gautam (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_ba99e22d94a9",
       "name": "Sulab kc",
@@ -1225,20 +1283,39 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_15187eedd9f208ec34674561",
       "lastLoginAt": "2026-12-09T13:43:25.493Z",
-      "lastActiveAt": "2026-12-09T13:43:25.493Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-09T13:49:49.918Z",
+      "onlineSinceAt": "2026-12-09T13:44:42.733Z",
+      "currentView": "Grade XII Mathematics · syllabus",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XII Mathematics · syllabus",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.73.122",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-09T13:44:43.950Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.122"
+        },
+        {
+          "at": "2026-12-09T13:44:42.733Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · mocktests",
+          "detail": "",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.122"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-09",
       "updatedAt": "2026-12-09T13:43:25.547Z",
