@@ -1,6 +1,6 @@
 {
-  "revision": 1575,
-  "lastUpdated": "2026-12-09T13:00:28.627Z",
+  "revision": 1576,
+  "lastUpdated": "2026-12-09T13:00:41.538Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -21608,9 +21608,9 @@
       "termsAcceptedAt": "2026-11-28T10:00:27.828Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_b24f5755f2da11be2e14eacb",
-      "lastLoginAt": "2026-12-09T13:00:28.626Z",
-      "lastActiveAt": "2026-12-09T13:00:28.626Z",
+      "activeSessionId": "sid_c03040fb6b8ddde51de0e086",
+      "lastLoginAt": "2026-12-09T13:00:41.538Z",
+      "lastActiveAt": "2026-12-09T13:00:41.538Z",
       "onlineSinceAt": "2026-12-09T03:46:08.967Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
