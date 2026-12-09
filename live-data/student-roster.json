@@ -1,6 +1,6 @@
 {
-  "revision": 1583,
-  "lastUpdated": "2026-12-09T15:15:40.364Z",
+  "revision": 1584,
+  "lastUpdated": "2026-12-09T15:42:23.153Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -309,6 +309,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796830943152_i381",
+      "timestamp": "2026-12-09T15:42:23.152Z",
+      "userId": "usr_03722aa79d29",
+      "email": "samxxbriddhi7@gmail.com",
+      "actor": "Sambriddhi Timilsina (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796829340364_wxw2",
       "timestamp": "2026-12-09T15:15:40.364Z",
@@ -1199,18 +1208,67 @@
       "actor": "Admin Console",
       "action": "CLASS_SWITCH_APPROVED",
       "details": "KRISHA BANIYA: switch approved IOE -> Class 12"
-    },
-    {
-      "id": "raud_1796135294766_wqag",
-      "timestamp": "2026-12-01T14:28:14.766Z",
-      "userId": "usr_437be9c554cc",
-      "email": "abhimanyupoudel24@gmail.com",
-      "actor": "Admin Console",
-      "action": "CLASS_SWITCH_APPROVED",
-      "details": "Abhimanyu Poudel: switch approved IOE -> Class 12"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_03722aa79d29",
+      "name": "Sambriddhi Timilsina",
+      "username": "sam_briddhi",
+      "email": "samxxbriddhi7@gmail.com",
+      "canonicalEmail": "samxxbriddhi7@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-09T15:42:23.088Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$c91359f2986195d21023a641780c7b48$d307918e60dd4f9ffdce4bbaf6cb3f64b4a870475e54ebff2319758581640ed82c2e7a41e9f3281bbe353fe6bce0e3d17a77b450e357c2c0505539094bb24432",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-09T15:42:23.088Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_5ae10943ded19c26a3c7aeae",
+      "lastLoginAt": "2026-12-09T15:42:23.088Z",
+      "lastActiveAt": "2026-12-09T15:42:23.088Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "160.250.254.175",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-09",
+      "updatedAt": "2026-12-09T15:42:23.152Z",
+      "lastModifiedBy": "Sambriddhi Timilsina (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796830943152_ymen",
+          "timestamp": "2026-12-09T15:42:23.152Z",
+          "actor": "Sambriddhi Timilsina (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_eede369a0ded",
       "name": "KUSHAL PAUDEL",
@@ -1357,8 +1415,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_15187eedd9f208ec34674561",
       "lastLoginAt": "2026-12-09T13:43:25.493Z",
-      "lastActiveAt": "2026-12-09T15:14:55.589Z",
-      "onlineSinceAt": "2026-12-09T14:58:55.551Z",
+      "lastActiveAt": "2026-12-09T15:41:55.647Z",
+      "onlineSinceAt": "2026-12-09T15:37:55.566Z",
       "currentView": "Grade XII Mathematics · syllabus",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · syllabus",
@@ -1748,11 +1806,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_330895cca3fa3f80ef2ce080",
       "lastLoginAt": "2026-12-08T00:09:27.212Z",
-      "lastActiveAt": "2026-12-09T15:15:27.664Z",
-      "onlineSinceAt": "2026-12-09T14:58:26.249Z",
+      "lastActiveAt": "2026-12-09T15:42:07.725Z",
+      "onlineSinceAt": "2026-12-09T15:37:47.620Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 3/8)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 3/8)",
+      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 4/8)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 4/8)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -1762,6 +1820,15 @@
       "deviceInfo": "Chrome · macOS",
       "ipAddress": "160.30.33.225",
       "activityLog": [
+        {
+          "at": "2026-12-09T15:37:47.620Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 4/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 4/8)",
+          "device": "Chrome · macOS",
+          "ip": "160.30.33.225"
+        },
         {
           "at": "2026-12-09T15:04:12.540Z",
           "type": "pdf_page",
@@ -17466,11 +17533,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-07T16:39:46.360Z",
-      "onlineSinceAt": "2026-12-07T16:36:46.364Z",
-      "currentView": "PDF Reader · Unit 05 Calculus",
-      "currentDetail": "2.1  Integration · Concept PDF (Page 6/12)",
-      "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 6/12)",
+      "lastActiveAt": "2026-12-09T15:41:34.669Z",
+      "onlineSinceAt": "2026-12-09T15:37:30.979Z",
+      "currentView": "Grade XII Mathematics · notes",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -17478,8 +17545,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "160.250.254.62",
+      "ipAddress": "160.250.255.169",
       "activityLog": [
+        {
+          "at": "2026-12-09T15:37:30.979Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.169"
+        },
         {
           "at": "2026-12-07T16:36:46.364Z",
           "type": "heartbeat",
