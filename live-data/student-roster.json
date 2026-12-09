@@ -1,6 +1,6 @@
 {
-  "revision": 1576,
-  "lastUpdated": "2026-12-09T13:00:41.538Z",
+  "revision": 1577,
+  "lastUpdated": "2026-12-09T13:00:50.962Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796310157378_x5p9",
@@ -1399,7 +1399,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_330895cca3fa3f80ef2ce080",
       "lastLoginAt": "2026-12-08T00:09:27.212Z",
-      "lastActiveAt": "2026-12-09T13:00:22.232Z",
+      "lastActiveAt": "2026-12-09T13:00:42.111Z",
       "onlineSinceAt": "2026-12-09T12:57:52.595Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
@@ -21608,9 +21608,9 @@
       "termsAcceptedAt": "2026-11-28T10:00:27.828Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_c03040fb6b8ddde51de0e086",
-      "lastLoginAt": "2026-12-09T13:00:41.538Z",
-      "lastActiveAt": "2026-12-09T13:00:41.538Z",
+      "activeSessionId": "sid_79a3738f26695d7605234239",
+      "lastLoginAt": "2026-12-09T13:00:50.962Z",
+      "lastActiveAt": "2026-12-09T13:00:50.962Z",
       "onlineSinceAt": "2026-12-09T03:46:08.967Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
