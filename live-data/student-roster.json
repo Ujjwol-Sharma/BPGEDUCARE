@@ -1,7 +1,23 @@
 {
-  "revision": 1581,
-  "lastUpdated": "2026-12-09T13:49:50.253Z",
+  "revision": 1582,
+  "lastUpdated": "2026-12-09T14:17:35.744Z",
   "classSwitchRequests": [
+    {
+      "id": "csr_1796825855743_12vl",
+      "userId": "usr_0a03684c1307",
+      "studentName": "Anmol Adhikari",
+      "email": "anmol.adh8@gmail.com",
+      "canonicalEmail": "anmoladh8@gmail.com",
+      "currentClassKey": "after-12",
+      "currentGrade": "IOE",
+      "requestedClassKey": "class-11",
+      "requestedGrade": "Class 11",
+      "reason": "previously class 11 wasn't available I am from class 11 D",
+      "status": "pending",
+      "adminNote": "",
+      "submittedAt": "2026-12-09T14:17:35.743Z",
+      "reviewedAt": ""
+    },
     {
       "id": "csr_1796310157378_x5p9",
       "userId": "usr_974c713f29dd",
@@ -293,6 +309,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796825855744_qg27",
+      "timestamp": "2026-12-09T14:17:35.744Z",
+      "userId": "usr_0a03684c1307",
+      "email": "anmol.adh8@gmail.com",
+      "actor": "Anmol Adhikari (Student)",
+      "action": "CLASS_SWITCH_REQUESTED",
+      "details": "Requested switch from IOE to Class 11"
+    },
     {
       "id": "raud_1796824190253_288d",
       "timestamp": "2026-12-09T13:49:50.253Z",
@@ -1181,15 +1206,6 @@
       "userId": "usr_3721281e2833",
       "email": "bipanagodar440@gmail.com",
       "actor": "Bipana godar (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796134837519_eibi",
-      "timestamp": "2026-12-01T14:20:37.519Z",
-      "userId": "usr_121c46385ce4",
-      "email": "baralankita650@gmail.com",
-      "actor": "Ankita baral (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
     }
@@ -8021,12 +8037,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_282f009c52f3c3ec8dfd4392",
       "lastLoginAt": "2026-11-30T13:47:55.284Z",
-      "lastActiveAt": "2026-11-30T13:53:51.031Z",
-      "onlineSinceAt": "2026-11-30T13:48:00.147Z",
-      "currentView": "IOE (Entrance Prep) Mathematics · live",
+      "lastActiveAt": "2026-12-09T14:17:27.494Z",
+      "onlineSinceAt": "2026-12-09T14:17:27.494Z",
+      "currentView": "IOE (Entrance Prep) Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "IOE (Entrance Prep) Mathematics · live",
-      "isActiveTab": false,
+      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -8035,6 +8051,15 @@
       "deviceInfo": "Safari · macOS",
       "ipAddress": "27.34.72.155",
       "activityLog": [
+        {
+          "at": "2026-12-09T14:17:27.494Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Safari · macOS",
+          "ip": "27.34.72.155"
+        },
         {
           "at": "2026-11-30T13:50:15.199Z",
           "type": "heartbeat",
@@ -8103,9 +8128,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-30",
-      "updatedAt": "2026-11-30T13:53:41.066Z",
-      "lastModifiedBy": "Super Admin",
+      "updatedAt": "2026-12-09T14:17:35.744Z",
+      "lastModifiedBy": "Anmol Adhikari (Student)",
       "auditLog": [
+        {
+          "id": "aud_1796825855744_cxh5",
+          "timestamp": "2026-12-09T14:17:35.744Z",
+          "actor": "Anmol Adhikari (Student)",
+          "action": "CLASS_SWITCH_REQUESTED",
+          "details": "Requested switch from IOE to Class 11"
+        },
         {
           "id": "aud_1796046821066_la53",
           "timestamp": "2026-11-30T13:53:41.066Z",
