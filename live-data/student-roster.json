@@ -1,6 +1,6 @@
 {
-  "revision": 1584,
-  "lastUpdated": "2026-12-09T15:42:23.153Z",
+  "revision": 1585,
+  "lastUpdated": "2026-12-09T22:54:30.799Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -13,10 +13,11 @@
       "requestedClassKey": "class-11",
       "requestedGrade": "Class 11",
       "reason": "previously class 11 wasn't available I am from class 11 D",
-      "status": "pending",
+      "status": "approved",
       "adminNote": "",
       "submittedAt": "2026-12-09T14:17:35.743Z",
-      "reviewedAt": ""
+      "reviewedAt": "2026-12-09T22:54:30.799Z",
+      "reviewedBy": "Admin Console"
     },
     {
       "id": "csr_1796310157378_x5p9",
@@ -309,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796856870799_2not",
+      "timestamp": "2026-12-09T22:54:30.799Z",
+      "userId": "usr_0a03684c1307",
+      "email": "anmol.adh8@gmail.com",
+      "actor": "Admin Console",
+      "action": "CLASS_SWITCH_APPROVED",
+      "details": "Anmol Adhikari: switch approved IOE -> Class 11"
+    },
     {
       "id": "raud_1796830943152_i381",
       "timestamp": "2026-12-09T15:42:23.152Z",
@@ -1199,15 +1209,6 @@
       "actor": "Admin Console",
       "action": "CLASS_SWITCH_APPROVED",
       "details": "Smith Kandel: switch approved Class 11 -> Class 12"
-    },
-    {
-      "id": "raud_1796135303168_s7rg",
-      "timestamp": "2026-12-01T14:28:23.168Z",
-      "userId": "usr_858738cd95ed",
-      "email": "baniyakrisha83@gmail.com",
-      "actor": "Admin Console",
-      "action": "CLASS_SWITCH_APPROVED",
-      "details": "KRISHA BANIYA: switch approved IOE -> Class 12"
     }
   ],
   "accounts": [
@@ -8219,8 +8220,8 @@
       "username": "adhx.8",
       "email": "anmol.adh8@gmail.com",
       "canonicalEmail": "anmoladh8@gmail.com",
-      "grade": "IOE",
-      "classKey": "after-12",
+      "grade": "Class 11",
+      "classKey": "class-11",
       "plan": "free",
       "planExpiresAt": "",
       "planExplicitlySet": false,
@@ -8334,9 +8335,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-30",
-      "updatedAt": "2026-12-09T14:17:35.744Z",
-      "lastModifiedBy": "Anmol Adhikari (Student)",
+      "updatedAt": "2026-12-09T22:54:30.799Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1796856870799_ir2a",
+          "timestamp": "2026-12-09T22:54:30.799Z",
+          "actor": "Admin Console",
+          "action": "CLASS_SWITCH_APPROVED",
+          "details": "Approved class switch from IOE to Class 11"
+        },
         {
           "id": "aud_1796825855744_cxh5",
           "timestamp": "2026-12-09T14:17:35.744Z",
