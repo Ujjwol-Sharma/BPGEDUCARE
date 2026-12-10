@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T11:42:28.642Z",
+  "lastUpdated": "2026-12-10T11:52:08.503Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4974,14 +4974,16 @@
       "receiptImage": "",
       "flaggedFake": false,
       "orderSignature": "4decf43ead18ffa6f4b28a729651c61fce6604e1adf5ec1289a8c94408d2d01e",
-      "status": "created",
+      "status": "awaiting_confirmation",
       "rejectionReason": "",
       "verifiedBy": "",
       "verifiedAt": "",
-      "adminNote": "Order created on server; awaiting QR payment and transaction code.",
+      "adminNote": "Provider check queued; awaiting eSewa confirmation.",
       "createdAt": "2026-12-06T13:07:05.346Z",
-      "updatedAt": "2026-12-06T13:07:05.346Z",
-      "reviewedAt": ""
+      "updatedAt": "2026-12-10T11:52:08.503Z",
+      "reviewedAt": "",
+      "lastProviderCheckAt": "2026-12-10T11:52:08.502Z",
+      "lastProviderStatus": "AWAITING_MANUAL_OR_GATEWAY_CONFIRMATION"
     },
     {
       "id": "pay_1796453116559_3vnr",
@@ -5530,7 +5532,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 539,
+  "revision": 540,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {

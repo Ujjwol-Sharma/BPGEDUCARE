@@ -1,6 +1,6 @@
 {
-  "revision": 1596,
-  "lastUpdated": "2026-12-10T11:42:28.642Z",
+  "revision": 1597,
+  "lastUpdated": "2026-12-10T11:52:08.503Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1242,12 +1242,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_97329f8ff4df4a348f89e32b",
       "lastLoginAt": "2026-12-10T09:20:47.543Z",
-      "lastActiveAt": "2026-12-10T11:42:26.416Z",
-      "onlineSinceAt": "2026-12-10T11:42:08.087Z",
+      "lastActiveAt": "2026-12-10T11:52:07.345Z",
+      "onlineSinceAt": "2026-12-10T11:51:47.585Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
-      "isActiveTab": false,
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -1256,6 +1256,15 @@
       "deviceInfo": "Chrome · macOS",
       "ipAddress": "103.129.135.171",
       "activityLog": [
+        {
+          "at": "2026-12-10T11:52:07.345Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Chrome · macOS",
+          "ip": "103.129.135.171"
+        },
         {
           "at": "2026-12-10T11:42:08.087Z",
           "type": "tab_visibility",
@@ -2050,12 +2059,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_330895cca3fa3f80ef2ce080",
       "lastLoginAt": "2026-12-08T00:09:27.212Z",
-      "lastActiveAt": "2026-12-09T15:42:07.725Z",
-      "onlineSinceAt": "2026-12-09T15:37:47.620Z",
+      "lastActiveAt": "2026-12-10T11:52:02.020Z",
+      "onlineSinceAt": "2026-12-10T11:52:02.020Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 4/8)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 4/8)",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -15290,11 +15299,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_66df63bf1245fc0c1c6c97f0",
       "lastLoginAt": "2026-12-10T11:38:21.083Z",
-      "lastActiveAt": "2026-12-10T11:42:24.406Z",
-      "onlineSinceAt": "2026-12-10T11:42:24.406Z",
-      "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+      "lastActiveAt": "2026-12-10T11:51:44.477Z",
+      "onlineSinceAt": "2026-12-10T11:51:04.392Z",
+      "currentView": "Viewing Others · Posts (all)",
+      "currentDetail": "",
+      "currentSection": "Viewing Others · Posts (all)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -15304,6 +15313,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.157",
       "activityLog": [
+        {
+          "at": "2026-12-10T11:51:04.392Z",
+          "type": "heartbeat",
+          "view": "Viewing Others · Posts (all)",
+          "detail": "",
+          "section": "Viewing Others · Posts (all)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.157"
+        },
         {
           "at": "2026-12-10T11:42:24.406Z",
           "type": "heartbeat",
@@ -15832,15 +15850,6 @@
           "view": "PDF Reader · Unit 01 Algebra",
           "detail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
           "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
-          "device": "Chrome · Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:34:30.523Z",
-          "type": "pdf_page",
-          "view": "PDF Reader · Unit 01 Algebra",
-          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
-          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
           "device": "Chrome · Windows",
           "ip": "27.34.72.165"
         }
@@ -24942,7 +24951,7 @@
       "planExplicitlySet": false,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "none",
+      "paymentStatus": "awaiting_confirmation",
       "emailVerified": true,
       "verifiedAt": "2026-11-25T12:45:19.877Z",
       "verificationMethod": "email_otp",
@@ -25024,9 +25033,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-25",
-      "updatedAt": "2026-11-27T11:13:22.989Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-12-10T11:52:08.503Z",
+      "lastModifiedBy": "Admin Console (Provider Status Check)",
       "auditLog": [
+        {
+          "id": "aud_1796903528503_jfqm",
+          "timestamp": "2026-12-10T11:52:08.503Z",
+          "actor": "Admin Console (Provider Status Check)",
+          "action": "PAYMENT_AWAITING_CONFIRMATION",
+          "details": "Order BPG-2026-00115 (Note, NPR 500) is awaiting confirmation"
+        },
         {
           "id": "aud_1795778002989_kwaz",
           "timestamp": "2026-11-27T11:13:22.989Z",
