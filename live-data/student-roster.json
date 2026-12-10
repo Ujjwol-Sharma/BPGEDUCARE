@@ -1,6 +1,6 @@
 {
-  "revision": 1592,
-  "lastUpdated": "2026-12-10T11:37:43.528Z",
+  "revision": 1593,
+  "lastUpdated": "2026-12-10T11:38:21.083Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1242,7 +1242,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_97329f8ff4df4a348f89e32b",
       "lastLoginAt": "2026-12-10T09:20:47.543Z",
-      "lastActiveAt": "2026-12-10T11:37:26.527Z",
+      "lastActiveAt": "2026-12-10T11:38:03.601Z",
       "onlineSinceAt": "2026-12-10T11:37:26.527Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
@@ -15258,9 +15258,9 @@
       "termsAcceptedAt": "2026-11-27T16:26:25.875Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_04790d4356add88124dfd359",
-      "lastLoginAt": "2026-12-10T11:37:43.527Z",
-      "lastActiveAt": "2026-12-10T11:37:43.527Z",
+      "activeSessionId": "sid_66df63bf1245fc0c1c6c97f0",
+      "lastLoginAt": "2026-12-10T11:38:21.083Z",
+      "lastActiveAt": "2026-12-10T11:38:21.083Z",
       "onlineSinceAt": "2026-12-06T14:47:14.431Z",
       "currentView": "Home",
       "currentDetail": "",
