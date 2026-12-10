@@ -1,6 +1,6 @@
 {
-  "revision": 1597,
-  "lastUpdated": "2026-12-10T11:52:08.503Z",
+  "revision": 1598,
+  "lastUpdated": "2026-12-10T13:57:42.034Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796911062034_46fb",
+      "timestamp": "2026-12-10T13:57:42.034Z",
+      "userId": "usr_5440ac504034",
+      "email": "preranavaku22@gmail.com",
+      "actor": "Prerana Pariyar (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796894447603_uqdy",
       "timestamp": "2026-12-10T09:20:47.603Z",
@@ -1200,18 +1209,67 @@
       "actor": "Alish Bhattarai (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796135758716_r3w8",
-      "timestamp": "2026-12-01T14:35:58.716Z",
-      "userId": "usr_cc9729b37a25",
-      "email": "alishabhattarai67@gmail.com",
-      "actor": "Alisha Bhattarai (Student)",
-      "action": "CLASS_SWITCH_REQUESTED",
-      "details": "Requested switch from Class 12 to Class 11"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_5440ac504034",
+      "name": "Prerana Pariyar",
+      "username": "vaku",
+      "email": "preranavaku22@gmail.com",
+      "canonicalEmail": "preranavaku22@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-10T13:57:41.977Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$e520a9baf0940e6e7839d41487f460f5$0d46e64552ab2841cde08efebcfa270e51ac04bfdc8fda545d7e5a8b567f3aa644d42c84ba32d1e1e5800bb310b95e0e8c7b30b84153c6ace0cde1c2d22f668b",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-10T13:57:41.977Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_c97a6f954caee610a6522fbf",
+      "lastLoginAt": "2026-12-10T13:57:41.977Z",
+      "lastActiveAt": "2026-12-10T13:57:41.977Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on macOS",
+      "ipAddress": "27.34.72.249",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-10",
+      "updatedAt": "2026-12-10T13:57:42.034Z",
+      "lastModifiedBy": "Prerana Pariyar (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796911062034_l8r5",
+          "timestamp": "2026-12-10T13:57:42.034Z",
+          "actor": "Prerana Pariyar (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_5ce13b8bb681",
       "name": "Aayushi Dhakal",
@@ -1242,12 +1300,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_97329f8ff4df4a348f89e32b",
       "lastLoginAt": "2026-12-10T09:20:47.543Z",
-      "lastActiveAt": "2026-12-10T11:52:07.345Z",
-      "onlineSinceAt": "2026-12-10T11:51:47.585Z",
+      "lastActiveAt": "2026-12-10T13:57:04.120Z",
+      "onlineSinceAt": "2026-12-10T13:08:51.500Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -2059,8 +2117,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_330895cca3fa3f80ef2ce080",
       "lastLoginAt": "2026-12-08T00:09:27.212Z",
-      "lastActiveAt": "2026-12-10T11:52:02.020Z",
-      "onlineSinceAt": "2026-12-10T11:52:02.020Z",
+      "lastActiveAt": "2026-12-10T13:57:24.835Z",
+      "onlineSinceAt": "2026-12-10T13:08:24.874Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 4/8)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 4/8)",
