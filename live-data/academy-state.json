@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T02:59:09.621Z",
+  "lastUpdated": "2026-12-10T03:00:05.709Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -5526,7 +5526,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 535,
+  "revision": 536,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
@@ -5545,6 +5545,25 @@
   ],
   "adminUsers": [],
   "olympiadQuestions": [
+    {
+      "id": "olym_1796871605416",
+      "title": "Olympiad",
+      "topic": "Algebra",
+      "difficulty": "Medium",
+      "description": "",
+      "minPlan": "free",
+      "fileName": "Mathematics Olympiad (Final 10).pdf",
+      "fileUrl": "",
+      "storageKey": "pdfs/olym_1796871605416.pdf",
+      "hasFile": true,
+      "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=olym_1796871605416",
+      "publishStatus": "published",
+      "publishAt": "",
+      "createdAt": "2026-12-10T03:00:05.416Z",
+      "updatedAt": "2026-12-10T03:00:05.416Z",
+      "fileSizeBytes": 710054,
+      "coverStorageKey": "covers/olym_1796871605416.jpg"
+    },
     {
       "id": "olym_1796871478081",
       "title": "Olympiad Set A",
@@ -5631,9 +5650,7 @@
       "publishStatus": "published",
       "publishAt": "",
       "createdAt": "2026-12-10T02:59:08.937Z",
-      "updatedAt": "2026-12-10T02:59:08.937Z",
-      "fileSizeBytes": 1276590,
-      "coverStorageKey": "covers/qbank_1796871548937.jpg"
+      "updatedAt": "2026-12-10T02:59:08.937Z"
     }
   ],
   "explicitSafeDelete": true,
