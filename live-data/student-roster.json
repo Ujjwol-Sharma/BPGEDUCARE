@@ -1,6 +1,6 @@
 {
-  "revision": 1588,
-  "lastUpdated": "2026-12-10T02:22:29.422Z",
+  "revision": 1589,
+  "lastUpdated": "2026-12-10T09:20:47.604Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796894447603_uqdy",
+      "timestamp": "2026-12-10T09:20:47.603Z",
+      "userId": "usr_5ce13b8bb681",
+      "email": "uktiktokho@gmail.com",
+      "actor": "Aayushi Dhakal (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796869349413_bace",
       "timestamp": "2026-12-10T02:22:29.413Z",
@@ -1200,18 +1209,67 @@
       "actor": "Alisha Bhattarai (Student)",
       "action": "CLASS_SWITCH_REQUESTED",
       "details": "Requested switch from Class 12 to Class 11"
-    },
-    {
-      "id": "raud_1796135358670_omo0",
-      "timestamp": "2026-12-01T14:29:18.670Z",
-      "userId": "usr_a25d54835a3e",
-      "email": "khushiranamg@gmail.com",
-      "actor": "Khushi Rana Magar (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_5ce13b8bb681",
+      "name": "Aayushi Dhakal",
+      "username": "aayushi",
+      "email": "uktiktokho@gmail.com",
+      "canonicalEmail": "uktiktokho@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-10T09:20:47.543Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$8a6b06481143bfb4f613f0dc51a0502b$9ba899832d76489160ff18d51643b1015688584dad82d2d54b11aae067e711189cab58f8f74e29c0ce0ae6e47631a35d22327c58184336241e3f4ee5b0e29a5f",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-10T09:20:47.543Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_97329f8ff4df4a348f89e32b",
+      "lastLoginAt": "2026-12-10T09:20:47.543Z",
+      "lastActiveAt": "2026-12-10T09:20:47.543Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on macOS",
+      "ipAddress": "27.34.72.178",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-10",
+      "updatedAt": "2026-12-10T09:20:47.603Z",
+      "lastModifiedBy": "Aayushi Dhakal (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796894447603_5o2r",
+          "timestamp": "2026-12-10T09:20:47.603Z",
+          "actor": "Aayushi Dhakal (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_f0a5cb7cdae2",
       "name": "Samyog Bhandari",
