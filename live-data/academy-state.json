@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T02:56:59.972Z",
+  "lastUpdated": "2026-12-10T02:57:58.374Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -5526,7 +5526,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 533,
+  "revision": 534,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
@@ -5546,6 +5546,25 @@
   "adminUsers": [],
   "olympiadQuestions": [
     {
+      "id": "olym_1796871478081",
+      "title": "Olympiad Set A",
+      "topic": "Mixed",
+      "difficulty": "Medium",
+      "description": "",
+      "minPlan": "free",
+      "fileName": "set A Motherland Mathematics Olympiad 2083.pdf",
+      "fileUrl": "",
+      "storageKey": "pdfs/olym_1796871478081.pdf",
+      "hasFile": true,
+      "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=olym_1796871478081",
+      "publishStatus": "published",
+      "publishAt": "",
+      "createdAt": "2026-12-10T02:57:58.081Z",
+      "updatedAt": "2026-12-10T02:57:58.081Z",
+      "fileSizeBytes": 590477,
+      "coverStorageKey": "covers/olym_1796871478081.jpg"
+    },
+    {
       "id": "olym_1796871420045",
       "title": "Olympiad Questions",
       "topic": "Mixed",
@@ -5560,9 +5579,7 @@
       "publishStatus": "published",
       "publishAt": "",
       "createdAt": "2026-12-10T02:57:00.045Z",
-      "updatedAt": "2026-12-10T02:57:00.045Z",
-      "fileSizeBytes": 767256,
-      "coverStorageKey": "covers/olym_1796871420045.jpg"
+      "updatedAt": "2026-12-10T02:57:00.045Z"
     },
     {
       "id": "olym_1796871366831",
