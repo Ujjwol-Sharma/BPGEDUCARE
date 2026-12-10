@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T13:51:06.514Z",
+  "lastUpdated": "2026-12-10T02:25:05.738Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4518,6 +4518,48 @@
   ],
   "payments": [
     {
+      "id": "pay_1796869505738_s5zc",
+      "orderId": "BPG-2026-00125",
+      "verifyToken": "VRF-MN988E",
+      "userId": "usr_f0a5cb7cdae2",
+      "studentName": "Samyog Bhandari",
+      "fullName": "Samyog Bhandari",
+      "username": "samyog07",
+      "email": "samyogs319@gmail.com",
+      "canonicalEmail": "samyogs319@gmail.com",
+      "classKey": "after-12",
+      "className": "IOE",
+      "planKey": "note",
+      "planId": "note",
+      "planLabel": "Note",
+      "planName": "Note",
+      "isUpgrade": false,
+      "upgradeFromLabel": "",
+      "baseAmount": 500,
+      "discountAmount": 0,
+      "promoCode": "",
+      "finalAmount": 500,
+      "expectedAmount": 500,
+      "amount": "Rs. 500",
+      "currency": "NPR",
+      "wallet": "eSewa",
+      "method": "eSewa",
+      "txCode": "",
+      "transactionId": "",
+      "senderInfo": "",
+      "receiptImage": "",
+      "flaggedFake": false,
+      "orderSignature": "b032a91b8348b95df80ead07fe3436c4e41bb759fd5da47447b9e2a1e464b87e",
+      "status": "created",
+      "rejectionReason": "",
+      "verifiedBy": "",
+      "verifiedAt": "",
+      "adminNote": "Order created on server; awaiting QR payment and transaction code.",
+      "createdAt": "2026-12-10T02:25:05.738Z",
+      "updatedAt": "2026-12-10T02:25:05.738Z",
+      "reviewedAt": ""
+    },
+    {
       "id": "pay_1796824266514_6bjz",
       "orderId": "BPG-2026-00124",
       "verifyToken": "VRF-ZCMZXN",
@@ -5484,7 +5526,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 528,
+  "revision": 530,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
