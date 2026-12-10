@@ -1,6 +1,6 @@
 {
-  "revision": 1598,
-  "lastUpdated": "2026-12-10T13:57:42.034Z",
+  "revision": 1599,
+  "lastUpdated": "2026-12-10T15:41:41.504Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796917301504_godd",
+      "timestamp": "2026-12-10T15:41:41.504Z",
+      "userId": "usr_9ecce6f520ef",
+      "email": "aarjuhamal78@gmail.com",
+      "actor": "rzu thakuri (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796911062034_46fb",
       "timestamp": "2026-12-10T13:57:42.034Z",
@@ -1200,18 +1209,67 @@
       "actor": "Jenith grg (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796135833586_7mid",
-      "timestamp": "2026-12-01T14:37:13.586Z",
-      "userId": "usr_d120aa125c25",
-      "email": "alishbhattarai167@gmail.com",
-      "actor": "Alish Bhattarai (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_9ecce6f520ef",
+      "name": "rzu thakuri",
+      "username": "rzu",
+      "email": "aarjuhamal78@gmail.com",
+      "canonicalEmail": "aarjuhamal78@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-10T15:41:41.444Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$e172ebeb29a922abdc4b880bea2612ae$46d68901d3bef896d4ab28d248108eb65c67b5c7514f94718bc71b31820d167c8b8ea35879ef2dd02329df24cfcb7d8f16ae132d6bc8a372c0478c0c3e1c828c",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-10T15:41:41.444Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_7646b91edbc9c7df3ca9a838",
+      "lastLoginAt": "2026-12-10T15:41:41.444Z",
+      "lastActiveAt": "2026-12-10T15:41:41.444Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "203.9.211.190",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-10",
+      "updatedAt": "2026-12-10T15:41:41.504Z",
+      "lastModifiedBy": "rzu thakuri (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796917301504_86v9",
+          "timestamp": "2026-12-10T15:41:41.504Z",
+          "actor": "rzu thakuri (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_5440ac504034",
       "name": "Prerana Pariyar",
@@ -1300,8 +1358,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_97329f8ff4df4a348f89e32b",
       "lastLoginAt": "2026-12-10T09:20:47.543Z",
-      "lastActiveAt": "2026-12-10T13:57:04.120Z",
-      "onlineSinceAt": "2026-12-10T13:08:51.500Z",
+      "lastActiveAt": "2026-12-10T15:41:08.352Z",
+      "onlineSinceAt": "2026-12-10T15:36:02.487Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
@@ -1314,6 +1372,33 @@
       "deviceInfo": "Chrome · macOS",
       "ipAddress": "103.129.135.171",
       "activityLog": [
+        {
+          "at": "2026-12-10T15:41:00.167Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Chrome · macOS",
+          "ip": "103.129.135.171"
+        },
+        {
+          "at": "2026-12-10T15:37:01.639Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Chrome · macOS",
+          "ip": "103.129.135.171"
+        },
+        {
+          "at": "2026-12-10T15:36:02.487Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Chrome · macOS",
+          "ip": "103.129.135.171"
+        },
         {
           "at": "2026-12-10T11:52:07.345Z",
           "type": "tab_visibility",
@@ -17867,8 +17952,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-09T15:41:34.669Z",
-      "onlineSinceAt": "2026-12-09T15:37:30.979Z",
+      "lastActiveAt": "2026-12-10T15:41:36.961Z",
+      "onlineSinceAt": "2026-12-10T15:35:33.486Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
