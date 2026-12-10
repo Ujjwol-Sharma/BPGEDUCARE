@@ -1,6 +1,6 @@
 {
-  "revision": 1593,
-  "lastUpdated": "2026-12-10T11:38:21.083Z",
+  "revision": 1594,
+  "lastUpdated": "2026-12-10T11:42:13.039Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1242,8 +1242,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_97329f8ff4df4a348f89e32b",
       "lastLoginAt": "2026-12-10T09:20:47.543Z",
-      "lastActiveAt": "2026-12-10T11:38:03.601Z",
-      "onlineSinceAt": "2026-12-10T11:37:26.527Z",
+      "lastActiveAt": "2026-12-10T11:42:08.087Z",
+      "onlineSinceAt": "2026-12-10T11:42:08.087Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
@@ -1256,6 +1256,15 @@
       "deviceInfo": "Chrome · macOS",
       "ipAddress": "103.129.135.171",
       "activityLog": [
+        {
+          "at": "2026-12-10T11:42:08.087Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Chrome · macOS",
+          "ip": "103.129.135.171"
+        },
         {
           "at": "2026-12-10T11:37:26.527Z",
           "type": "heartbeat",
@@ -1329,7 +1338,7 @@
       "planExplicitlySet": false,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "none",
+      "paymentStatus": "awaiting_confirmation",
       "emailVerified": true,
       "verifiedAt": "2026-12-10T02:22:29.347Z",
       "verificationMethod": "email_otp",
@@ -1362,9 +1371,16 @@
       "activityLog": [],
       "readNotificationIds": [],
       "joinedAt": "2026-12-10",
-      "updatedAt": "2026-12-10T02:22:29.413Z",
-      "lastModifiedBy": "Samyog Bhandari (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-10T11:42:13.039Z",
+      "lastModifiedBy": "Admin Console (Provider Status Check)",
       "auditLog": [
+        {
+          "id": "aud_1796902933039_s6a3",
+          "timestamp": "2026-12-10T11:42:13.039Z",
+          "actor": "Admin Console (Provider Status Check)",
+          "action": "PAYMENT_AWAITING_CONFIRMATION",
+          "details": "Order BPG-2026-00125 (Note, NPR 500) is awaiting confirmation"
+        },
         {
           "id": "aud_1796869349413_lc4p",
           "timestamp": "2026-12-10T02:22:29.413Z",

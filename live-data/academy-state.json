@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T03:00:05.709Z",
+  "lastUpdated": "2026-12-10T11:42:13.039Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4550,14 +4550,16 @@
       "receiptImage": "",
       "flaggedFake": false,
       "orderSignature": "b032a91b8348b95df80ead07fe3436c4e41bb759fd5da47447b9e2a1e464b87e",
-      "status": "created",
+      "status": "awaiting_confirmation",
       "rejectionReason": "",
       "verifiedBy": "",
       "verifiedAt": "",
-      "adminNote": "Order created on server; awaiting QR payment and transaction code.",
+      "adminNote": "Provider check queued; awaiting eSewa confirmation.",
       "createdAt": "2026-12-10T02:25:05.738Z",
-      "updatedAt": "2026-12-10T02:25:05.738Z",
-      "reviewedAt": ""
+      "updatedAt": "2026-12-10T11:42:13.039Z",
+      "reviewedAt": "",
+      "lastProviderCheckAt": "2026-12-10T11:42:13.038Z",
+      "lastProviderStatus": "AWAITING_MANUAL_OR_GATEWAY_CONFIRMATION"
     },
     {
       "id": "pay_1796824266514_6bjz",
@@ -5526,7 +5528,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 536,
+  "revision": 537,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
@@ -5560,9 +5562,7 @@
       "publishStatus": "published",
       "publishAt": "",
       "createdAt": "2026-12-10T03:00:05.416Z",
-      "updatedAt": "2026-12-10T03:00:05.416Z",
-      "fileSizeBytes": 710054,
-      "coverStorageKey": "covers/olym_1796871605416.jpg"
+      "updatedAt": "2026-12-10T03:00:05.416Z"
     },
     {
       "id": "olym_1796871478081",
