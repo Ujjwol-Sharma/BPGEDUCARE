@@ -1,6 +1,6 @@
 {
-  "revision": 1586,
-  "lastUpdated": "2026-12-10T01:46:03.928Z",
+  "revision": 1587,
+  "lastUpdated": "2026-12-10T01:51:49.296Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796867509296_me9s",
+      "timestamp": "2026-12-10T01:51:49.296Z",
+      "userId": "usr_5872771db170",
+      "email": "ankitasubedi2009@gmail.com",
+      "actor": "Ankita Subedi (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796856870799_2not",
       "timestamp": "2026-12-09T22:54:30.799Z",
@@ -1200,18 +1209,67 @@
       "actor": "Admin Console",
       "action": "CLASS_SWITCH_APPROVED",
       "details": "Smith Kandel: switch approved Class 12 -> Class 12"
-    },
-    {
-      "id": "raud_1796135310303_6dvw",
-      "timestamp": "2026-12-01T14:28:30.303Z",
-      "userId": "usr_a786d18f0f8c",
-      "email": "smithkandel593@gmail.com",
-      "actor": "Admin Console",
-      "action": "CLASS_SWITCH_APPROVED",
-      "details": "Smith Kandel: switch approved Class 11 -> Class 12"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_5872771db170",
+      "name": "Ankita Subedi",
+      "username": "ankita",
+      "email": "ankitasubedi2009@gmail.com",
+      "canonicalEmail": "ankitasubedi2009@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-10T01:51:49.235Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$197cf3bb44c2410dc194f250d697e45a$d6648d33ef360bf24649bc766f7c793e4eea6ddd54f57f84ee7ca35e9ad87fbf24d618d14c25880191fef445d9361c5efb814f7a5a5e27a702004682d5d1af4e",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-10T01:51:49.235Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_6bdd025f330b08372124968a",
+      "lastLoginAt": "2026-12-10T01:51:49.235Z",
+      "lastActiveAt": "2026-12-10T01:51:49.235Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.132",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-10",
+      "updatedAt": "2026-12-10T01:51:49.296Z",
+      "lastModifiedBy": "Ankita Subedi (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796867509296_rcf0",
+          "timestamp": "2026-12-10T01:51:49.296Z",
+          "actor": "Ankita Subedi (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_03722aa79d29",
       "name": "Sambriddhi Timilsina",
@@ -3107,20 +3165,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_1fd2875db044eec60747e58a",
       "lastLoginAt": "2026-12-10T01:46:03.927Z",
-      "lastActiveAt": "2026-12-10T01:46:03.927Z",
-      "onlineSinceAt": "2026-12-06T03:37:45.803Z",
-      "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 1/8)",
-      "currentSection": "Signed in (Class 12)",
+      "lastActiveAt": "2026-12-10T01:51:37.776Z",
+      "onlineSinceAt": "2026-12-10T01:48:57.758Z",
+      "currentView": "PDF Reader · Unit 03 Analytic Geometry",
+      "currentDetail": "1.1 Circle · Concept PDF (Page 1/6)",
+      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Circle · Concept PDF (Page 1/6)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "150.107.107.54",
       "activityLog": [
+        {
+          "at": "2026-12-10T01:48:57.758Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 03 Analytic Geometry",
+          "detail": "1.1 Circle · Concept PDF (Page 1/6)",
+          "section": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Circle · Concept PDF (Page 1/6)",
+          "device": "Chrome · Windows",
+          "ip": "150.107.107.54"
+        },
         {
           "at": "2026-12-06T03:37:45.803Z",
           "type": "pdf_page",
