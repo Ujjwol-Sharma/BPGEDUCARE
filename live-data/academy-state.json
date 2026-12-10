@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T02:57:58.374Z",
+  "lastUpdated": "2026-12-10T02:59:09.621Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -5526,7 +5526,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 534,
+  "revision": 535,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
@@ -5560,9 +5560,7 @@
       "publishStatus": "published",
       "publishAt": "",
       "createdAt": "2026-12-10T02:57:58.081Z",
-      "updatedAt": "2026-12-10T02:57:58.081Z",
-      "fileSizeBytes": 590477,
-      "coverStorageKey": "covers/olym_1796871478081.jpg"
+      "updatedAt": "2026-12-10T02:57:58.081Z"
     },
     {
       "id": "olym_1796871420045",
@@ -5616,7 +5614,28 @@
       "updatedAt": "2026-12-06T16:04:15.131Z"
     }
   ],
-  "questionBank": [],
+  "questionBank": [
+    {
+      "id": "qbank_1796871548937",
+      "title": "NEB Grade-12 ( 25 Model Sets)",
+      "classKey": "class-12",
+      "year": "2082",
+      "examType": "NEB Board Paper",
+      "description": "",
+      "minPlan": "free",
+      "fileName": "25 Model sets of Mathemtices (Grade-12).pdf",
+      "fileUrl": "",
+      "storageKey": "pdfs/qbank_1796871548937.pdf",
+      "hasFile": true,
+      "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=qbank_1796871548937",
+      "publishStatus": "published",
+      "publishAt": "",
+      "createdAt": "2026-12-10T02:59:08.937Z",
+      "updatedAt": "2026-12-10T02:59:08.937Z",
+      "fileSizeBytes": 1276590,
+      "coverStorageKey": "covers/qbank_1796871548937.jpg"
+    }
+  ],
   "explicitSafeDelete": true,
   "adminAuditLog": [
     {
