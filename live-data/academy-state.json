@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T02:54:05.744Z",
+  "lastUpdated": "2026-12-10T02:56:07.587Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -5526,7 +5526,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 531,
+  "revision": 532,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
@@ -5545,6 +5545,25 @@
   ],
   "adminUsers": [],
   "olympiadQuestions": [
+    {
+      "id": "olym_1796871366831",
+      "title": "Plus 2 Quiz Collections",
+      "topic": "IOE Based Quiz",
+      "difficulty": "Medium",
+      "description": "Quiz Questions for grade 11/12",
+      "minPlan": "free",
+      "fileName": "PEA QuiZ 2082 (final)@BPG.pdf",
+      "fileUrl": "",
+      "storageKey": "pdfs/olym_1796871366831.pdf",
+      "hasFile": true,
+      "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=olym_1796871366831",
+      "publishStatus": "published",
+      "publishAt": "",
+      "createdAt": "2026-12-10T02:56:06.831Z",
+      "updatedAt": "2026-12-10T02:56:06.831Z",
+      "fileSizeBytes": 1531553,
+      "coverStorageKey": "covers/olym_1796871366831.jpg"
+    },
     {
       "id": "olym_1796573055131",
       "title": "25 Model set Practice Questions",
