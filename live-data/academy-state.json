@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T11:42:13.039Z",
+  "lastUpdated": "2026-12-10T11:42:16.205Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4556,9 +4556,9 @@
       "verifiedAt": "",
       "adminNote": "Provider check queued; awaiting eSewa confirmation.",
       "createdAt": "2026-12-10T02:25:05.738Z",
-      "updatedAt": "2026-12-10T11:42:13.039Z",
+      "updatedAt": "2026-12-10T11:42:16.205Z",
       "reviewedAt": "",
-      "lastProviderCheckAt": "2026-12-10T11:42:13.038Z",
+      "lastProviderCheckAt": "2026-12-10T11:42:16.205Z",
       "lastProviderStatus": "AWAITING_MANUAL_OR_GATEWAY_CONFIRMATION"
     },
     {
@@ -5528,7 +5528,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 537,
+  "revision": 538,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {

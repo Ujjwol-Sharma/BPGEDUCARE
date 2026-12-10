@@ -1,6 +1,6 @@
 {
-  "revision": 1594,
-  "lastUpdated": "2026-12-10T11:42:13.039Z",
+  "revision": 1595,
+  "lastUpdated": "2026-12-10T11:42:16.205Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1371,9 +1371,16 @@
       "activityLog": [],
       "readNotificationIds": [],
       "joinedAt": "2026-12-10",
-      "updatedAt": "2026-12-10T11:42:13.039Z",
+      "updatedAt": "2026-12-10T11:42:16.205Z",
       "lastModifiedBy": "Admin Console (Provider Status Check)",
       "auditLog": [
+        {
+          "id": "aud_1796902936205_2c4k",
+          "timestamp": "2026-12-10T11:42:16.205Z",
+          "actor": "Admin Console (Provider Status Check)",
+          "action": "PAYMENT_AWAITING_CONFIRMATION",
+          "details": "Order BPG-2026-00125 (Note, NPR 500) is awaiting confirmation"
+        },
         {
           "id": "aud_1796902933039_s6a3",
           "timestamp": "2026-12-10T11:42:13.039Z",
