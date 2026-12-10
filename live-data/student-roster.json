@@ -1,6 +1,6 @@
 {
-  "revision": 1587,
-  "lastUpdated": "2026-12-10T01:51:49.296Z",
+  "revision": 1588,
+  "lastUpdated": "2026-12-10T02:22:29.422Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796869349413_bace",
+      "timestamp": "2026-12-10T02:22:29.413Z",
+      "userId": "usr_f0a5cb7cdae2",
+      "email": "samyogs319@gmail.com",
+      "actor": "Samyog Bhandari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (IOE)"
+    },
     {
       "id": "raud_1796867509296_me9s",
       "timestamp": "2026-12-10T01:51:49.296Z",
@@ -1200,18 +1209,67 @@
       "actor": "Khushi Rana Magar (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796135310904_ypf0",
-      "timestamp": "2026-12-01T14:28:30.904Z",
-      "userId": "usr_a786d18f0f8c",
-      "email": "smithkandel593@gmail.com",
-      "actor": "Admin Console",
-      "action": "CLASS_SWITCH_APPROVED",
-      "details": "Smith Kandel: switch approved Class 12 -> Class 12"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_f0a5cb7cdae2",
+      "name": "Samyog Bhandari",
+      "username": "samyog07",
+      "email": "samyogs319@gmail.com",
+      "canonicalEmail": "samyogs319@gmail.com",
+      "grade": "IOE",
+      "classKey": "after-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-10T02:22:29.347Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$58d2ed40dfec6cdecdcd88f8e3ba291f$0388802627d5cab09f2660c896ce7d2a46b0ae9b91a670d60d95d06b75b70b85292d6487a6510d3dd8dc63cc734a550e281c6be3f5ca94231444faae49cdea05",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-10T02:22:29.347Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_0146fbe332da7255893fea2d",
+      "lastLoginAt": "2026-12-10T02:22:29.347Z",
+      "lastActiveAt": "2026-12-10T02:22:29.347Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.12",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-10",
+      "updatedAt": "2026-12-10T02:22:29.413Z",
+      "lastModifiedBy": "Samyog Bhandari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796869349413_lc4p",
+          "timestamp": "2026-12-10T02:22:29.413Z",
+          "actor": "Samyog Bhandari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in IOE"
+        }
+      ]
+    },
     {
       "userId": "usr_5872771db170",
       "name": "Ankita Subedi",
