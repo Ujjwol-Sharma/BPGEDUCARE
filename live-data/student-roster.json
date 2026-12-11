@@ -1,6 +1,6 @@
 {
-  "revision": 1605,
-  "lastUpdated": "2026-12-11T12:37:37.969Z",
+  "revision": 1606,
+  "lastUpdated": "2026-12-11T13:03:53.474Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -25962,17 +25962,17 @@
       "googleLinked": true,
       "googleSub": "gsub_219268db8c0dd428",
       "avatarUrl": "",
-      "hasPassword": false,
-      "passkey": "scrypt$3712dcc866d423c4f91dd98536fad283$c1ff33719f3cff2b934260cca9a45f4b5b31c6b09f2630e8b70296d49b67964be91299ac1f261b0666c3ebd97d715e34b8790761fbb0ab77157737bb718d1ff2",
+      "hasPassword": true,
+      "passkey": "scrypt$670c8905b39d04e090a07d8f11faeec7$d5d4381328dbc5523a36850329f0a15c871973324245775530ed91725d18a73215c6d6a616d17c34693b19818a7fcfa66b8d5df6eff801682ebf97ac15c5ad6a",
       "otpVerified": true,
       "termsAccepted": true,
       "termsVersion": "2026-11-27",
       "termsAcceptedAt": "2026-11-29T11:22:14.097Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_f30079ddcb4853d3817b2795",
-      "lastLoginAt": "2026-11-29T14:35:24.881Z",
-      "lastActiveAt": "2026-11-29T15:36:18.017Z",
+      "activeSessionId": "sid_54b4a0990eac1ee351ee0c3a",
+      "lastLoginAt": "2026-12-11T13:03:53.473Z",
+      "lastActiveAt": "2026-12-11T13:03:53.473Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
@@ -25983,8 +25983,8 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
-      "ipAddress": "27.34.73.19",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.6",
       "activityLog": [
         {
           "at": "2026-11-29T15:36:18.017Z",
@@ -26043,9 +26043,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-25",
-      "updatedAt": "2026-11-27T11:02:31.216Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-12-11T13:03:53.473Z",
+      "lastModifiedBy": "Spandan Gorkhali (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1796994233473_s9pe",
+          "timestamp": "2026-12-11T13:03:53.473Z",
+          "actor": "Spandan Gorkhali (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1795777351216_uo2g",
           "timestamp": "2026-11-27T11:02:31.216Z",
