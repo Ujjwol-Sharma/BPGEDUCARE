@@ -1,6 +1,6 @@
 {
-  "revision": 1604,
-  "lastUpdated": "2026-12-11T12:24:09.278Z",
+  "revision": 1605,
+  "lastUpdated": "2026-12-11T12:37:37.969Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1796992657969_6vng",
+      "timestamp": "2026-12-11T12:37:37.969Z",
+      "userId": "usr_05e8f27534c2",
+      "email": "amrit4timi@gmail.com",
+      "actor": "Amrit Timilsina (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1796991849278_yh46",
       "timestamp": "2026-12-11T12:24:09.278Z",
@@ -1200,18 +1209,67 @@
       "actor": "Bindesh Bastola (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796136673014_4m8d",
-      "timestamp": "2026-12-01T14:51:13.014Z",
-      "userId": "usr_3784c1b032a1",
-      "email": "pratikadhikarib@gmail.com",
-      "actor": "PRATIK ADHIKARI (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_05e8f27534c2",
+      "name": "Amrit Timilsina",
+      "username": "123",
+      "email": "amrit4timi@gmail.com",
+      "canonicalEmail": "amrit4timi@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-11T12:37:37.907Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$d1e38247c189dbba35d0f1b9c6ea4ef2$0f0ad423ffdb7fd39b0506127edc390f590d5394e24a722f3f52f149090a88ec8a4b086cd949dc105b3090fa35c7e3e06510faf84b2f97ebecf79a1114e38405",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-11T12:37:37.907Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_571d7e71fd0cc0e2c19cf2c2",
+      "lastLoginAt": "2026-12-11T12:37:37.907Z",
+      "lastActiveAt": "2026-12-11T12:37:37.907Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "43.245.87.98",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-11",
+      "updatedAt": "2026-12-11T12:37:37.969Z",
+      "lastModifiedBy": "Amrit Timilsina (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1796992657969_stwf",
+          "timestamp": "2026-12-11T12:37:37.969Z",
+          "actor": "Amrit Timilsina (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_c8b4c45fd2ad",
       "name": "Shova Baral",
@@ -15510,8 +15568,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_66df63bf1245fc0c1c6c97f0",
       "lastLoginAt": "2026-12-10T11:38:21.083Z",
-      "lastActiveAt": "2026-12-11T12:23:11.498Z",
-      "onlineSinceAt": "2026-12-11T12:18:02.495Z",
+      "lastActiveAt": "2026-12-11T12:37:11.490Z",
+      "onlineSinceAt": "2026-12-11T12:31:24.073Z",
       "currentView": "IOE (Entrance Prep) Mathematics · notes",
       "currentDetail": "",
       "currentSection": "IOE (Entrance Prep) Mathematics · notes",
@@ -15524,6 +15582,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.135",
       "activityLog": [
+        {
+          "at": "2026-12-11T12:31:24.073Z",
+          "type": "tab_visibility",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.135"
+        },
         {
           "at": "2026-12-11T12:18:02.495Z",
           "type": "heartbeat",
@@ -16052,15 +16119,6 @@
           "view": "PDF Reader · Unit 01 Algebra",
           "detail": "1.1 Permutation and Combination · Concept PDF (Page 4/25)",
           "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 4/25)",
-          "device": "Chrome · Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:34:36.414Z",
-          "type": "pdf_page",
-          "view": "PDF Reader · Unit 01 Algebra",
-          "detail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
-          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
           "device": "Chrome · Windows",
           "ip": "27.34.72.165"
         }
