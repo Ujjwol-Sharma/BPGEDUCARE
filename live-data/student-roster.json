@@ -1,6 +1,6 @@
 {
-  "revision": 1617,
-  "lastUpdated": "2026-12-12T16:03:04.470Z",
+  "revision": 1618,
+  "lastUpdated": "2026-12-12T16:03:22.536Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1240,13 +1240,13 @@
       "termsAcceptedAt": "2026-12-12T16:03:04.398Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_92d4586569a37f7a838b60c0",
-      "lastLoginAt": "2026-12-12T16:03:04.398Z",
-      "lastActiveAt": "2026-12-12T16:03:04.398Z",
+      "activeSessionId": "sid_1e9c4c7be04d03a3cd213a43",
+      "lastLoginAt": "2026-12-12T16:03:22.536Z",
+      "lastActiveAt": "2026-12-12T16:03:22.536Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Signed in (Class 11)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
