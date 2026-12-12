@@ -1,6 +1,6 @@
 {
-  "revision": 1606,
-  "lastUpdated": "2026-12-11T13:03:53.474Z",
+  "revision": 1607,
+  "lastUpdated": "2026-12-12T05:35:03.966Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797053703965_ckkg",
+      "timestamp": "2026-12-12T05:35:03.965Z",
+      "userId": "usr_2151261c3a70",
+      "email": "aayushmaadhikari2000@gmail.com",
+      "actor": "aayushma adhikari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1796992657969_6vng",
       "timestamp": "2026-12-11T12:37:37.969Z",
@@ -1200,18 +1209,67 @@
       "actor": "Sameep Lavaju (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796136819810_6k38",
-      "timestamp": "2026-12-01T14:53:39.810Z",
-      "userId": "usr_7de4ad1bb018",
-      "email": "bindesh.bastola@gmail.com",
-      "actor": "Bindesh Bastola (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_2151261c3a70",
+      "name": "aayushma adhikari",
+      "username": "aayushma123",
+      "email": "aayushmaadhikari2000@gmail.com",
+      "canonicalEmail": "aayushmaadhikari2000@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-12T05:35:03.893Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$16db850975e090b20fbdbfcc4cd515c3$e17900f886c197566d689d6626451d882634f46a311d4e8ae08f23e8660c3ec33979aae6e773f1f74fcebad843c74838ae1ee483e65f5a2f66aeaa61075a01ce",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-12T05:35:03.893Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_2aa6b5aa7ca335fa8793af3d",
+      "lastLoginAt": "2026-12-12T05:35:03.893Z",
+      "lastActiveAt": "2026-12-12T05:35:03.893Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on iPhone",
+      "ipAddress": "27.34.72.212",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-12",
+      "updatedAt": "2026-12-12T05:35:03.965Z",
+      "lastModifiedBy": "aayushma adhikari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797053703965_00qy",
+          "timestamp": "2026-12-12T05:35:03.965Z",
+          "actor": "aayushma adhikari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_05e8f27534c2",
       "name": "Amrit Timilsina",
