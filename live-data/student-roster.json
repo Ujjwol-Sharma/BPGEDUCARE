@@ -1,6 +1,6 @@
 {
-  "revision": 1607,
-  "lastUpdated": "2026-12-12T05:35:03.966Z",
+  "revision": 1608,
+  "lastUpdated": "2026-12-12T06:48:33.134Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797058113134_yina",
+      "timestamp": "2026-12-12T06:48:33.134Z",
+      "userId": "usr_8ddd6a7ccf1d",
+      "email": "pokhrelkushal19@gmail.com",
+      "actor": "Kushal Pokhrel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1797053703965_ckkg",
       "timestamp": "2026-12-12T05:35:03.965Z",
@@ -1200,18 +1209,67 @@
       "actor": "Admin Console",
       "action": "CLASS_SWITCH_APPROVED",
       "details": "Alisha Bhattarai: switch approved Class 12 -> Class 11"
-    },
-    {
-      "id": "raud_1796137035784_vv56",
-      "timestamp": "2026-12-01T14:57:15.784Z",
-      "userId": "usr_cdf8b337733a",
-      "email": "sameeplavaju@gmail.com",
-      "actor": "Sameep Lavaju (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_8ddd6a7ccf1d",
+      "name": "Kushal Pokhrel",
+      "username": "pokhrel_kushal",
+      "email": "pokhrelkushal19@gmail.com",
+      "canonicalEmail": "pokhrelkushal19@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-12T06:48:33.075Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$bf216e118f8d1bba3abc42b16a6651c6$208d9782b8fc860bff16cedc8e0d4d4f569bba6025d962df55b7005032d59586a80bb2ff08cbc2005e8084750ae72e2ce99d0d9dbc1c6016394ecdd90aafe7e1",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-12T06:48:33.075Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_049f707251daabe8bfa6208b",
+      "lastLoginAt": "2026-12-12T06:48:33.075Z",
+      "lastActiveAt": "2026-12-12T06:48:33.075Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.22",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-12",
+      "updatedAt": "2026-12-12T06:48:33.134Z",
+      "lastModifiedBy": "Kushal Pokhrel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797058113134_j4j5",
+          "timestamp": "2026-12-12T06:48:33.134Z",
+          "actor": "Kushal Pokhrel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_2151261c3a70",
       "name": "aayushma adhikari",
