@@ -1,6 +1,6 @@
 {
-  "revision": 1615,
-  "lastUpdated": "2026-12-12T14:34:53.219Z",
+  "revision": 1616,
+  "lastUpdated": "2026-12-12T14:35:19.112Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -18481,12 +18481,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-12T14:34:11.238Z",
+      "lastActiveAt": "2026-12-12T14:35:15.092Z",
       "onlineSinceAt": "2026-12-12T14:32:28.001Z",
       "currentView": "PDF Reader · Olympiad",
       "currentDetail": "Plus 2 Quiz Collections (Page 1/28)",
       "currentSection": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 1/28)",
-      "isActiveTab": false,
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -18495,6 +18495,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.155",
       "activityLog": [
+        {
+          "at": "2026-12-12T14:35:15.092Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 1/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 1/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
         {
           "at": "2026-12-12T14:22:22.750Z",
           "type": "tab_visibility",
@@ -19005,12 +19014,6 @@
         {
           "at": "2026-11-28T12:20:13.102Z",
           "section": "Grade XII Mathematics · live",
-          "device": "Chrome on Windows",
-          "ip": "160.250.254.83"
-        },
-        {
-          "at": "2026-11-28T12:20:12.090Z",
-          "section": "Grade XII Mathematics · syllabus",
           "device": "Chrome on Windows",
           "ip": "160.250.254.83"
         }
@@ -19885,9 +19888,9 @@
       "termsAcceptedAt": "2026-11-29T07:30:30.071Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_c2bb7171e69789515cd74ad4",
-      "lastLoginAt": "2026-12-12T14:34:53.219Z",
-      "lastActiveAt": "2026-12-12T14:34:53.219Z",
+      "activeSessionId": "sid_f46cd7e50057ccb49a062458",
+      "lastLoginAt": "2026-12-12T14:35:19.112Z",
+      "lastActiveAt": "2026-12-12T14:35:19.112Z",
       "onlineSinceAt": "2026-12-04T12:28:50.574Z",
       "currentView": "Viewing Others · Olympiad Questions",
       "currentDetail": "",
