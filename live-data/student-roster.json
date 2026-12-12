@@ -1,6 +1,6 @@
 {
-  "revision": 1616,
-  "lastUpdated": "2026-12-12T14:35:19.112Z",
+  "revision": 1617,
+  "lastUpdated": "2026-12-12T16:03:04.470Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797091384470_eelj",
+      "timestamp": "2026-12-12T16:03:04.470Z",
+      "userId": "usr_80d200a00d8b",
+      "email": "bapsara19@gmail.com",
+      "actor": "Arnav Banstola (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1797081435318_1ml2",
       "timestamp": "2026-12-12T13:17:15.318Z",
@@ -1200,18 +1209,67 @@
       "actor": "Suprim (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796137954253_truw",
-      "timestamp": "2026-12-01T15:12:34.253Z",
-      "userId": "usr_858738cd95ed",
-      "email": "baniyakrisha83@gmail.com",
-      "actor": "Admin Console",
-      "action": "CLASS_SWITCH_APPROVED",
-      "details": "KRISHA BANIYA: switch approved Class 12 -> Class 11"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_80d200a00d8b",
+      "name": "Arnav Banstola",
+      "username": "arnav",
+      "email": "bapsara19@gmail.com",
+      "canonicalEmail": "bapsara19@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-12T16:03:04.398Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$f6cd66a028c1f6cf24232db6fd770474$6c74e130b781380dd3588f7474f01dca89af1835474f18f4c556db5561dea9ccecc245095833665b3b0e8376cdbb76ba91e191f7af3a5fb67ca83b9ab63b249a",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-12T16:03:04.398Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_92d4586569a37f7a838b60c0",
+      "lastLoginAt": "2026-12-12T16:03:04.398Z",
+      "lastActiveAt": "2026-12-12T16:03:04.398Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.222",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-12",
+      "updatedAt": "2026-12-12T16:03:04.469Z",
+      "lastModifiedBy": "Arnav Banstola (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797091384469_wx0c",
+          "timestamp": "2026-12-12T16:03:04.469Z",
+          "actor": "Arnav Banstola (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_798ea54cb97e",
       "name": "Priyansh Shrestha",
@@ -1242,12 +1300,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_05f9445b86aa3e4e7de224b4",
       "lastLoginAt": "2026-12-12T13:17:15.257Z",
-      "lastActiveAt": "2026-12-12T14:32:18.970Z",
-      "onlineSinceAt": "2026-12-12T14:31:36.329Z",
+      "lastActiveAt": "2026-12-12T16:02:59.776Z",
+      "onlineSinceAt": "2026-12-12T16:02:22.439Z",
       "currentView": "PDF Reader · Unit 01 Function",
-      "currentDetail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
-      "currentSection": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
-      "isActiveTab": false,
+      "currentDetail": "Function Practice Questions · Practice Questions PDF (Page 2/2)",
+      "currentSection": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 2/2)",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -1256,6 +1314,105 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.72.175",
       "activityLog": [
+        {
+          "at": "2026-12-12T16:02:56.227Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T16:02:55.541Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T16:02:48.874Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T16:02:40.791Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T16:02:40.193Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T16:02:28.384Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T16:02:25.420Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T16:02:24.816Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T16:02:22.725Z",
+          "type": "pdf_view",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "Viewing Unit 01 Function → Function Practice Questions (Practice Questions PDF)",
+          "device": "Chrome on Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T16:02:22.723Z",
+          "type": "view",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "Viewing CLASS-10 PDF",
+          "device": "Chrome on Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T16:02:22.439Z",
+          "type": "view",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "Viewing CLASS-10 Lesson",
+          "device": "Chrome on Android",
+          "ip": "27.34.72.175"
+        },
         {
           "at": "2026-12-12T14:32:18.970Z",
           "type": "tab_visibility",
@@ -2731,11 +2888,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_330895cca3fa3f80ef2ce080",
       "lastLoginAt": "2026-12-08T00:09:27.212Z",
-      "lastActiveAt": "2026-12-10T17:15:28.628Z",
-      "onlineSinceAt": "2026-12-10T16:13:28.767Z",
+      "lastActiveAt": "2026-12-12T16:02:36.934Z",
+      "onlineSinceAt": "2026-12-12T16:02:36.934Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 4/8)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 4/8)",
+      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 5/8)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -2745,6 +2902,15 @@
       "deviceInfo": "Chrome · macOS",
       "ipAddress": "160.30.33.225",
       "activityLog": [
+        {
+          "at": "2026-12-12T16:02:36.934Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+          "device": "Chrome · macOS",
+          "ip": "160.30.33.225"
+        },
         {
           "at": "2026-12-09T15:37:47.620Z",
           "type": "heartbeat",
