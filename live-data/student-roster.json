@@ -1,6 +1,6 @@
 {
-  "revision": 1621,
-  "lastUpdated": "2026-12-12T16:11:34.087Z",
+  "revision": 1622,
+  "lastUpdated": "2026-12-12T16:49:22.625Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797094162625_031q",
+      "timestamp": "2026-12-12T16:49:22.625Z",
+      "userId": "usr_affc86820d21",
+      "email": "alishkhadka300@gmail.com",
+      "actor": "Alish Khadka (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1797091384470_eelj",
       "timestamp": "2026-12-12T16:03:04.470Z",
@@ -1200,18 +1209,67 @@
       "actor": "Neymar Nba (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796138182473_kux7",
-      "timestamp": "2026-12-01T15:16:22.473Z",
-      "userId": "usr_d9f09159a4f4",
-      "email": "suprimpahari10@gmail.com",
-      "actor": "Suprim (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_affc86820d21",
+      "name": "Alish Khadka",
+      "username": "alish",
+      "email": "alishkhadka300@gmail.com",
+      "canonicalEmail": "alishkhadka300@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-12T16:49:22.562Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$950128e73aabd8b59569aa5ffe3e9a5c$0f2070259944cee3cd6e7f15854977379e61255674b78797ae7343a7de4c8ab40b04bbbc0ee32af82d1bbf61dae524016509d5c1f0693a83fdea24db49c5e3b5",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-12T16:49:22.562Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_2be3c6b23654eebc04be45dc",
+      "lastLoginAt": "2026-12-12T16:49:22.562Z",
+      "lastActiveAt": "2026-12-12T16:49:22.562Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "27.34.111.246",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-12",
+      "updatedAt": "2026-12-12T16:49:22.625Z",
+      "lastModifiedBy": "Alish Khadka (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797094162625_68dn",
+          "timestamp": "2026-12-12T16:49:22.625Z",
+          "actor": "Alish Khadka (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_80d200a00d8b",
       "name": "Arnav Banstola",
