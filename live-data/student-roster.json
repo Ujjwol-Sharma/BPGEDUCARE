@@ -1,6 +1,6 @@
 {
-  "revision": 1613,
-  "lastUpdated": "2026-12-12T12:19:13.716Z",
+  "revision": 1614,
+  "lastUpdated": "2026-12-12T13:17:15.319Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797081435318_1ml2",
+      "timestamp": "2026-12-12T13:17:15.318Z",
+      "userId": "usr_798ea54cb97e",
+      "email": "priyanss.stha411@gmail.com",
+      "actor": "Priyansh Shrestha (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1797068650357_72ga",
       "timestamp": "2026-12-12T09:44:10.357Z",
@@ -1200,18 +1209,67 @@
       "actor": "Admin Console",
       "action": "CLASS_SWITCH_APPROVED",
       "details": "KRISHA BANIYA: switch approved Class 12 -> Class 11"
-    },
-    {
-      "id": "raud_1796137765092_36p7",
-      "timestamp": "2026-12-01T15:09:25.092Z",
-      "userId": "usr_25e888886ae4",
-      "email": "creativechessclub01@gmail.com",
-      "actor": "Admin Console",
-      "action": "ADMIN_PLAN_CHANGE",
-      "details": "Creative Chess Club: plan changed from FREE to DIAMOND"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_798ea54cb97e",
+      "name": "Priyansh Shrestha",
+      "username": "priyanss_stha",
+      "email": "priyanss.stha411@gmail.com",
+      "canonicalEmail": "priyanssstha411@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-12T13:17:15.257Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$403fd74f8a415d04f10c27a7a1eaf2f2$f1ebc10db884aeb46027ed2cc73c14890f9474c561b66597990604e10b8c532ba7e19d7aa48dc630dba36386b39c90b252bbc3395e21a8d99ce8011392f89cd6",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-12T13:17:15.257Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_05f9445b86aa3e4e7de224b4",
+      "lastLoginAt": "2026-12-12T13:17:15.257Z",
+      "lastActiveAt": "2026-12-12T13:17:15.257Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.175",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-12",
+      "updatedAt": "2026-12-12T13:17:15.318Z",
+      "lastModifiedBy": "Priyansh Shrestha (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797081435318_zb0k",
+          "timestamp": "2026-12-12T13:17:15.318Z",
+          "actor": "Priyansh Shrestha (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_54fc640499bc",
       "name": "Ram",
@@ -15858,11 +15916,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_66df63bf1245fc0c1c6c97f0",
       "lastLoginAt": "2026-12-10T11:38:21.083Z",
-      "lastActiveAt": "2026-12-11T12:37:11.490Z",
-      "onlineSinceAt": "2026-12-11T12:31:24.073Z",
-      "currentView": "IOE (Entrance Prep) Mathematics · notes",
+      "lastActiveAt": "2026-12-12T13:12:19.590Z",
+      "onlineSinceAt": "2026-12-12T13:12:17.947Z",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "IOE (Entrance Prep) Mathematics · notes",
+      "currentSection": "Home",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -15870,8 +15928,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "27.34.72.135",
+      "ipAddress": "27.34.72.216",
       "activityLog": [
+        {
+          "at": "2026-12-12T13:12:17.947Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.216"
+        },
         {
           "at": "2026-12-11T12:31:24.073Z",
           "type": "tab_visibility",
@@ -16400,15 +16467,6 @@
           "view": "Grade XII Mathematics · mocktests",
           "detail": "",
           "section": "Grade XII Mathematics · mocktests",
-          "device": "Chrome · Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:34:37.879Z",
-          "type": "pdf_page",
-          "view": "PDF Reader · Unit 01 Algebra",
-          "detail": "1.1 Permutation and Combination · Concept PDF (Page 4/25)",
-          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 4/25)",
           "device": "Chrome · Windows",
           "ip": "27.34.72.165"
         }
