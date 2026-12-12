@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T05:36:07.530Z",
+  "lastUpdated": "2026-12-12T09:44:43.909Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4518,6 +4518,48 @@
   ],
   "payments": [
     {
+      "id": "pay_1797068683909_kqn0",
+      "orderId": "BPG-2026-00129",
+      "verifyToken": "VRF-GHKWVH",
+      "userId": "usr_54fc640499bc",
+      "studentName": "Ram",
+      "fullName": "Ram",
+      "username": "kunwar",
+      "email": "dedacate.f.orsia@gmail.com",
+      "canonicalEmail": "dedacateforsia@gmail.com",
+      "classKey": "class-12",
+      "className": "Class 12",
+      "planKey": "diamond",
+      "planId": "diamond",
+      "planLabel": "Topper",
+      "planName": "Topper",
+      "isUpgrade": false,
+      "upgradeFromLabel": "",
+      "baseAmount": 2999,
+      "discountAmount": 0,
+      "promoCode": "",
+      "finalAmount": 2999,
+      "expectedAmount": 2999,
+      "amount": "Rs. 2,999",
+      "currency": "NPR",
+      "wallet": "eSewa",
+      "method": "eSewa",
+      "txCode": "",
+      "transactionId": "",
+      "senderInfo": "",
+      "receiptImage": "",
+      "flaggedFake": false,
+      "orderSignature": "f98ba85b840dc71234405d9a726a2aace9369625dbb220ab28777da58a5f0dfe",
+      "status": "created",
+      "rejectionReason": "",
+      "verifiedBy": "",
+      "verifiedAt": "",
+      "adminNote": "Order created on server; awaiting QR payment and transaction code.",
+      "createdAt": "2026-12-12T09:44:43.909Z",
+      "updatedAt": "2026-12-12T09:44:43.909Z",
+      "reviewedAt": ""
+    },
+    {
       "id": "pay_1797053767530_wm74",
       "orderId": "BPG-2026-00128",
       "verifyToken": "VRF-4THTSE",
@@ -5658,7 +5700,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 543,
+  "revision": 544,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
