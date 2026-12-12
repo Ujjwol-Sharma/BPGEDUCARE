@@ -1,6 +1,6 @@
 {
-  "revision": 1609,
-  "lastUpdated": "2026-12-12T07:15:28.440Z",
+  "revision": 1610,
+  "lastUpdated": "2026-12-12T07:33:43.313Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797060823312_h1p3",
+      "timestamp": "2026-12-12T07:33:43.312Z",
+      "userId": "usr_b204fd3a920e",
+      "email": "ps23aaaa@gmail.com",
+      "actor": "Pratik Sharma (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797059728440_5zha",
       "timestamp": "2026-12-12T07:15:28.440Z",
@@ -1200,18 +1209,67 @@
       "actor": "KRISHA BANIYA (Student)",
       "action": "CLASS_SWITCH_REQUESTED",
       "details": "Requested switch from Class 12 to Class 11"
-    },
-    {
-      "id": "raud_1796137175217_vf76",
-      "timestamp": "2026-12-01T14:59:35.217Z",
-      "userId": "usr_3bb1fd41dcf7",
-      "email": "noneeee555@gmail.com",
-      "actor": "elaraa (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_b204fd3a920e",
+      "name": "Pratik Sharma",
+      "username": "smtg",
+      "email": "ps23aaaa@gmail.com",
+      "canonicalEmail": "ps23aaaa@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-12T07:33:43.252Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$00164a4df9715787fa8958318c516217$c01c1ea77ed3e9e2c340f316a8c027afba0d4b185934e3bfdbe661f67245bdf15fccdc4ffb9b16affe6ff2b9a59b281ab09bfbc6850ef19969a23dbcaa031a08",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-12T07:33:43.252Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_a2948b3000ef84e8efc0c9fd",
+      "lastLoginAt": "2026-12-12T07:33:43.252Z",
+      "lastActiveAt": "2026-12-12T07:33:43.252Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on macOS",
+      "ipAddress": "120.89.104.116",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-12",
+      "updatedAt": "2026-12-12T07:33:43.312Z",
+      "lastModifiedBy": "Pratik Sharma (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797060823312_1vpj",
+          "timestamp": "2026-12-12T07:33:43.312Z",
+          "actor": "Pratik Sharma (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_bf6a63b368b9",
       "name": "Jenisha Poudel",
