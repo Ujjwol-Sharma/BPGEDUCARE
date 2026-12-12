@@ -1,6 +1,6 @@
 {
-  "revision": 1610,
-  "lastUpdated": "2026-12-12T07:33:43.313Z",
+  "revision": 1611,
+  "lastUpdated": "2026-12-12T09:44:10.358Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797068650357_72ga",
+      "timestamp": "2026-12-12T09:44:10.357Z",
+      "userId": "usr_54fc640499bc",
+      "email": "dedacate.f.orsia@gmail.com",
+      "actor": "Ram (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797060823312_h1p3",
       "timestamp": "2026-12-12T07:33:43.312Z",
@@ -1200,18 +1209,67 @@
       "actor": "Admin Console",
       "action": "ADMIN_PLAN_CHANGE",
       "details": "Creative Chess Club: plan changed from FREE to DIAMOND"
-    },
-    {
-      "id": "raud_1796137700513_m7lc",
-      "timestamp": "2026-12-01T15:08:20.513Z",
-      "userId": "usr_858738cd95ed",
-      "email": "baniyakrisha83@gmail.com",
-      "actor": "KRISHA BANIYA (Student)",
-      "action": "CLASS_SWITCH_REQUESTED",
-      "details": "Requested switch from Class 12 to Class 11"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_54fc640499bc",
+      "name": "Ram",
+      "username": "kunwar",
+      "email": "dedacate.f.orsia@gmail.com",
+      "canonicalEmail": "dedacateforsia@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-12T09:44:10.291Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$708374acff4d61e2b32042bdfe350e86$6b7fd6de2309915317624540afe162cbc51361e9de1709c1acf468a4584f38e85faac11cddbaab7c6016c7b0e9cc99616456296b016b2e190fab2f95c4f85ee5",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-12T09:44:10.291Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_707200a1bfcaabee49680f46",
+      "lastLoginAt": "2026-12-12T09:44:10.291Z",
+      "lastActiveAt": "2026-12-12T09:44:10.291Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.73.41",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-12",
+      "updatedAt": "2026-12-12T09:44:10.357Z",
+      "lastModifiedBy": "Ram (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797068650357_r59l",
+          "timestamp": "2026-12-12T09:44:10.357Z",
+          "actor": "Ram (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_b204fd3a920e",
       "name": "Pratik Sharma",
