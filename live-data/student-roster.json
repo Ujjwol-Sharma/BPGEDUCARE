@@ -1,6 +1,6 @@
 {
-  "revision": 1608,
-  "lastUpdated": "2026-12-12T06:48:33.134Z",
+  "revision": 1609,
+  "lastUpdated": "2026-12-12T07:15:28.440Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797059728440_5zha",
+      "timestamp": "2026-12-12T07:15:28.440Z",
+      "userId": "usr_bf6a63b368b9",
+      "email": "jenishapoudel33@gmail.com",
+      "actor": "Jenisha Poudel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797058113134_yina",
       "timestamp": "2026-12-12T06:48:33.134Z",
@@ -1200,18 +1209,67 @@
       "actor": "elaraa (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796137163117_8mak",
-      "timestamp": "2026-12-01T14:59:23.117Z",
-      "userId": "usr_cc9729b37a25",
-      "email": "alishabhattarai67@gmail.com",
-      "actor": "Admin Console",
-      "action": "CLASS_SWITCH_APPROVED",
-      "details": "Alisha Bhattarai: switch approved Class 12 -> Class 11"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_bf6a63b368b9",
+      "name": "Jenisha Poudel",
+      "username": "janice",
+      "email": "jenishapoudel33@gmail.com",
+      "canonicalEmail": "jenishapoudel33@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-12T07:15:28.380Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$85fcf3ca2e4afe730855ddff022cb661$bd64cb0436d9df3c4529f26bcdd65eb38f525bf3b7d68dbd66627629d26a10951653e52c6f889d3ba4cb3b66ed7b423ab9e35d1f935e1962795f15571eeffd49",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-12T07:15:28.380Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_9e9151a46c25074a2b8eb261",
+      "lastLoginAt": "2026-12-12T07:15:28.380Z",
+      "lastActiveAt": "2026-12-12T07:15:28.380Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.124",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-12",
+      "updatedAt": "2026-12-12T07:15:28.440Z",
+      "lastModifiedBy": "Jenisha Poudel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797059728440_n381",
+          "timestamp": "2026-12-12T07:15:28.440Z",
+          "actor": "Jenisha Poudel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_8ddd6a7ccf1d",
       "name": "Kushal Pokhrel",
