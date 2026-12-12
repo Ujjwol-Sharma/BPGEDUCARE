@@ -1,6 +1,6 @@
 {
-  "revision": 1614,
-  "lastUpdated": "2026-12-12T13:17:15.319Z",
+  "revision": 1615,
+  "lastUpdated": "2026-12-12T14:34:53.219Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1242,20 +1242,75 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_05f9445b86aa3e4e7de224b4",
       "lastLoginAt": "2026-12-12T13:17:15.257Z",
-      "lastActiveAt": "2026-12-12T13:17:15.257Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-12-12T14:32:18.970Z",
+      "onlineSinceAt": "2026-12-12T14:31:36.329Z",
+      "currentView": "PDF Reader · Unit 01 Function",
+      "currentDetail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+      "currentSection": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.72.175",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-12T14:32:18.970Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T14:31:36.329Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T14:11:13.565Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T14:09:45.881Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T14:09:34.560Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        },
+        {
+          "at": "2026-12-12T14:09:33.609Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 1/2)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.175"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-12",
       "updatedAt": "2026-12-12T13:17:15.318Z",
@@ -18426,11 +18481,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-10T16:38:36.890Z",
-      "onlineSinceAt": "2026-12-10T16:13:36.911Z",
-      "currentView": "Grade XII Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-12T14:34:11.238Z",
+      "onlineSinceAt": "2026-12-12T14:32:28.001Z",
+      "currentView": "PDF Reader · Olympiad",
+      "currentDetail": "Plus 2 Quiz Collections (Page 1/28)",
+      "currentSection": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 1/28)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -18438,8 +18493,116 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "160.250.255.169",
+      "ipAddress": "160.250.255.155",
       "activityLog": [
+        {
+          "at": "2026-12-12T14:22:22.750Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 1/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 1/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
+        {
+          "at": "2026-12-12T14:21:03.682Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 1/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 1/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
+        {
+          "at": "2026-12-12T14:20:39.006Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Olympiad (Page 3/3)",
+          "section": "PDF Reader · Olympiad · Olympiad (Page 3/3)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
+        {
+          "at": "2026-12-12T14:20:25.389Z",
+          "type": "pdf_view",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Olympiad (Page 3/3)",
+          "section": "Viewing Olympiad PDF · Plus 2 Quiz Collections",
+          "device": "Chrome on Windows",
+          "ip": "160.250.255.155"
+        },
+        {
+          "at": "2026-12-12T14:20:25.388Z",
+          "type": "view",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Olympiad (Page 3/3)",
+          "section": "Viewing CLASS-12",
+          "device": "Chrome on Windows",
+          "ip": "160.250.255.155"
+        },
+        {
+          "at": "2026-12-12T14:20:12.047Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Olympiad (Page 3/3)",
+          "section": "PDF Reader · Olympiad · Olympiad (Page 3/3)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
+        {
+          "at": "2026-12-12T14:20:03.205Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Olympiad (Page 2/3)",
+          "section": "PDF Reader · Olympiad · Olympiad (Page 2/3)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
+        {
+          "at": "2026-12-12T14:19:51.040Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Olympiad (Page 1/3)",
+          "section": "PDF Reader · Olympiad · Olympiad (Page 1/3)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
+        {
+          "at": "2026-12-12T14:19:36.265Z",
+          "type": "pdf_view",
+          "view": "Viewing Others · Olympiad Questions",
+          "detail": "",
+          "section": "Viewing Olympiad PDF · Olympiad",
+          "device": "Chrome on Windows",
+          "ip": "160.250.255.155"
+        },
+        {
+          "at": "2026-12-12T14:19:36.263Z",
+          "type": "view",
+          "view": "Viewing Others · Olympiad Questions",
+          "detail": "",
+          "section": "Viewing CLASS-12",
+          "device": "Chrome on Windows",
+          "ip": "160.250.255.155"
+        },
+        {
+          "at": "2026-12-12T14:19:28.629Z",
+          "type": "view",
+          "view": "Viewing Others · Olympiad Questions",
+          "detail": "",
+          "section": "Viewing Others · Olympiad Questions",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
+        {
+          "at": "2026-12-12T14:19:20.848Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
         {
           "at": "2026-12-09T15:37:30.979Z",
           "type": "heartbeat",
@@ -18848,30 +19011,6 @@
         {
           "at": "2026-11-28T12:20:12.090Z",
           "section": "Grade XII Mathematics · syllabus",
-          "device": "Chrome on Windows",
-          "ip": "160.250.254.83"
-        },
-        {
-          "at": "2026-11-28T12:20:04.602Z",
-          "section": "Grade XII Mathematics · mocktests",
-          "device": "Chrome on Windows",
-          "ip": "160.250.254.83"
-        },
-        {
-          "at": "2026-11-28T12:19:28.346Z",
-          "section": "Viewing CLASS-12 PDF",
-          "device": "Chrome on Windows",
-          "ip": "160.250.254.83"
-        },
-        {
-          "at": "2026-11-28T12:19:21.072Z",
-          "section": "Viewing CLASS-12 Lesson",
-          "device": "Chrome on Windows",
-          "ip": "160.250.254.83"
-        },
-        {
-          "at": "2026-11-28T12:18:55.964Z",
-          "section": "Grade XII Mathematics · notes",
           "device": "Chrome on Windows",
           "ip": "160.250.254.83"
         }
@@ -19746,9 +19885,9 @@
       "termsAcceptedAt": "2026-11-29T07:30:30.071Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_efedba96dd4b56021d589fed",
-      "lastLoginAt": "2026-12-12T12:19:13.716Z",
-      "lastActiveAt": "2026-12-12T12:19:13.716Z",
+      "activeSessionId": "sid_c2bb7171e69789515cd74ad4",
+      "lastLoginAt": "2026-12-12T14:34:53.219Z",
+      "lastActiveAt": "2026-12-12T14:34:53.219Z",
       "onlineSinceAt": "2026-12-04T12:28:50.574Z",
       "currentView": "Viewing Others · Olympiad Questions",
       "currentDetail": "",
@@ -19760,7 +19899,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome on Android",
-      "ipAddress": "103.148.23.158",
+      "ipAddress": "103.129.135.196",
       "activityLog": [
         {
           "at": "2026-12-04T12:28:50.574Z",
