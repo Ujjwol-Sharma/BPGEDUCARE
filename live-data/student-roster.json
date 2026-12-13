@@ -1,6 +1,6 @@
 {
-  "revision": 1636,
-  "lastUpdated": "2026-12-13T14:49:37.968Z",
+  "revision": 1637,
+  "lastUpdated": "2026-12-13T14:55:08.789Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -19247,12 +19247,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-13T14:49:36.647Z",
-      "onlineSinceAt": "2026-12-13T14:49:36.647Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-13T14:55:02.593Z",
+      "onlineSinceAt": "2026-12-13T14:53:42.855Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
-      "isActiveTab": true,
+      "currentSection": "Grade XII Mathematics · live",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -19261,6 +19261,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.155",
       "activityLog": [
+        {
+          "at": "2026-12-13T14:53:42.855Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
         {
           "at": "2026-12-13T14:49:36.647Z",
           "type": "tab_visibility",
@@ -19783,12 +19792,6 @@
         {
           "at": "2026-11-29T15:06:42.258Z",
           "section": "Viewing CLASS-12 Lesson",
-          "device": "Chrome on Android",
-          "ip": "160.250.255.36"
-        },
-        {
-          "at": "2026-11-29T15:06:38.923Z",
-          "section": "Grade XII Mathematics · notes",
           "device": "Chrome on Android",
           "ip": "160.250.255.36"
         }
@@ -22164,17 +22167,17 @@
       "googleLinked": true,
       "googleSub": "gsub_6b739595b4d19944",
       "avatarUrl": "",
-      "hasPassword": false,
-      "passkey": "scrypt$bf04e377be31353faf4a9a54725e7c43$8841a0a4fa81c7f28cc1aad20590c90df1ae5fad2fa9ea52c039078e9075e6c981829fe5301e9c6f42706185eceb2cab90d47dfa6a881496ade7d9833e4f99bb",
-      "otpVerified": false,
-      "termsAccepted": false,
-      "termsVersion": "",
-      "termsAcceptedAt": "",
+      "hasPassword": true,
+      "passkey": "scrypt$95ce2a8d137c4458163b4289f6766863$e0cc533cfa1aa1596755bd62b00997a8d7e9b14a74e3abfea63f1ca12863115a43bc5362452999bdc2fe4b1e2a1844bccb4c3f876ba0233eab82c8ba38734138",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-13T14:55:08.789Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "",
-      "lastLoginAt": "",
-      "lastActiveAt": "",
+      "activeSessionId": "sid_d7239597d9acf54405682232",
+      "lastLoginAt": "2026-12-13T14:55:08.789Z",
+      "lastActiveAt": "2026-12-13T14:55:08.789Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
@@ -22185,14 +22188,21 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "",
-      "ipAddress": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.144",
       "activityLog": [],
       "readNotificationIds": [],
       "joinedAt": "2026-11-26",
-      "updatedAt": "2026-11-27T11:02:55.158Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-12-13T14:55:08.789Z",
+      "lastModifiedBy": "Ashim Gautam (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1797173708789_k12e",
+          "timestamp": "2026-12-13T14:55:08.789Z",
+          "actor": "Ashim Gautam (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1795777375158_ch4n",
           "timestamp": "2026-11-27T11:02:55.158Z",
