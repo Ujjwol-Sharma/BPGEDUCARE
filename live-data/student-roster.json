@@ -1,6 +1,6 @@
 {
-  "revision": 1629,
-  "lastUpdated": "2026-12-13T06:02:41.859Z",
+  "revision": 1630,
+  "lastUpdated": "2026-12-13T07:53:07.217Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797148387217_fj8n",
+      "timestamp": "2026-12-13T07:53:07.217Z",
+      "userId": "usr_f05d80435a16",
+      "email": "arpan79subedi@gmail.com",
+      "actor": "Arpan Subedi (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1797140362133_m3mn",
       "timestamp": "2026-12-13T05:39:22.133Z",
@@ -1200,18 +1209,67 @@
       "actor": "Super Admin",
       "action": "SEND_LIVE_ALERT",
       "details": "Live alert to @elara45: \"Notice from BPG EDUCARE Admin\" — 📢 OFFICIAL NOTICE: CLASS 12 DEMO CLASS\n\nBPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐"
-    },
-    {
-      "id": "raud_1796138984648_mwn5",
-      "timestamp": "2026-12-01T15:29:44.648Z",
-      "userId": "usr_2e57cd27d3d8",
-      "email": "ganeshsharma0224@gmail.com",
-      "actor": "Super Admin",
-      "action": "SEND_LIVE_ALERT",
-      "details": "Live alert to @ganeshsharma0224: \"Notice from BPG EDUCARE Admin\" — 📢 OFFICIAL NOTICE: CLASS 12 DEMO CLASS\n\nBPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_f05d80435a16",
+      "name": "Arpan Subedi",
+      "username": "arpan",
+      "email": "arpan79subedi@gmail.com",
+      "canonicalEmail": "arpan79subedi@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-13T07:53:07.152Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$919bf6d4b2e093e8fd156884b95e037b$bb86e3af1fde6d48d600f5ccc40d84026281e0bbbd2737c7fda2a75c309ed557cc3ca51b8d31bbc1f0c37086f7a8daf90fcdb2d4c4a2ea562f225c14379d9844",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-13T07:53:07.152Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_315d6a18122c0d274cefa5ba",
+      "lastLoginAt": "2026-12-13T07:53:07.152Z",
+      "lastActiveAt": "2026-12-13T07:53:07.152Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.72.152",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-13",
+      "updatedAt": "2026-12-13T07:53:07.217Z",
+      "lastModifiedBy": "Arpan Subedi (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797148387217_dxca",
+          "timestamp": "2026-12-13T07:53:07.217Z",
+          "actor": "Arpan Subedi (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_0ce60b1baa2f",
       "name": "Aayusha Acharya",
@@ -16470,8 +16528,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_66df63bf1245fc0c1c6c97f0",
       "lastLoginAt": "2026-12-10T11:38:21.083Z",
-      "lastActiveAt": "2026-12-12T13:12:19.590Z",
-      "onlineSinceAt": "2026-12-12T13:12:17.947Z",
+      "lastActiveAt": "2026-12-13T07:52:40.781Z",
+      "onlineSinceAt": "2026-12-13T07:34:54.921Z",
       "currentView": "Home",
       "currentDetail": "",
       "currentSection": "Home",
@@ -16482,8 +16540,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "27.34.72.216",
+      "ipAddress": "27.34.72.183",
       "activityLog": [
+        {
+          "at": "2026-12-13T07:34:54.921Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.183"
+        },
         {
           "at": "2026-12-12T13:12:17.947Z",
           "type": "tab_visibility",
@@ -17012,15 +17079,6 @@
           "view": "Grade XII Mathematics · syllabus",
           "detail": "",
           "section": "Grade XII Mathematics · syllabus",
-          "device": "Chrome · Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:34:45.038Z",
-          "type": "heartbeat",
-          "view": "Grade XII Mathematics · mocktests",
-          "detail": "",
-          "section": "Grade XII Mathematics · mocktests",
           "device": "Chrome · Windows",
           "ip": "27.34.72.165"
         }
