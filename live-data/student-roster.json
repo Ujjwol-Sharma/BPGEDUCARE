@@ -1,6 +1,6 @@
 {
-  "revision": 1624,
-  "lastUpdated": "2026-12-13T03:21:14.398Z",
+  "revision": 1625,
+  "lastUpdated": "2026-12-13T04:51:32.751Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797137492751_nps8",
+      "timestamp": "2026-12-13T04:51:32.751Z",
+      "userId": "usr_4b8d5ef6c008",
+      "email": "bunuanuskame@gmail.com",
+      "actor": "Anuska (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1797132074397_imhh",
       "timestamp": "2026-12-13T03:21:14.397Z",
@@ -1200,18 +1209,67 @@
       "actor": "Aayush kc (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796138642517_izgx",
-      "timestamp": "2026-12-01T15:24:02.517Z",
-      "userId": "usr_e3ef196c44c8",
-      "email": "wagleabiral7@gmail.com",
-      "actor": "Abiral (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_4b8d5ef6c008",
+      "name": "Anuska",
+      "username": "skibidi",
+      "email": "bunuanuskame@gmail.com",
+      "canonicalEmail": "bunuanuskame@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-13T04:51:32.684Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$82ec7d9e0025b90d5b7cbec8bccf307b$6a57df25bf18a4b0cc114558c90fe51b31214ce14594f31430df5c27a9e1f92ee9e360e2b5f95e08ca2a923e5e4b775c2a590a0ca32f939689967bedb03eba51",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-13T04:51:32.684Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_075a33a490a79f22e2611649",
+      "lastLoginAt": "2026-12-13T04:51:32.684Z",
+      "lastActiveAt": "2026-12-13T04:51:32.684Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "113.199.232.238",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-13",
+      "updatedAt": "2026-12-13T04:51:32.750Z",
+      "lastModifiedBy": "Anuska (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797137492750_5evl",
+          "timestamp": "2026-12-13T04:51:32.750Z",
+          "actor": "Anuska (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_bac167d202e8",
       "name": "Nikash Poudel",
