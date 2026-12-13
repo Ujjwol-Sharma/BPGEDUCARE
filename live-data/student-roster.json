@@ -1,6 +1,6 @@
 {
-  "revision": 1637,
-  "lastUpdated": "2026-12-13T14:55:08.789Z",
+  "revision": 1638,
+  "lastUpdated": "2026-12-13T14:55:45.176Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797173745175_v0n0",
+      "timestamp": "2026-12-13T14:55:45.175Z",
+      "userId": "usr_6911facb213a",
+      "email": "dasneelakantha79@gmail.com",
+      "actor": "Neelakantha Prasad Das (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1797172481620_h51k",
       "timestamp": "2026-12-13T14:34:41.621Z",
@@ -1200,18 +1209,67 @@
       "actor": "Sokiya Bastola (Student)",
       "action": "CLASS_SWITCH_REQUESTED",
       "details": "Requested switch from IOE to Class 11"
-    },
-    {
-      "id": "raud_1796141151199_ftsw",
-      "timestamp": "2026-12-01T16:05:51.199Z",
-      "userId": "usr_93afc10ff25b",
-      "email": "krishsapkota2010@gmail.com",
-      "actor": "Kris Sapkota (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_6911facb213a",
+      "name": "Neelakantha Prasad Das",
+      "username": "neel",
+      "email": "dasneelakantha79@gmail.com",
+      "canonicalEmail": "dasneelakantha79@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-13T14:55:45.118Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$b99ee24f4db222b26d073707a0ef503b$c90b908fea7ff4ddbd88271ea096bd7360bca5dcc375ed7009624c509641afd836bf184e998b3bdb5289eff23fd7ff969c400e46b78c38632641f13c9da0deaa",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-13T14:55:45.118Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_eba36a416381821ebbb95fb1",
+      "lastLoginAt": "2026-12-13T14:55:45.118Z",
+      "lastActiveAt": "2026-12-13T14:55:45.118Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.95.17.88",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-13",
+      "updatedAt": "2026-12-13T14:55:45.175Z",
+      "lastModifiedBy": "Neelakantha Prasad Das (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797173745175_3k2b",
+          "timestamp": "2026-12-13T14:55:45.175Z",
+          "actor": "Neelakantha Prasad Das (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_5f336f83f573",
       "name": "Shishir Sedhai",
@@ -22177,20 +22235,30 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_d7239597d9acf54405682232",
       "lastLoginAt": "2026-12-13T14:55:08.789Z",
-      "lastActiveAt": "2026-12-13T14:55:08.789Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-13T14:55:42.658Z",
+      "onlineSinceAt": "2026-12-13T14:55:34.786Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.72.144",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-13T14:55:34.786Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.144"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-26",
       "updatedAt": "2026-12-13T14:55:08.789Z",
