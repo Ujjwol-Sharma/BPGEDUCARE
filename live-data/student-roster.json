@@ -1,6 +1,6 @@
 {
-  "revision": 1638,
-  "lastUpdated": "2026-12-13T14:55:45.176Z",
+  "revision": 1639,
+  "lastUpdated": "2026-12-13T14:56:16.460Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797173776460_qfq2",
+      "timestamp": "2026-12-13T14:56:16.460Z",
+      "userId": "usr_5ec696c1cc99",
+      "email": "bigyanpande6@gmail.com",
+      "actor": "Bigyan Pande (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797173745175_v0n0",
       "timestamp": "2026-12-13T14:55:45.175Z",
@@ -1200,18 +1209,67 @@
       "actor": "Pragyan Adhikari (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796141726801_96k6",
-      "timestamp": "2026-12-01T16:15:26.801Z",
-      "userId": "usr_95cabdf75a82",
-      "email": "sokiyabastola@gmail.com",
-      "actor": "Sokiya Bastola (Student)",
-      "action": "CLASS_SWITCH_REQUESTED",
-      "details": "Requested switch from IOE to Class 11"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_5ec696c1cc99",
+      "name": "Bigyan Pande",
+      "username": "busan",
+      "email": "bigyanpande6@gmail.com",
+      "canonicalEmail": "bigyanpande6@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-13T14:56:16.398Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$db1a62c5beb7f0c66b8c3a6a16449f73$59633ede5ea108670b3d78462b57386e6826435e8f3b3e2fd8afdc553a8fda52f0ea2de376038436c44b9f5bcca0a5d8085a88449b00dd6f0c215095fa0bb277",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-13T14:56:16.398Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_7bbcb13fc1ae5f103a9c028c",
+      "lastLoginAt": "2026-12-13T14:56:16.398Z",
+      "lastActiveAt": "2026-12-13T14:56:16.398Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.56",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-13",
+      "updatedAt": "2026-12-13T14:56:16.460Z",
+      "lastModifiedBy": "Bigyan Pande (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797173776460_bd60",
+          "timestamp": "2026-12-13T14:56:16.460Z",
+          "actor": "Bigyan Pande (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_6911facb213a",
       "name": "Neelakantha Prasad Das",
@@ -1242,20 +1300,39 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eba36a416381821ebbb95fb1",
       "lastLoginAt": "2026-12-13T14:55:45.118Z",
-      "lastActiveAt": "2026-12-13T14:55:45.118Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-12-13T14:56:03.980Z",
+      "onlineSinceAt": "2026-12-13T14:55:49.221Z",
+      "currentView": "Grade X → Unit 10 Vector",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade X → Unit 10 Vector · Sub-Topics & PDFs",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "103.95.17.88",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-13T14:56:01.650Z",
+          "type": "view",
+          "view": "Grade X → Unit 10 Vector",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade X → Unit 10 Vector · Sub-Topics & PDFs",
+          "device": "Chrome · Android",
+          "ip": "103.95.17.88"
+        },
+        {
+          "at": "2026-12-13T14:55:49.221Z",
+          "type": "heartbeat",
+          "view": "Grade X Mathematics · notes",
+          "detail": "",
+          "section": "Grade X Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "103.95.17.88"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-13",
       "updatedAt": "2026-12-13T14:55:45.175Z",
@@ -26637,8 +26714,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0c4b006ee905b470264ca685",
       "lastLoginAt": "2026-11-29T02:22:36.399Z",
-      "lastActiveAt": "2026-12-13T05:37:51.866Z",
-      "onlineSinceAt": "2026-12-13T05:37:46.777Z",
+      "lastActiveAt": "2026-12-13T14:56:01.068Z",
+      "onlineSinceAt": "2026-12-13T14:55:58.774Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -26649,8 +26726,26 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Android",
-      "ipAddress": "111.119.48.17",
+      "ipAddress": "111.119.48.106",
       "activityLog": [
+        {
+          "at": "2026-12-13T14:56:00.600Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Android",
+          "ip": "111.119.48.106"
+        },
+        {
+          "at": "2026-12-13T14:55:58.774Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "111.119.48.106"
+        },
         {
           "at": "2026-12-13T05:37:51.866Z",
           "type": "tab_visibility",
