@@ -1,6 +1,6 @@
 {
-  "revision": 1633,
-  "lastUpdated": "2026-12-13T13:53:41.740Z",
+  "revision": 1634,
+  "lastUpdated": "2026-12-13T14:34:41.621Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797172481620_h51k",
+      "timestamp": "2026-12-13T14:34:41.621Z",
+      "userId": "usr_5f336f83f573",
+      "email": "shishirsedhai24@gmail.com",
+      "actor": "Shishir Sedhai (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797170021740_bfgu",
       "timestamp": "2026-12-13T13:53:41.740Z",
@@ -1200,18 +1209,67 @@
       "actor": "Kris Sapkota (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796140464074_wn1d",
-      "timestamp": "2026-12-01T15:54:24.074Z",
-      "userId": "usr_939b7fc94935",
-      "email": "aadityabrl19@gmail.com",
-      "actor": "Aditya baral (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_5f336f83f573",
+      "name": "Shishir Sedhai",
+      "username": "shi-shir",
+      "email": "shishirsedhai24@gmail.com",
+      "canonicalEmail": "shishirsedhai24@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-13T14:34:41.561Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$4e59d69f7d208fc40aaf62e01b8c6992$60aa275d0c3f31db851e9ba448fc78a7a6136cd9ac392c3b55c19fbaa8bed050f07d7e547720f4dcc15cac47c617620751f37f19a0c85938f9dcd6d6d7c51d59",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-13T14:34:41.561Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_84fd9c33ab3a46ebda7b2834",
+      "lastLoginAt": "2026-12-13T14:34:41.561Z",
+      "lastActiveAt": "2026-12-13T14:34:41.561Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.182",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-13",
+      "updatedAt": "2026-12-13T14:34:41.620Z",
+      "lastModifiedBy": "Shishir Sedhai (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797172481620_e6t6",
+          "timestamp": "2026-12-13T14:34:41.620Z",
+          "actor": "Shishir Sedhai (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_17d9a24f3885",
       "name": "Krishna Yadav",
@@ -19173,12 +19231,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-13T08:45:30.121Z",
-      "onlineSinceAt": "2026-12-13T08:45:30.121Z",
-      "currentView": "Viewing Others · Question Bank",
+      "lastActiveAt": "2026-12-13T14:34:40.597Z",
+      "onlineSinceAt": "2026-12-13T14:27:40.602Z",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "Viewing Others · Question Bank",
-      "isActiveTab": true,
+      "currentSection": "Home",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -19187,6 +19245,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.155",
       "activityLog": [
+        {
+          "at": "2026-12-13T14:27:40.602Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
         {
           "at": "2026-12-13T03:20:03.356Z",
           "type": "tab_visibility",
@@ -19703,12 +19770,6 @@
         {
           "at": "2026-11-28T12:20:26.007Z",
           "section": "Grade XII Mathematics · live",
-          "device": "Chrome on Windows",
-          "ip": "160.250.254.83"
-        },
-        {
-          "at": "2026-11-28T12:20:14.433Z",
-          "section": "Grade XII Mathematics · syllabus",
           "device": "Chrome on Windows",
           "ip": "160.250.254.83"
         }
