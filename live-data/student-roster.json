@@ -1,6 +1,6 @@
 {
-  "revision": 1639,
-  "lastUpdated": "2026-12-13T14:56:16.460Z",
+  "revision": 1640,
+  "lastUpdated": "2026-12-13T15:08:38.556Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -19382,8 +19382,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-13T14:55:02.593Z",
-      "onlineSinceAt": "2026-12-13T14:53:42.855Z",
+      "lastActiveAt": "2026-12-13T15:08:19.178Z",
+      "onlineSinceAt": "2026-12-13T15:08:19.178Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -19396,6 +19396,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.155",
       "activityLog": [
+        {
+          "at": "2026-12-13T15:08:19.178Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
         {
           "at": "2026-12-13T14:53:42.855Z",
           "type": "heartbeat",
@@ -19921,12 +19930,6 @@
         {
           "at": "2026-11-29T15:06:49.293Z",
           "section": "Viewing CLASS-12 PDF",
-          "device": "Chrome on Android",
-          "ip": "160.250.255.36"
-        },
-        {
-          "at": "2026-11-29T15:06:42.258Z",
-          "section": "Viewing CLASS-12 Lesson",
           "device": "Chrome on Android",
           "ip": "160.250.255.36"
         }
@@ -22722,9 +22725,9 @@
       "termsAcceptedAt": "2026-11-29T03:12:10.096Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_580a151b79f2370b54021a19",
-      "lastLoginAt": "2026-11-29T03:12:10.096Z",
-      "lastActiveAt": "2026-11-30T08:09:40.526Z",
+      "activeSessionId": "sid_31ef6fe68593ba6d948d8189",
+      "lastLoginAt": "2026-12-13T15:08:38.556Z",
+      "lastActiveAt": "2026-12-13T15:08:38.556Z",
       "onlineSinceAt": "2026-11-30T08:07:54.488Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Circle · Concept PDF (Page 1/6)",
@@ -22735,8 +22738,8 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Windows",
-      "ipAddress": "103.134.219.240",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.134.219.68",
       "activityLog": [
         {
           "at": "2026-11-30T08:08:51.557Z",
