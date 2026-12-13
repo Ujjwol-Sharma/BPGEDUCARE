@@ -1,6 +1,6 @@
 {
-  "revision": 1632,
-  "lastUpdated": "2026-12-13T12:37:42.461Z",
+  "revision": 1633,
+  "lastUpdated": "2026-12-13T13:53:41.740Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797170021740_bfgu",
+      "timestamp": "2026-12-13T13:53:41.740Z",
+      "userId": "usr_17d9a24f3885",
+      "email": "ky631243@gmail.com",
+      "actor": "Krishna Yadav (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1797165462461_ahqn",
       "timestamp": "2026-12-13T12:37:42.461Z",
@@ -1200,18 +1209,67 @@
       "actor": "Aditya baral (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796139198291_v1gl",
-      "timestamp": "2026-12-01T15:33:18.291Z",
-      "userId": "usr_436f678f5845",
-      "email": "gwayushkc@gmail.com",
-      "actor": "Ayush Kc (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_17d9a24f3885",
+      "name": "Krishna Yadav",
+      "username": "krishna_yadav",
+      "email": "ky631243@gmail.com",
+      "canonicalEmail": "ky631243@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-13T13:53:41.676Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$3a0f0ebd07aea4a69612e036462315ac$bc3a723236d71e53792d42a23470d58f7437269ec17a6810ebe5dcba22abd8e389fa491716334b1022e229dd80feb17d57707d3075f68873c7a861efafb0fbf8",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-13T13:53:41.676Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_c1d4a656d6b7195a90052eaa",
+      "lastLoginAt": "2026-12-13T13:53:41.676Z",
+      "lastActiveAt": "2026-12-13T13:53:41.676Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "49.126.199.103",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-13",
+      "updatedAt": "2026-12-13T13:53:41.740Z",
+      "lastModifiedBy": "Krishna Yadav (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797170021740_wzbh",
+          "timestamp": "2026-12-13T13:53:41.740Z",
+          "actor": "Krishna Yadav (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_e28bdc3eee60",
       "name": "dfgd",
