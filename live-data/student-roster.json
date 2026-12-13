@@ -1,6 +1,6 @@
 {
-  "revision": 1631,
-  "lastUpdated": "2026-12-13T08:45:34.244Z",
+  "revision": 1632,
+  "lastUpdated": "2026-12-13T12:37:42.461Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797165462461_ahqn",
+      "timestamp": "2026-12-13T12:37:42.461Z",
+      "userId": "usr_e28bdc3eee60",
+      "email": "gishwor55@gmail.com",
+      "actor": "dfgd (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797148387217_fj8n",
       "timestamp": "2026-12-13T07:53:07.217Z",
@@ -1200,18 +1209,67 @@
       "actor": "Ayush Kc (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796139003342_0w0y",
-      "timestamp": "2026-12-01T15:30:03.342Z",
-      "userId": "usr_3bb1fd41dcf7",
-      "email": "noneeee555@gmail.com",
-      "actor": "Super Admin",
-      "action": "SEND_LIVE_ALERT",
-      "details": "Live alert to @elara45: \"Notice from BPG EDUCARE Admin\" — 📢 OFFICIAL NOTICE: CLASS 12 DEMO CLASS\n\nBPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_e28bdc3eee60",
+      "name": "dfgd",
+      "username": "retert",
+      "email": "gishwor55@gmail.com",
+      "canonicalEmail": "gishwor55@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-13T12:37:42.388Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$c4f605f12c89ebae59bead49483732f3$4a1a479b1db4229c90b0a5aa945501114286fcbe4ec4a89f7b02d16dc8e3484ad997ac8632b0719b4be6d6a821a0be81988ba8dbee2ea05fa53217a111059639",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-13T12:37:42.388Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_b0c462b79920de9b295909e3",
+      "lastLoginAt": "2026-12-13T12:37:42.388Z",
+      "lastActiveAt": "2026-12-13T12:37:42.388Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on macOS",
+      "ipAddress": "49.244.51.201",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-13",
+      "updatedAt": "2026-12-13T12:37:42.461Z",
+      "lastModifiedBy": "dfgd (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797165462461_4jnl",
+          "timestamp": "2026-12-13T12:37:42.461Z",
+          "actor": "dfgd (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_f05d80435a16",
       "name": "Arpan Subedi",
@@ -13101,20 +13159,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_cc15dc1137fe69f481e5e79e",
       "lastLoginAt": "2026-12-10T09:37:22.236Z",
-      "lastActiveAt": "2026-12-10T09:37:22.236Z",
-      "onlineSinceAt": "2026-12-07T09:16:54.901Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-13T12:37:24.106Z",
+      "onlineSinceAt": "2026-12-13T12:31:44.519Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Signed in (Class 12)",
+      "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
-      "ipAddress": "27.34.73.124",
+      "deviceInfo": "Chrome · Windows",
+      "ipAddress": "113.199.234.76",
       "activityLog": [
+        {
+          "at": "2026-12-13T12:31:44.519Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "113.199.234.76"
+        },
         {
           "at": "2026-12-07T09:19:00.143Z",
           "type": "tab_visibility",
