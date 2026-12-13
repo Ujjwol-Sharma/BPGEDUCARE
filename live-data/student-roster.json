@@ -1,6 +1,6 @@
 {
-  "revision": 1626,
-  "lastUpdated": "2026-12-13T05:14:08.558Z",
+  "revision": 1627,
+  "lastUpdated": "2026-12-13T05:39:22.133Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797140362133_m3mn",
+      "timestamp": "2026-12-13T05:39:22.133Z",
+      "userId": "usr_0ce60b1baa2f",
+      "email": "aayushaacharya22@gmail.com",
+      "actor": "Aayusha Acharya (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797137492751_nps8",
       "timestamp": "2026-12-13T04:51:32.751Z",
@@ -1200,18 +1209,67 @@
       "actor": "Super Admin",
       "action": "SEND_LIVE_ALERT",
       "details": "Live alert to @ganeshsharma0224: \"Notice from BPG EDUCARE Admin\" — 📢 OFFICIAL NOTICE: CLASS 12 DEMO CLASS\n\nBPG Academy is hosting a live Class 12 Mathematics Demo Class tonight.\n\nDate: Today, Dec 1 (Mangsir 15)\n\nTime: 9:15 PM onwards\n\nInstructor: Bishnu Prasad Gautam (BPG Sir)\n\nMode: Online (Zoom)\n\nThe Zoom link will be shared shortly. Please join on time! 🎓📐"
-    },
-    {
-      "id": "raud_1796138823539_fnmd",
-      "timestamp": "2026-12-01T15:27:03.539Z",
-      "userId": "usr_c31d5b817e5e",
-      "email": "aayushkc1234567890@gmail.com",
-      "actor": "Aayush kc (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_0ce60b1baa2f",
+      "name": "Aayusha Acharya",
+      "username": "aayusha_123",
+      "email": "aayushaacharya22@gmail.com",
+      "canonicalEmail": "aayushaacharya22@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-13T05:39:22.073Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$fc9604e67b681f86f074680238515013$b5a66cdf677ff7ecf3db00dbad7b7d511171f07f09df1dbefbfdb7e8ed44c1e1b7f938150456ef0532723595e990407e111d9cfbc6886f1c9b9ccd0a86704186",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-13T05:39:22.073Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_41178933c671016d09d9412e",
+      "lastLoginAt": "2026-12-13T05:39:22.073Z",
+      "lastActiveAt": "2026-12-13T05:39:22.073Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on macOS",
+      "ipAddress": "27.34.73.224",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-13",
+      "updatedAt": "2026-12-13T05:39:22.133Z",
+      "lastModifiedBy": "Aayusha Acharya (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797140362133_m9ml",
+          "timestamp": "2026-12-13T05:39:22.133Z",
+          "actor": "Aayusha Acharya (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_4b8d5ef6c008",
       "name": "Anuska",
@@ -1242,11 +1300,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_075a33a490a79f22e2611649",
       "lastLoginAt": "2026-12-13T04:51:32.684Z",
-      "lastActiveAt": "2026-12-13T05:13:29.416Z",
-      "onlineSinceAt": "2026-12-13T04:57:29.707Z",
-      "currentView": "Grade X Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "Grade X Mathematics · notes",
+      "lastActiveAt": "2026-12-13T05:38:29.410Z",
+      "onlineSinceAt": "2026-12-13T05:38:29.410Z",
+      "currentView": "PDF Reader · Unit 07 Trigonometry",
+      "currentDetail": "Multiple angle (Complete practice set) · Concept PDF (Page 1/2)",
+      "currentSection": "PDF Reader · Unit 07 Trigonometry · Multiple angle (Complete practice set) · Concept PDF (Page 1/2)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -1256,6 +1314,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "113.199.232.238",
       "activityLog": [
+        {
+          "at": "2026-12-13T05:38:29.410Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 07 Trigonometry",
+          "detail": "Multiple angle (Complete practice set) · Concept PDF (Page 1/2)",
+          "section": "PDF Reader · Unit 07 Trigonometry · Multiple angle (Complete practice set) · Concept PDF (Page 1/2)",
+          "device": "Chrome · Windows",
+          "ip": "113.199.232.238"
+        },
         {
           "at": "2026-12-13T04:57:29.707Z",
           "type": "heartbeat",
@@ -26165,20 +26232,38 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0c4b006ee905b470264ca685",
       "lastLoginAt": "2026-11-29T02:22:36.399Z",
-      "lastActiveAt": "2026-11-29T02:26:17.407Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-13T05:37:51.866Z",
+      "onlineSinceAt": "2026-12-13T05:37:46.777Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Viewing CLASS-12 PDF",
-      "isActiveTab": true,
+      "currentSection": "Grade XII Mathematics · live",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
-      "ipAddress": "203.9.211.160",
+      "deviceInfo": "Chrome · Android",
+      "ipAddress": "111.119.48.17",
       "activityLog": [
+        {
+          "at": "2026-12-13T05:37:51.866Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Android",
+          "ip": "111.119.48.17"
+        },
+        {
+          "at": "2026-12-13T05:37:46.777Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "111.119.48.17"
+        },
         {
           "at": "2026-11-29T02:24:52.512Z",
           "section": "Viewing CLASS-12 PDF",
