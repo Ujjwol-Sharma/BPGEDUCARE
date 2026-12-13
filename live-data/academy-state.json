@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T17:36:36.369Z",
+  "lastUpdated": "2026-12-13T01:34:44.619Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4518,6 +4518,48 @@
   ],
   "payments": [
     {
+      "id": "pay_1797125684619_snmk",
+      "orderId": "BPG-2026-00132",
+      "verifyToken": "VRF-JRUS6C",
+      "userId": "usr_219268db8c0d",
+      "studentName": "Spandan Gorkhali",
+      "fullName": "Spandan Gorkhali",
+      "username": "spandan.pkr",
+      "email": "spandan.pkr@gmail.com",
+      "canonicalEmail": "spandanpkr@gmail.com",
+      "classKey": "class-12",
+      "className": "Class 12",
+      "planKey": "diamond",
+      "planId": "diamond",
+      "planLabel": "Topper",
+      "planName": "Topper",
+      "isUpgrade": false,
+      "upgradeFromLabel": "",
+      "baseAmount": 2999,
+      "discountAmount": 0,
+      "promoCode": "",
+      "finalAmount": 2999,
+      "expectedAmount": 2999,
+      "amount": "Rs. 2,999",
+      "currency": "NPR",
+      "wallet": "eSewa",
+      "method": "eSewa",
+      "txCode": "",
+      "transactionId": "",
+      "senderInfo": "",
+      "receiptImage": "",
+      "flaggedFake": false,
+      "orderSignature": "70e56f5c19ed39ef430831d55204f907379c0d6aaca384c40db7d939354d29ba",
+      "status": "created",
+      "rejectionReason": "",
+      "verifiedBy": "",
+      "verifiedAt": "",
+      "adminNote": "Order created on server; awaiting QR payment and transaction code.",
+      "createdAt": "2026-12-13T01:34:44.619Z",
+      "updatedAt": "2026-12-13T01:34:44.619Z",
+      "reviewedAt": ""
+    },
+    {
       "id": "pay_1797096996369_jd2r",
       "orderId": "BPG-2026-00131",
       "verifyToken": "VRF-9YRBKE",
@@ -5784,7 +5826,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 546,
+  "revision": 548,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
