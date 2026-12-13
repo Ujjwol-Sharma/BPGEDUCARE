@@ -1,6 +1,6 @@
 {
-  "revision": 1649,
-  "lastUpdated": "2026-12-13T15:24:31.426Z",
+  "revision": 1650,
+  "lastUpdated": "2026-12-13T15:26:12.254Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -14926,20 +14926,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_703ef912427c5ae3e3f0f104",
       "lastLoginAt": "2026-12-13T15:23:48.632Z",
-      "lastActiveAt": "2026-12-13T15:23:48.632Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-13T15:26:05.709Z",
+      "onlineSinceAt": "2026-12-13T15:26:03.719Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Signed in (Class 12)",
+      "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on iPhone",
+      "deviceInfo": "Safari · iOS",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-12-13T15:26:03.719Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-11-29T03:24:21.158Z",
           "section": "Viewing CLASS-12 PDF",
@@ -15031,7 +15040,9 @@
           "ip": "27.34.73.115"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T03:21:00.773Z",
       "lastModifiedBy": "Purnika Shrestha (Email OTP Sign-Up)",
