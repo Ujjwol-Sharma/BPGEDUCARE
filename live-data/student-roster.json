@@ -1,6 +1,6 @@
 {
-  "revision": 1640,
-  "lastUpdated": "2026-12-13T15:08:38.556Z",
+  "revision": 1641,
+  "lastUpdated": "2026-12-13T15:08:52.679Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -19382,7 +19382,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-13T15:08:19.178Z",
+      "lastActiveAt": "2026-12-13T15:08:42.544Z",
       "onlineSinceAt": "2026-12-13T15:08:19.178Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
@@ -22727,20 +22727,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_31ef6fe68593ba6d948d8189",
       "lastLoginAt": "2026-12-13T15:08:38.556Z",
-      "lastActiveAt": "2026-12-13T15:08:38.556Z",
+      "lastActiveAt": "2026-12-13T15:08:42.333Z",
       "onlineSinceAt": "2026-11-30T08:07:54.488Z",
-      "currentView": "PDF Reader · Unit 03 Analytic Geometry",
-      "currentDetail": "1.1 Circle · Concept PDF (Page 1/6)",
-      "currentSection": "PDF Reader · Unit 03 Analytic Geometry · 1.1 Circle · Concept PDF (Page 1/6)",
+      "currentView": "Grade XII Mathematics · notes",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "103.134.219.68",
       "activityLog": [
+        {
+          "at": "2026-12-13T15:08:42.333Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "103.134.219.68"
+        },
         {
           "at": "2026-11-30T08:08:51.557Z",
           "type": "pdf_page",
@@ -22826,7 +22835,8 @@
       "readNotificationIds": [
         "notif_mock_live_mt_1795626947423",
         "notif_1795630727465",
-        "notif_1795797749481"
+        "notif_1795797749481",
+        "notif_1797146343959"
       ],
       "joinedAt": "2026-11-26",
       "updatedAt": "2026-11-27T11:02:53.062Z",
