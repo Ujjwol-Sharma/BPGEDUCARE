@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T03:23:18.960Z",
+  "lastUpdated": "2026-12-13T07:19:21.557Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4118,6 +4118,18 @@
   },
   "notifications": [
     {
+      "id": "notif_1797146343959",
+      "title": "FREE LIVE ONLINE CLASS: CLASS 12 MATHEMATICS 📚✨",
+      "body": "Dear Class 12 Students,\n\nStarting today, we are launching our Free Live Online Class for Class 12 Mathematics! Join us directly through our official learning portal to strengthen your core concepts and boost your exam preparation.\n\nGrade: Class 12 (Mathematics)\n\nStarting: Today (Sunday)\n\nTime: 8:30 PM – 9:30 PM\n\nFee: 100% Free\n\nPlatform / Website: www.bpgeducare.com\n\nHow to Join:\n\nVisit www.bpgeducare.com\n\nLog in or sign up for your student account.\n\nNavigate to the Class 12 Live Class section before 8:30 PM.\n\nKeep your notebook and pen ready—see you in class tonight! 🚀",
+      "category": "Announcement",
+      "scope": "class-12",
+      "published": true,
+      "publishStatus": "published",
+      "publishAt": "",
+      "createdAt": "2026-12-13T07:19:03.959Z",
+      "updatedAt": "2026-12-13T07:19:03.959Z"
+    },
+    {
       "id": "notif_1795797749481",
       "title": "📢 *Important Notice — BPG EDUCARE*",
       "body": "Dear Students,\nWe have upgraded our security system on www.bpgeducare.com. All users are requested to complete a quick one-time verification:\n1️⃣ Log in again using your *same username*\n2️⃣ Complete *6-digit Email OTP verification* (required for both Gmail & Google Sign-In users)\n3️⃣ Tick & accept our updated *Terms & Conditions and Privacy Policy*\n✅ Your account, class, and paid *Padandas / Topper* plan are 100% safe.\nNeed help? Message us on WhatsApp: 9866064252\n—Technical Team BPG EDUCARE",
@@ -5868,7 +5880,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 549,
+  "revision": 550,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
