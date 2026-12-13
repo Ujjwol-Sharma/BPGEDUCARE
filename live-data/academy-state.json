@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T12:07:39.242Z",
+  "lastUpdated": "2026-12-13T12:08:19.891Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4002,15 +4002,15 @@
       "classKey": "class-12",
       "subject": "Mathematics",
       "teacher": "Bishnu Prasad Gautam (BPG Sir)",
-      "date": "2026-12-14",
-      "startTime": "06:30",
+      "date": "2026-12-13",
+      "startTime": "20:30",
       "durationMinutes": 60,
       "zoomUrl": "https://us06web.zoom.us/j/84130873388?pwd=yZb5PQAmNtmE0J9B8HPU1tZNHgAnin.1",
       "instructions": "",
       "status": "scheduled",
       "minPlan": "free",
       "adminAssignedPlan": true,
-      "updatedAt": "2026-12-13T12:07:39.889Z"
+      "updatedAt": "2026-12-13T12:08:20.566Z"
     }
   ],
   "teamMembers": [
@@ -5897,7 +5897,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 552,
+  "revision": 553,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
