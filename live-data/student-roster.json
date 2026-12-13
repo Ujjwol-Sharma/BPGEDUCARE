@@ -1,6 +1,6 @@
 {
-  "revision": 1645,
-  "lastUpdated": "2026-12-13T15:12:20.006Z",
+  "revision": 1646,
+  "lastUpdated": "2026-12-13T15:13:24.509Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -19382,7 +19382,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-13T15:12:02.533Z",
+      "lastActiveAt": "2026-12-13T15:13:02.554Z",
       "onlineSinceAt": "2026-12-13T15:08:19.178Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
@@ -22717,17 +22717,17 @@
       "googleLinked": true,
       "googleSub": "gsub_c8cdbe5a4b5ae614",
       "avatarUrl": "",
-      "hasPassword": false,
-      "passkey": "scrypt$b8ca3cc18b7cac0c8b21e4a02d77dce0$74066bfedfdf10e5868e7c0badb7ad51675cfe71e2febf68a079b7f603c441009a6512692021ae7c83e6a510247369434d9eed50e6a94e54f38d6cdf926b4589",
+      "hasPassword": true,
+      "passkey": "scrypt$f0d345db3f96cc0a1ccc5da40dc5b3e3$d3e8d9c1cb0b31c398420a3cc3515f3fd3cf243c7a18f3cf90e5f4897cf0122680aecb22b7b1702a6f5b335903c384d9581b9d20fec40f75c95df6388fa51316",
       "otpVerified": true,
       "termsAccepted": true,
       "termsVersion": "2026-11-27",
       "termsAcceptedAt": "2026-11-29T03:12:10.096Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_2b61287aedd32a5140840b62",
-      "lastLoginAt": "2026-12-13T15:12:20.006Z",
-      "lastActiveAt": "2026-12-13T15:12:20.006Z",
+      "activeSessionId": "sid_78286389e4cf27882eb510a4",
+      "lastLoginAt": "2026-12-13T15:13:24.509Z",
+      "lastActiveAt": "2026-12-13T15:13:24.509Z",
       "onlineSinceAt": "2026-11-30T08:07:54.488Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
@@ -22866,9 +22866,16 @@
         "notif_1797146343959"
       ],
       "joinedAt": "2026-11-26",
-      "updatedAt": "2026-11-27T11:02:53.062Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-12-13T15:13:24.509Z",
+      "lastModifiedBy": "Sonish Diyali (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1797174804509_tlne",
+          "timestamp": "2026-12-13T15:13:24.509Z",
+          "actor": "Sonish Diyali (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1795777373062_86sv",
           "timestamp": "2026-11-27T11:02:53.062Z",
