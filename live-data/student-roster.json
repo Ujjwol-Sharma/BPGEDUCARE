@@ -1,6 +1,6 @@
 {
-  "revision": 1623,
-  "lastUpdated": "2026-12-13T00:04:37.930Z",
+  "revision": 1624,
+  "lastUpdated": "2026-12-13T03:21:14.398Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797132074397_imhh",
+      "timestamp": "2026-12-13T03:21:14.397Z",
+      "userId": "usr_bac167d202e8",
+      "email": "nikashpoudel14@gmail.com",
+      "actor": "Nikash Poudel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1797094162625_031q",
       "timestamp": "2026-12-12T16:49:22.625Z",
@@ -1200,18 +1209,67 @@
       "actor": "Abiral (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796138368333_jvnm",
-      "timestamp": "2026-12-01T15:19:28.333Z",
-      "userId": "usr_87b7bca9143f",
-      "email": "ecripse65@gmail.com",
-      "actor": "Neymar Nba (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_bac167d202e8",
+      "name": "Nikash Poudel",
+      "username": "nikash_14",
+      "email": "nikashpoudel14@gmail.com",
+      "canonicalEmail": "nikashpoudel14@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-13T03:21:14.319Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$77e11ed1df5d09122b722e9509e59650$a3670b018fc7e03474c7635ba7e45a9d74f2ceaafdf2e9e7041982b284c7fb5d926564bfc4d8913b87fe9d3b78161cb8c9aa10c615284ec557fa2fa36d3e40e9",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-13T03:21:14.319Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_0d142ce9f2dc83adb178aac0",
+      "lastLoginAt": "2026-12-13T03:21:14.319Z",
+      "lastActiveAt": "2026-12-13T03:21:14.319Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.109",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-13",
+      "updatedAt": "2026-12-13T03:21:14.397Z",
+      "lastModifiedBy": "Nikash Poudel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797132074397_njhl",
+          "timestamp": "2026-12-13T03:21:14.397Z",
+          "actor": "Nikash Poudel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_affc86820d21",
       "name": "Alish Khadka",
@@ -18741,12 +18799,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-12T14:35:15.092Z",
-      "onlineSinceAt": "2026-12-12T14:32:28.001Z",
-      "currentView": "PDF Reader · Olympiad",
-      "currentDetail": "Plus 2 Quiz Collections (Page 1/28)",
-      "currentSection": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 1/28)",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-12-13T03:20:59.915Z",
+      "onlineSinceAt": "2026-12-13T03:20:03.356Z",
+      "currentView": "Viewing Others · Question Bank",
+      "currentDetail": "",
+      "currentSection": "Viewing Others · Question Bank",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -18755,6 +18813,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.155",
       "activityLog": [
+        {
+          "at": "2026-12-13T03:20:03.356Z",
+          "type": "tab_visibility",
+          "view": "Viewing Others · Question Bank",
+          "detail": "",
+          "section": "Viewing Others · Question Bank",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
         {
           "at": "2026-12-12T14:35:15.092Z",
           "type": "tab_visibility",
@@ -19268,12 +19335,6 @@
         {
           "at": "2026-11-28T12:20:14.433Z",
           "section": "Grade XII Mathematics · syllabus",
-          "device": "Chrome on Windows",
-          "ip": "160.250.254.83"
-        },
-        {
-          "at": "2026-11-28T12:20:13.102Z",
-          "section": "Grade XII Mathematics · live",
           "device": "Chrome on Windows",
           "ip": "160.250.254.83"
         }
@@ -26739,20 +26800,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_53fcde4dc9a87233226a7437",
       "lastLoginAt": "2026-12-13T00:04:37.930Z",
-      "lastActiveAt": "2026-12-13T00:04:37.930Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-13T03:20:39.358Z",
+      "onlineSinceAt": "2026-12-13T03:20:39.358Z",
+      "currentView": "On Checkout (Topper)",
       "currentDetail": "",
-      "currentSection": "Viewing CLASS-12 PDF",
-      "isActiveTab": true,
+      "currentSection": "On Checkout (Topper)",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.73.106",
       "activityLog": [
+        {
+          "at": "2026-12-13T03:20:39.358Z",
+          "type": "heartbeat",
+          "view": "On Checkout (Topper)",
+          "detail": "",
+          "section": "On Checkout (Topper)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.106"
+        },
         {
           "at": "2026-11-29T15:36:18.017Z",
           "section": "Viewing CLASS-12 PDF",
