@@ -1,6 +1,6 @@
 {
-  "revision": 1669,
-  "lastUpdated": "2026-12-14T15:08:57.789Z",
+  "revision": 1670,
+  "lastUpdated": "2026-12-14T15:18:25.426Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797261505426_nwhf",
+      "timestamp": "2026-12-14T15:18:25.426Z",
+      "userId": "usr_d7053f7dd2db",
+      "email": "burnerakount0@gmail.com",
+      "actor": "Lok Bdr (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797173776460_qfq2",
       "timestamp": "2026-12-13T14:56:16.460Z",
@@ -1200,18 +1209,67 @@
       "actor": "Ritesh Baral (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796142784957_ghss",
-      "timestamp": "2026-12-01T16:33:04.957Z",
-      "userId": "usr_9618f2099728",
-      "email": "pragyanpga@gmail.com",
-      "actor": "Pragyan Adhikari (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_d7053f7dd2db",
+      "name": "Lok Bdr",
+      "username": "lbgmss",
+      "email": "burnerakount0@gmail.com",
+      "canonicalEmail": "burnerakount0@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-14T15:18:25.369Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$9ffb03c32fe1367b7002407e878af824$9cb94e78fa825838c9312784eac1ac68b16c8c5344a5ef73a79993eb5c3b1ada3dd3dc12305fa48bde5f712db5472a558d9844734a884e05e1f3e96a32edca8d",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-14T15:18:25.369Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_667d72dea47044cf27ddc120",
+      "lastLoginAt": "2026-12-14T15:18:25.369Z",
+      "lastActiveAt": "2026-12-14T15:18:25.369Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "103.129.134.206",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-14",
+      "updatedAt": "2026-12-14T15:18:25.426Z",
+      "lastModifiedBy": "Lok Bdr (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797261505426_lrpg",
+          "timestamp": "2026-12-14T15:18:25.426Z",
+          "actor": "Lok Bdr (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_5ec696c1cc99",
       "name": "Bigyan Pande",
@@ -16901,8 +16959,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_66df63bf1245fc0c1c6c97f0",
       "lastLoginAt": "2026-12-10T11:38:21.083Z",
-      "lastActiveAt": "2026-12-14T15:08:48.614Z",
-      "onlineSinceAt": "2026-12-14T15:08:48.614Z",
+      "lastActiveAt": "2026-12-14T15:18:05.592Z",
+      "onlineSinceAt": "2026-12-14T15:17:26.549Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -16915,6 +16973,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.208",
       "activityLog": [
+        {
+          "at": "2026-12-14T15:17:26.549Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.208"
+        },
         {
           "at": "2026-12-14T14:53:12.457Z",
           "type": "tab_visibility",
@@ -17443,15 +17510,6 @@
           "view": "IOE (Entrance Prep) Mathematics · syllabus",
           "detail": "",
           "section": "IOE (Entrance Prep) Mathematics · syllabus",
-          "device": "Chrome · Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:35:35.917Z",
-          "type": "heartbeat",
-          "view": "IOE (Entrance Prep) Mathematics · live",
-          "detail": "",
-          "section": "IOE (Entrance Prep) Mathematics · live",
           "device": "Chrome · Windows",
           "ip": "27.34.72.165"
         }
@@ -19411,8 +19469,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-14T15:08:36.093Z",
-      "onlineSinceAt": "2026-12-14T15:08:36.093Z",
+      "lastActiveAt": "2026-12-14T15:17:36.122Z",
+      "onlineSinceAt": "2026-12-14T15:17:36.122Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -22824,8 +22882,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_78286389e4cf27882eb510a4",
       "lastLoginAt": "2026-12-13T15:13:24.509Z",
-      "lastActiveAt": "2026-12-14T15:08:20.935Z",
-      "onlineSinceAt": "2026-12-14T15:08:20.935Z",
+      "lastActiveAt": "2026-12-14T15:18:20.984Z",
+      "onlineSinceAt": "2026-12-14T15:18:20.984Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
