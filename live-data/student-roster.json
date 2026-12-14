@@ -1,6 +1,6 @@
 {
-  "revision": 1655,
-  "lastUpdated": "2026-12-14T14:16:26.096Z",
+  "revision": 1656,
+  "lastUpdated": "2026-12-14T14:46:53.126Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -22500,7 +22500,8 @@
       "ipAddress": "27.34.72.180",
       "activityLog": [],
       "readNotificationIds": [
-        "notif_1795630727465"
+        "notif_1795630727465",
+        "notif_1797146343959"
       ],
       "joinedAt": "2026-11-26",
       "updatedAt": "2026-11-26T12:19:50.566Z",
@@ -23272,11 +23273,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_71340de38160fe66b34a6b6d",
       "lastLoginAt": "2026-11-27T16:46:48.911Z",
-      "lastActiveAt": "2026-12-14T14:16:23.457Z",
-      "onlineSinceAt": "2026-12-14T14:16:17.249Z",
-      "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+      "lastActiveAt": "2026-12-14T14:46:51.322Z",
+      "onlineSinceAt": "2026-12-14T14:46:49.725Z",
+      "currentView": "Grade XII Mathematics · mocktests",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · mocktests",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -23286,6 +23287,24 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "113.199.232.111",
       "activityLog": [
+        {
+          "at": "2026-12-14T14:46:51.322Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · mocktests",
+          "detail": "",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome · Android",
+          "ip": "113.199.232.111"
+        },
+        {
+          "at": "2026-12-14T14:46:49.725Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Android",
+          "ip": "113.199.232.111"
+        },
         {
           "at": "2026-12-14T14:16:23.457Z",
           "type": "pdf_page",
