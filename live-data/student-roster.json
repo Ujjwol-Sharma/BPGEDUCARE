@@ -1,6 +1,6 @@
 {
-  "revision": 1662,
-  "lastUpdated": "2026-12-14T14:50:13.796Z",
+  "revision": 1663,
+  "lastUpdated": "2026-12-14T14:51:16.093Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -14933,9 +14933,9 @@
       "termsAcceptedAt": "2026-11-29T03:21:00.709Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_85763a9b5ee7f15cd7297ec2",
-      "lastLoginAt": "2026-12-14T14:50:13.796Z",
-      "lastActiveAt": "2026-12-14T14:50:13.796Z",
+      "activeSessionId": "sid_2ed4aef8a77fdc600625a8e4",
+      "lastLoginAt": "2026-12-14T14:51:16.093Z",
+      "lastActiveAt": "2026-12-14T14:51:16.093Z",
       "onlineSinceAt": "2026-12-13T15:26:03.719Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
@@ -22485,12 +22485,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_b48e7eb9c22b4faa2b247f52",
       "lastLoginAt": "2026-12-14T14:16:26.095Z",
-      "lastActiveAt": "2026-12-14T14:50:05.733Z",
+      "lastActiveAt": "2026-12-14T14:51:10.221Z",
       "onlineSinceAt": "2026-12-14T14:49:10.488Z",
       "currentView": "Grade XII Mathematics · syllabus",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · syllabus",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -22806,8 +22806,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_78286389e4cf27882eb510a4",
       "lastLoginAt": "2026-12-13T15:13:24.509Z",
-      "lastActiveAt": "2026-12-13T15:23:24.704Z",
-      "onlineSinceAt": "2026-12-13T15:23:24.704Z",
+      "lastActiveAt": "2026-12-14T14:51:15.213Z",
+      "onlineSinceAt": "2026-12-14T14:51:09.667Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -22820,6 +22820,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "103.134.219.68",
       "activityLog": [
+        {
+          "at": "2026-12-14T14:51:15.213Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "103.134.219.68"
+        },
         {
           "at": "2026-12-13T15:09:24.455Z",
           "type": "tab_visibility",
