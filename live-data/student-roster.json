@@ -1,6 +1,6 @@
 {
-  "revision": 1651,
-  "lastUpdated": "2026-12-13T15:26:18.153Z",
+  "revision": 1652,
+  "lastUpdated": "2026-12-14T12:18:18.290Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -19393,8 +19393,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-13T15:17:40.545Z",
-      "onlineSinceAt": "2026-12-13T15:16:40.539Z",
+      "lastActiveAt": "2026-12-14T12:17:36.766Z",
+      "onlineSinceAt": "2026-12-14T11:39:11.896Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -19407,6 +19407,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.155",
       "activityLog": [
+        {
+          "at": "2026-12-14T11:39:11.896Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.155"
+        },
         {
           "at": "2026-12-13T15:08:19.178Z",
           "type": "tab_visibility",
@@ -19937,12 +19946,6 @@
           "section": "Viewing Others · Olympiad Questions",
           "device": "Chrome · Windows",
           "ip": "160.250.255.177"
-        },
-        {
-          "at": "2026-11-29T15:06:49.293Z",
-          "section": "Viewing CLASS-12 PDF",
-          "device": "Chrome on Android",
-          "ip": "160.250.255.36"
         }
       ],
       "readNotificationIds": [
@@ -26915,7 +26918,9 @@
           "ip": "203.9.211.160"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-11-25",
       "updatedAt": "2026-12-10T11:52:08.503Z",
       "lastModifiedBy": "Admin Console (Provider Status Check)",
