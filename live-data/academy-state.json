@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T14:40:06.990Z",
+  "lastUpdated": "2026-12-14T14:40:11.729Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4026,10 +4026,10 @@
       "durationMinutes": 60,
       "zoomUrl": "https://us06web.zoom.us/j/5727239692?pwd=stnH3WsjQa7Kdnf3Ra7k964x34hRg6.1&omn=85468949262",
       "instructions": "",
-      "status": "scheduled",
+      "status": "cancelled",
       "minPlan": "free",
       "adminAssignedPlan": true,
-      "updatedAt": "2026-12-14T14:39:48.390Z"
+      "updatedAt": "2026-12-14T14:39:53.106Z"
     }
   ],
   "teamMembers": [
@@ -6000,7 +6000,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 561,
+  "revision": 562,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
