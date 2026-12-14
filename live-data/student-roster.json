@@ -1,6 +1,6 @@
 {
-  "revision": 1671,
-  "lastUpdated": "2026-12-14T15:18:36.587Z",
+  "revision": 1672,
+  "lastUpdated": "2026-12-14T23:53:01.642Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -25497,21 +25497,21 @@
       "termsAcceptedAt": "2026-11-28T16:09:05.959Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "revoked_sid_e57532e6fc2a023a06e1031e",
-      "lastLoginAt": "2026-12-06T13:56:00.198Z",
-      "lastActiveAt": "2026-12-06T13:56:27.735Z",
+      "activeSessionId": "sid_377bdbb725064947e2623bff",
+      "lastLoginAt": "2026-12-14T23:53:01.642Z",
+      "lastActiveAt": "2026-12-14T23:53:01.642Z",
       "onlineSinceAt": "2026-12-02T00:30:35.356Z",
       "currentView": "Grade XII → Unit 06 Computational Methods",
       "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "Grade XII → Unit 06 Computational Methods · Sub-Topics & PDFs",
+      "currentSection": "Signed in (Class 12)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Android",
-      "ipAddress": "27.34.72.203",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.198",
       "activityLog": [
         {
           "at": "2026-12-06T13:56:23.266Z",
