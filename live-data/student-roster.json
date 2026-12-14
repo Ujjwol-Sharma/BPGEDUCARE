@@ -1,6 +1,6 @@
 {
-  "revision": 1658,
-  "lastUpdated": "2026-12-14T14:47:32.829Z",
+  "revision": 1659,
+  "lastUpdated": "2026-12-14T14:49:06.282Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -14933,21 +14933,21 @@
       "termsAcceptedAt": "2026-11-29T03:21:00.709Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_703ef912427c5ae3e3f0f104",
-      "lastLoginAt": "2026-12-13T15:23:48.632Z",
-      "lastActiveAt": "2026-12-13T15:26:05.709Z",
+      "activeSessionId": "sid_cdbd5e3ebefde6d66a7f7793",
+      "lastLoginAt": "2026-12-14T14:49:06.282Z",
+      "lastActiveAt": "2026-12-14T14:49:06.282Z",
       "onlineSinceAt": "2026-12-13T15:26:03.719Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · live",
+      "currentSection": "Signed in (Class 12)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari · iOS",
-      "ipAddress": "27.34.73.78",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.73.71",
       "activityLog": [
         {
           "at": "2026-12-13T15:26:03.719Z",
@@ -16892,11 +16892,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_66df63bf1245fc0c1c6c97f0",
       "lastLoginAt": "2026-12-10T11:38:21.083Z",
-      "lastActiveAt": "2026-12-14T14:47:30.368Z",
+      "lastActiveAt": "2026-12-14T14:49:05.646Z",
       "onlineSinceAt": "2026-12-14T14:47:27.597Z",
-      "currentView": "PDF Reader · Unit 02 Trigonometry",
-      "currentDetail": "Trigonometry  Complete-2083 · Concept PDF (Page 1/6)",
-      "currentSection": "PDF Reader · Unit 02 Trigonometry · Trigonometry  Complete-2083 · Concept PDF (Page 1/6)",
+      "currentView": "Grade XII Mathematics · notes",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -16906,6 +16906,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.208",
       "activityLog": [
+        {
+          "at": "2026-12-14T14:49:05.646Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.208"
+        },
         {
           "at": "2026-12-14T14:47:30.368Z",
           "type": "pdf_page",
@@ -17435,15 +17444,6 @@
           "detail": "Sub-Topics & PDFs",
           "section": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
           "device": "Chrome · Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:34:56.749Z",
-          "type": "view",
-          "view": "Grade XII → Unit 01 Algebra",
-          "detail": "Sub-Topics & PDFs",
-          "section": "Viewing CLASS-12 Lesson",
-          "device": "Chrome on Windows",
           "ip": "27.34.72.165"
         }
       ],
