@@ -1,6 +1,6 @@
 {
-  "revision": 1686,
-  "lastUpdated": "2026-12-15T14:48:15.179Z",
+  "revision": 1687,
+  "lastUpdated": "2026-12-15T14:48:45.639Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1242,21 +1242,33 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5fc2a3e21f05ecf097fe6e33",
       "lastLoginAt": "2026-12-15T14:48:15.107Z",
-      "lastActiveAt": "2026-12-15T14:48:15.107Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
+      "lastActiveAt": "2026-12-15T14:48:34.252Z",
+      "onlineSinceAt": "2026-12-15T14:48:34.252Z",
+      "currentView": "PDF Reader · Unit 01 Algebra",
+      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 13/25)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 13/25)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPhone",
+      "deviceInfo": "Safari · iOS",
       "ipAddress": "27.34.73.109",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2026-12-15T14:48:34.252Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 13/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 13/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.109"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-12-15",
       "updatedAt": "2026-12-15T14:48:15.179Z",
       "lastModifiedBy": "Anuska Chhetri (Email OTP Sign-Up)",
@@ -21980,7 +21992,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_7e86c844e25d6a31d2008438",
       "lastLoginAt": "2026-12-07T13:09:19.374Z",
-      "lastActiveAt": "2026-12-15T14:48:13.447Z",
+      "lastActiveAt": "2026-12-15T14:48:43.330Z",
       "onlineSinceAt": "2026-12-15T14:48:13.447Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
@@ -23123,8 +23135,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_78286389e4cf27882eb510a4",
       "lastLoginAt": "2026-12-13T15:13:24.509Z",
-      "lastActiveAt": "2026-12-14T15:18:20.984Z",
-      "onlineSinceAt": "2026-12-14T15:18:20.984Z",
+      "lastActiveAt": "2026-12-15T14:48:35.634Z",
+      "onlineSinceAt": "2026-12-15T14:48:35.037Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -23135,8 +23147,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "103.134.219.68",
+      "ipAddress": "103.129.134.139",
       "activityLog": [
+        {
+          "at": "2026-12-15T14:48:35.037Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "103.129.134.139"
+        },
         {
           "at": "2026-12-14T14:51:15.213Z",
           "type": "tab_visibility",
