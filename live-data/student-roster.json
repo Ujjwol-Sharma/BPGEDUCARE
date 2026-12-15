@@ -1,6 +1,6 @@
 {
-  "revision": 1683,
-  "lastUpdated": "2026-12-15T14:39:43.076Z",
+  "revision": 1684,
+  "lastUpdated": "2026-12-15T14:40:50.524Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -21277,9 +21277,9 @@
       "termsAcceptedAt": "2026-11-29T07:20:54.051Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "revoked_sid_dc0e1b18d3be680c0929d9fe",
-      "lastLoginAt": "2026-11-29T07:20:54.051Z",
-      "lastActiveAt": "2026-12-03T14:51:35.756Z",
+      "activeSessionId": "sid_ea318862fe85a23e160629b7",
+      "lastLoginAt": "2026-12-15T14:40:50.524Z",
+      "lastActiveAt": "2026-12-15T14:40:50.524Z",
       "onlineSinceAt": "2026-12-03T14:39:49.468Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
@@ -21290,8 +21290,8 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Windows",
-      "ipAddress": "49.244.22.42",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "49.244.50.245",
       "activityLog": [
         {
           "at": "2026-12-03T14:39:49.468Z",
@@ -21911,7 +21911,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_7e86c844e25d6a31d2008438",
       "lastLoginAt": "2026-12-07T13:09:19.374Z",
-      "lastActiveAt": "2026-12-15T14:39:42.719Z",
+      "lastActiveAt": "2026-12-15T14:40:42.812Z",
       "onlineSinceAt": "2026-12-15T14:38:42.650Z",
       "currentView": "Grade XII Mathematics · mocktests",
       "currentDetail": "",
