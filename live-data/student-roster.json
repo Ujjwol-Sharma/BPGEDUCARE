@@ -1,6 +1,6 @@
 {
-  "revision": 1695,
-  "lastUpdated": "2026-12-15T15:31:11.241Z",
+  "revision": 1696,
+  "lastUpdated": "2026-12-15T15:37:29.780Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797349049779_jww2",
+      "timestamp": "2026-12-15T15:37:29.779Z",
+      "userId": "usr_d535e6cc16b8",
+      "email": "bibishakarki144@gmail.com",
+      "actor": "Bibisha (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797347606471_9dza",
       "timestamp": "2026-12-15T15:13:26.471Z",
@@ -1200,18 +1209,67 @@
       "actor": "Admin Console",
       "action": "CLASS_SWITCH_APPROVED",
       "details": "Sokiya Bastola: switch approved IOE -> Class 11"
-    },
-    {
-      "id": "raud_1796145026782_ftpl",
-      "timestamp": "2026-12-01T17:10:26.782Z",
-      "userId": "usr_21bdd6be31f7",
-      "email": "rhythmkrk0987@gmail.com",
-      "actor": "Admin Console",
-      "action": "CLASS_SWITCH_APPROVED",
-      "details": "Rhythm Karki: switch approved Class 12 -> Class 11"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_d535e6cc16b8",
+      "name": "Bibisha",
+      "username": "77bibi",
+      "email": "bibishakarki144@gmail.com",
+      "canonicalEmail": "bibishakarki144@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-15T15:37:29.724Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$eabe17065c015bcbe1c05e4c78e0d546$e705cf2f5abcfb3bfbeedc2a1a575b3f39b6eb0769b73fc82fe837cad21cb246b04633d6a127e32a5c2016005020dbfe297084f5e0d36fbc775d6103a9df941d",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-15T15:37:29.724Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_138d4c0efc979d064073141b",
+      "lastLoginAt": "2026-12-15T15:37:29.724Z",
+      "lastActiveAt": "2026-12-15T15:37:29.724Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "150.107.107.2",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-15",
+      "updatedAt": "2026-12-15T15:37:29.779Z",
+      "lastModifiedBy": "Bibisha (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797349049779_v6gj",
+          "timestamp": "2026-12-15T15:37:29.779Z",
+          "actor": "Bibisha (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_86b87f4cd8e6",
       "name": "prasamsq",
@@ -19907,8 +19965,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-15T15:28:19.589Z",
-      "onlineSinceAt": "2026-12-15T15:26:19.609Z",
+      "lastActiveAt": "2026-12-15T15:36:30.581Z",
+      "onlineSinceAt": "2026-12-15T15:35:30.605Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -23387,8 +23445,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_78286389e4cf27882eb510a4",
       "lastLoginAt": "2026-12-13T15:13:24.509Z",
-      "lastActiveAt": "2026-12-15T15:27:40.654Z",
-      "onlineSinceAt": "2026-12-15T15:26:40.670Z",
+      "lastActiveAt": "2026-12-15T15:36:40.728Z",
+      "onlineSinceAt": "2026-12-15T15:35:40.682Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -23715,8 +23773,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_34d7521c5be916e5904d69d4",
       "lastLoginAt": "2026-12-13T15:17:48.211Z",
-      "lastActiveAt": "2026-12-15T14:41:13.196Z",
-      "onlineSinceAt": "2026-12-15T14:41:01.806Z",
+      "lastActiveAt": "2026-12-15T15:37:28.498Z",
+      "onlineSinceAt": "2026-12-15T15:37:24.130Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -23729,6 +23787,24 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.73.28",
       "activityLog": [
+        {
+          "at": "2026-12-15T15:37:25.831Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.28"
+        },
+        {
+          "at": "2026-12-15T15:37:24.130Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.28"
+        },
         {
           "at": "2026-12-15T14:41:13.196Z",
           "type": "heartbeat",
@@ -25037,8 +25113,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_957e3ef10f6c5baee0d8a15a",
       "lastLoginAt": "2026-12-15T14:17:21.701Z",
-      "lastActiveAt": "2026-12-15T15:30:58.218Z",
-      "onlineSinceAt": "2026-12-15T15:30:58.218Z",
+      "lastActiveAt": "2026-12-15T15:35:17.185Z",
+      "onlineSinceAt": "2026-12-15T15:35:15.291Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -25051,6 +25127,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "103.124.99.228",
       "activityLog": [
+        {
+          "at": "2026-12-15T15:35:15.291Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "103.124.99.228"
+        },
         {
           "at": "2026-12-15T14:38:58.142Z",
           "type": "heartbeat",
