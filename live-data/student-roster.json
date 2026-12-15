@@ -1,6 +1,6 @@
 {
-  "revision": 1676,
-  "lastUpdated": "2026-12-15T13:08:22.601Z",
+  "revision": 1677,
+  "lastUpdated": "2026-12-15T13:51:10.134Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -21900,20 +21900,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_7e86c844e25d6a31d2008438",
       "lastLoginAt": "2026-12-07T13:09:19.374Z",
-      "lastActiveAt": "2026-12-10T16:34:56.147Z",
-      "onlineSinceAt": "2026-12-10T16:14:11.386Z",
-      "currentView": "PDF Reader · Olympiad",
-      "currentDetail": "Plus 2 Quiz Collections (Page 1/28)",
-      "currentSection": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 1/28)",
-      "isActiveTab": false,
+      "lastActiveAt": "2026-12-15T13:51:04.032Z",
+      "onlineSinceAt": "2026-12-15T13:51:04.032Z",
+      "currentView": "Grade XII Mathematics · mocktests",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · mocktests",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "160.250.255.152",
+      "ipAddress": "160.250.254.209",
       "activityLog": [
+        {
+          "at": "2026-12-15T13:51:04.032Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · mocktests",
+          "detail": "",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.209"
+        },
         {
           "at": "2026-12-10T16:34:55.800Z",
           "type": "tab_visibility",
@@ -22006,7 +22015,8 @@
         }
       ],
       "readNotificationIds": [
-        "notif_mock_live_mt_1795626947423"
+        "notif_mock_live_mt_1795626947423",
+        "notif_1797146343959"
       ],
       "joinedAt": "2026-11-26",
       "updatedAt": "2026-12-07T13:09:19.373Z",
