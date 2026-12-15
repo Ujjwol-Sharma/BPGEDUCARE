@@ -1,6 +1,6 @@
 {
-  "revision": 1673,
-  "lastUpdated": "2026-12-15T07:53:20.493Z",
+  "revision": 1674,
+  "lastUpdated": "2026-12-15T07:54:23.707Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -16986,6 +16986,13 @@
       "ipAddress": "160.250.254.237",
       "activityLog": [
         {
+          "at": "2026-12-15T07:54:23.680Z",
+          "type": "payment",
+          "section": "Submitted Payment BPG-2026-00136 (Topper · Rs. 2,999)",
+          "device": "Chrome on Windows",
+          "ip": "160.250.254.237"
+        },
+        {
           "at": "2026-12-14T15:17:26.549Z",
           "type": "tab_visibility",
           "view": "Grade XII Mathematics · live",
@@ -17515,24 +17522,22 @@
           "section": "IOE (Entrance Prep) Mathematics · notes",
           "device": "Chrome · Windows",
           "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:35:36.937Z",
-          "type": "heartbeat",
-          "view": "IOE (Entrance Prep) Mathematics · syllabus",
-          "detail": "",
-          "section": "IOE (Entrance Prep) Mathematics · syllabus",
-          "device": "Chrome · Windows",
-          "ip": "27.34.72.165"
         }
       ],
       "readNotificationIds": [
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-12-01T15:09:25.092Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-12-15T07:54:23.706Z",
+      "lastModifiedBy": "Creative Chess Club (Student)",
       "auditLog": [
+        {
+          "id": "aud_1797321263706_2gp9",
+          "timestamp": "2026-12-15T07:54:23.706Z",
+          "actor": "Creative Chess Club (Student)",
+          "action": "PAYMENT_PROOF_SUBMITTED",
+          "details": "Order BPG-2026-00136 [VRF-HQTWAK] (Topper, Rs. 2,999, eSewa, TxCode JBEHCJKWDJBGVCYDSJKCNJKH) submitted with receipt"
+        },
         {
           "id": "aud_1796137765092_pwul",
           "timestamp": "2026-12-01T15:09:25.092Z",
