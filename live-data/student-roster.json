@@ -1,6 +1,6 @@
 {
-  "revision": 1692,
-  "lastUpdated": "2026-12-15T15:15:09.802Z",
+  "revision": 1693,
+  "lastUpdated": "2026-12-15T15:15:33.028Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1528,20 +1528,30 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0f87665acdadbb85614a5119",
       "lastLoginAt": "2026-12-15T12:00:33.191Z",
-      "lastActiveAt": "2026-12-15T12:00:33.191Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-15T15:15:31.635Z",
+      "onlineSinceAt": "2026-12-15T15:15:29.826Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "",
-      "isActiveTab": true,
+      "currentSection": "Grade XII Mathematics · live",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPhone",
+      "deviceInfo": "Safari · iOS",
       "ipAddress": "103.129.135.235",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-15T15:15:29.826Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Safari · iOS",
+          "ip": "103.129.135.235"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-15",
       "updatedAt": "2026-12-15T12:00:33.262Z",
