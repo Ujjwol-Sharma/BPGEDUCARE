@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T14:38:09.694Z",
+  "lastUpdated": "2026-12-15T14:38:12.072Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4030,6 +4030,22 @@
       "minPlan": "free",
       "adminAssignedPlan": true,
       "updatedAt": "2026-12-15T14:38:09.760Z"
+    },
+    {
+      "id": "zc_1797345492168",
+      "title": "Class 12  free demo Classes",
+      "classKey": "class-12",
+      "subject": "Mathematics",
+      "teacher": "Bishnu Prasad Gautam (BPG Sir)",
+      "date": "2026-12-15",
+      "startTime": "20:30",
+      "durationMinutes": 60,
+      "zoomUrl": "https://us06web.zoom.us/j/84130873388?pwd=yZb5PQAmNtmE0J9B8HPU1tZNHgAnin.1",
+      "instructions": "",
+      "status": "scheduled",
+      "minPlan": "free",
+      "adminAssignedPlan": true,
+      "updatedAt": "2026-12-15T14:38:12.168Z"
     }
   ],
   "teamMembers": [
@@ -6126,7 +6142,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 571,
+  "revision": 572,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
