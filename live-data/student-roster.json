@@ -1,6 +1,6 @@
 {
-  "revision": 1674,
-  "lastUpdated": "2026-12-15T07:54:23.707Z",
+  "revision": 1675,
+  "lastUpdated": "2026-12-15T12:00:33.262Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797336033262_slre",
+      "timestamp": "2026-12-15T12:00:33.262Z",
+      "userId": "usr_546c23b65a07",
+      "email": "pratigyastha96@gmail.com",
+      "actor": "Pratigya stha (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797261505426_nwhf",
       "timestamp": "2026-12-14T15:18:25.426Z",
@@ -1200,18 +1209,67 @@
       "actor": "Rhythm Karki (Student)",
       "action": "CLASS_SWITCH_REQUESTED",
       "details": "Requested switch from Class 12 to Class 11"
-    },
-    {
-      "id": "raud_1796143117770_tk5t",
-      "timestamp": "2026-12-01T16:38:37.770Z",
-      "userId": "usr_2440c2ed91e1",
-      "email": "baralritesh964@gmail.com",
-      "actor": "Ritesh Baral (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_546c23b65a07",
+      "name": "Pratigya stha",
+      "username": "pratigya_stha",
+      "email": "pratigyastha96@gmail.com",
+      "canonicalEmail": "pratigyastha96@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-15T12:00:33.191Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$df260604f11b573ade5a9388ebfd42f6$f7d33d05d8ee70fcda462ef18b053125a1ef0c1c5f2b923cc8cefb99ada1f70f2fc474afe4f556b0efde45e03e11b107fb6d94165ae1653bd30cc548245e2826",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-15T12:00:33.191Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_0f87665acdadbb85614a5119",
+      "lastLoginAt": "2026-12-15T12:00:33.191Z",
+      "lastActiveAt": "2026-12-15T12:00:33.191Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "103.129.135.235",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-15",
+      "updatedAt": "2026-12-15T12:00:33.262Z",
+      "lastModifiedBy": "Pratigya stha (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797336033262_zkzk",
+          "timestamp": "2026-12-15T12:00:33.262Z",
+          "actor": "Pratigya stha (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_d7053f7dd2db",
       "name": "Lok Bdr",
@@ -19486,8 +19544,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-14T15:18:36.110Z",
-      "onlineSinceAt": "2026-12-14T15:17:36.122Z",
+      "lastActiveAt": "2026-12-15T12:00:31.836Z",
+      "onlineSinceAt": "2026-12-15T12:00:31.836Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
