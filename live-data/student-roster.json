@@ -1,6 +1,6 @@
 {
-  "revision": 1688,
-  "lastUpdated": "2026-12-15T14:49:10.385Z",
+  "revision": 1689,
+  "lastUpdated": "2026-12-15T14:50:20.812Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -15209,22 +15209,31 @@
       "termsAcceptedAt": "2026-11-29T03:21:00.709Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_89f04dd94f20ebe1e8950736",
+      "activeSessionId": "revoked_sid_854e123e73dcde906ef161eb",
       "lastLoginAt": "2026-12-14T15:08:57.789Z",
-      "lastActiveAt": "2026-12-14T15:08:57.789Z",
-      "onlineSinceAt": "2026-12-14T15:08:15.853Z",
+      "lastActiveAt": "2026-12-15T14:50:13.084Z",
+      "onlineSinceAt": "2026-12-15T14:50:13.084Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Signed in (Class 12)",
+      "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on iPhone",
+      "deviceInfo": "Safari · iOS",
       "ipAddress": "27.34.73.71",
       "activityLog": [
+        {
+          "at": "2026-12-15T14:50:13.084Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.71"
+        },
         {
           "at": "2026-12-14T15:08:15.853Z",
           "type": "heartbeat",
