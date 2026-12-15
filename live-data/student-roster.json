@@ -1,6 +1,6 @@
 {
-  "revision": 1700,
-  "lastUpdated": "2026-12-15T16:34:14.246Z",
+  "revision": 1701,
+  "lastUpdated": "2026-12-15T18:33:39.969Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797359619969_h5yp",
+      "timestamp": "2026-12-15T18:33:39.969Z",
+      "userId": "usr_b4eddc09034f",
+      "email": "kusumxetri97@gmail.com",
+      "actor": "Kusum Chhetri (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797349049779_jww2",
       "timestamp": "2026-12-15T15:37:29.779Z",
@@ -1200,18 +1209,67 @@
       "actor": "UJJWOL SHARMA (Student)",
       "action": "CLASS_SWITCH_REQUESTED",
       "details": "Requested switch from Class 12 to Class 10"
-    },
-    {
-      "id": "raud_1796145098613_cjbr",
-      "timestamp": "2026-12-01T17:11:38.613Z",
-      "userId": "usr_95cabdf75a82",
-      "email": "sokiyabastola@gmail.com",
-      "actor": "Admin Console",
-      "action": "CLASS_SWITCH_APPROVED",
-      "details": "Sokiya Bastola: switch approved IOE -> Class 11"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_b4eddc09034f",
+      "name": "Kusum Chhetri",
+      "username": "kusum",
+      "email": "kusumxetri97@gmail.com",
+      "canonicalEmail": "kusumxetri97@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-15T18:33:39.908Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$d2a48147c124e2e9d41dc8b1cc2b1176$6aae00d5e5004ab899efdcbe19baaeb62f4604047cbf05bfd6af8038261e7eba2378f3e94972ecf6684edcd556d8089743b2c02655c0103b71a88b260522982c",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-15T18:33:39.908Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_bcbde3eef9999ad9e610c982",
+      "lastLoginAt": "2026-12-15T18:33:39.908Z",
+      "lastActiveAt": "2026-12-15T18:33:39.908Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on iPhone",
+      "ipAddress": "27.34.72.196",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-15",
+      "updatedAt": "2026-12-15T18:33:39.969Z",
+      "lastModifiedBy": "Kusum Chhetri (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797359619969_mscf",
+          "timestamp": "2026-12-15T18:33:39.969Z",
+          "actor": "Kusum Chhetri (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_d535e6cc16b8",
       "name": "Bibisha",
