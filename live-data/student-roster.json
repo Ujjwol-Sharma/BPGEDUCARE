@@ -1,6 +1,6 @@
 {
-  "revision": 1685,
-  "lastUpdated": "2026-12-15T14:41:13.588Z",
+  "revision": 1686,
+  "lastUpdated": "2026-12-15T14:48:15.179Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797346095179_sz6f",
+      "timestamp": "2026-12-15T14:48:15.179Z",
+      "userId": "usr_6c42d6a48ff6",
+      "email": "chhetrianu100@gmail.com",
+      "actor": "Anuska Chhetri (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797340102601_i5np",
       "timestamp": "2026-12-15T13:08:22.601Z",
@@ -1200,18 +1209,67 @@
       "actor": "Admin Console",
       "action": "CLASS_SWITCH_APPROVED",
       "details": "Muktiram Poudel: switch approved Class 12 -> Class 11"
-    },
-    {
-      "id": "raud_1796144077018_jzz0",
-      "timestamp": "2026-12-01T16:54:37.018Z",
-      "userId": "usr_fcfe40b5444e",
-      "email": "muktirampoudel123@gmail.com",
-      "actor": "Muktiram Poudel (Student)",
-      "action": "CLASS_SWITCH_REQUESTED",
-      "details": "Requested switch from Class 12 to Class 11"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_6c42d6a48ff6",
+      "name": "Anuska Chhetri",
+      "username": "anushka",
+      "email": "chhetrianu100@gmail.com",
+      "canonicalEmail": "chhetrianu100@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-15T14:48:15.107Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$4bfcc766dd31534030d7f85ffb4703e9$0deb202ee21d5c640189afb1ae2ba7de1a2fcbd87123cae4549dd11e03c57de6f7cd202e753c7a6e3600cb4ef0da6787b2d9413648e8bca446448aafae7ca954",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-15T14:48:15.107Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_5fc2a3e21f05ecf097fe6e33",
+      "lastLoginAt": "2026-12-15T14:48:15.107Z",
+      "lastActiveAt": "2026-12-15T14:48:15.107Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "27.34.73.109",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-15",
+      "updatedAt": "2026-12-15T14:48:15.179Z",
+      "lastModifiedBy": "Anuska Chhetri (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797346095179_aal2",
+          "timestamp": "2026-12-15T14:48:15.179Z",
+          "actor": "Anuska Chhetri (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_5d16cb647fe1",
       "name": "Bebisha  Tripathi",
@@ -21922,12 +21980,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_7e86c844e25d6a31d2008438",
       "lastLoginAt": "2026-12-07T13:09:19.374Z",
-      "lastActiveAt": "2026-12-15T14:41:02.628Z",
-      "onlineSinceAt": "2026-12-15T14:38:42.650Z",
-      "currentView": "Grade XII Mathematics · mocktests",
+      "lastActiveAt": "2026-12-15T14:48:13.447Z",
+      "onlineSinceAt": "2026-12-15T14:48:13.447Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · mocktests",
-      "isActiveTab": true,
+      "currentSection": "Grade XII Mathematics · live",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -21936,6 +21994,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.254.209",
       "activityLog": [
+        {
+          "at": "2026-12-15T14:48:13.447Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.209"
+        },
         {
           "at": "2026-12-15T13:51:04.032Z",
           "type": "tab_visibility",
@@ -22570,20 +22637,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_d7239597d9acf54405682232",
       "lastLoginAt": "2026-12-13T14:55:08.789Z",
-      "lastActiveAt": "2026-12-13T14:55:42.658Z",
-      "onlineSinceAt": "2026-12-13T14:55:34.786Z",
+      "lastActiveAt": "2026-12-15T14:48:14.412Z",
+      "onlineSinceAt": "2026-12-15T14:48:04.481Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Android",
-      "ipAddress": "27.34.72.144",
+      "ipAddress": "27.34.72.211",
       "activityLog": [
+        {
+          "at": "2026-12-15T14:48:06.033Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.211"
+        },
         {
           "at": "2026-12-13T14:55:34.786Z",
           "type": "tab_visibility",
