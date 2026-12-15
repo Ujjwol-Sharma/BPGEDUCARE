@@ -1,6 +1,6 @@
 {
-  "revision": 1675,
-  "lastUpdated": "2026-12-15T12:00:33.262Z",
+  "revision": 1676,
+  "lastUpdated": "2026-12-15T13:08:22.601Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797340102601_i5np",
+      "timestamp": "2026-12-15T13:08:22.601Z",
+      "userId": "usr_5d16cb647fe1",
+      "email": "bebishatripathi@gmail.com",
+      "actor": "Bebisha  Tripathi (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1797336033262_slre",
       "timestamp": "2026-12-15T12:00:33.262Z",
@@ -1200,18 +1209,67 @@
       "actor": "Muktiram Poudel (Student)",
       "action": "CLASS_SWITCH_REQUESTED",
       "details": "Requested switch from Class 12 to Class 11"
-    },
-    {
-      "id": "raud_1796143480969_m0dk",
-      "timestamp": "2026-12-01T16:44:40.969Z",
-      "userId": "usr_21bdd6be31f7",
-      "email": "rhythmkrk0987@gmail.com",
-      "actor": "Rhythm Karki (Student)",
-      "action": "CLASS_SWITCH_REQUESTED",
-      "details": "Requested switch from Class 12 to Class 11"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_5d16cb647fe1",
+      "name": "Bebisha  Tripathi",
+      "username": "bbsha_027",
+      "email": "bebishatripathi@gmail.com",
+      "canonicalEmail": "bebishatripathi@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-15T13:08:22.534Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$2cc917b665e67cfa2a1e07d48bea05f1$b4eb979185f9f0c3820a09e367e93dbea7956f5dda55f343c13ec3d04b8c3c03223adeb06a1b4823ae7ac2822fc92d4117073709a7d352e6256d7880560b8dfc",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-15T13:08:22.534Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_1204c2c434ac9f8dade8fffe",
+      "lastLoginAt": "2026-12-15T13:08:22.534Z",
+      "lastActiveAt": "2026-12-15T13:08:22.534Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "27.34.73.102",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-15",
+      "updatedAt": "2026-12-15T13:08:22.601Z",
+      "lastModifiedBy": "Bebisha  Tripathi (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797340102601_t5hr",
+          "timestamp": "2026-12-15T13:08:22.601Z",
+          "actor": "Bebisha  Tripathi (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_546c23b65a07",
       "name": "Pratigya stha",
