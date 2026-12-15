@@ -1,6 +1,6 @@
 {
-  "revision": 1693,
-  "lastUpdated": "2026-12-15T15:15:33.028Z",
+  "revision": 1694,
+  "lastUpdated": "2026-12-15T15:28:39.264Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1528,12 +1528,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0f87665acdadbb85614a5119",
       "lastLoginAt": "2026-12-15T12:00:33.191Z",
-      "lastActiveAt": "2026-12-15T15:15:31.635Z",
-      "onlineSinceAt": "2026-12-15T15:15:29.826Z",
-      "currentView": "Grade XII Mathematics · live",
+      "lastActiveAt": "2026-12-15T15:28:37.029Z",
+      "onlineSinceAt": "2026-12-15T15:28:33.847Z",
+      "currentView": "Grade XII Mathematics · syllabus",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · live",
-      "isActiveTab": false,
+      "currentSection": "Grade XII Mathematics · syllabus",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -1542,6 +1542,24 @@
       "deviceInfo": "Safari · iOS",
       "ipAddress": "103.129.135.235",
       "activityLog": [
+        {
+          "at": "2026-12-15T15:28:37.029Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Safari · iOS",
+          "ip": "103.129.135.235"
+        },
+        {
+          "at": "2026-12-15T15:28:33.847Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Safari · iOS",
+          "ip": "103.129.135.235"
+        },
         {
           "at": "2026-12-15T15:15:29.826Z",
           "type": "heartbeat",
@@ -1552,7 +1570,9 @@
           "ip": "103.129.135.235"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-12-15",
       "updatedAt": "2026-12-15T12:00:33.262Z",
       "lastModifiedBy": "Pratigya stha (Email OTP Sign-Up)",
@@ -15379,12 +15399,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_50df86bfc1f75b17fa76e89f",
       "lastLoginAt": "2026-12-15T14:51:38.098Z",
-      "lastActiveAt": "2026-12-15T15:14:48.434Z",
-      "onlineSinceAt": "2026-12-15T15:13:26.191Z",
+      "lastActiveAt": "2026-12-15T15:28:27.481Z",
+      "onlineSinceAt": "2026-12-15T15:26:07.840Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
-      "isActiveTab": false,
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -19878,8 +19898,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-15T15:14:21.575Z",
-      "onlineSinceAt": "2026-12-15T15:13:20.602Z",
+      "lastActiveAt": "2026-12-15T15:28:19.589Z",
+      "onlineSinceAt": "2026-12-15T15:26:19.609Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -23349,8 +23369,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_78286389e4cf27882eb510a4",
       "lastLoginAt": "2026-12-13T15:13:24.509Z",
-      "lastActiveAt": "2026-12-15T15:14:39.713Z",
-      "onlineSinceAt": "2026-12-15T15:13:46.961Z",
+      "lastActiveAt": "2026-12-15T15:27:40.654Z",
+      "onlineSinceAt": "2026-12-15T15:26:40.670Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -23361,7 +23381,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "103.129.134.139",
+      "ipAddress": "103.146.219.16",
       "activityLog": [
         {
           "at": "2026-12-15T15:13:46.961Z",
@@ -24999,8 +25019,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_957e3ef10f6c5baee0d8a15a",
       "lastLoginAt": "2026-12-15T14:17:21.701Z",
-      "lastActiveAt": "2026-12-15T15:14:58.174Z",
-      "onlineSinceAt": "2026-12-15T15:13:58.199Z",
+      "lastActiveAt": "2026-12-15T15:27:58.208Z",
+      "onlineSinceAt": "2026-12-15T15:26:58.173Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
