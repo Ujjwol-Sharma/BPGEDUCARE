@@ -1,6 +1,6 @@
 {
-  "revision": 1718,
-  "lastUpdated": "2026-12-16T15:43:23.725Z",
+  "revision": 1719,
+  "lastUpdated": "2026-12-16T15:58:53.801Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797436733800_pmza",
+      "timestamp": "2026-12-16T15:58:53.800Z",
+      "userId": "usr_c5e32d366edf",
+      "email": "abhayapoudel195@gmail.com",
+      "actor": "Abhaya Poudel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797435803725_u2e2",
       "timestamp": "2026-12-16T15:43:23.725Z",
@@ -1200,18 +1209,67 @@
       "actor": "aayam poudel (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796172131182_1d93",
-      "timestamp": "2026-12-02T00:42:11.182Z",
-      "userId": "usr_fc8ee13293ce",
-      "email": "adhikarisanket419@gmail.com",
-      "actor": "Sanket Adhikari (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_c5e32d366edf",
+      "name": "Abhaya Poudel",
+      "username": "abhu_12",
+      "email": "abhayapoudel195@gmail.com",
+      "canonicalEmail": "abhayapoudel195@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-16T15:58:53.730Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$3843e6497a7c7bf74797dcb34f3d96ca$2c11a9526463eebce151b65e1e776647e5ff2280f6fe49d3f81735a4ce0b09cc524960ed09b5fa1ca2fb7ef8657470a3aaa8cdd0231d1b9622f6003e9007d764",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-16T15:58:53.730Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_008dde9ed145e4fa30667ade",
+      "lastLoginAt": "2026-12-16T15:58:53.730Z",
+      "lastActiveAt": "2026-12-16T15:58:53.730Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "113.199.233.126",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-16",
+      "updatedAt": "2026-12-16T15:58:53.800Z",
+      "lastModifiedBy": "Abhaya Poudel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797436733800_hp7m",
+          "timestamp": "2026-12-16T15:58:53.800Z",
+          "actor": "Abhaya Poudel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_d7b41063264e",
       "name": "sdfsdfdsf",
@@ -25685,11 +25743,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_957e3ef10f6c5baee0d8a15a",
       "lastLoginAt": "2026-12-15T14:17:21.701Z",
-      "lastActiveAt": "2026-12-16T15:43:14.565Z",
-      "onlineSinceAt": "2026-12-16T15:40:14.582Z",
-      "currentView": "Grade XII Mathematics · live",
-      "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · live",
+      "lastActiveAt": "2026-12-16T15:58:53.214Z",
+      "onlineSinceAt": "2026-12-16T15:58:44.605Z",
+      "currentView": "Grade XII → Unit 05 Calculus",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 05 Calculus · Sub-Topics & PDFs",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -25699,6 +25757,24 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "103.124.99.227",
       "activityLog": [
+        {
+          "at": "2026-12-16T15:58:53.214Z",
+          "type": "tab_visibility",
+          "view": "Grade XII → Unit 05 Calculus",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 05 Calculus · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "103.124.99.227"
+        },
+        {
+          "at": "2026-12-16T15:58:44.605Z",
+          "type": "view",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Chrome on Windows",
+          "ip": "103.124.99.227"
+        },
         {
           "at": "2026-12-15T15:35:15.291Z",
           "type": "tab_visibility",
