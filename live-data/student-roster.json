@@ -1,6 +1,6 @@
 {
-  "revision": 1706,
-  "lastUpdated": "2026-12-16T12:19:52.110Z",
+  "revision": 1707,
+  "lastUpdated": "2026-12-16T13:05:49.093Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797426349093_ewvn",
+      "timestamp": "2026-12-16T13:05:49.093Z",
+      "userId": "usr_3ba54f75937c",
+      "email": "surakshya2009@gmail.com",
+      "actor": "Surakshya (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797420690342_cnta",
       "timestamp": "2026-12-16T11:31:30.342Z",
@@ -1200,18 +1209,67 @@
       "actor": "Kailash Tiwari (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796147107657_u0h2",
-      "timestamp": "2026-12-01T17:45:07.657Z",
-      "userId": "usr_974c713f29dd",
-      "email": "intumintuchintu76@gmail.com",
-      "actor": "Admin Console",
-      "action": "CLASS_SWITCH_APPROVED",
-      "details": "UJJWOL SHARMA: switch approved Class 12 -> Class 10"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_3ba54f75937c",
+      "name": "Surakshya",
+      "username": "dhakal",
+      "email": "surakshya2009@gmail.com",
+      "canonicalEmail": "surakshya2009@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-16T13:05:49.033Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$bc7247ec6edd681279422b622f2d14e9$016595116bf39324c58b89bb068c4894b594187fe7c0a69bcb194fe3b3ce23ec8855369dd7fc8ecd94d188a31a0ec9e4d219a3385bea5396dcd2a54789ef28c9",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-16T13:05:49.033Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_cf83f12ae4b4abd6e7c26380",
+      "lastLoginAt": "2026-12-16T13:05:49.033Z",
+      "lastActiveAt": "2026-12-16T13:05:49.033Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "160.250.255.7",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-16",
+      "updatedAt": "2026-12-16T13:05:49.093Z",
+      "lastModifiedBy": "Surakshya (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797426349093_7dk6",
+          "timestamp": "2026-12-16T13:05:49.093Z",
+          "actor": "Surakshya (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_512a88ecde69",
       "name": "Sudip Ghimire",
