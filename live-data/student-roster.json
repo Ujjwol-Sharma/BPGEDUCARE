@@ -1,6 +1,6 @@
 {
-  "revision": 1707,
-  "lastUpdated": "2026-12-16T13:05:49.093Z",
+  "revision": 1708,
+  "lastUpdated": "2026-12-16T13:08:03.408Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1242,21 +1242,33 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_cf83f12ae4b4abd6e7c26380",
       "lastLoginAt": "2026-12-16T13:05:49.033Z",
-      "lastActiveAt": "2026-12-16T13:05:49.033Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-16T13:07:54.055Z",
+      "onlineSinceAt": "2026-12-16T13:07:54.055Z",
+      "currentView": "Grade XII Mathematics · mocktests",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XII Mathematics · mocktests",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.7",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2026-12-16T13:07:54.055Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · mocktests",
+          "detail": "",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.7"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-12-16",
       "updatedAt": "2026-12-16T13:05:49.093Z",
       "lastModifiedBy": "Surakshya (Email OTP Sign-Up)",
