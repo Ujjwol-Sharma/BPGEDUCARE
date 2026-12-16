@@ -1,6 +1,6 @@
 {
-  "revision": 1709,
-  "lastUpdated": "2026-12-16T14:10:59.034Z",
+  "revision": 1710,
+  "lastUpdated": "2026-12-16T14:38:35.850Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797431915849_opbi",
+      "timestamp": "2026-12-16T14:38:35.849Z",
+      "userId": "usr_6954567db6e8",
+      "email": "pratisthab2010@gmail.com",
+      "actor": "Pratistha Bhandari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797426349093_ewvn",
       "timestamp": "2026-12-16T13:05:49.093Z",
@@ -1200,18 +1209,67 @@
       "actor": "Alisha (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796147368775_ycwl",
-      "timestamp": "2026-12-01T17:49:28.775Z",
-      "userId": "usr_e282235da0b5",
-      "email": "kailashtiwari886@gmail.com",
-      "actor": "Kailash Tiwari (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_6954567db6e8",
+      "name": "Pratistha Bhandari",
+      "username": "pi_",
+      "email": "pratisthab2010@gmail.com",
+      "canonicalEmail": "pratisthab2010@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-16T14:38:35.789Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$d114bed5c2d7a1a8e7bfba3cfc438f90$70665023a67dea6a50bdc59655859245cc67212b27fb2f7ed198f334307388920888de143d84af2f4d04530c70a3b89b689ec7f9f75cc8113c01a67874c3d0ad",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-16T14:38:35.789Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_b9a9cc3abcd46af96804f9ce",
+      "lastLoginAt": "2026-12-16T14:38:35.789Z",
+      "lastActiveAt": "2026-12-16T14:38:35.789Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.166.100.60",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-16",
+      "updatedAt": "2026-12-16T14:38:35.849Z",
+      "lastModifiedBy": "Pratistha Bhandari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797431915849_853v",
+          "timestamp": "2026-12-16T14:38:35.849Z",
+          "actor": "Pratistha Bhandari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_3ba54f75937c",
       "name": "Surakshya",
@@ -24052,8 +24110,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_34d7521c5be916e5904d69d4",
       "lastLoginAt": "2026-12-13T15:17:48.211Z",
-      "lastActiveAt": "2026-12-15T15:37:30.919Z",
-      "onlineSinceAt": "2026-12-15T15:37:24.130Z",
+      "lastActiveAt": "2026-12-16T14:37:49.336Z",
+      "onlineSinceAt": "2026-12-16T14:37:35.247Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -24066,6 +24124,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.73.28",
       "activityLog": [
+        {
+          "at": "2026-12-16T14:37:35.247Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.28"
+        },
         {
           "at": "2026-12-15T15:37:25.831Z",
           "type": "heartbeat",
