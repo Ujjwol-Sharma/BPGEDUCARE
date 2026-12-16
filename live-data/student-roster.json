@@ -1,6 +1,6 @@
 {
-  "revision": 1719,
-  "lastUpdated": "2026-12-16T15:58:53.801Z",
+  "revision": 1720,
+  "lastUpdated": "2026-12-16T16:04:15.484Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -18029,12 +18029,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5841e6e2f8e8cf857eaa531c",
       "lastLoginAt": "2026-12-16T15:40:54.045Z",
-      "lastActiveAt": "2026-12-16T15:42:28.830Z",
-      "onlineSinceAt": "2026-12-14T15:17:26.549Z",
+      "lastActiveAt": "2026-12-16T16:04:12.284Z",
+      "onlineSinceAt": "2026-12-16T16:04:02.642Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
-      "isActiveTab": false,
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -18043,6 +18043,24 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.197",
       "activityLog": [
+        {
+          "at": "2026-12-16T16:04:03.475Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.197"
+        },
+        {
+          "at": "2026-12-16T16:04:02.642Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.197"
+        },
         {
           "at": "2026-12-16T15:41:08.111Z",
           "type": "tab_visibility",
@@ -18562,28 +18580,11 @@
           "section": "Grade XII Mathematics · notes",
           "device": "Chrome · Windows",
           "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:36:40.016Z",
-          "type": "tab_visibility",
-          "view": "IOE (Entrance Prep) Mathematics · notes",
-          "detail": "",
-          "section": "IOE (Entrance Prep) Mathematics · notes",
-          "device": "Chrome · Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:36:06.347Z",
-          "type": "tab_visibility",
-          "view": "IOE (Entrance Prep) Mathematics · notes",
-          "detail": "",
-          "section": "IOE (Entrance Prep) Mathematics · notes",
-          "device": "Chrome · Windows",
-          "ip": "27.34.72.165"
         }
       ],
       "readNotificationIds": [
-        "notif_1795797749481"
+        "notif_1795797749481",
+        "notif_1797146343959"
       ],
       "joinedAt": "2026-11-27",
       "updatedAt": "2026-12-15T07:54:23.706Z",
