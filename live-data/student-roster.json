@@ -1,6 +1,6 @@
 {
-  "revision": 1701,
-  "lastUpdated": "2026-12-15T18:33:39.969Z",
+  "revision": 1702,
+  "lastUpdated": "2026-12-16T07:26:30.776Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -18236,16 +18236,16 @@
       "googleSub": "",
       "avatarUrl": "",
       "hasPassword": true,
-      "passkey": "scrypt$42ff15d7052804cbd7cf433756275af7$7327dd6e561313162630016993c10af4f7463ff97d559142633f4ee6fb42631dd1d6ce9b5dc7233726c89d48bc733726430b7a1413b360ff075eebf60a563671",
+      "passkey": "scrypt$ffcc5c0f31cac838bc297b8f76eb195e$9e4273390b72b24aa882722157f8bd68e44e23e20399bf059e00776fdb5cc6e8d0c2fbf897a54472634c3ebe7296dcbecacfae358c87a915c1010d0b07881ff1",
       "otpVerified": true,
       "termsAccepted": true,
       "termsVersion": "2026-11-27",
       "termsAcceptedAt": "2026-11-27T16:26:27.858Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_c3d0e62ca69271b71c541564",
-      "lastLoginAt": "2026-12-15T16:14:15.746Z",
-      "lastActiveAt": "2026-12-15T16:34:04.257Z",
+      "activeSessionId": "sid_540c45a220ef0b973960073d",
+      "lastLoginAt": "2026-12-16T07:26:30.776Z",
+      "lastActiveAt": "2026-12-16T07:26:30.776Z",
       "onlineSinceAt": "2026-12-15T16:31:44.573Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
@@ -18256,8 +18256,8 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · macOS",
-      "ipAddress": "27.34.73.39",
+      "deviceInfo": "Chrome on macOS",
+      "ipAddress": "27.34.73.119",
       "activityLog": [
         {
           "at": "2026-12-03T15:03:37.679Z",
@@ -18737,9 +18737,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-12-15T16:14:15.746Z",
+      "updatedAt": "2026-12-16T07:26:30.775Z",
       "lastModifiedBy": "UJJWOL SHARMA (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1797405990776_o0tw",
+          "timestamp": "2026-12-16T07:26:30.775Z",
+          "actor": "UJJWOL SHARMA (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1797351255746_49p1",
           "timestamp": "2026-12-15T16:14:15.746Z",
