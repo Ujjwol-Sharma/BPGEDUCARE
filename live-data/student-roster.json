@@ -1,6 +1,6 @@
 {
-  "revision": 1708,
-  "lastUpdated": "2026-12-16T13:08:03.408Z",
+  "revision": 1709,
+  "lastUpdated": "2026-12-16T14:10:59.034Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -15049,7 +15049,9 @@
           "ip": "27.34.72.240"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T07:30:59.233Z",
       "lastModifiedBy": "Rusna Karki (Email OTP Sign-Up)",
