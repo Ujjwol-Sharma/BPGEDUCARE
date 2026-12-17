@@ -1,6 +1,6 @@
 {
-  "revision": 1737,
-  "lastUpdated": "2026-12-17T15:33:54.786Z",
+  "revision": 1738,
+  "lastUpdated": "2026-12-17T16:15:31.850Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -4719,12 +4719,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_2b39646ba3807a4210809d07",
       "lastLoginAt": "2026-12-17T15:07:47.456Z",
-      "lastActiveAt": "2026-12-17T15:33:48.039Z",
-      "onlineSinceAt": "2026-12-17T15:33:48.039Z",
-      "currentView": "Grade XII Mathematics · live",
-      "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · live",
-      "isActiveTab": false,
+      "lastActiveAt": "2026-12-17T16:15:21.269Z",
+      "onlineSinceAt": "2026-12-17T16:10:15.040Z",
+      "currentView": "PDF Reader · Olympiad",
+      "currentDetail": "Plus 2 Quiz Collections (Page 1/28)",
+      "currentSection": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 1/28)",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -4733,6 +4733,186 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.254.245",
       "activityLog": [
+        {
+          "at": "2026-12-17T16:10:20.018Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 1/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 1/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:19.696Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 3/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 3/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:19.588Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 4/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 4/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:19.308Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 7/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 7/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:19.303Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 6/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 6/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:19.203Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 8/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 8/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:18.847Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 9/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 9/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:18.770Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 10/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 10/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:18.752Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 11/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 11/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:18.455Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 12/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 12/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:18.399Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 13/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 13/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:18.352Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 14/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 14/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:18.079Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 15/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 15/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:18.006Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 16/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 16/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:16.596Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 17/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 17/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:16.502Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 18/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 18/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:15.748Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 19/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 19/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:15.568Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 20/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 20/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:15.536Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 21/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 21/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
+        {
+          "at": "2026-12-17T16:10:15.040Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Olympiad",
+          "detail": "Plus 2 Quiz Collections (Page 24/28)",
+          "section": "PDF Reader · Olympiad · Plus 2 Quiz Collections (Page 24/28)",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.245"
+        },
         {
           "at": "2026-12-17T14:54:48.024Z",
           "type": "tab_visibility",
@@ -16275,12 +16455,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_50df86bfc1f75b17fa76e89f",
       "lastLoginAt": "2026-12-15T14:51:38.098Z",
-      "lastActiveAt": "2026-12-17T12:50:47.467Z",
-      "onlineSinceAt": "2026-12-17T12:19:55.109Z",
-      "currentView": "Grade XII Mathematics · syllabus",
+      "lastActiveAt": "2026-12-17T16:15:22.559Z",
+      "onlineSinceAt": "2026-12-17T16:10:22.871Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · syllabus",
-      "isActiveTab": false,
+      "currentSection": "Grade XII Mathematics · notes",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -16289,6 +16469,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-12-17T16:10:22.871Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-12-17T12:19:55.109Z",
           "type": "tab_visibility",
@@ -23886,7 +24075,9 @@
           "ip": "27.34.72.144"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-11-26",
       "updatedAt": "2026-12-13T14:55:08.789Z",
       "lastModifiedBy": "Ashim Gautam (Password Reset)",
