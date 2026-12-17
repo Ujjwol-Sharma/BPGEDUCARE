@@ -1,6 +1,6 @@
 {
-  "revision": 1720,
-  "lastUpdated": "2026-12-16T16:04:15.484Z",
+  "revision": 1721,
+  "lastUpdated": "2026-12-17T04:07:57.046Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -19747,17 +19747,17 @@
       "googleLinked": true,
       "googleSub": "gsub_adaee21c929ab507",
       "avatarUrl": "",
-      "hasPassword": false,
-      "passkey": "scrypt$16aba33a7a10afb0d35dac1332a1556d$f02e5112bf43136c375149a68727dfde2239aab6f799c2da10a72a24fa32debe153ea3df6f4487dfc6e5f00f36ac7088cfbdc0d1523f44011eb358e466a59de7",
-      "otpVerified": false,
-      "termsAccepted": false,
-      "termsVersion": "",
-      "termsAcceptedAt": "",
+      "hasPassword": true,
+      "passkey": "scrypt$c633d79ad5a0d5a4fb6c1f9454430c86$bfdf409a931151d7501aa16b89959000e248c292a681283ab4894d132a8391fe9b8ccafcc07d62383aaf2c7f0ccd225070f85f314616c73dcd67b50588c2132d",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-17T04:07:57.037Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "",
-      "lastLoginAt": "",
-      "lastActiveAt": "",
+      "activeSessionId": "sid_059cb6771aa3727204bde310",
+      "lastLoginAt": "2026-12-17T04:07:57.045Z",
+      "lastActiveAt": "2026-12-17T04:07:57.045Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
@@ -19768,16 +19768,23 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "",
-      "ipAddress": "",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.65.2",
       "activityLog": [],
       "readNotificationIds": [
         "notif_mock_live_mt_1795626947423"
       ],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-11-27T02:24:41.424Z",
-      "lastModifiedBy": "owlxlite (Google Sign-In)",
+      "updatedAt": "2026-12-17T04:07:57.045Z",
+      "lastModifiedBy": "owlxlite (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1797480477045_zb6p",
+          "timestamp": "2026-12-17T04:07:57.045Z",
+          "actor": "owlxlite (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1795746281424_mivx",
           "timestamp": "2026-11-27T02:24:41.424Z",
