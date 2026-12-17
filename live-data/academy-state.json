@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T11:00:00.568Z",
+  "lastUpdated": "2026-12-17T11:00:12.963Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4136,10 +4136,10 @@
     "footerText": "© 2026 BPG EDUCARE · Pokhara, Nepal"
   },
   "maintenanceMode": {
-    "enabled": true,
+    "enabled": false,
     "title": "Official Launch Coming Up 🚀",
     "message": "Student portals are temporarily locked as we prepare for the BPG EDUCARE Official Opening Ceremony (Nov 26, 2026). All open features will go live right after the official release!",
-    "updatedAt": "2026-12-17T11:00:00.170Z"
+    "updatedAt": "2026-12-17T11:00:12.670Z"
   },
   "siteSettings": {
     "whatsappNumber": "9779866064252",
@@ -6126,7 +6126,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 575,
+  "revision": 576,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
