@@ -1,6 +1,6 @@
 {
-  "revision": 1721,
-  "lastUpdated": "2026-12-17T04:07:57.046Z",
+  "revision": 1722,
+  "lastUpdated": "2026-12-17T12:39:01.971Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797511141971_9594",
+      "timestamp": "2026-12-17T12:39:01.971Z",
+      "userId": "usr_35558149642e",
+      "email": "pbidhan156@gmail.com",
+      "actor": "Hari Acharya (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797436733800_pmza",
       "timestamp": "2026-12-16T15:58:53.800Z",
@@ -1200,18 +1209,67 @@
       "actor": "Yashasvi Gautam (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796174106366_v0qq",
-      "timestamp": "2026-12-02T01:15:06.366Z",
-      "userId": "usr_9dc40bfef63f",
-      "email": "paayam15@gmail.com",
-      "actor": "aayam poudel (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_35558149642e",
+      "name": "Hari Acharya",
+      "username": "hari",
+      "email": "pbidhan156@gmail.com",
+      "canonicalEmail": "pbidhan156@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-17T12:39:01.903Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$12c6780d75b6b529d5d96242a1b7c757$a578d99ddb6e7cc84881868a0f07c5c89586f7202d08839e20832759b71827b6462bcf13b62cea199486ee884ae6098d51776185069a96751d09ec137f2cdc5b",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-17T12:39:01.903Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_42e182fb1f55680c2ed920b6",
+      "lastLoginAt": "2026-12-17T12:39:01.903Z",
+      "lastActiveAt": "2026-12-17T12:39:01.903Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on macOS",
+      "ipAddress": "150.107.107.8",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-17",
+      "updatedAt": "2026-12-17T12:39:01.971Z",
+      "lastModifiedBy": "Hari Acharya (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797511141971_y33l",
+          "timestamp": "2026-12-17T12:39:01.971Z",
+          "actor": "Hari Acharya (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_c5e32d366edf",
       "name": "Abhaya Poudel",
@@ -16018,11 +16076,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_50df86bfc1f75b17fa76e89f",
       "lastLoginAt": "2026-12-15T14:51:38.098Z",
-      "lastActiveAt": "2026-12-16T15:42:26.637Z",
-      "onlineSinceAt": "2026-12-16T15:40:24.885Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-17T12:38:47.461Z",
+      "onlineSinceAt": "2026-12-17T12:19:55.109Z",
+      "currentView": "Grade XII Mathematics · syllabus",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Grade XII Mathematics · syllabus",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -16032,6 +16090,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.73.78",
       "activityLog": [
+        {
+          "at": "2026-12-17T12:19:55.109Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.78"
+        },
         {
           "at": "2026-12-16T15:40:24.885Z",
           "type": "heartbeat",
@@ -20576,8 +20643,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-16T12:19:25.582Z",
-      "onlineSinceAt": "2026-12-16T12:15:25.484Z",
+      "lastActiveAt": "2026-12-17T12:38:22.598Z",
+      "onlineSinceAt": "2026-12-17T12:20:22.628Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
@@ -20588,7 +20655,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "160.250.254.117",
+      "ipAddress": "160.250.254.149",
       "activityLog": [
         {
           "at": "2026-12-16T10:55:40.683Z",
