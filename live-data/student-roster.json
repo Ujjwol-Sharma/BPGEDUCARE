@@ -1,6 +1,6 @@
 {
-  "revision": 1736,
-  "lastUpdated": "2026-12-17T15:31:26.701Z",
+  "revision": 1737,
+  "lastUpdated": "2026-12-17T15:33:54.786Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -4719,8 +4719,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_2b39646ba3807a4210809d07",
       "lastLoginAt": "2026-12-17T15:07:47.456Z",
-      "lastActiveAt": "2026-12-17T15:30:48.065Z",
-      "onlineSinceAt": "2026-12-17T15:25:48.054Z",
+      "lastActiveAt": "2026-12-17T15:33:48.039Z",
+      "onlineSinceAt": "2026-12-17T15:33:48.039Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -13889,7 +13889,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_d1b8b806f620c776d851cd99",
       "lastLoginAt": "2026-11-29T14:26:11.410Z",
-      "lastActiveAt": "2026-12-17T15:31:14.059Z",
+      "lastActiveAt": "2026-12-17T15:33:14.057Z",
       "onlineSinceAt": "2026-12-17T15:25:14.338Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
@@ -20842,11 +20842,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-17T15:31:21.518Z",
+      "lastActiveAt": "2026-12-17T15:33:36.458Z",
       "onlineSinceAt": "2026-12-17T15:29:12.767Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -20856,6 +20856,24 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.254.149",
       "activityLog": [
+        {
+          "at": "2026-12-17T15:33:16.913Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.149"
+        },
+        {
+          "at": "2026-12-17T15:33:06.091Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.149"
+        },
         {
           "at": "2026-12-17T15:25:21.533Z",
           "type": "heartbeat",
@@ -21375,24 +21393,6 @@
           "view": "Grade XII Mathematics · live",
           "detail": "",
           "section": "Grade XII Mathematics · live",
-          "device": "Chrome · Windows",
-          "ip": "160.250.255.177"
-        },
-        {
-          "at": "2026-12-01T16:17:00.842Z",
-          "type": "tab_visibility",
-          "view": "Viewing Others · Olympiad Questions",
-          "detail": "",
-          "section": "Viewing Others · Olympiad Questions",
-          "device": "Chrome · Windows",
-          "ip": "160.250.255.177"
-        },
-        {
-          "at": "2026-12-01T16:16:26.204Z",
-          "type": "view",
-          "view": "Viewing Others · Olympiad Questions",
-          "detail": "",
-          "section": "Viewing Others · Olympiad Questions",
           "device": "Chrome · Windows",
           "ip": "160.250.255.177"
         }
@@ -28637,21 +28637,33 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_eefea5e35456d553c64c9768",
       "lastLoginAt": "2026-12-17T15:10:51.013Z",
-      "lastActiveAt": "2026-12-17T15:10:51.013Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-17T15:33:46.560Z",
+      "onlineSinceAt": "2026-12-17T15:33:29.503Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "160.250.254.103",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2026-12-17T15:33:29.503Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "160.250.254.103"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-11-25",
       "updatedAt": "2026-11-25T13:43:18.401Z",
       "lastModifiedBy": "Soniya Dhungana (Email OTP Sign-Up)",
@@ -29623,11 +29635,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_385b715c7654daeb08e2a2ae",
       "lastLoginAt": "2026-11-28T12:48:52.040Z",
-      "lastActiveAt": "2026-11-30T13:50:04.949Z",
-      "onlineSinceAt": "2026-11-30T13:38:00.268Z",
-      "currentView": "Home",
+      "lastActiveAt": "2026-12-17T15:33:43.093Z",
+      "onlineSinceAt": "2026-12-17T15:33:23.072Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Home",
+      "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -29635,8 +29647,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Edge · Windows",
-      "ipAddress": "103.129.134.162",
+      "ipAddress": "103.129.135.231",
       "activityLog": [
+        {
+          "at": "2026-12-17T15:33:23.072Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Edge · Windows",
+          "ip": "103.129.135.231"
+        },
         {
           "at": "2026-11-30T13:38:00.268Z",
           "type": "tab_visibility",
