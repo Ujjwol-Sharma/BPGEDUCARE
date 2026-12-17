@@ -1,6 +1,6 @@
 {
-  "revision": 1733,
-  "lastUpdated": "2026-12-17T15:07:47.456Z",
+  "revision": 1734,
+  "lastUpdated": "2026-12-17T15:10:11.280Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -28612,9 +28612,9 @@
       "hasPassword": true,
       "passkey": "scrypt$1d0cef15b4f175e2ea494b253c6b7670$9840073ece7d235d08179362759afe23acc948912eb51241ca720f5e32e6345a81c8572c662f632907bc7527a3793c8b8e6386e5315154e2492db8d8e6dc6231",
       "otpVerified": false,
-      "termsAccepted": false,
-      "termsVersion": "",
-      "termsAcceptedAt": "",
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-17T15:10:11.280Z",
       "ioeAccess": false,
       "mustChangePassword": false,
       "activeSessionId": "",
