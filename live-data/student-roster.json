@@ -1,6 +1,6 @@
 {
-  "revision": 1722,
-  "lastUpdated": "2026-12-17T12:39:01.971Z",
+  "revision": 1723,
+  "lastUpdated": "2026-12-17T12:41:38.820Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1242,21 +1242,78 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_42e182fb1f55680c2ed920b6",
       "lastLoginAt": "2026-12-17T12:39:01.903Z",
-      "lastActiveAt": "2026-12-17T12:39:01.903Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
+      "lastActiveAt": "2026-12-17T12:41:27.567Z",
+      "onlineSinceAt": "2026-12-17T12:40:07.528Z",
+      "currentView": "PDF Reader · Unit 01 Algebra",
+      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on macOS",
+      "deviceInfo": "Safari · macOS",
       "ipAddress": "150.107.107.8",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2026-12-17T12:40:27.239Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "device": "Safari · macOS",
+          "ip": "150.107.107.8"
+        },
+        {
+          "at": "2026-12-17T12:40:25.505Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+          "device": "Safari · macOS",
+          "ip": "150.107.107.8"
+        },
+        {
+          "at": "2026-12-17T12:40:16.496Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Safari · macOS",
+          "ip": "150.107.107.8"
+        },
+        {
+          "at": "2026-12-17T12:40:13.423Z",
+          "type": "pdf_view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Concept PDF)",
+          "device": "Safari on macOS",
+          "ip": "150.107.107.8"
+        },
+        {
+          "at": "2026-12-17T12:40:13.421Z",
+          "type": "view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Safari on macOS",
+          "ip": "150.107.107.8"
+        },
+        {
+          "at": "2026-12-17T12:40:07.528Z",
+          "type": "view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
+          "device": "Safari · macOS",
+          "ip": "150.107.107.8"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-12-17",
       "updatedAt": "2026-12-17T12:39:01.971Z",
       "lastModifiedBy": "Hari Acharya (Email OTP Sign-Up)",
@@ -16076,7 +16133,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_50df86bfc1f75b17fa76e89f",
       "lastLoginAt": "2026-12-15T14:51:38.098Z",
-      "lastActiveAt": "2026-12-17T12:38:47.461Z",
+      "lastActiveAt": "2026-12-17T12:40:47.452Z",
       "onlineSinceAt": "2026-12-17T12:19:55.109Z",
       "currentView": "Grade XII Mathematics · syllabus",
       "currentDetail": "",
@@ -20643,7 +20700,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-17T12:38:22.598Z",
+      "lastActiveAt": "2026-12-17T12:41:22.635Z",
       "onlineSinceAt": "2026-12-17T12:20:22.628Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
