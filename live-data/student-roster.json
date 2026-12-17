@@ -1,6 +1,6 @@
 {
-  "revision": 1726,
-  "lastUpdated": "2026-12-17T14:47:55.313Z",
+  "revision": 1727,
+  "lastUpdated": "2026-12-17T14:54:06.205Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -4635,7 +4635,9 @@
       "deviceInfo": "Chrome on Android",
       "ipAddress": "160.250.254.157",
       "activityLog": [],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-12-09",
       "updatedAt": "2026-12-09T00:31:25.258Z",
       "lastModifiedBy": "Ankit Thapa (Email OTP Sign-Up)",
@@ -20709,8 +20711,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-17T14:47:21.528Z",
-      "onlineSinceAt": "2026-12-17T14:47:21.528Z",
+      "lastActiveAt": "2026-12-17T14:54:02.530Z",
+      "onlineSinceAt": "2026-12-17T14:54:02.530Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
