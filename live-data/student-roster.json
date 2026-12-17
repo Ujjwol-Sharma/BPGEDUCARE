@@ -1,6 +1,6 @@
 {
-  "revision": 1731,
-  "lastUpdated": "2026-12-17T15:07:16.246Z",
+  "revision": 1732,
+  "lastUpdated": "2026-12-17T15:07:20.842Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1856,7 +1856,9 @@
           "ip": "27.34.72.228"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-12-15",
       "updatedAt": "2026-12-15T18:33:39.969Z",
       "lastModifiedBy": "Kusum Chhetri (Email OTP Sign-Up)",
