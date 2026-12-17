@@ -1,6 +1,6 @@
 {
-  "revision": 1729,
-  "lastUpdated": "2026-12-17T14:59:30.349Z",
+  "revision": 1730,
+  "lastUpdated": "2026-12-17T15:01:08.586Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797519668586_azkq",
+      "timestamp": "2026-12-17T15:01:08.586Z",
+      "userId": "usr_94ee21823d93",
+      "email": "alexsharma4778@gmail.com",
+      "actor": "Sneha Jaisi (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797511141971_9594",
       "timestamp": "2026-12-17T12:39:01.971Z",
@@ -1200,18 +1209,67 @@
       "actor": "Sadikshya Thapa (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796175192233_jthh",
-      "timestamp": "2026-12-02T01:33:12.233Z",
-      "userId": "usr_9fbf360bf4df",
-      "email": "yashasvigtm28@gmail.com",
-      "actor": "Yashasvi Gautam (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_94ee21823d93",
+      "name": "Sneha Jaisi",
+      "username": "rosn143",
+      "email": "alexsharma4778@gmail.com",
+      "canonicalEmail": "alexsharma4778@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-17T15:01:08.529Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$ef3dd0f308da85f48103e5a552ccc4c2$e7946644af2bb1535ca9c32a8c3f8037d9155b1934af345fc41fe5d33adf7aac117875c5eedf38d20f613438477ccd0f4a081bdd10dfd80c10cad1d12fde0790",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-17T15:01:08.529Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_2f9e13d5c0cd125fb31a41cb",
+      "lastLoginAt": "2026-12-17T15:01:08.529Z",
+      "lastActiveAt": "2026-12-17T15:01:08.529Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.168",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-17",
+      "updatedAt": "2026-12-17T15:01:08.586Z",
+      "lastModifiedBy": "Sneha Jaisi (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797519668586_asrm",
+          "timestamp": "2026-12-17T15:01:08.586Z",
+          "actor": "Sneha Jaisi (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_35558149642e",
       "name": "Hari Acharya",
@@ -13777,7 +13835,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_d1b8b806f620c776d851cd99",
       "lastLoginAt": "2026-11-29T14:26:11.410Z",
-      "lastActiveAt": "2026-12-17T14:59:14.077Z",
+      "lastActiveAt": "2026-12-17T15:00:14.088Z",
       "onlineSinceAt": "2026-12-17T14:54:14.270Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
@@ -20730,7 +20788,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_21c4ada53272406aa4bf6707",
       "lastLoginAt": "2026-12-01T16:09:23.364Z",
-      "lastActiveAt": "2026-12-17T14:58:21.534Z",
+      "lastActiveAt": "2026-12-17T15:00:21.529Z",
       "onlineSinceAt": "2026-12-17T14:54:02.530Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
