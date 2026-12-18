@@ -1,6 +1,6 @@
 {
-  "revision": 1741,
-  "lastUpdated": "2026-12-18T14:47:12.505Z",
+  "revision": 1742,
+  "lastUpdated": "2026-12-18T15:16:49.462Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797607009461_jyz1",
+      "timestamp": "2026-12-18T15:16:49.461Z",
+      "userId": "usr_5835ed379ef8",
+      "email": "acharyasantosh346@gmail.com",
+      "actor": "santosh acharya (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797519668586_azkq",
       "timestamp": "2026-12-17T15:01:08.586Z",
@@ -1200,18 +1209,67 @@
       "actor": "Binaya (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796177092294_ce55",
-      "timestamp": "2026-12-02T02:04:52.294Z",
-      "userId": "usr_a7787c605731",
-      "email": "tsafal393@gmail.com",
-      "actor": "Sadikshya Thapa (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_5835ed379ef8",
+      "name": "santosh acharya",
+      "username": "santosh",
+      "email": "acharyasantosh346@gmail.com",
+      "canonicalEmail": "acharyasantosh346@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-18T15:16:49.402Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$ae6b80e7960ed6d6097c42b48d2aeaf5$9f658d9ad857a2052590b2da1fe752c912ff4cf96c575bf5c9c4d0158b4aff42e921942e03388c3472773dd9b6b37a62a49c66d51226b648ac3a98ac6af5de8d",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-18T15:16:49.402Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_a30e6e13b75207a0e31888a2",
+      "lastLoginAt": "2026-12-18T15:16:49.402Z",
+      "lastActiveAt": "2026-12-18T15:16:49.402Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "110.44.119.202",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-18",
+      "updatedAt": "2026-12-18T15:16:49.461Z",
+      "lastModifiedBy": "santosh acharya (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797607009461_hjh7",
+          "timestamp": "2026-12-18T15:16:49.461Z",
+          "actor": "santosh acharya (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_94ee21823d93",
       "name": "Sneha Jaisi",
@@ -1713,8 +1771,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_cf83f12ae4b4abd6e7c26380",
       "lastLoginAt": "2026-12-16T13:05:49.033Z",
-      "lastActiveAt": "2026-12-18T14:47:04.599Z",
-      "onlineSinceAt": "2026-12-18T14:46:44.870Z",
+      "lastActiveAt": "2026-12-18T15:16:05.664Z",
+      "onlineSinceAt": "2026-12-18T15:08:05.605Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -24442,8 +24500,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_6211d8f4e6b425c5eb1f2570",
       "lastLoginAt": "2026-12-18T13:53:04.447Z",
-      "lastActiveAt": "2026-12-18T14:40:17.958Z",
-      "onlineSinceAt": "2026-12-18T14:02:19.117Z",
+      "lastActiveAt": "2026-12-18T15:16:17.950Z",
+      "onlineSinceAt": "2026-12-18T15:07:17.940Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -29863,8 +29921,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_385b715c7654daeb08e2a2ae",
       "lastLoginAt": "2026-11-28T12:48:52.040Z",
-      "lastActiveAt": "2026-12-17T15:33:43.093Z",
-      "onlineSinceAt": "2026-12-17T15:33:23.072Z",
+      "lastActiveAt": "2026-12-18T15:11:05.621Z",
+      "onlineSinceAt": "2026-12-18T15:07:05.956Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -29875,7 +29933,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Edge · Windows",
-      "ipAddress": "103.129.135.231",
+      "ipAddress": "150.107.107.24",
       "activityLog": [
         {
           "at": "2026-12-17T15:33:23.072Z",
