@@ -1,6 +1,6 @@
 {
-  "revision": 1752,
-  "lastUpdated": "2026-12-19T12:22:33.164Z",
+  "revision": 1753,
+  "lastUpdated": "2026-12-19T13:28:45.872Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -14238,7 +14238,9 @@
           "ip": "27.34.73.48"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T15:06:32.426Z",
       "lastModifiedBy": "Basanta Chapagain (Email OTP Sign-Up)",
