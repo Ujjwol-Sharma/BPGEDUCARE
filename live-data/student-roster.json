@@ -1,6 +1,6 @@
 {
-  "revision": 1755,
-  "lastUpdated": "2026-12-19T14:36:15.427Z",
+  "revision": 1756,
+  "lastUpdated": "2026-12-19T14:39:57.163Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -14211,12 +14211,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_d62327be8b0f867501c53914",
       "lastLoginAt": "2026-11-29T15:06:32.371Z",
-      "lastActiveAt": "2026-12-19T14:35:40.871Z",
-      "onlineSinceAt": "2026-12-19T14:35:40.871Z",
-      "currentView": "Home",
+      "lastActiveAt": "2026-12-19T14:39:49.572Z",
+      "onlineSinceAt": "2026-12-19T14:39:46.117Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Home",
-      "isActiveTab": false,
+      "currentSection": "Grade XII Mathematics · notes",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -14225,6 +14225,24 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.73.42",
       "activityLog": [
+        {
+          "at": "2026-12-19T14:39:49.572Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.42"
+        },
+        {
+          "at": "2026-12-19T14:39:46.117Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 8/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 8/8)",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.42"
+        },
         {
           "at": "2026-12-19T14:35:40.871Z",
           "type": "tab_visibility",
