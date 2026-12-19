@@ -1,6 +1,6 @@
 {
-  "revision": 1748,
-  "lastUpdated": "2026-12-19T11:39:14.119Z",
+  "revision": 1749,
+  "lastUpdated": "2026-12-19T11:40:47.320Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -17951,20 +17951,137 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_fd4b556d4157171fb9c01ec0",
       "lastLoginAt": "2026-12-19T11:39:14.118Z",
-      "lastActiveAt": "2026-12-19T11:39:14.118Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "Signed in (Class 12)",
+      "lastActiveAt": "2026-12-19T11:40:32.981Z",
+      "onlineSinceAt": "2026-12-19T11:39:43.804Z",
+      "currentView": "PDF Reader · Unit 01 Algebra",
+      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPhone",
+      "deviceInfo": "Safari · iOS",
       "ipAddress": "27.34.73.50",
       "activityLog": [
+        {
+          "at": "2026-12-19T11:39:50.229Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.50"
+        },
+        {
+          "at": "2026-12-19T11:39:46.858Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 16/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 16/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.50"
+        },
+        {
+          "at": "2026-12-19T11:39:46.686Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 17/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 17/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.50"
+        },
+        {
+          "at": "2026-12-19T11:39:46.667Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 18/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 18/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.50"
+        },
+        {
+          "at": "2026-12-19T11:39:46.488Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 19/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 19/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.50"
+        },
+        {
+          "at": "2026-12-19T11:39:46.273Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 20/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 20/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.50"
+        },
+        {
+          "at": "2026-12-19T11:39:46.134Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 21/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 21/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.50"
+        },
+        {
+          "at": "2026-12-19T11:39:45.890Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 22/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 22/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.50"
+        },
+        {
+          "at": "2026-12-19T11:39:45.653Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 23/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 23/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.50"
+        },
+        {
+          "at": "2026-12-19T11:39:44.191Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 24/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 24/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.50"
+        },
+        {
+          "at": "2026-12-19T11:39:44.119Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 22/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 22/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.50"
+        },
+        {
+          "at": "2026-12-19T11:39:44.103Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 23/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 23/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.50"
+        },
+        {
+          "at": "2026-12-19T11:39:43.804Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 13/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 13/25)",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.50"
+        },
         {
           "at": "2026-11-29T15:06:10.821Z",
           "section": "Viewing CLASS-12 PDF",
@@ -21207,9 +21324,9 @@
       "termsAcceptedAt": "2026-11-28T12:18:45.081Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_1a6ad598c7d63b8f784c90cb",
-      "lastLoginAt": "2026-12-19T02:16:21.951Z",
-      "lastActiveAt": "2026-12-19T02:16:21.951Z",
+      "activeSessionId": "sid_5b3881bd9faafe5b55d1982e",
+      "lastLoginAt": "2026-12-19T11:40:47.320Z",
+      "lastActiveAt": "2026-12-19T11:40:47.320Z",
       "onlineSinceAt": "2026-12-17T15:29:12.767Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
