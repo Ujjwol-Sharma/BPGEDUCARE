@@ -1,6 +1,6 @@
 {
-  "revision": 1745,
-  "lastUpdated": "2026-12-19T02:16:21.951Z",
+  "revision": 1746,
+  "lastUpdated": "2026-12-19T08:58:42.550Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -13708,16 +13708,16 @@
       "googleSub": "",
       "avatarUrl": "",
       "hasPassword": true,
-      "passkey": "scrypt$036089237ce66f76f483198a62a9251f$49d748b50f250c66a6f2c8266f9f9cba4767d045379f2335b5f8f5636b6079821396cfd4a43be0f4012923f8a365362b4635b2e698cbe55fa76832866dd7d45e",
+      "passkey": "scrypt$bf01a08b33b1328d54a889ba8742f673$2dbaa839954ae360997856a9bd7126c9264521baec57dfff56a50ab0d55df71269edd37701961751113bb324be67dc02c50e7cbdea2fd1e9fbeffceff3165a72",
       "otpVerified": true,
       "termsAccepted": true,
       "termsVersion": "2026-11-27",
       "termsAcceptedAt": "2026-11-29T15:08:44.339Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_5beb82c36a2e9a1b7c81067e",
-      "lastLoginAt": "2026-12-17T14:59:30.349Z",
-      "lastActiveAt": "2026-12-17T14:59:30.349Z",
+      "activeSessionId": "sid_9ab2bb396e4be81b73fea31d",
+      "lastLoginAt": "2026-12-19T08:58:42.549Z",
+      "lastActiveAt": "2026-12-19T08:58:42.549Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
@@ -13728,7 +13728,7 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Edge on Windows",
       "ipAddress": "27.34.72.168",
       "activityLog": [
         {
@@ -13770,9 +13770,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-29",
-      "updatedAt": "2026-11-29T15:08:44.403Z",
-      "lastModifiedBy": "Sneha Jaisi (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-19T08:58:42.549Z",
+      "lastModifiedBy": "Sneha Jaisi (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1797670722549_m3gi",
+          "timestamp": "2026-12-19T08:58:42.549Z",
+          "actor": "Sneha Jaisi (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1795964924403_v2a5",
           "timestamp": "2026-11-29T15:08:44.403Z",
