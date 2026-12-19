@@ -1,6 +1,6 @@
 {
-  "revision": 1754,
-  "lastUpdated": "2026-12-19T13:32:39.900Z",
+  "revision": 1755,
+  "lastUpdated": "2026-12-19T14:36:15.427Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797690975427_7xkm",
+      "timestamp": "2026-12-19T14:36:15.427Z",
+      "userId": "usr_229f997e25e9",
+      "email": "basantachapagain72@gmail.com",
+      "actor": "Admin Console",
+      "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+      "details": "Basanta Chapagain: NOTE active via verified payment (1Y7V1JT)"
+    },
     {
       "id": "raud_1797682953164_rc2z",
       "timestamp": "2026-12-19T12:22:33.164Z",
@@ -1200,15 +1209,6 @@
       "actor": "Smith Kandel (Student)",
       "action": "CLASS_SWITCH_REQUESTED",
       "details": "Requested switch from Class 12 to Class 11"
-    },
-    {
-      "id": "raud_1796211734024_onpq",
-      "timestamp": "2026-12-02T11:42:14.024Z",
-      "userId": "usr_aff3918adc05",
-      "email": "brabimsubedi2066@gmail.com",
-      "actor": "Brabim Subedi (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
@@ -14189,12 +14189,12 @@
       "canonicalEmail": "basantachapagain72@gmail.com",
       "grade": "Class 12",
       "classKey": "class-12",
-      "plan": "free",
-      "planExpiresAt": "",
-      "planExplicitlySet": false,
+      "plan": "note",
+      "planExpiresAt": "2027-12-19T14:36:15.426Z",
+      "planExplicitlySet": true,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "pending",
+      "paymentStatus": "paid",
       "emailVerified": true,
       "verifiedAt": "2026-11-29T15:06:32.371Z",
       "verificationMethod": "email_otp",
@@ -14211,12 +14211,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_d62327be8b0f867501c53914",
       "lastLoginAt": "2026-11-29T15:06:32.371Z",
-      "lastActiveAt": "2026-12-19T13:32:32.923Z",
-      "onlineSinceAt": "2026-12-19T13:32:32.923Z",
-      "currentView": "On Checkout (Note)",
+      "lastActiveAt": "2026-12-19T14:35:40.871Z",
+      "onlineSinceAt": "2026-12-19T14:35:40.871Z",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "On Checkout (Note)",
-      "isActiveTab": true,
+      "currentSection": "Home",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -14225,6 +14225,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.73.42",
       "activityLog": [
+        {
+          "at": "2026-12-19T14:35:40.871Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.42"
+        },
         {
           "at": "2026-12-19T13:32:39.874Z",
           "type": "payment",
@@ -14258,9 +14267,16 @@
         "notif_1797146343959"
       ],
       "joinedAt": "2026-11-29",
-      "updatedAt": "2026-12-19T13:32:39.900Z",
-      "lastModifiedBy": "Basanta Chapagain (Student)",
+      "updatedAt": "2026-12-19T14:36:15.426Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1797690975426_9xyt",
+          "timestamp": "2026-12-19T14:36:15.426Z",
+          "actor": "Admin Console",
+          "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+          "details": "Order BPG-2026-00139 (Txn 1Y7V1JT, NPR 500) confirmed PAID. Plan FREE -> NOTE (expires 2027-12-19)"
+        },
         {
           "id": "aud_1797687159900_k10d",
           "timestamp": "2026-12-19T13:32:39.900Z",
@@ -20653,12 +20669,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_33bdc2ba1198ec6f6ad814a8",
       "lastLoginAt": "2026-12-19T10:00:20.428Z",
-      "lastActiveAt": "2026-12-19T13:32:35.981Z",
-      "onlineSinceAt": "2026-12-19T13:32:35.981Z",
+      "lastActiveAt": "2026-12-19T14:35:59.607Z",
+      "onlineSinceAt": "2026-12-19T14:35:59.607Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
-      "isActiveTab": false,
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -21491,8 +21507,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5e890dd9ba1cbd43172135c6",
       "lastLoginAt": "2026-12-19T11:42:45.109Z",
-      "lastActiveAt": "2026-12-19T11:42:45.109Z",
-      "onlineSinceAt": "2026-12-17T15:29:12.767Z",
+      "lastActiveAt": "2026-12-19T14:35:59.877Z",
+      "onlineSinceAt": "2026-12-19T14:35:59.877Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -21502,7 +21518,7 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.254.149",
       "activityLog": [
         {
