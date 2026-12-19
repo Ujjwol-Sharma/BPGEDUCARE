@@ -1,6 +1,6 @@
 {
-  "revision": 1753,
-  "lastUpdated": "2026-12-19T13:28:45.872Z",
+  "revision": 1754,
+  "lastUpdated": "2026-12-19T13:32:39.900Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -14194,7 +14194,7 @@
       "planExplicitlySet": false,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "none",
+      "paymentStatus": "pending",
       "emailVerified": true,
       "verifiedAt": "2026-11-29T15:06:32.371Z",
       "verificationMethod": "email_otp",
@@ -14211,20 +14211,36 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_d62327be8b0f867501c53914",
       "lastLoginAt": "2026-11-29T15:06:32.371Z",
-      "lastActiveAt": "2026-11-29T15:07:00.969Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-19T13:32:32.923Z",
+      "onlineSinceAt": "2026-12-19T13:32:32.923Z",
+      "currentView": "On Checkout (Note)",
       "currentDetail": "",
-      "currentSection": "Viewing CLASS-12 Lesson",
+      "currentSection": "On Checkout (Note)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
-      "ipAddress": "27.34.73.48",
+      "deviceInfo": "Chrome · Android",
+      "ipAddress": "27.34.73.42",
       "activityLog": [
+        {
+          "at": "2026-12-19T13:32:39.874Z",
+          "type": "payment",
+          "section": "Submitted Payment BPG-2026-00139 (Note · Rs. 500)",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.42"
+        },
+        {
+          "at": "2026-12-19T13:32:32.923Z",
+          "type": "tab_visibility",
+          "view": "On Checkout (Note)",
+          "detail": "",
+          "section": "On Checkout (Note)",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.42"
+        },
         {
           "at": "2026-11-29T15:07:00.969Z",
           "section": "Viewing CLASS-12 Lesson",
@@ -14242,9 +14258,16 @@
         "notif_1797146343959"
       ],
       "joinedAt": "2026-11-29",
-      "updatedAt": "2026-11-29T15:06:32.426Z",
-      "lastModifiedBy": "Basanta Chapagain (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-19T13:32:39.900Z",
+      "lastModifiedBy": "Basanta Chapagain (Student)",
       "auditLog": [
+        {
+          "id": "aud_1797687159900_k10d",
+          "timestamp": "2026-12-19T13:32:39.900Z",
+          "actor": "Basanta Chapagain (Student)",
+          "action": "PAYMENT_PROOF_SUBMITTED",
+          "details": "Order BPG-2026-00139 [VRF-CR9ZKD] (Note, Rs. 500, eSewa, TxCode 1Y7V1JT) submitted with receipt"
+        },
         {
           "id": "aud_1795964792426_yxw1",
           "timestamp": "2026-11-29T15:06:32.426Z",
@@ -20630,11 +20653,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_33bdc2ba1198ec6f6ad814a8",
       "lastLoginAt": "2026-12-19T10:00:20.428Z",
-      "lastActiveAt": "2026-12-19T12:22:08.200Z",
-      "onlineSinceAt": "2026-12-19T12:22:08.200Z",
-      "currentView": "PDF Reader · Unit 05 Calculus",
-      "currentDetail": "2.1  Integration · Concept PDF (Page 9/12)",
-      "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 9/12)",
+      "lastActiveAt": "2026-12-19T13:32:35.981Z",
+      "onlineSinceAt": "2026-12-19T13:32:35.981Z",
+      "currentView": "PDF Reader · Unit 01 Algebra",
+      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -20644,6 +20667,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.65.2",
       "activityLog": [
+        {
+          "at": "2026-12-19T13:32:35.981Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.65.2"
+        },
         {
           "at": "2026-12-19T11:41:07.597Z",
           "type": "heartbeat",
