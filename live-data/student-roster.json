@@ -1,6 +1,6 @@
 {
-  "revision": 1751,
-  "lastUpdated": "2026-12-19T11:42:45.110Z",
+  "revision": 1752,
+  "lastUpdated": "2026-12-19T12:22:33.164Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797682953164_rc2z",
+      "timestamp": "2026-12-19T12:22:33.164Z",
+      "userId": "usr_770690880739",
+      "email": "supriya2sharma23@gmail.com",
+      "actor": "Supriya Sharma (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797607866730_r1hb",
       "timestamp": "2026-12-18T15:31:06.730Z",
@@ -1200,18 +1209,67 @@
       "actor": "Brabim Subedi (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796181352258_j8pp",
-      "timestamp": "2026-12-02T03:15:52.258Z",
-      "userId": "usr_65ce34f44842",
-      "email": "thapakasis21@gmail.com",
-      "actor": "Kasis Thapa (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_770690880739",
+      "name": "Supriya Sharma",
+      "username": "supriyasharma",
+      "email": "supriya2sharma23@gmail.com",
+      "canonicalEmail": "supriya2sharma23@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-19T12:22:33.109Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$7fcb8f8b44115dc9998f6d9d4c2c0e81$184aa5169fc86a353d8c276326c8597dedbd3fa12821a967d1e5cf846efa1f07931c59f4870d083f5a73701e03f708081e246d26e554727af94beddbc54a93cf",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-19T12:22:33.109Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_7055ad69e78507ba4e406fa4",
+      "lastLoginAt": "2026-12-19T12:22:33.109Z",
+      "lastActiveAt": "2026-12-19T12:22:33.109Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "113.199.234.184",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-19",
+      "updatedAt": "2026-12-19T12:22:33.163Z",
+      "lastModifiedBy": "Supriya Sharma (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797682953163_2nef",
+          "timestamp": "2026-12-19T12:22:33.163Z",
+          "actor": "Supriya Sharma (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_2e5db5dec086",
       "name": "Aaditya Bhattarai",
@@ -13717,11 +13775,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9ab2bb396e4be81b73fea31d",
       "lastLoginAt": "2026-12-19T08:58:42.549Z",
-      "lastActiveAt": "2026-12-19T11:42:31.669Z",
-      "onlineSinceAt": "2026-12-19T11:42:31.669Z",
+      "lastActiveAt": "2026-12-19T12:22:23.514Z",
+      "onlineSinceAt": "2026-12-19T12:21:48.720Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -13731,6 +13789,60 @@
       "deviceInfo": "Edge · Windows",
       "ipAddress": "27.34.72.168",
       "activityLog": [
+        {
+          "at": "2026-12-19T12:22:23.514Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.168"
+        },
+        {
+          "at": "2026-12-19T12:22:21.749Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.168"
+        },
+        {
+          "at": "2026-12-19T12:22:21.006Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.168"
+        },
+        {
+          "at": "2026-12-19T12:22:14.746Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.168"
+        },
+        {
+          "at": "2026-12-19T12:22:14.741Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.168"
+        },
+        {
+          "at": "2026-12-19T12:21:48.720Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.168"
+        },
         {
           "at": "2026-12-19T11:38:55.849Z",
           "type": "tab_visibility",
@@ -20516,8 +20628,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_33bdc2ba1198ec6f6ad814a8",
       "lastLoginAt": "2026-12-19T10:00:20.428Z",
-      "lastActiveAt": "2026-12-19T11:42:07.722Z",
-      "onlineSinceAt": "2026-12-19T11:41:07.597Z",
+      "lastActiveAt": "2026-12-19T12:22:08.200Z",
+      "onlineSinceAt": "2026-12-19T12:22:08.200Z",
       "currentView": "PDF Reader · Unit 05 Calculus",
       "currentDetail": "2.1  Integration · Concept PDF (Page 9/12)",
       "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 9/12)",
