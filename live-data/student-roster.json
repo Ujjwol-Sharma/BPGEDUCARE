@@ -1,6 +1,6 @@
 {
-  "revision": 1747,
-  "lastUpdated": "2026-12-19T10:00:20.428Z",
+  "revision": 1748,
+  "lastUpdated": "2026-12-19T11:39:14.119Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -13717,8 +13717,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9ab2bb396e4be81b73fea31d",
       "lastLoginAt": "2026-12-19T08:58:42.549Z",
-      "lastActiveAt": "2026-12-19T09:59:41.894Z",
-      "onlineSinceAt": "2026-12-19T09:56:51.853Z",
+      "lastActiveAt": "2026-12-19T11:39:11.939Z",
+      "onlineSinceAt": "2026-12-19T11:38:51.932Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
@@ -13731,6 +13731,15 @@
       "deviceInfo": "Edge · Windows",
       "ipAddress": "27.34.72.168",
       "activityLog": [
+        {
+          "at": "2026-12-19T11:38:55.849Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+          "device": "Edge · Windows",
+          "ip": "27.34.72.168"
+        },
         {
           "at": "2026-12-19T09:57:29.473Z",
           "type": "tab_visibility",
@@ -17940,13 +17949,13 @@
       "termsAcceptedAt": "2026-11-28T07:28:46.075Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_749674cff407104e81f3289f",
-      "lastLoginAt": "2026-11-28T07:28:46.075Z",
-      "lastActiveAt": "2026-11-29T15:06:10.821Z",
+      "activeSessionId": "sid_fd4b556d4157171fb9c01ec0",
+      "lastLoginAt": "2026-12-19T11:39:14.118Z",
+      "lastActiveAt": "2026-12-19T11:39:14.118Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
-      "currentSection": "Viewing CLASS-12 PDF",
+      "currentSection": "Signed in (Class 12)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -17954,7 +17963,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Safari on iPhone",
-      "ipAddress": "27.34.73.97",
+      "ipAddress": "27.34.73.50",
       "activityLog": [
         {
           "at": "2026-11-29T15:06:10.821Z",
