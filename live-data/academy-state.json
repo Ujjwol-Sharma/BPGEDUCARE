@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:36:15.426Z",
+  "lastUpdated": "2026-12-19T15:25:03.057Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4644,14 +4644,18 @@
       "receiptImage": "",
       "flaggedFake": false,
       "orderSignature": "94a002b502fa019015c68870e0343cabe103e8d24e32e2a8b077e68c66d6b754",
-      "status": "created",
+      "status": "paid",
       "rejectionReason": "",
-      "verifiedBy": "",
-      "verifiedAt": "",
-      "adminNote": "Order created on server; awaiting QR payment and transaction code.",
+      "verifiedBy": "Admin Console",
+      "verifiedAt": "2026-12-19T15:25:03.057Z",
+      "adminNote": "Payment verified and plan unlocked by Admin.",
       "createdAt": "2026-12-15T12:08:35.435Z",
-      "updatedAt": "2026-12-15T12:08:35.435Z",
-      "reviewedAt": ""
+      "updatedAt": "2026-12-19T15:25:03.057Z",
+      "reviewedAt": "2026-12-19T15:25:03.057Z",
+      "activatedAt": "2026-12-19T15:25:03.057Z",
+      "durationDays": 365,
+      "expiresAt": "2027-12-19T15:25:03.057Z",
+      "activationCount": 1
     },
     {
       "id": "pay_1797336096224_3iwi",
@@ -6172,7 +6176,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 580,
+  "revision": 582,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {

@@ -1,6 +1,6 @@
 {
-  "revision": 1761,
-  "lastUpdated": "2026-12-19T14:46:17.216Z",
+  "revision": 1762,
+  "lastUpdated": "2026-12-19T15:25:03.058Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797693903057_q0mh",
+      "timestamp": "2026-12-19T15:25:03.057Z",
+      "userId": "usr_546c23b65a07",
+      "email": "pratigyastha96@gmail.com",
+      "actor": "Admin Console",
+      "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+      "details": "Pratigya stha: GOLD active via verified payment (BPG-2026-00138)"
+    },
     {
       "id": "raud_1797690975427_7xkm",
       "timestamp": "2026-12-19T14:36:15.427Z",
@@ -1200,15 +1209,6 @@
       "actor": "Swarnim Adhikari (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796217149158_fse2",
-      "timestamp": "2026-12-02T13:12:29.158Z",
-      "userId": "usr_a786d18f0f8c",
-      "email": "smithkandel593@gmail.com",
-      "actor": "Smith Kandel (Student)",
-      "action": "CLASS_SWITCH_REQUESTED",
-      "details": "Requested switch from Class 12 to Class 11"
     }
   ],
   "accounts": [
@@ -1897,8 +1897,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_cf83f12ae4b4abd6e7c26380",
       "lastLoginAt": "2026-12-16T13:05:49.033Z",
-      "lastActiveAt": "2026-12-18T15:31:05.619Z",
-      "onlineSinceAt": "2026-12-18T15:20:05.643Z",
+      "lastActiveAt": "2026-12-19T15:25:01.540Z",
+      "onlineSinceAt": "2026-12-19T15:25:01.540Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -1909,7 +1909,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "160.250.255.112",
+      "ipAddress": "160.250.254.139",
       "activityLog": [
         {
           "at": "2026-12-18T14:46:44.870Z",
@@ -2483,12 +2483,12 @@
       "canonicalEmail": "pratigyastha96@gmail.com",
       "grade": "Class 12",
       "classKey": "class-12",
-      "plan": "free",
-      "planExpiresAt": "",
-      "planExplicitlySet": false,
+      "plan": "gold",
+      "planExpiresAt": "2027-12-19T15:25:03.057Z",
+      "planExplicitlySet": true,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "none",
+      "paymentStatus": "paid",
       "emailVerified": true,
       "verifiedAt": "2026-12-15T12:00:33.191Z",
       "verificationMethod": "email_otp",
@@ -2551,9 +2551,16 @@
         "notif_1797146343959"
       ],
       "joinedAt": "2026-12-15",
-      "updatedAt": "2026-12-15T12:00:33.262Z",
-      "lastModifiedBy": "Pratigya stha (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-19T15:25:03.057Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1797693903057_grid",
+          "timestamp": "2026-12-19T15:25:03.057Z",
+          "actor": "Admin Console",
+          "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+          "details": "Order BPG-2026-00138 (Txn N/A, NPR 1999) confirmed PAID. Plan FREE -> GOLD (expires 2027-12-19)"
+        },
         {
           "id": "aud_1797336033262_zkzk",
           "timestamp": "2026-12-15T12:00:33.262Z",
@@ -20696,8 +20703,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_33bdc2ba1198ec6f6ad814a8",
       "lastLoginAt": "2026-12-19T10:00:20.428Z",
-      "lastActiveAt": "2026-12-19T14:45:39.600Z",
-      "onlineSinceAt": "2026-12-19T14:44:59.603Z",
+      "lastActiveAt": "2026-12-19T15:24:59.579Z",
+      "onlineSinceAt": "2026-12-19T15:24:59.579Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
