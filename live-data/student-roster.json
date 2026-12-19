@@ -1,6 +1,6 @@
 {
-  "revision": 1757,
-  "lastUpdated": "2026-12-19T14:40:06.457Z",
+  "revision": 1759,
+  "lastUpdated": "2026-12-19T14:45:53.828Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -14209,20 +14209,20 @@
       "termsAcceptedAt": "2026-11-29T15:06:32.371Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_d62327be8b0f867501c53914",
-      "lastLoginAt": "2026-11-29T15:06:32.371Z",
-      "lastActiveAt": "2026-12-19T14:39:49.572Z",
-      "onlineSinceAt": "2026-12-19T14:39:46.117Z",
+      "activeSessionId": "sid_b9c5db313d428a6572b300d8",
+      "lastLoginAt": "2026-12-19T14:45:51.028Z",
+      "lastActiveAt": "2026-12-19T14:45:51.028Z",
+      "onlineSinceAt": "2026-12-19T14:45:11.026Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Signed in (Class 12)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Android",
+      "deviceInfo": "Safari on iPhone",
       "ipAddress": "27.34.73.42",
       "activityLog": [
         {
@@ -20687,8 +20687,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_33bdc2ba1198ec6f6ad814a8",
       "lastLoginAt": "2026-12-19T10:00:20.428Z",
-      "lastActiveAt": "2026-12-19T14:39:59.536Z",
-      "onlineSinceAt": "2026-12-19T14:39:59.536Z",
+      "lastActiveAt": "2026-12-19T14:45:39.600Z",
+      "onlineSinceAt": "2026-12-19T14:44:59.603Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
@@ -21525,8 +21525,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5e890dd9ba1cbd43172135c6",
       "lastLoginAt": "2026-12-19T11:42:45.109Z",
-      "lastActiveAt": "2026-12-19T14:39:59.695Z",
-      "onlineSinceAt": "2026-12-19T14:39:59.695Z",
+      "lastActiveAt": "2026-12-19T14:45:39.703Z",
+      "onlineSinceAt": "2026-12-19T14:45:16.328Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -21539,6 +21539,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.254.149",
       "activityLog": [
+        {
+          "at": "2026-12-19T14:45:16.328Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.149"
+        },
         {
           "at": "2026-12-17T15:33:16.913Z",
           "type": "heartbeat",
@@ -22067,15 +22076,6 @@
           "view": "Grade XII → Unit 05 Calculus",
           "detail": "Sub-Topics & PDFs",
           "section": "Grade XII → Unit 05 Calculus · Sub-Topics & PDFs",
-          "device": "Chrome · Windows",
-          "ip": "160.250.255.177"
-        },
-        {
-          "at": "2026-12-02T01:51:07.922Z",
-          "type": "heartbeat",
-          "view": "Grade XII Mathematics · live",
-          "detail": "",
-          "section": "Grade XII Mathematics · live",
           "device": "Chrome · Windows",
           "ip": "160.250.255.177"
         }
