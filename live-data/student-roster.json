@@ -1,6 +1,6 @@
 {
-  "revision": 1772,
-  "lastUpdated": "2026-12-20T14:36:59.024Z",
+  "revision": 1773,
+  "lastUpdated": "2026-12-20T14:43:43.772Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797777823771_ihsu",
+      "timestamp": "2026-12-20T14:43:43.771Z",
+      "userId": "usr_c706870e873a",
+      "email": "panjiyarkhusi07@gmail.com",
+      "actor": "Nimi panjiyar (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797777419024_pkvq",
       "timestamp": "2026-12-20T14:36:59.024Z",
@@ -1200,18 +1209,67 @@
       "actor": "Yssue (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796228998948_zy1u",
-      "timestamp": "2026-12-02T16:29:58.948Z",
-      "userId": "usr_0ce80f2d5909",
-      "email": "swarooprajkandel@gmail.com",
-      "actor": "Swaroop Raj Kandel (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_c706870e873a",
+      "name": "Nimi panjiyar",
+      "username": "nimi_12",
+      "email": "panjiyarkhusi07@gmail.com",
+      "canonicalEmail": "panjiyarkhusi07@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-20T14:43:43.705Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$fcb8a7629e1cd47fcd4b09b4a4f2a07f$74e6a49a2e420704734008c0b67c2e4a4a87369e0dd6bfbfcbad10238eb83746666887944f3ba08ba9cac7382b5050be0bce05b6e2b3efa6c481997df8f6f187",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-20T14:43:43.705Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_33b26bbb8a8c8b86fe240340",
+      "lastLoginAt": "2026-12-20T14:43:43.705Z",
+      "lastActiveAt": "2026-12-20T14:43:43.705Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.190.41.69",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-20",
+      "updatedAt": "2026-12-20T14:43:43.771Z",
+      "lastModifiedBy": "Nimi panjiyar (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797777823771_m4ic",
+          "timestamp": "2026-12-20T14:43:43.771Z",
+          "actor": "Nimi panjiyar (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_973f41fd8930",
       "name": "Abhyudaya Bhattarai",
@@ -1242,20 +1300,84 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_c1ce80fb13c0b2c3cf93ed33",
       "lastLoginAt": "2026-12-20T14:36:58.968Z",
-      "lastActiveAt": "2026-12-20T14:36:58.968Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-12-20T14:37:33.484Z",
+      "onlineSinceAt": "2026-12-20T14:37:02.507Z",
+      "currentView": "Grade XII → Unit 04 Vectors",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 04 Vectors · Sub-Topics & PDFs",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "43.231.208.215",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-20T14:37:33.484Z",
+          "type": "tab_visibility",
+          "view": "Grade XII → Unit 04 Vectors",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 04 Vectors · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "43.231.208.215"
+        },
+        {
+          "at": "2026-12-20T14:37:20.237Z",
+          "type": "view",
+          "view": "Grade XII → Unit 04 Vectors",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on Windows",
+          "ip": "43.231.208.215"
+        },
+        {
+          "at": "2026-12-20T14:37:15.944Z",
+          "type": "view",
+          "view": "Grade XII → Unit 04 Vectors",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 04 Vectors · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "43.231.208.215"
+        },
+        {
+          "at": "2026-12-20T14:37:10.086Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Windows",
+          "ip": "43.231.208.215"
+        },
+        {
+          "at": "2026-12-20T14:37:08.941Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "43.231.208.215"
+        },
+        {
+          "at": "2026-12-20T14:37:08.507Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Windows",
+          "ip": "43.231.208.215"
+        },
+        {
+          "at": "2026-12-20T14:37:02.507Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "43.231.208.215"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-20",
       "updatedAt": "2026-12-20T14:36:59.024Z",
@@ -7636,7 +7758,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_4df0012edfb2d3559b3bf0a1",
       "lastLoginAt": "2026-12-07T20:55:06.008Z",
-      "lastActiveAt": "2026-12-20T14:36:56.841Z",
+      "lastActiveAt": "2026-12-20T14:42:56.827Z",
       "onlineSinceAt": "2026-12-20T14:25:56.864Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
@@ -21175,11 +21297,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_33bdc2ba1198ec6f6ad814a8",
       "lastLoginAt": "2026-12-19T10:00:20.428Z",
-      "lastActiveAt": "2026-12-19T15:24:59.579Z",
-      "onlineSinceAt": "2026-12-19T15:24:59.579Z",
+      "lastActiveAt": "2026-12-20T14:43:32.272Z",
+      "onlineSinceAt": "2026-12-20T14:37:58.149Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 3/8)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 3/8)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -21189,6 +21311,114 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.65.2",
       "activityLog": [
+        {
+          "at": "2026-12-20T14:38:23.109Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 3/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 3/8)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-20T14:38:19.320Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 2/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 2/8)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-20T14:38:13.127Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-20T14:38:12.437Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 2/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 2/8)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-20T14:38:07.922Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-20T14:38:06.918Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 2/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 2/8)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-20T14:38:04.234Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-20T14:38:02.106Z",
+          "type": "pdf_view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing Unit 01 Algebra → 1.2 Binomial Theorem (Concept PDF)",
+          "device": "Chrome on Windows",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-20T14:38:02.104Z",
+          "type": "view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Chrome on Windows",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-20T14:38:00.455Z",
+          "type": "view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-20T14:38:00.294Z",
+          "type": "view",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Chrome on Windows",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-20T14:37:58.149Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "27.34.65.2"
+        },
         {
           "at": "2026-12-19T13:32:35.981Z",
           "type": "tab_visibility",
@@ -22013,7 +22243,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5e890dd9ba1cbd43172135c6",
       "lastLoginAt": "2026-12-19T11:42:45.109Z",
-      "lastActiveAt": "2026-12-20T14:36:10.560Z",
+      "lastActiveAt": "2026-12-20T14:43:10.602Z",
       "onlineSinceAt": "2026-12-20T14:25:41.788Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
