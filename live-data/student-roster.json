@@ -1,6 +1,6 @@
 {
-  "revision": 1770,
-  "lastUpdated": "2026-12-20T13:19:05.026Z",
+  "revision": 1771,
+  "lastUpdated": "2026-12-20T14:28:46.124Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797776926124_23gz",
+      "timestamp": "2026-12-20T14:28:46.124Z",
+      "userId": "usr_476f15e31b33",
+      "email": "swikritigautam06@gmail.com",
+      "actor": "Swikriti Gautam (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797751238102_hfs2",
       "timestamp": "2026-12-20T07:20:38.102Z",
@@ -1200,18 +1209,67 @@
       "actor": "ronismn_86 (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796223854755_4vqt",
-      "timestamp": "2026-12-02T15:04:14.755Z",
-      "userId": "usr_a786d18f0f8c",
-      "email": "smithkandel593@gmail.com",
-      "actor": "Admin Console",
-      "action": "CLASS_SWITCH_APPROVED",
-      "details": "Smith Kandel: switch approved Class 12 -> Class 11"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_476f15e31b33",
+      "name": "Swikriti Gautam",
+      "username": "swikriti_22",
+      "email": "swikritigautam06@gmail.com",
+      "canonicalEmail": "swikritigautam06@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-20T14:28:46.064Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$69c1426553af0b917fe3e567380c0cf6$1543a6170b0da4f5e4e0f90b63c2da781669c320a1c3468e1ddeb8f23594ae3796ba3500738d29e619da15a567c5a951c122d7d3693083b5efb8268e6b84046b",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-20T14:28:46.064Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_af52a8cb7f51837499fbdfed",
+      "lastLoginAt": "2026-12-20T14:28:46.064Z",
+      "lastActiveAt": "2026-12-20T14:28:46.064Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.244",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-20",
+      "updatedAt": "2026-12-20T14:28:46.124Z",
+      "lastModifiedBy": "Swikriti Gautam (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797776926124_hyxa",
+          "timestamp": "2026-12-20T14:28:46.124Z",
+          "actor": "Swikriti Gautam (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_afc2fdd018a5",
       "name": "Kritagya Gautam",
@@ -7510,8 +7568,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_4df0012edfb2d3559b3bf0a1",
       "lastLoginAt": "2026-12-07T20:55:06.008Z",
-      "lastActiveAt": "2026-12-20T07:26:59.531Z",
-      "onlineSinceAt": "2026-12-20T07:24:52.812Z",
+      "lastActiveAt": "2026-12-20T14:27:56.910Z",
+      "onlineSinceAt": "2026-12-20T14:25:56.864Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
@@ -7522,7 +7580,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "103.166.100.36",
+      "ipAddress": "103.166.100.51",
       "activityLog": [
         {
           "at": "2026-12-20T07:26:59.531Z",
@@ -21887,11 +21945,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5e890dd9ba1cbd43172135c6",
       "lastLoginAt": "2026-12-19T11:42:45.109Z",
-      "lastActiveAt": "2026-12-19T14:45:59.914Z",
-      "onlineSinceAt": "2026-12-19T14:45:16.328Z",
-      "currentView": "Grade XII Mathematics · live",
+      "lastActiveAt": "2026-12-20T14:28:10.568Z",
+      "onlineSinceAt": "2026-12-20T14:25:41.788Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · live",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -21901,6 +21959,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.254.149",
       "activityLog": [
+        {
+          "at": "2026-12-20T14:25:41.788Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.149"
+        },
         {
           "at": "2026-12-19T14:45:16.328Z",
           "type": "tab_visibility",
@@ -22429,15 +22496,6 @@
           "view": "Grade XII Mathematics · notes",
           "detail": "",
           "section": "Grade XII Mathematics · notes",
-          "device": "Chrome · Windows",
-          "ip": "160.250.255.177"
-        },
-        {
-          "at": "2026-12-02T15:04:05.703Z",
-          "type": "heartbeat",
-          "view": "Grade XII → Unit 05 Calculus",
-          "detail": "Sub-Topics & PDFs",
-          "section": "Grade XII → Unit 05 Calculus · Sub-Topics & PDFs",
           "device": "Chrome · Windows",
           "ip": "160.250.255.177"
         }
