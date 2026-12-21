@@ -1,6 +1,6 @@
 {
-  "revision": 1782,
-  "lastUpdated": "2026-12-21T14:49:30.349Z",
+  "revision": 1783,
+  "lastUpdated": "2026-12-21T15:26:53.840Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -15253,7 +15253,9 @@
           "ip": "49.244.59.236"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-11-29",
       "updatedAt": "2026-11-29T14:26:11.469Z",
       "lastModifiedBy": "Riyaz Thapa Magar (Email OTP Sign-Up)",
