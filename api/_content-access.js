@@ -15,7 +15,159 @@ const {
     recordStudentActivity,
     normalizePlan
 } = require('./_access-control');
+const crypto = require('crypto');
+const { PDFDocument, StandardFonts, rgb, degrees } = require('pdf-lib');
 const { readDurablePdfBuffer, readDurableCoverBuffer } = require('./_durable-storage');
+
+const WATERMARK_PDF_CACHE = new Map();
+const WATERMARK_PDF_CACHE_MAX = 10;
+
+function sanitizePdfText(raw, font) {
+    const input = String(raw || '').replace(/\s+/g, ' ').trim();
+    let out = '';
+    for (const ch of input) {
+        try {
+            font.encodeText(ch);
+            out += ch;
+        } catch (e) {
+            // Omit characters outside WinAnsi so drawText never throws
+        }
+    }
+    return out.replace(/\s+/g, ' ').trim();
+}
+
+function buildStudentWatermarkLine(user, font) {
+    if (user && user.email) {
+        const email = sanitizePdfText(user.email, font) || 'student';
+        const fallbackUname = String(user.email).split('@')[0] || 'student';
+        const uname = sanitizePdfText(user.username || fallbackUname, font) || 'student';
+        const name = sanitizePdfText(user.name, font) || 'Student';
+        const sep = sanitizePdfText('•', font) ? ' • ' : ' | ';
+        return `${name}${sep}@${uname}${sep}${email}`;
+    }
+    return 'Protected Study Copy';
+}
+
+async function resolveRawPdfBuffer(item) {
+    if (!item) return null;
+    const rawUrl = String(item.fileUrl || '');
+    if (rawUrl.startsWith('data:application/pdf;base64,')) {
+        return Buffer.from(rawUrl.slice('data:application/pdf;base64,'.length), 'base64');
+    }
+    if (item.id) {
+        const durableBuf = await readDurablePdfBuffer(item.id);
+        if (durableBuf) return durableBuf;
+    }
+    if (/^https?:\/\//i.test(rawUrl) && typeof fetch === 'function') {
+        const resp = await fetch(rawUrl);
+        if (resp.ok) {
+            const arr = await resp.arrayBuffer();
+            return Buffer.from(arr);
+        }
+    }
+    return null;
+}
+
+async function stampStudentWatermarkOnPdf(pdfBuffer, user) {
+    if (!Buffer.isBuffer(pdfBuffer) || pdfBuffer.length === 0) return pdfBuffer;
+    const identityProbe = user && user.email
+        ? `${user.name || ''}|${user.username || ''}|${user.email}`
+        : 'Protected Study Copy';
+    const cacheKey = crypto.createHash('sha1').update(pdfBuffer).update('|').update(identityProbe).digest('hex');
+    if (WATERMARK_PDF_CACHE.has(cacheKey)) {
+        const cached = WATERMARK_PDF_CACHE.get(cacheKey);
+        WATERMARK_PDF_CACHE.delete(cacheKey);
+        WATERMARK_PDF_CACHE.set(cacheKey, cached);
+        return cached;
+    }
+
+    const pdfDoc = await PDFDocument.load(pdfBuffer, { ignoreEncryption: true });
+    const fontBold = await pdfDoc.embedFont(StandardFonts.HelveticaBold);
+    const fontRegular = await pdfDoc.embedFont(StandardFonts.Helvetica);
+
+    const brandText = 'BPG EDUCARE';
+    const userLine = buildStudentWatermarkLine(user, fontRegular);
+    const inkColor = rgb(17 / 255, 17 / 255, 20 / 255);
+    const inkOpacity = 0.13;
+
+    try {
+        pdfDoc.setProducer('BPG EDUCARE Protected Content Server');
+        pdfDoc.setSubject(`Licensed to ${userLine}`);
+    } catch (e) {}
+
+    const pages = pdfDoc.getPages();
+    for (const page of pages) {
+        const box = (typeof page.getCropBox === 'function' && page.getCropBox()) || page.getMediaBox();
+        const boxX = Number(box.x) || 0;
+        const boxY = Number(box.y) || 0;
+        const boxW = Number(box.width) || page.getWidth() || 595;
+        const boxH = Number(box.height) || page.getHeight() || 842;
+
+        const rot = (((page.getRotation()?.angle || 0) % 360) + 360) % 360;
+        const swapped = rot === 90 || rot === 270;
+        const visW = swapped ? boxH : boxW;
+        const visH = swapped ? boxW : boxH;
+
+        const cx = boxX + boxW / 2;
+        const cy = boxY + boxH / 2;
+        const drawDeg = (rot + 28) % 360;
+        const rad = (drawDeg * Math.PI) / 180;
+        const cosA = Math.cos(rad);
+        const sinA = Math.sin(rad);
+
+        const scaleRef = Math.max(0.55, Math.min(2.4, visW / 595));
+        const maxSpan = Math.min(Math.hypot(visW, visH) * 0.78, visW * 0.96);
+
+        let brandSize = Math.round(30 * scaleRef);
+        let brandW = fontBold.widthOfTextAtSize(brandText, brandSize);
+        if (brandW > maxSpan && brandW > 0) {
+            brandSize = Math.max(10, Math.floor(brandSize * (maxSpan / brandW)));
+            brandW = fontBold.widthOfTextAtSize(brandText, brandSize);
+        }
+        const brandH = fontBold.heightAtSize(brandSize);
+
+        let userSize = Math.max(8, Math.round(13 * scaleRef));
+        let userW = fontRegular.widthOfTextAtSize(userLine, userSize);
+        if (userW > maxSpan && userW > 0) {
+            userSize = Math.max(7, userSize * (maxSpan / userW));
+            userW = fontRegular.widthOfTextAtSize(userLine, userSize);
+        }
+        const userH = fontRegular.heightAtSize(userSize);
+
+        const brandU = -brandW / 2;
+        const brandV = 12 * scaleRef - brandH / 3;
+        page.drawText(brandText, {
+            x: cx + brandU * cosA - brandV * sinA,
+            y: cy + brandU * sinA + brandV * cosA,
+            size: brandSize,
+            font: fontBold,
+            color: inkColor,
+            opacity: inkOpacity,
+            rotate: degrees(drawDeg)
+        });
+
+        const userU = -userW / 2;
+        const userV = -16 * scaleRef - userH / 3;
+        page.drawText(userLine, {
+            x: cx + userU * cosA - userV * sinA,
+            y: cy + userU * sinA + userV * cosA,
+            size: userSize,
+            font: fontRegular,
+            color: inkColor,
+            opacity: inkOpacity,
+            rotate: degrees(drawDeg)
+        });
+    }
+
+    const outBytes = await pdfDoc.save();
+    const outBuf = Buffer.from(outBytes);
+    WATERMARK_PDF_CACHE.set(cacheKey, outBuf);
+    if (WATERMARK_PDF_CACHE.size > WATERMARK_PDF_CACHE_MAX) {
+        const oldest = WATERMARK_PDF_CACHE.keys().next().value;
+        if (oldest) WATERMARK_PDF_CACHE.delete(oldest);
+    }
+    return outBuf;
+}
 
 module.exports = async function contentAccessHandler(req, res) {
     res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, private, max-age=0');
@@ -168,18 +320,26 @@ module.exports = async function contentAccessHandler(req, res) {
                 : `Viewing Question Bank · ${found.title || 'Past Paper'}`;
             recordStudentActivity(user, req, label, 'pdf_view');
         }
-        let fileUrl = String(found.fileUrl || '');
-        if (!fileUrl.startsWith('data:application/pdf;base64,')) {
-            const durableBuf = await readDurablePdfBuffer(found.id);
-            if (durableBuf) {
-                fileUrl = `data:application/pdf;base64,${durableBuf.toString('base64')}`;
+        let pdfBuf = await resolveRawPdfBuffer(found);
+        let serverWatermarked = false;
+        if (pdfBuf && !isAdmin) {
+            try {
+                pdfBuf = await stampStudentWatermarkOnPdf(pdfBuf, user);
+                serverWatermarked = true;
+            } catch (wmErr) {
+                res.statusCode = 500;
+                res.end(JSON.stringify({ ok: false, code: 'WATERMARK_FAILED', error: 'Unable to prepare protected PDF.' }));
+                return;
             }
         }
+        const fileUrl = pdfBuf
+            ? `data:application/pdf;base64,${pdfBuf.toString('base64')}`
+            : (isAdmin ? String(found.fileUrl || '') : '');
         res.statusCode = 200;
         res.end(JSON.stringify({
             ok: true,
             itemType,
-            item: Object.assign({}, found, { fileUrl })
+            item: Object.assign({}, found, { fileUrl, serverWatermarked })
         }));
         return;
     }
@@ -395,21 +555,27 @@ module.exports = async function contentAccessHandler(req, res) {
             recordStudentActivity(user, req, richLoc, 'pdf_view');
         }
 
-        let fileUrl = String(foundPdf.fileUrl || '');
-        if (!fileUrl.startsWith('data:application/pdf;base64,')) {
-            const durableBuf = await readDurablePdfBuffer(foundPdf.id);
-            if (durableBuf) {
-                fileUrl = `data:application/pdf;base64,${durableBuf.toString('base64')}`;
+        let pdfBuf = await resolveRawPdfBuffer(foundPdf);
+        let serverWatermarked = false;
+        if (pdfBuf && !isAdmin) {
+            try {
+                pdfBuf = await stampStudentWatermarkOnPdf(pdfBuf, user);
+                serverWatermarked = true;
+            } catch (wmErr) {
+                res.statusCode = 500;
+                res.end(JSON.stringify({ ok: false, code: 'WATERMARK_FAILED', error: 'Unable to prepare protected PDF.' }));
+                return;
             }
         }
-        if (rawMode && fileUrl.startsWith('data:application/pdf;base64,')) {
-            const b64 = fileUrl.slice('data:application/pdf;base64,'.length);
-            const buf = Buffer.from(b64, 'base64');
+        const fileUrl = pdfBuf
+            ? `data:application/pdf;base64,${pdfBuf.toString('base64')}`
+            : (isAdmin ? String(foundPdf.fileUrl || '') : '');
+        if (rawMode && pdfBuf) {
             const safeFilename = String(foundPdf.fileName || (foundPdf.title || 'lesson') + '.pdf').replace(/[^a-zA-Z0-9._-]/g, '_');
             res.statusCode = 200;
             res.setHeader('Content-Type', 'application/pdf');
             res.setHeader('Content-Disposition', `inline; filename="${safeFilename}"`);
-            res.end(buf);
+            res.end(pdfBuf);
             return;
         }
 
@@ -419,7 +585,7 @@ module.exports = async function contentAccessHandler(req, res) {
             itemType: 'lesson-pdf',
             classKey,
             lessonId,
-            item: Object.assign({}, foundPdf, { fileUrl })
+            item: Object.assign({}, foundPdf, { fileUrl, serverWatermarked })
         }));
         return;
     }
@@ -557,20 +723,28 @@ module.exports = async function contentAccessHandler(req, res) {
             return `[${u.code}: ${u.title}] (${u.marks || ''})\n` + allowedTopics.map(t => `  * ${t.title}`).join('\n');
         }).filter(Boolean).join('\n\n');
 
-        let noteFileUrl = String(foundNote.fileUrl || '');
-        if (!noteFileUrl.startsWith('data:application/pdf;base64,') && foundNote.storageKey) {
-            const durableBuf = await readDurablePdfBuffer(foundNote.id);
-            if (durableBuf) {
-                noteFileUrl = `data:application/pdf;base64,${durableBuf.toString('base64')}`;
+        let noteBuf = await resolveRawPdfBuffer(foundNote);
+        let serverWatermarked = false;
+        if (noteBuf && !isAdmin) {
+            try {
+                noteBuf = await stampStudentWatermarkOnPdf(noteBuf, user);
+                serverWatermarked = true;
+            } catch (wmErr) {
+                res.statusCode = 500;
+                res.end(JSON.stringify({ ok: false, code: 'WATERMARK_FAILED', error: 'Unable to prepare protected PDF.' }));
+                return;
             }
         }
+        const noteFileUrl = noteBuf
+            ? `data:application/pdf;base64,${noteBuf.toString('base64')}`
+            : (isAdmin ? String(foundNote.fileUrl || '') : '');
 
         res.statusCode = 200;
         res.end(JSON.stringify({
             ok: true,
             itemType: 'note',
             classKey,
-            item: Object.assign({}, foundNote, { fileUrl: noteFileUrl || foundNote.fileUrl || '' }),
+            item: Object.assign({}, foundNote, { fileUrl: noteFileUrl, serverWatermarked }),
             downloadSummary: `BPG EDUCARE — ${foundNote.title}\nProgram: ${portal.gradeTitle}\nScope: ${foundNote.unit || 'All Units'} | ${foundNote.pages || 'PDF'}\n\n${unitsSummary}\n\n© 2026 BPG EDUCARE.`
         }));
         return;

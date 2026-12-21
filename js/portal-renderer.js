@@ -841,7 +841,9 @@ async function renderSinglePdfPage(pageNum, pageWrap, gen) {
         const spinner = pageWrap.querySelector('.bpg-pdf-page-loader');
         await page.render({ canvasContext: canvas.getContext('2d'), viewport: renderVp }).promise;
         if (gen !== BPG_PDF_STATE.renderGen) return;
-        paintCanvasWatermark(canvas);
+        if (!BPG_PDF_STATE.context?.pdf?.serverWatermarked) {
+            paintCanvasWatermark(canvas);
+        }
         if (spinner) spinner.style.display = 'none';
         BPG_PDF_STATE.renderedPages.add(pageNum);
     } catch (err) {
