@@ -1,6 +1,6 @@
 {
-  "revision": 1785,
-  "lastUpdated": "2026-12-21T16:16:02.795Z",
+  "revision": 1786,
+  "lastUpdated": "2026-12-21T16:43:03.520Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797871383519_7irm",
+      "timestamp": "2026-12-21T16:43:03.519Z",
+      "userId": "usr_aa8f65d8ac9d",
+      "email": "sajanasigdel.tag@gmail.com",
+      "actor": "Sajana Sigdel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797869762795_xf5u",
       "timestamp": "2026-12-21T16:16:02.795Z",
@@ -1200,18 +1209,67 @@
       "actor": "Anjal Giri (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796278271975_hnb3",
-      "timestamp": "2026-12-03T06:11:11.975Z",
-      "userId": "usr_ad7ffae74de0",
-      "email": "pokhrelpawan22@gmail.com",
-      "actor": "Pawan Pokhrel (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (IOE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_aa8f65d8ac9d",
+      "name": "Sajana Sigdel",
+      "username": "sajana_17",
+      "email": "sajanasigdel.tag@gmail.com",
+      "canonicalEmail": "sajanasigdeltag@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-21T16:43:03.460Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$c0e2056a7ebd157ff20b5c9925cb94b9$e6efa8411c14208e5ea7d307572d34cc4192ac8c97ff6f3359667b29def7d5330211b4af4872ecd2f7e3b64a94d2d286ca8f87e195a248f8d8da591eba055990",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-21T16:43:03.460Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_a403fdd893b49260a188652d",
+      "lastLoginAt": "2026-12-21T16:43:03.460Z",
+      "lastActiveAt": "2026-12-21T16:43:03.460Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "160.250.255.159",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-21",
+      "updatedAt": "2026-12-21T16:43:03.519Z",
+      "lastModifiedBy": "Sajana Sigdel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797871383519_q92b",
+          "timestamp": "2026-12-21T16:43:03.519Z",
+          "actor": "Sajana Sigdel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_55bbc8b17c0f",
       "name": "Aastha Dumre",
