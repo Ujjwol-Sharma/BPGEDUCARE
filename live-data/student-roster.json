@@ -1,6 +1,6 @@
 {
-  "revision": 1774,
-  "lastUpdated": "2026-12-21T11:39:58.484Z",
+  "revision": 1775,
+  "lastUpdated": "2026-12-21T13:11:28.586Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797858688586_eofc",
+      "timestamp": "2026-12-21T13:11:28.586Z",
+      "userId": "usr_64428f9e2199",
+      "email": "dilasharana2307@gmail.com",
+      "actor": "Dilasha Rana (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797853198484_ayys",
       "timestamp": "2026-12-21T11:39:58.484Z",
@@ -1200,18 +1209,67 @@
       "actor": "Dikshyaa Pokhrel (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796257273829_iail",
-      "timestamp": "2026-12-03T00:21:13.829Z",
-      "userId": "usr_21bdd6be31f7",
-      "email": "rhythmkrk0987@gmail.com",
-      "actor": "Admin Console (Provider Status Check)",
-      "action": "PAYMENT_FAILED",
-      "details": "Rhythm Karki: payment BPG-2026-00101 marked FAILED"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_64428f9e2199",
+      "name": "Dilasha Rana",
+      "username": "dilasha",
+      "email": "dilasharana2307@gmail.com",
+      "canonicalEmail": "dilasharana2307@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-21T13:11:28.521Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$9ccd10d2b40676733c419d10ee804af6$6cb521ec24b4afcd66dabafbb4ebc480d24d98955caa014b3238b77dd103830d6bd71268ddfde3cd5ae91dd68df6b9455121ee117cdf5f5c1debe0a596e7bcd5",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-21T13:11:28.521Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_47c910a5dcd8bfe4eea51dc1",
+      "lastLoginAt": "2026-12-21T13:11:28.521Z",
+      "lastActiveAt": "2026-12-21T13:11:28.521Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "113.199.234.6",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-21",
+      "updatedAt": "2026-12-21T13:11:28.586Z",
+      "lastModifiedBy": "Dilasha Rana (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797858688586_689s",
+          "timestamp": "2026-12-21T13:11:28.586Z",
+          "actor": "Dilasha Rana (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_1dbaaf9aace9",
       "name": "Deepika chaudhary",
