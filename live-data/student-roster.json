@@ -1,6 +1,6 @@
 {
-  "revision": 1783,
-  "lastUpdated": "2026-12-21T15:26:53.840Z",
+  "revision": 1784,
+  "lastUpdated": "2026-12-21T16:14:48.731Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797869688731_5h1r",
+      "timestamp": "2026-12-21T16:14:48.731Z",
+      "userId": "usr_a846ea6c972a",
+      "email": "poojaapaudell233@gmail.com",
+      "actor": "Pooja paudel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797858688586_eofc",
       "timestamp": "2026-12-21T13:11:28.586Z",
@@ -1200,18 +1209,67 @@
       "actor": "Pratap Singh Rathod (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796263108972_st79",
-      "timestamp": "2026-12-03T01:58:28.972Z",
-      "userId": "usr_66a9e6792fb8",
-      "email": "dikshyaapokhrel6@gmail.com",
-      "actor": "Dikshyaa Pokhrel (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_a846ea6c972a",
+      "name": "Pooja paudel",
+      "username": "poojaa",
+      "email": "poojaapaudell233@gmail.com",
+      "canonicalEmail": "poojaapaudell233@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-21T16:14:48.672Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$88c0f37bc17c75c3715357ace2836324$5f0c481cd3e735b74fc5dac3425116deb3268c003f2c8dd1749b1ed0c4ef298a464079c96def60731cf73ecf1e0aa8d6b7365d3c3136759c7f3ed9521ff939da",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-21T16:14:48.672Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_4804fd262e9deedbaf513a7a",
+      "lastLoginAt": "2026-12-21T16:14:48.672Z",
+      "lastActiveAt": "2026-12-21T16:14:48.672Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "49.244.228.223",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-21",
+      "updatedAt": "2026-12-21T16:14:48.730Z",
+      "lastModifiedBy": "Pooja paudel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797869688730_fmny",
+          "timestamp": "2026-12-21T16:14:48.730Z",
+          "actor": "Pooja paudel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_64428f9e2199",
       "name": "Dilasha Rana",
