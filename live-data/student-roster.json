@@ -1,6 +1,6 @@
 {
-  "revision": 1776,
-  "lastUpdated": "2026-12-21T13:15:26.361Z",
+  "revision": 1777,
+  "lastUpdated": "2026-12-21T13:15:47.379Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -30463,22 +30463,32 @@
       "termsAcceptedAt": "2026-12-21T13:15:26.361Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_be175e3b00da1cd9de733d1f",
+      "activeSessionId": "revoked_sid_86873ee89fbb1b4afecff71c",
       "lastLoginAt": "2026-12-21T13:15:26.361Z",
-      "lastActiveAt": "2026-12-21T13:15:26.361Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-21T13:15:45.383Z",
+      "onlineSinceAt": "2026-12-21T13:15:45.383Z",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Home",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "103.129.135.236",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-21T13:15:45.383Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "103.129.135.236"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-25",
       "updatedAt": "2026-12-21T13:15:26.361Z",
