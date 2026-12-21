@@ -1,6 +1,6 @@
 {
-  "revision": 1781,
-  "lastUpdated": "2026-12-21T14:48:25.698Z",
+  "revision": 1782,
+  "lastUpdated": "2026-12-21T14:49:30.349Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1242,7 +1242,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_47c910a5dcd8bfe4eea51dc1",
       "lastLoginAt": "2026-12-21T13:11:28.521Z",
-      "lastActiveAt": "2026-12-21T14:48:19.713Z",
+      "lastActiveAt": "2026-12-21T14:49:28.914Z",
       "onlineSinceAt": "2026-12-21T14:47:15.043Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
@@ -1256,6 +1256,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "113.199.234.6",
       "activityLog": [
+        {
+          "at": "2026-12-21T14:49:28.914Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "113.199.234.6"
+        },
         {
           "at": "2026-12-21T14:47:19.144Z",
           "type": "heartbeat",
@@ -2828,20 +2837,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_ddea39c4fc86783d8dce0402",
       "lastLoginAt": "2026-12-21T14:48:25.698Z",
-      "lastActiveAt": "2026-12-21T14:48:25.698Z",
+      "lastActiveAt": "2026-12-21T14:49:27.436Z",
       "onlineSinceAt": "2026-12-16T14:51:24.315Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Signed in (Class 12)",
-      "isActiveTab": false,
+      "currentSection": "Grade XII Mathematics · live",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPhone",
+      "deviceInfo": "Safari · iOS",
       "ipAddress": "27.34.73.109",
       "activityLog": [
+        {
+          "at": "2026-12-21T14:49:11.229Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Safari · iOS",
+          "ip": "27.34.73.109"
+        },
         {
           "at": "2026-12-16T14:53:04.359Z",
           "type": "heartbeat",
@@ -2983,12 +3001,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0f87665acdadbb85614a5119",
       "lastLoginAt": "2026-12-15T12:00:33.191Z",
-      "lastActiveAt": "2026-12-21T14:47:50.212Z",
+      "lastActiveAt": "2026-12-21T14:49:12.284Z",
       "onlineSinceAt": "2026-12-21T14:47:22.064Z",
       "currentView": "On Checkout (Padandas)",
       "currentDetail": "",
       "currentSection": "On Checkout (Padandas)",
-      "isActiveTab": false,
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -2997,6 +3015,13 @@
       "deviceInfo": "Safari · iOS",
       "ipAddress": "150.107.107.36",
       "activityLog": [
+        {
+          "at": "2026-12-21T14:49:30.348Z",
+          "type": "payment",
+          "section": "Submitted Payment BPG-2026-00145 (Padandas · Rs. 1,999)",
+          "device": "Safari · iOS",
+          "ip": "150.107.107.36"
+        },
         {
           "at": "2026-12-21T14:47:50.212Z",
           "type": "tab_visibility",
@@ -3047,9 +3072,16 @@
         "notif_1797146343959"
       ],
       "joinedAt": "2026-12-15",
-      "updatedAt": "2026-12-19T15:25:03.057Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-12-21T14:49:30.349Z",
+      "lastModifiedBy": "Pratigya stha (Student)",
       "auditLog": [
+        {
+          "id": "aud_1797864570349_pr35",
+          "timestamp": "2026-12-21T14:49:30.349Z",
+          "actor": "Pratigya stha (Student)",
+          "action": "PAYMENT_PROOF_SUBMITTED",
+          "details": "Order BPG-2026-00145 [VRF-A8WRZ2] (Padandas, Rs. 1,999, eSewa, TxCode 1Y82VIK) submitted with receipt"
+        },
         {
           "id": "aud_1797693903057_grid",
           "timestamp": "2026-12-19T15:25:03.057Z",
@@ -21487,11 +21519,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_79635a8b38d8e27e34b2eab0",
       "lastLoginAt": "2026-12-21T14:15:02.317Z",
-      "lastActiveAt": "2026-12-21T14:48:24.518Z",
+      "lastActiveAt": "2026-12-21T14:49:29.022Z",
       "onlineSinceAt": "2026-12-21T14:47:22.005Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 7/8)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 7/8)",
+      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 5/8)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -21501,6 +21533,51 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.65.2",
       "activityLog": [
+        {
+          "at": "2026-12-21T14:48:58.097Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+          "device": "Chrome · Android",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-21T14:48:58.080Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 6/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 6/8)",
+          "device": "Chrome · Android",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-21T14:48:57.914Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 4/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 4/8)",
+          "device": "Chrome · Android",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-21T14:48:57.080Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+          "device": "Chrome · Android",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-21T14:48:56.857Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 2/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 2/8)",
+          "device": "Chrome · Android",
+          "ip": "27.34.65.2"
+        },
         {
           "at": "2026-12-21T14:48:24.518Z",
           "type": "pdf_page",
@@ -22496,7 +22573,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5e890dd9ba1cbd43172135c6",
       "lastLoginAt": "2026-12-19T11:42:45.109Z",
-      "lastActiveAt": "2026-12-21T14:48:15.630Z",
+      "lastActiveAt": "2026-12-21T14:49:07.652Z",
       "onlineSinceAt": "2026-12-21T14:47:15.592Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
