@@ -1,6 +1,6 @@
 {
-  "revision": 1784,
-  "lastUpdated": "2026-12-21T16:14:48.731Z",
+  "revision": 1785,
+  "lastUpdated": "2026-12-21T16:16:02.795Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797869762795_xf5u",
+      "timestamp": "2026-12-21T16:16:02.795Z",
+      "userId": "usr_55bbc8b17c0f",
+      "email": "aasthadumre234@gmail.com",
+      "actor": "Aastha Dumre (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1797869688731_5h1r",
       "timestamp": "2026-12-21T16:14:48.731Z",
@@ -1200,18 +1209,67 @@
       "actor": "Pawan Pokhrel (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (IOE)"
-    },
-    {
-      "id": "raud_1796273966335_gz0h",
-      "timestamp": "2026-12-03T04:59:26.335Z",
-      "userId": "usr_3c48c539020f",
-      "email": "preritbhattarai90@gmail.com",
-      "actor": "Pratap Singh Rathod (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_55bbc8b17c0f",
+      "name": "Aastha Dumre",
+      "username": "aastha",
+      "email": "aasthadumre234@gmail.com",
+      "canonicalEmail": "aasthadumre234@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-21T16:16:02.725Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$f2114862711d697f0be262af993f41a1$e27f2ad9bcfc02335be201af9630c9c51317820fe5a1d41ff178e21ff23ffc9e4989ecd01207880acf7f99cc5f1b77b0af90378cf701b5e35247cb8d832edae4",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-21T16:16:02.725Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_19ddd594e39f4176cf143165",
+      "lastLoginAt": "2026-12-21T16:16:02.725Z",
+      "lastActiveAt": "2026-12-21T16:16:02.725Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "110.34.9.90",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-21",
+      "updatedAt": "2026-12-21T16:16:02.795Z",
+      "lastModifiedBy": "Aastha Dumre (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797869762795_wc1u",
+          "timestamp": "2026-12-21T16:16:02.795Z",
+          "actor": "Aastha Dumre (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_a846ea6c972a",
       "name": "Pooja paudel",
@@ -1242,20 +1300,39 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_4804fd262e9deedbaf513a7a",
       "lastLoginAt": "2026-12-21T16:14:48.672Z",
-      "lastActiveAt": "2026-12-21T16:14:48.672Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
+      "lastActiveAt": "2026-12-21T16:16:00.144Z",
+      "onlineSinceAt": "2026-12-21T16:16:00.036Z",
+      "currentView": "Grade XII → Unit 01 Algebra",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPhone",
+      "deviceInfo": "Safari · iOS",
       "ipAddress": "49.244.228.223",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-21T16:16:00.144Z",
+          "type": "view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
+          "device": "Safari · iOS",
+          "ip": "49.244.228.223"
+        },
+        {
+          "at": "2026-12-21T16:16:00.036Z",
+          "type": "view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Safari on iPhone",
+          "ip": "49.244.228.223"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-21",
       "updatedAt": "2026-12-21T16:14:48.730Z",
