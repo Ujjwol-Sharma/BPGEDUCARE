@@ -1,6 +1,6 @@
 {
-  "revision": 1790,
-  "lastUpdated": "2026-12-22T04:16:36.327Z",
+  "revision": 1791,
+  "lastUpdated": "2026-12-22T08:23:18.853Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797927798852_tvz6",
+      "timestamp": "2026-12-22T08:23:18.852Z",
+      "userId": "usr_546c23b65a07",
+      "email": "pratigyastha96@gmail.com",
+      "actor": "Admin Console",
+      "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+      "details": "Pratigya stha: GOLD active via verified payment (1Y82VIK)"
+    },
     {
       "id": "raud_1797898069095_wmry",
       "timestamp": "2026-12-22T00:07:49.095Z",
@@ -1200,15 +1209,6 @@
       "actor": "UJJWOL SHARMA (Student)",
       "action": "CLASS_SWITCH_REQUESTED",
       "details": "Requested switch from Class 10 to Class 12"
-    },
-    {
-      "id": "raud_1796309939371_gs9k",
-      "timestamp": "2026-12-03T14:58:59.371Z",
-      "userId": "usr_7b91cc834ca2",
-      "email": "thapasaurav568@gmail.com",
-      "actor": "Saurav Thapa (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 10)"
     }
   ],
   "accounts": [
@@ -3231,7 +3231,7 @@
       "grade": "Class 12",
       "classKey": "class-12",
       "plan": "gold",
-      "planExpiresAt": "2027-12-19T15:25:03.057Z",
+      "planExpiresAt": "2027-12-22T08:23:18.852Z",
       "planExplicitlySet": true,
       "legacyAccess": false,
       "accountStatus": "active",
@@ -3323,9 +3323,16 @@
         "notif_1797146343959"
       ],
       "joinedAt": "2026-12-15",
-      "updatedAt": "2026-12-21T14:49:30.349Z",
-      "lastModifiedBy": "Pratigya stha (Student)",
+      "updatedAt": "2026-12-22T08:23:18.852Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1797927798852_lvp5",
+          "timestamp": "2026-12-22T08:23:18.852Z",
+          "actor": "Admin Console",
+          "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+          "details": "Order BPG-2026-00145 (Txn 1Y82VIK, NPR 1999) confirmed PAID. Plan GOLD -> GOLD (expires 2027-12-22)"
+        },
         {
           "id": "aud_1797864570349_pr35",
           "timestamp": "2026-12-21T14:49:30.349Z",
