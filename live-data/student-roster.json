@@ -1,6 +1,6 @@
 {
-  "revision": 1798,
-  "lastUpdated": "2026-12-22T16:42:46.664Z",
+  "revision": 1799,
+  "lastUpdated": "2026-12-22T16:42:54.802Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -10197,9 +10197,9 @@
       "termsAcceptedAt": "2026-12-02T00:42:11.121Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_a4ee2f66fc39eb9a06971e07",
-      "lastLoginAt": "2026-12-22T16:42:46.663Z",
-      "lastActiveAt": "2026-12-22T16:42:46.663Z",
+      "activeSessionId": "sid_a19177dd7c888c3ee1f20ddd",
+      "lastLoginAt": "2026-12-22T16:42:54.802Z",
+      "lastActiveAt": "2026-12-22T16:42:54.802Z",
       "onlineSinceAt": "2026-12-06T14:47:00.494Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
