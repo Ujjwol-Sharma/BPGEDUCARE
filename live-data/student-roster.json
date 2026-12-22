@@ -1,6 +1,6 @@
 {
-  "revision": 1797,
-  "lastUpdated": "2026-12-22T15:46:54.697Z",
+  "revision": 1798,
+  "lastUpdated": "2026-12-22T16:42:46.664Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -2693,11 +2693,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_cf83f12ae4b4abd6e7c26380",
       "lastLoginAt": "2026-12-16T13:05:49.033Z",
-      "lastActiveAt": "2026-12-22T14:29:55.185Z",
-      "onlineSinceAt": "2026-12-22T14:27:55.239Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-22T16:41:55.293Z",
+      "onlineSinceAt": "2026-12-22T16:35:55.615Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -2707,6 +2707,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.97",
       "activityLog": [
+        {
+          "at": "2026-12-22T16:35:55.615Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.97"
+        },
         {
           "at": "2026-12-22T14:27:55.239Z",
           "type": "heartbeat",
@@ -3850,12 +3859,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_315d6a18122c0d274cefa5ba",
       "lastLoginAt": "2026-12-13T07:53:07.152Z",
-      "lastActiveAt": "2026-12-22T15:46:54.340Z",
-      "onlineSinceAt": "2026-12-22T15:46:54.340Z",
-      "currentView": "PDF Reader · Unit 01 Function",
-      "currentDetail": "Function Practice Questions · Practice Questions PDF (Page 2/2)",
-      "currentSection": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 2/2)",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-12-22T16:35:58.168Z",
+      "onlineSinceAt": "2026-12-22T16:35:58.168Z",
+      "currentView": "Grade X → Unit 09 Transformation",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade X → Unit 09 Transformation · Sub-Topics & PDFs",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -3864,6 +3873,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.152",
       "activityLog": [
+        {
+          "at": "2026-12-22T16:35:58.168Z",
+          "type": "tab_visibility",
+          "view": "Grade X → Unit 09 Transformation",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade X → Unit 09 Transformation · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.152"
+        },
         {
           "at": "2026-12-22T15:46:54.340Z",
           "type": "heartbeat",
@@ -10179,9 +10197,9 @@
       "termsAcceptedAt": "2026-12-02T00:42:11.121Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_3d95930addac87ebb98b3064",
-      "lastLoginAt": "2026-12-20T03:57:49.192Z",
-      "lastActiveAt": "2026-12-20T03:57:49.192Z",
+      "activeSessionId": "sid_a4ee2f66fc39eb9a06971e07",
+      "lastLoginAt": "2026-12-22T16:42:46.663Z",
+      "lastActiveAt": "2026-12-22T16:42:46.663Z",
       "onlineSinceAt": "2026-12-06T14:47:00.494Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Straight line · Practice Questions PDF (Page 1/5)",
@@ -10193,7 +10211,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome on Android",
-      "ipAddress": "203.9.211.105",
+      "ipAddress": "111.119.48.16",
       "activityLog": [
         {
           "at": "2026-12-06T14:47:00.494Z",
