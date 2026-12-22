@@ -1,6 +1,6 @@
 {
-  "revision": 1787,
-  "lastUpdated": "2026-12-21T17:02:12.301Z",
+  "revision": 1788,
+  "lastUpdated": "2026-12-22T00:07:49.095Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797898069095_wmry",
+      "timestamp": "2026-12-22T00:07:49.095Z",
+      "userId": "usr_7ac756467e3d",
+      "email": "bhabinbeeka@gmail.com",
+      "actor": "Bhabin Beeka (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1797871383519_7irm",
       "timestamp": "2026-12-21T16:43:03.519Z",
@@ -1200,18 +1209,67 @@
       "actor": "Saurav Thapa (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 10)"
-    },
-    {
-      "id": "raud_1796303932851_iklk",
-      "timestamp": "2026-12-03T13:18:52.851Z",
-      "userId": "usr_47aa1ddc039e",
-      "email": "anjalgiri311@gmail.com",
-      "actor": "Anjal Giri (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_7ac756467e3d",
+      "name": "Bhabin Beeka",
+      "username": "bhabin.07",
+      "email": "bhabinbeeka@gmail.com",
+      "canonicalEmail": "bhabinbeeka@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-22T00:07:49.034Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$5ed0fdac829c46110ad915bb8e7bac9f$5eb92f409c4d0bba300d76785ea483e365956c6ae9a999745f1e863084b93dc0962c7656aebb2a9e3cb6e73a08874307703d4d3fc9d1d838c517a6cc08760f6a",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-22T00:07:49.034Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_f2c4b55ff770f7ce190a1f06",
+      "lastLoginAt": "2026-12-22T00:07:49.034Z",
+      "lastActiveAt": "2026-12-22T00:07:49.034Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.237",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-22",
+      "updatedAt": "2026-12-22T00:07:49.095Z",
+      "lastModifiedBy": "Bhabin Beeka (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797898069095_9vnc",
+          "timestamp": "2026-12-22T00:07:49.095Z",
+          "actor": "Bhabin Beeka (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_aa8f65d8ac9d",
       "name": "Sajana Sigdel",
