@@ -1,6 +1,6 @@
 {
-  "revision": 1794,
-  "lastUpdated": "2026-12-22T13:59:41.483Z",
+  "revision": 1795,
+  "lastUpdated": "2026-12-22T14:30:32.060Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -2693,11 +2693,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_cf83f12ae4b4abd6e7c26380",
       "lastLoginAt": "2026-12-16T13:05:49.033Z",
-      "lastActiveAt": "2026-12-19T15:25:01.540Z",
-      "onlineSinceAt": "2026-12-19T15:25:01.540Z",
-      "currentView": "Grade XII Mathematics · live",
+      "lastActiveAt": "2026-12-22T14:29:55.185Z",
+      "onlineSinceAt": "2026-12-22T14:27:55.239Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · live",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -2705,8 +2705,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "160.250.254.139",
+      "ipAddress": "160.250.255.97",
       "activityLog": [
+        {
+          "at": "2026-12-22T14:27:55.239Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.97"
+        },
         {
           "at": "2026-12-18T14:46:44.870Z",
           "type": "heartbeat",
@@ -21844,9 +21853,9 @@
       "termsAcceptedAt": "2026-12-17T04:07:57.037Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_5290eccdfe6655319b584616",
-      "lastLoginAt": "2026-12-22T13:59:41.483Z",
-      "lastActiveAt": "2026-12-22T13:59:41.483Z",
+      "activeSessionId": "sid_d12377a7a48d4c601edc79b9",
+      "lastLoginAt": "2026-12-22T14:30:32.060Z",
+      "lastActiveAt": "2026-12-22T14:30:32.060Z",
       "onlineSinceAt": "2026-12-22T04:16:20.573Z",
       "currentView": "PDF Reader · Question Bank",
       "currentDetail": "NEB Grade-12 ( 25 Model Sets) (Page 33/45)",
@@ -21857,7 +21866,7 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.65.98",
       "activityLog": [
         {
@@ -22955,8 +22964,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5e890dd9ba1cbd43172135c6",
       "lastLoginAt": "2026-12-19T11:42:45.109Z",
-      "lastActiveAt": "2026-12-21T14:49:07.652Z",
-      "onlineSinceAt": "2026-12-21T14:47:15.592Z",
+      "lastActiveAt": "2026-12-22T14:30:03.961Z",
+      "onlineSinceAt": "2026-12-22T14:27:23.931Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
