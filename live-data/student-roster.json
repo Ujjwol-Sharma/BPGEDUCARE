@@ -1,6 +1,6 @@
 {
-  "revision": 1796,
-  "lastUpdated": "2026-12-22T15:33:32.830Z",
+  "revision": 1797,
+  "lastUpdated": "2026-12-22T15:46:54.697Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1240,7 +1240,7 @@
       "termsAcceptedAt": "2026-12-22T13:40:07.981Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_31257ab4eace946f0dbce47b",
+      "activeSessionId": "revoked_sid_4ad37986923ddd164b8e68bc",
       "lastLoginAt": "2026-12-22T13:40:07.981Z",
       "lastActiveAt": "2026-12-22T13:40:07.981Z",
       "onlineSinceAt": "",
@@ -3850,12 +3850,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_315d6a18122c0d274cefa5ba",
       "lastLoginAt": "2026-12-13T07:53:07.152Z",
-      "lastActiveAt": "2026-12-13T08:42:50.178Z",
-      "onlineSinceAt": "2026-12-13T08:42:47.753Z",
-      "currentView": "Grade X Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "Grade X Mathematics · notes",
-      "isActiveTab": false,
+      "lastActiveAt": "2026-12-22T15:46:54.340Z",
+      "onlineSinceAt": "2026-12-22T15:46:54.340Z",
+      "currentView": "PDF Reader · Unit 01 Function",
+      "currentDetail": "Function Practice Questions · Practice Questions PDF (Page 2/2)",
+      "currentSection": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 2/2)",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -3864,6 +3864,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.152",
       "activityLog": [
+        {
+          "at": "2026-12-22T15:46:54.340Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 01 Function",
+          "detail": "Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "section": "PDF Reader · Unit 01 Function · Function Practice Questions · Practice Questions PDF (Page 2/2)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.152"
+        },
         {
           "at": "2026-12-13T08:42:47.753Z",
           "type": "heartbeat",
@@ -8305,8 +8314,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_4df0012edfb2d3559b3bf0a1",
       "lastLoginAt": "2026-12-07T20:55:06.008Z",
-      "lastActiveAt": "2026-12-22T15:32:48.742Z",
-      "onlineSinceAt": "2026-12-22T15:32:48.742Z",
+      "lastActiveAt": "2026-12-22T15:46:48.552Z",
+      "onlineSinceAt": "2026-12-22T15:46:48.552Z",
       "currentView": "Grade XII → Unit 01 Algebra",
       "currentDetail": "Sub-Topics & PDFs",
       "currentSection": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
