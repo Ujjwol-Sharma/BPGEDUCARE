@@ -1,6 +1,6 @@
 {
-  "revision": 1793,
-  "lastUpdated": "2026-12-22T13:40:08.060Z",
+  "revision": 1794,
+  "lastUpdated": "2026-12-22T13:59:41.483Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -21844,21 +21844,21 @@
       "termsAcceptedAt": "2026-12-17T04:07:57.037Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_64b43dad53fdc2189bf2fa31",
-      "lastLoginAt": "2026-12-22T02:13:15.940Z",
-      "lastActiveAt": "2026-12-22T04:16:22.119Z",
+      "activeSessionId": "sid_5290eccdfe6655319b584616",
+      "lastLoginAt": "2026-12-22T13:59:41.483Z",
+      "lastActiveAt": "2026-12-22T13:59:41.483Z",
       "onlineSinceAt": "2026-12-22T04:16:20.573Z",
       "currentView": "PDF Reader · Question Bank",
       "currentDetail": "NEB Grade-12 ( 25 Model Sets) (Page 33/45)",
-      "currentSection": "PDF Reader · Question Bank · NEB Grade-12 ( 25 Model Sets) (Page 33/45)",
+      "currentSection": "Signed in (Class 12)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · macOS",
-      "ipAddress": "27.34.65.2",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "27.34.65.98",
       "activityLog": [
         {
           "at": "2026-12-22T04:16:22.119Z",
