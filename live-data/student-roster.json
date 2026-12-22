@@ -1,6 +1,6 @@
 {
-  "revision": 1791,
-  "lastUpdated": "2026-12-22T08:23:18.853Z",
+  "revision": 1792,
+  "lastUpdated": "2026-12-22T08:23:37.617Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797927817617_05nl",
+      "timestamp": "2026-12-22T08:23:37.617Z",
+      "userId": "usr_32c1a5fb30c2",
+      "email": "subedimanjul25@gmail.com",
+      "actor": "Admin Console",
+      "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+      "details": "Manjul Subedi: NOTE active via verified payment (BPG-2026-00115)"
+    },
     {
       "id": "raud_1797927798852_tvz6",
       "timestamp": "2026-12-22T08:23:18.852Z",
@@ -1200,15 +1209,6 @@
       "actor": "Admin Console",
       "action": "CLASS_SWITCH_APPROVED",
       "details": "UJJWOL SHARMA: switch approved Class 10 -> Class 12"
-    },
-    {
-      "id": "raud_1796310157378_ra39",
-      "timestamp": "2026-12-03T15:02:37.378Z",
-      "userId": "usr_974c713f29dd",
-      "email": "intumintuchintu76@gmail.com",
-      "actor": "UJJWOL SHARMA (Student)",
-      "action": "CLASS_SWITCH_REQUESTED",
-      "details": "Requested switch from Class 10 to Class 12"
     }
   ],
   "accounts": [
@@ -30759,12 +30759,12 @@
       "canonicalEmail": "subedimanjul25@gmail.com",
       "grade": "Class 12",
       "classKey": "class-12",
-      "plan": "free",
-      "planExpiresAt": "",
-      "planExplicitlySet": false,
+      "plan": "note",
+      "planExpiresAt": "2027-12-22T08:23:37.617Z",
+      "planExplicitlySet": true,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "awaiting_confirmation",
+      "paymentStatus": "paid",
       "emailVerified": true,
       "verifiedAt": "2026-11-25T12:45:19.877Z",
       "verificationMethod": "email_otp",
@@ -30893,9 +30893,16 @@
         "notif_1797146343959"
       ],
       "joinedAt": "2026-11-25",
-      "updatedAt": "2026-12-10T11:52:08.503Z",
-      "lastModifiedBy": "Admin Console (Provider Status Check)",
+      "updatedAt": "2026-12-22T08:23:37.617Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1797927817617_p6tz",
+          "timestamp": "2026-12-22T08:23:37.617Z",
+          "actor": "Admin Console",
+          "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+          "details": "Order BPG-2026-00115 (Txn N/A, NPR 500) confirmed PAID. Plan FREE -> NOTE (expires 2027-12-22)"
+        },
         {
           "id": "aud_1796903528503_jfqm",
           "timestamp": "2026-12-10T11:52:08.503Z",

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T08:23:18.852Z",
+  "lastUpdated": "2026-12-22T08:23:37.617Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -5916,16 +5916,20 @@
       "receiptImage": "",
       "flaggedFake": false,
       "orderSignature": "4decf43ead18ffa6f4b28a729651c61fce6604e1adf5ec1289a8c94408d2d01e",
-      "status": "awaiting_confirmation",
+      "status": "paid",
       "rejectionReason": "",
-      "verifiedBy": "",
-      "verifiedAt": "",
-      "adminNote": "Provider check queued; awaiting eSewa confirmation.",
+      "verifiedBy": "Admin Console",
+      "verifiedAt": "2026-12-22T08:23:37.617Z",
+      "adminNote": "Payment verified and plan unlocked by Admin.",
       "createdAt": "2026-12-06T13:07:05.346Z",
-      "updatedAt": "2026-12-10T11:52:08.503Z",
-      "reviewedAt": "",
+      "updatedAt": "2026-12-22T08:23:37.617Z",
+      "reviewedAt": "2026-12-22T08:23:37.617Z",
       "lastProviderCheckAt": "2026-12-10T11:52:08.502Z",
-      "lastProviderStatus": "AWAITING_MANUAL_OR_GATEWAY_CONFIRMATION"
+      "lastProviderStatus": "AWAITING_MANUAL_OR_GATEWAY_CONFIRMATION",
+      "activatedAt": "2026-12-22T08:23:37.617Z",
+      "durationDays": 365,
+      "expiresAt": "2027-12-22T08:23:37.617Z",
+      "activationCount": 1
     },
     {
       "id": "pay_1796453116559_3vnr",
@@ -6474,7 +6478,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 594,
+  "revision": 596,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
