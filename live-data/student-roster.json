@@ -1,6 +1,6 @@
 {
-  "revision": 1788,
-  "lastUpdated": "2026-12-22T00:07:49.095Z",
+  "revision": 1789,
+  "lastUpdated": "2026-12-22T02:13:15.941Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -21770,20 +21770,20 @@
       "termsAcceptedAt": "2026-12-17T04:07:57.037Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_79635a8b38d8e27e34b2eab0",
-      "lastLoginAt": "2026-12-21T14:15:02.317Z",
-      "lastActiveAt": "2026-12-21T14:49:29.022Z",
+      "activeSessionId": "sid_64b43dad53fdc2189bf2fa31",
+      "lastLoginAt": "2026-12-22T02:13:15.940Z",
+      "lastActiveAt": "2026-12-22T02:13:15.940Z",
       "onlineSinceAt": "2026-12-21T14:47:22.005Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 5/8)",
+      "currentSection": "Signed in (Class 12)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Android",
+      "deviceInfo": "Chrome on macOS",
       "ipAddress": "27.34.65.2",
       "activityLog": [
         {
