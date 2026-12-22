@@ -1,6 +1,6 @@
 {
-  "revision": 1792,
-  "lastUpdated": "2026-12-22T08:23:37.617Z",
+  "revision": 1793,
+  "lastUpdated": "2026-12-22T13:40:08.060Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1797946808060_8do5",
+      "timestamp": "2026-12-22T13:40:08.060Z",
+      "userId": "usr_4e45604188b2",
+      "email": "pranjalth07@gmail.com",
+      "actor": "Pranjal thapa (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1797927817617_05nl",
       "timestamp": "2026-12-22T08:23:37.617Z",
@@ -1200,18 +1209,67 @@
       "actor": "Equal Paudel (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 10)"
-    },
-    {
-      "id": "raud_1796310176677_hnrn",
-      "timestamp": "2026-12-03T15:02:56.677Z",
-      "userId": "usr_974c713f29dd",
-      "email": "intumintuchintu76@gmail.com",
-      "actor": "Admin Console",
-      "action": "CLASS_SWITCH_APPROVED",
-      "details": "UJJWOL SHARMA: switch approved Class 10 -> Class 12"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_4e45604188b2",
+      "name": "Pranjal thapa",
+      "username": "hil",
+      "email": "pranjalth07@gmail.com",
+      "canonicalEmail": "pranjalth07@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-22T13:40:07.981Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$adc40e0bf5e6a1cdb505f4431c9d9793$859248b75f086670b2b816cdfe321932da818c016bcc999cecf4d095bc37b44d92d62e9689d4c0f5557d208445adeaf8fc66b8891940adcc3b5d4f526ca34259",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-22T13:40:07.981Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_31257ab4eace946f0dbce47b",
+      "lastLoginAt": "2026-12-22T13:40:07.981Z",
+      "lastActiveAt": "2026-12-22T13:40:07.981Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "150.107.107.37",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-22",
+      "updatedAt": "2026-12-22T13:40:08.060Z",
+      "lastModifiedBy": "Pranjal thapa (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1797946808060_ex13",
+          "timestamp": "2026-12-22T13:40:08.060Z",
+          "actor": "Pranjal thapa (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_7ac756467e3d",
       "name": "Bhabin Beeka",
@@ -16266,11 +16324,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_4f36a88e84ef39e8ce117ad3",
       "lastLoginAt": "2026-11-29T11:28:44.140Z",
-      "lastActiveAt": "2026-11-30T01:48:29.591Z",
-      "onlineSinceAt": "2026-11-30T01:48:25.873Z",
-      "currentView": "Grade XII → Unit 02 Trigonometry",
-      "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
+      "lastActiveAt": "2026-12-22T13:29:33.162Z",
+      "onlineSinceAt": "2026-12-22T13:29:32.161Z",
+      "currentView": "Grade XII Mathematics · live",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -16278,8 +16336,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Android",
-      "ipAddress": "27.34.73.107",
+      "ipAddress": "27.34.73.30",
       "activityLog": [
+        {
+          "at": "2026-12-22T13:29:32.161Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.30"
+        },
         {
           "at": "2026-11-30T01:48:29.591Z",
           "type": "tab_visibility",
