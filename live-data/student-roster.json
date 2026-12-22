@@ -1,6 +1,6 @@
 {
-  "revision": 1799,
-  "lastUpdated": "2026-12-22T16:42:54.802Z",
+  "revision": 1800,
+  "lastUpdated": "2026-12-22T23:55:54.037Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -6130,16 +6130,16 @@
       "googleSub": "",
       "avatarUrl": "",
       "hasPassword": true,
-      "passkey": "scrypt$c6ca4929094c907dae76ccb2a1265310$db6af98a63b519b0f27c8c962832ebf1b4511d3395b773e5a081f2bb929cd521bc57fc8ec6c52dea50b1e753a8a1f490513be8f27f99274d6f19279ca4703310",
+      "passkey": "scrypt$5f8e7ecc6131749a61b6e169bd705996$5a3c27da205ee87938308840ec8aa952d9f4c53d8edb038c3f31ead45bb37adca5aac6d932f27126211c97290f0dc59685c2f21db797049c3d8425b55a13251b",
       "otpVerified": true,
       "termsAccepted": true,
       "termsVersion": "2026-11-27",
       "termsAcceptedAt": "2026-12-08T00:09:27.212Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_2815ecf45338d669fcd55328",
-      "lastLoginAt": "2026-12-13T14:49:37.968Z",
-      "lastActiveAt": "2026-12-13T14:49:37.968Z",
+      "activeSessionId": "sid_4e0e3a7c267219c01a5fa37d",
+      "lastLoginAt": "2026-12-22T23:55:54.037Z",
+      "lastActiveAt": "2026-12-22T23:55:54.037Z",
       "onlineSinceAt": "2026-12-13T14:49:24.449Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
@@ -6150,8 +6150,8 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPhone",
-      "ipAddress": "160.30.33.225",
+      "deviceInfo": "Chrome on macOS",
+      "ipAddress": "160.30.32.155",
       "activityLog": [
         {
           "at": "2026-12-13T14:49:24.449Z",
@@ -6336,9 +6336,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-08",
-      "updatedAt": "2026-12-13T14:49:24.832Z",
+      "updatedAt": "2026-12-22T23:55:54.037Z",
       "lastModifiedBy": "aarnav nagila (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1797983754037_5lxs",
+          "timestamp": "2026-12-22T23:55:54.037Z",
+          "actor": "aarnav nagila (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1797173364832_uzes",
           "timestamp": "2026-12-13T14:49:24.832Z",
