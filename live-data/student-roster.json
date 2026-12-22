@@ -1,6 +1,6 @@
 {
-  "revision": 1789,
-  "lastUpdated": "2026-12-22T02:13:15.941Z",
+  "revision": 1790,
+  "lastUpdated": "2026-12-22T04:16:36.327Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -21772,20 +21772,74 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_64b43dad53fdc2189bf2fa31",
       "lastLoginAt": "2026-12-22T02:13:15.940Z",
-      "lastActiveAt": "2026-12-22T02:13:15.940Z",
-      "onlineSinceAt": "2026-12-21T14:47:22.005Z",
-      "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
-      "currentSection": "Signed in (Class 12)",
+      "lastActiveAt": "2026-12-22T04:16:22.119Z",
+      "onlineSinceAt": "2026-12-22T04:16:20.573Z",
+      "currentView": "PDF Reader · Question Bank",
+      "currentDetail": "NEB Grade-12 ( 25 Model Sets) (Page 33/45)",
+      "currentSection": "PDF Reader · Question Bank · NEB Grade-12 ( 25 Model Sets) (Page 33/45)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on macOS",
+      "deviceInfo": "Chrome · macOS",
       "ipAddress": "27.34.65.2",
       "activityLog": [
+        {
+          "at": "2026-12-22T04:16:22.119Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Question Bank",
+          "detail": "NEB Grade-12 ( 25 Model Sets) (Page 33/45)",
+          "section": "PDF Reader · Question Bank · NEB Grade-12 ( 25 Model Sets) (Page 33/45)",
+          "device": "Chrome · macOS",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-22T04:16:21.923Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Question Bank",
+          "detail": "NEB Grade-12 ( 25 Model Sets) (Page 32/45)",
+          "section": "PDF Reader · Question Bank · NEB Grade-12 ( 25 Model Sets) (Page 32/45)",
+          "device": "Chrome · macOS",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-22T04:16:21.836Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Question Bank",
+          "detail": "NEB Grade-12 ( 25 Model Sets) (Page 31/45)",
+          "section": "PDF Reader · Question Bank · NEB Grade-12 ( 25 Model Sets) (Page 31/45)",
+          "device": "Chrome · macOS",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-22T04:16:20.809Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Question Bank",
+          "detail": "NEB Grade-12 ( 25 Model Sets) (Page 30/45)",
+          "section": "PDF Reader · Question Bank · NEB Grade-12 ( 25 Model Sets) (Page 30/45)",
+          "device": "Chrome · macOS",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-22T04:16:20.630Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Question Bank",
+          "detail": "NEB Grade-12 ( 25 Model Sets) (Page 29/45)",
+          "section": "PDF Reader · Question Bank · NEB Grade-12 ( 25 Model Sets) (Page 29/45)",
+          "device": "Chrome · macOS",
+          "ip": "27.34.65.2"
+        },
+        {
+          "at": "2026-12-22T04:16:20.573Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Question Bank",
+          "detail": "NEB Grade-12 ( 25 Model Sets) (Page 25/45)",
+          "section": "PDF Reader · Question Bank · NEB Grade-12 ( 25 Model Sets) (Page 25/45)",
+          "device": "Chrome · macOS",
+          "ip": "27.34.65.2"
+        },
         {
           "at": "2026-12-21T14:48:58.097Z",
           "type": "pdf_page",
@@ -22022,7 +22076,8 @@
         }
       ],
       "readNotificationIds": [
-        "notif_mock_live_mt_1795626947423"
+        "notif_mock_live_mt_1795626947423",
+        "notif_1797146343959"
       ],
       "joinedAt": "2026-11-27",
       "updatedAt": "2026-12-17T04:07:57.045Z",
