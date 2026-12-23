@@ -1,6 +1,6 @@
 {
-  "revision": 1804,
-  "lastUpdated": "2026-12-23T16:05:35.708Z",
+  "revision": 1805,
+  "lastUpdated": "2026-12-23T17:35:41.159Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798047341158_e6bg",
+      "timestamp": "2026-12-23T17:35:41.158Z",
+      "userId": "usr_0522503dbd75",
+      "email": "shisirthapa8@gmail.com",
+      "actor": "Shisir Thapa (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798041910595_t934",
       "timestamp": "2026-12-23T16:05:10.595Z",
@@ -1200,18 +1209,67 @@
       "actor": "Sudip Lamichhane_11 (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796312208580_ple7",
-      "timestamp": "2026-12-03T15:36:48.580Z",
-      "userId": "usr_d8bb9eca3281",
-      "email": "pathakaasutosh16@gmail.com",
-      "actor": "Aasutosh Pathak (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 10)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_0522503dbd75",
+      "name": "Shisir Thapa",
+      "username": "shisir18",
+      "email": "shisirthapa8@gmail.com",
+      "canonicalEmail": "shisirthapa8@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-23T17:35:41.096Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$d70685c06afb3abae2ed9cc03439e14a$92f3eea9e70fc195f25fcdfa8e31087cd31d6b30938b78899a766b873f3e0999900167c312c3c0dad279687c321b87cbe0b8373a551f6d02ccd5f8862a4c779d",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-23T17:35:41.096Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_3b9f11c7c907b3be27d4fe6b",
+      "lastLoginAt": "2026-12-23T17:35:41.096Z",
+      "lastActiveAt": "2026-12-23T17:35:41.096Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "103.129.134.171",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-23",
+      "updatedAt": "2026-12-23T17:35:41.158Z",
+      "lastModifiedBy": "Shisir Thapa (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798047341158_2p3p",
+          "timestamp": "2026-12-23T17:35:41.158Z",
+          "actor": "Shisir Thapa (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_490e7db8712f",
       "name": "Aachal",
