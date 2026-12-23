@@ -1,6 +1,6 @@
 {
-  "revision": 1802,
-  "lastUpdated": "2026-12-23T04:38:38.291Z",
+  "revision": 1803,
+  "lastUpdated": "2026-12-23T16:05:10.595Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798041910595_t934",
+      "timestamp": "2026-12-23T16:05:10.595Z",
+      "userId": "usr_490e7db8712f",
+      "email": "jwarchanaachal2020@gmail.com",
+      "actor": "Aachal (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798000718290_vsh3",
       "timestamp": "2026-12-23T04:38:38.290Z",
@@ -1200,18 +1209,67 @@
       "actor": "Aasutosh Pathak (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 10)"
-    },
-    {
-      "id": "raud_1796310766409_qima",
-      "timestamp": "2026-12-03T15:12:46.409Z",
-      "userId": "usr_d809f503c448",
-      "email": "aayogpro@gmail.com",
-      "actor": "Aayog Subedi (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 10)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_490e7db8712f",
+      "name": "Aachal",
+      "username": "jj_18",
+      "email": "jwarchanaachal2020@gmail.com",
+      "canonicalEmail": "jwarchanaachal2020@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-23T16:05:10.535Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$74c3bc4ae09145b5ce6e2047cd5350d7$7fa2e4e1aff8ce5c7859de62c5efd12d1eecd309ce2cc122780e98f25bd8b39ed876ebb5fac679199b3aff2551c193d3a06b06fbde8833ad2cee41466dcb143d",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-23T16:05:10.535Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_722cbef80a4dcece9480d805",
+      "lastLoginAt": "2026-12-23T16:05:10.535Z",
+      "lastActiveAt": "2026-12-23T16:05:10.535Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.202",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-23",
+      "updatedAt": "2026-12-23T16:05:10.595Z",
+      "lastModifiedBy": "Aachal (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798041910595_ewng",
+          "timestamp": "2026-12-23T16:05:10.595Z",
+          "actor": "Aachal (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_5d587828212d",
       "name": "SAUGAT BASET",
@@ -6197,8 +6255,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_4e0e3a7c267219c01a5fa37d",
       "lastLoginAt": "2026-12-22T23:55:54.037Z",
-      "lastActiveAt": "2026-12-23T00:21:51.979Z",
-      "onlineSinceAt": "2026-12-23T00:21:37.159Z",
+      "lastActiveAt": "2026-12-23T16:04:22.164Z",
+      "onlineSinceAt": "2026-12-23T15:40:24.895Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 5/8)",
@@ -28279,8 +28337,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_957e3ef10f6c5baee0d8a15a",
       "lastLoginAt": "2026-12-15T14:17:21.701Z",
-      "lastActiveAt": "2026-12-17T15:10:29.427Z",
-      "onlineSinceAt": "2026-12-17T15:10:29.427Z",
+      "lastActiveAt": "2026-12-23T15:51:44.729Z",
+      "onlineSinceAt": "2026-12-23T15:23:21.464Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -28291,8 +28349,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "103.124.99.227",
+      "ipAddress": "103.124.99.236",
       "activityLog": [
+        {
+          "at": "2026-12-23T15:23:21.464Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "103.124.99.236"
+        },
         {
           "at": "2026-12-17T15:06:45.306Z",
           "type": "tab_visibility",
