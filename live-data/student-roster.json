@@ -1,6 +1,6 @@
 {
-  "revision": 1801,
-  "lastUpdated": "2026-12-23T00:28:40.724Z",
+  "revision": 1802,
+  "lastUpdated": "2026-12-23T04:38:38.291Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798000718290_vsh3",
+      "timestamp": "2026-12-23T04:38:38.290Z",
+      "userId": "usr_5d587828212d",
+      "email": "nepalteach087@gmail.com",
+      "actor": "SAUGAT BASET (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (IOE)"
+    },
     {
       "id": "raud_1797946808060_8do5",
       "timestamp": "2026-12-22T13:40:08.060Z",
@@ -1200,18 +1209,67 @@
       "actor": "Aayog Subedi (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 10)"
-    },
-    {
-      "id": "raud_1796310401695_lnau",
-      "timestamp": "2026-12-03T15:06:41.695Z",
-      "userId": "usr_e5880fde6d95",
-      "email": "ishantpaudel0@gmail.com",
-      "actor": "Equal Paudel (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 10)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_5d587828212d",
+      "name": "SAUGAT BASET",
+      "username": "saugat",
+      "email": "nepalteach087@gmail.com",
+      "canonicalEmail": "nepalteach087@gmail.com",
+      "grade": "IOE",
+      "classKey": "after-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-23T04:38:38.225Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$79a8091dac866208df466803effe797a$e68b9ad1e2efa2a38c7b50a8a4d05b4bd6f2977e12730a8c8fa28ffe0c750e3d2b2a3b12bd5e5514edcf193979e72c71bfaa0f34949b138b23b61420c227a6fc",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-23T04:38:38.225Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_e17876fa1d25a1869b3b74b4",
+      "lastLoginAt": "2026-12-23T04:38:38.225Z",
+      "lastActiveAt": "2026-12-23T04:38:38.225Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "160.250.254.200",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-23",
+      "updatedAt": "2026-12-23T04:38:38.290Z",
+      "lastModifiedBy": "SAUGAT BASET (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798000718290_j2n2",
+          "timestamp": "2026-12-23T04:38:38.290Z",
+          "actor": "SAUGAT BASET (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in IOE"
+        }
+      ]
+    },
     {
       "userId": "usr_4e45604188b2",
       "name": "Pranjal thapa",
