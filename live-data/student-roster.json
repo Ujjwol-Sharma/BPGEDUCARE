@@ -1,6 +1,6 @@
 {
-  "revision": 1816,
-  "lastUpdated": "2026-12-24T14:59:29.405Z",
+  "revision": 1817,
+  "lastUpdated": "2026-12-24T16:12:48.690Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1897,7 +1897,9 @@
           "ip": "113.199.234.6"
         }
       ],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-12-21",
       "updatedAt": "2026-12-24T14:59:29.405Z",
       "lastModifiedBy": "Dilasha Rana (Student)",
@@ -31950,12 +31952,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_2ab9bc3a5c8b285902ddc60a",
       "lastLoginAt": "2026-12-24T14:23:36.753Z",
-      "lastActiveAt": "2026-12-24T14:59:25.157Z",
-      "onlineSinceAt": "2026-12-24T14:57:04.609Z",
+      "lastActiveAt": "2026-12-24T16:12:44.427Z",
+      "onlineSinceAt": "2026-12-24T16:12:24.379Z",
       "currentView": "PDF Reader · Unit 05 Calculus",
-      "currentDetail": "2.1  Integration · Concept PDF (Page 9/12)",
-      "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 9/12)",
-      "isActiveTab": false,
+      "currentDetail": "2.1  Integration · Concept PDF (Page 10/12)",
+      "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 10/12)",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -31964,6 +31966,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.167",
       "activityLog": [
+        {
+          "at": "2026-12-24T16:12:24.379Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 10/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 10/12)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.167"
+        },
         {
           "at": "2026-12-24T14:59:03.503Z",
           "type": "tab_visibility",
