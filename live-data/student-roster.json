@@ -1,6 +1,6 @@
 {
-  "revision": 1815,
-  "lastUpdated": "2026-12-24T14:58:00.571Z",
+  "revision": 1816,
+  "lastUpdated": "2026-12-24T14:59:29.405Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1768,7 +1768,7 @@
       "planExplicitlySet": false,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "none",
+      "paymentStatus": "pending",
       "emailVerified": true,
       "verifiedAt": "2026-12-21T13:11:28.521Z",
       "verificationMethod": "email_otp",
@@ -1785,20 +1785,54 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9e5bf4b576fc088835901212",
       "lastLoginAt": "2026-12-24T14:58:00.571Z",
-      "lastActiveAt": "2026-12-24T14:58:00.571Z",
+      "lastActiveAt": "2026-12-24T14:59:21.537Z",
       "onlineSinceAt": "2026-12-24T14:57:08.434Z",
       "currentView": "On Checkout (Padandas)",
       "currentDetail": "",
-      "currentSection": "Signed in (Class 12)",
+      "currentSection": "On Checkout (Padandas)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPhone",
+      "deviceInfo": "Safari · iOS",
       "ipAddress": "49.244.60.130",
       "activityLog": [
+        {
+          "at": "2026-12-24T14:59:29.404Z",
+          "type": "payment",
+          "section": "Submitted Payment BPG-2026-00153 (Padandas · Rs. 1,999)",
+          "device": "Safari · iOS",
+          "ip": "49.244.60.130"
+        },
+        {
+          "at": "2026-12-24T14:58:46.707Z",
+          "type": "tab_visibility",
+          "view": "On Checkout (Padandas)",
+          "detail": "",
+          "section": "On Checkout (Padandas)",
+          "device": "Safari · iOS",
+          "ip": "49.244.60.130"
+        },
+        {
+          "at": "2026-12-24T14:58:24.531Z",
+          "type": "checkout",
+          "view": "On Checkout (Padandas)",
+          "detail": "",
+          "section": "On Checkout (Padandas)",
+          "device": "Safari · iOS",
+          "ip": "49.244.60.130"
+        },
+        {
+          "at": "2026-12-24T14:58:05.025Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Safari · iOS",
+          "ip": "49.244.60.130"
+        },
         {
           "at": "2026-12-24T14:57:08.434Z",
           "type": "heartbeat",
@@ -1865,9 +1899,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-21",
-      "updatedAt": "2026-12-21T13:11:28.586Z",
-      "lastModifiedBy": "Dilasha Rana (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-24T14:59:29.405Z",
+      "lastModifiedBy": "Dilasha Rana (Student)",
       "auditLog": [
+        {
+          "id": "aud_1798124369405_fuho",
+          "timestamp": "2026-12-24T14:59:29.405Z",
+          "actor": "Dilasha Rana (Student)",
+          "action": "PAYMENT_PROOF_SUBMITTED",
+          "details": "Order BPG-2026-00153 [VRF-GSSWS3] (Padandas, Rs. 1,999, eSewa, TxCode 1YG8MJH) submitted with receipt"
+        },
         {
           "id": "aud_1797858688586_689s",
           "timestamp": "2026-12-21T13:11:28.586Z",
@@ -2936,7 +2977,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_cf83f12ae4b4abd6e7c26380",
       "lastLoginAt": "2026-12-16T13:05:49.033Z",
-      "lastActiveAt": "2026-12-24T14:57:55.830Z",
+      "lastActiveAt": "2026-12-24T14:58:56.867Z",
       "onlineSinceAt": "2026-12-24T14:57:55.830Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
@@ -23266,11 +23307,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5e890dd9ba1cbd43172135c6",
       "lastLoginAt": "2026-12-19T11:42:45.109Z",
-      "lastActiveAt": "2026-12-24T14:22:01.655Z",
-      "onlineSinceAt": "2026-12-24T14:02:08.355Z",
-      "currentView": "Grade XII Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-24T14:59:01.547Z",
+      "onlineSinceAt": "2026-12-24T14:59:01.547Z",
+      "currentView": "Grade XII → Unit 05 Calculus",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 05 Calculus · Sub-Topics & PDFs",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -23280,6 +23321,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.254.70",
       "activityLog": [
+        {
+          "at": "2026-12-24T14:59:01.547Z",
+          "type": "heartbeat",
+          "view": "Grade XII → Unit 05 Calculus",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 05 Calculus · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.70"
+        },
         {
           "at": "2026-12-20T14:25:41.788Z",
           "type": "heartbeat",
@@ -23805,15 +23855,6 @@
         {
           "at": "2026-12-03T11:32:15.856Z",
           "type": "tab_visibility",
-          "view": "Grade XII Mathematics · notes",
-          "detail": "",
-          "section": "Grade XII Mathematics · notes",
-          "device": "Chrome · Windows",
-          "ip": "160.250.255.177"
-        },
-        {
-          "at": "2026-12-03T01:47:44.257Z",
-          "type": "heartbeat",
           "view": "Grade XII Mathematics · notes",
           "detail": "",
           "section": "Grade XII Mathematics · notes",
@@ -31909,12 +31950,12 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_2ab9bc3a5c8b285902ddc60a",
       "lastLoginAt": "2026-12-24T14:23:36.753Z",
-      "lastActiveAt": "2026-12-24T14:57:44.366Z",
+      "lastActiveAt": "2026-12-24T14:59:25.157Z",
       "onlineSinceAt": "2026-12-24T14:57:04.609Z",
       "currentView": "PDF Reader · Unit 05 Calculus",
       "currentDetail": "2.1  Integration · Concept PDF (Page 9/12)",
       "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 9/12)",
-      "isActiveTab": true,
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
@@ -31923,6 +31964,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.167",
       "activityLog": [
+        {
+          "at": "2026-12-24T14:59:03.503Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 9/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 9/12)",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.167"
+        },
         {
           "at": "2026-12-24T14:57:04.609Z",
           "type": "heartbeat",
