@@ -1,6 +1,6 @@
 {
-  "revision": 1806,
-  "lastUpdated": "2026-12-24T09:59:30.779Z",
+  "revision": 1807,
+  "lastUpdated": "2026-12-24T09:59:45.726Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -31825,23 +31825,34 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_cca8cdc020a38bb16de08244",
       "lastLoginAt": "2026-12-24T09:59:30.779Z",
-      "lastActiveAt": "2026-12-24T09:59:30.779Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-24T09:59:34.823Z",
+      "onlineSinceAt": "2026-12-24T09:59:34.823Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Signed in (Class 12)",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.72.167",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-24T09:59:34.823Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.167"
+        }
+      ],
       "readNotificationIds": [
         "notif_1795630727465",
-        "notif_mock_live_mt_1795626947423"
+        "notif_mock_live_mt_1795626947423",
+        "notif_1797146343959"
       ],
       "joinedAt": "2026-11-25",
       "updatedAt": "2026-11-25T12:27:08.987Z",
