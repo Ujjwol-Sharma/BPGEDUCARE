@@ -1,6 +1,6 @@
 {
-  "revision": 1826,
-  "lastUpdated": "2026-12-25T10:17:41.235Z",
+  "revision": 1827,
+  "lastUpdated": "2026-12-25T10:18:05.939Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798193885939_9yd5",
+      "timestamp": "2026-12-25T10:18:05.939Z",
+      "userId": "usr_64428f9e2199",
+      "email": "dilasharana2307@gmail.com",
+      "actor": "Admin Console",
+      "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+      "details": "Dilasha Rana: GOLD active via verified payment (1YG8MJH)"
+    },
     {
       "id": "raud_1798193861234_pnm4",
       "timestamp": "2026-12-25T10:17:41.234Z",
@@ -1200,15 +1209,6 @@
       "actor": "Ajiliya Gahatraj (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 10)"
-    },
-    {
-      "id": "raud_1796445955560_7vem",
-      "timestamp": "2026-12-05T04:45:55.560Z",
-      "userId": "usr_a33eb32e28f7",
-      "email": "mahadevparajuli77@gmail.com",
-      "actor": "dev parajuli (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
@@ -1989,12 +1989,12 @@
       "canonicalEmail": "dilasharana2307@gmail.com",
       "grade": "Class 12",
       "classKey": "class-12",
-      "plan": "free",
-      "planExpiresAt": "",
-      "planExplicitlySet": false,
+      "plan": "gold",
+      "planExpiresAt": "2027-12-25T10:18:05.939Z",
+      "planExplicitlySet": true,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "pending",
+      "paymentStatus": "paid",
       "emailVerified": true,
       "verifiedAt": "2026-12-21T13:11:28.521Z",
       "verificationMethod": "email_otp",
@@ -2127,9 +2127,16 @@
         "notif_1797146343959"
       ],
       "joinedAt": "2026-12-21",
-      "updatedAt": "2026-12-24T14:59:29.405Z",
-      "lastModifiedBy": "Dilasha Rana (Student)",
+      "updatedAt": "2026-12-25T10:18:05.939Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1798193885939_gumq",
+          "timestamp": "2026-12-25T10:18:05.939Z",
+          "actor": "Admin Console",
+          "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+          "details": "Order BPG-2026-00153 (Txn 1YG8MJH, NPR 1999) confirmed PAID. Plan FREE -> GOLD (expires 2027-12-25)"
+        },
         {
           "id": "aud_1798124369405_fuho",
           "timestamp": "2026-12-24T14:59:29.405Z",
@@ -26938,20 +26945,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_90088ca27679848a9dba2dc2",
       "lastLoginAt": "2026-12-01T15:01:38.562Z",
-      "lastActiveAt": "2026-12-02T01:24:22.539Z",
-      "onlineSinceAt": "2026-12-02T01:24:22.539Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-25T10:17:55.116Z",
+      "onlineSinceAt": "2026-12-25T10:17:55.116Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
-      "isActiveTab": true,
+      "currentSection": "Grade XII Mathematics · live",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "49.244.31.209",
+      "ipAddress": "113.199.233.161",
       "activityLog": [
+        {
+          "at": "2026-12-25T10:17:55.116Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "113.199.233.161"
+        },
         {
           "at": "2026-12-02T01:24:22.539Z",
           "type": "tab_visibility",
