@@ -1,6 +1,6 @@
 {
-  "revision": 1818,
-  "lastUpdated": "2026-12-25T02:09:17.849Z",
+  "revision": 1819,
+  "lastUpdated": "2026-12-25T02:09:40.694Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1242,21 +1242,33 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0dbcfd64c656b8cd378192a4",
       "lastLoginAt": "2026-12-25T02:09:17.788Z",
-      "lastActiveAt": "2026-12-25T02:09:17.788Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-25T02:09:21.978Z",
+      "onlineSinceAt": "2026-12-25T02:09:21.978Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
+      "deviceInfo": "Chrome · Android",
       "ipAddress": "103.129.134.206",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2026-12-25T02:09:21.978Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "103.129.134.206"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-12-25",
       "updatedAt": "2026-12-25T02:09:17.848Z",
       "lastModifiedBy": "Suyash Dangol (Email OTP Sign-Up)",
