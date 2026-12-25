@@ -1,6 +1,6 @@
 {
-  "revision": 1833,
-  "lastUpdated": "2026-12-25T15:25:32.035Z",
+  "revision": 1834,
+  "lastUpdated": "2026-12-25T15:57:58.409Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798214278408_9zzs",
+      "timestamp": "2026-12-25T15:57:58.408Z",
+      "userId": "usr_2a078271378b",
+      "email": "nischalghimire093@gmail.com",
+      "actor": "Nischal Sunar (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798197611359_iy1e",
       "timestamp": "2026-12-25T11:20:11.359Z",
@@ -1200,18 +1209,67 @@
       "actor": "Kajal Magar (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 10)"
-    },
-    {
-      "id": "raud_1796450652223_j34s",
-      "timestamp": "2026-12-05T06:04:12.223Z",
-      "userId": "usr_304a4e4d2f51",
-      "email": "adhikariashim2066@gmail.com",
-      "actor": "Ashim Adhikari (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (IOE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_2a078271378b",
+      "name": "Nischal Sunar",
+      "username": "nisc",
+      "email": "nischalghimire093@gmail.com",
+      "canonicalEmail": "nischalghimire093@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-25T15:57:58.349Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$02b60ecb9b1b2ba0160ca81c18434e5f$f9f8d416a0b5bc21a6c4878106ab6b1bd50131c35b2706d53adb52cbdf6a55272aa1de2f56b8db95712c791149e71cd644e89c4bcc8ef01439431294d66d9692",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-25T15:57:58.349Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_5350fc45dc47dde7a6dcabae",
+      "lastLoginAt": "2026-12-25T15:57:58.349Z",
+      "lastActiveAt": "2026-12-25T15:57:58.349Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.73.118",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-25",
+      "updatedAt": "2026-12-25T15:57:58.408Z",
+      "lastModifiedBy": "Nischal Sunar (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798214278408_5rmr",
+          "timestamp": "2026-12-25T15:57:58.408Z",
+          "actor": "Nischal Sunar (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_a95cfb68f8bd",
       "name": "Bishess shrestha",
@@ -23709,8 +23767,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5e890dd9ba1cbd43172135c6",
       "lastLoginAt": "2026-12-19T11:42:45.109Z",
-      "lastActiveAt": "2026-12-25T14:59:05.323Z",
-      "onlineSinceAt": "2026-12-25T14:58:45.266Z",
+      "lastActiveAt": "2026-12-25T15:56:57.232Z",
+      "onlineSinceAt": "2026-12-25T15:50:57.442Z",
       "currentView": "PDF Reader · Unit 05 Calculus",
       "currentDetail": "2.1  Integration · Concept PDF (Page 2/12)",
       "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 2/12)",
@@ -27021,8 +27079,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_90088ca27679848a9dba2dc2",
       "lastLoginAt": "2026-12-01T15:01:38.562Z",
-      "lastActiveAt": "2026-12-25T14:58:55.161Z",
-      "onlineSinceAt": "2026-12-25T14:58:55.161Z",
+      "lastActiveAt": "2026-12-25T15:57:55.115Z",
+      "onlineSinceAt": "2026-12-25T15:51:55.187Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
