@@ -1,6 +1,6 @@
 {
-  "revision": 1823,
-  "lastUpdated": "2026-12-25T05:50:41.157Z",
+  "revision": 1824,
+  "lastUpdated": "2026-12-25T06:45:44.272Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798181144272_c95s",
+      "timestamp": "2026-12-25T06:45:44.272Z",
+      "userId": "usr_b1bb666d0d9e",
+      "email": "kripeshlamsal11@gmail.com",
+      "actor": "Kripesh Lamsal (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1798175176272_aog7",
       "timestamp": "2026-12-25T05:06:16.272Z",
@@ -1200,18 +1209,67 @@
       "actor": "sneha jaisi (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796432367122_2mhn",
-      "timestamp": "2026-12-05T00:59:27.122Z",
-      "userId": "usr_e599f0ed949d",
-      "email": "aayushabaral17@gmail.com",
-      "actor": "aayusha baral (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_b1bb666d0d9e",
+      "name": "Kripesh Lamsal",
+      "username": "kripesh",
+      "email": "kripeshlamsal11@gmail.com",
+      "canonicalEmail": "kripeshlamsal11@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-25T06:45:44.211Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$aafc373614e8c4cef2893acba5d59fbf$e9eb63effc498dbc7093f4f3ca437028103be6e3f7adfef8403599e544727047e9fa9ff70699a7771fd082cd1d939e6dcb3ab3faceacd3d89719eaa78e9e8a5d",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-25T06:45:44.211Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_95455d0774697b92f5483087",
+      "lastLoginAt": "2026-12-25T06:45:44.211Z",
+      "lastActiveAt": "2026-12-25T06:45:44.211Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "49.244.180.121",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-25",
+      "updatedAt": "2026-12-25T06:45:44.272Z",
+      "lastModifiedBy": "Kripesh Lamsal (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798181144272_gp8s",
+          "timestamp": "2026-12-25T06:45:44.272Z",
+          "actor": "Kripesh Lamsal (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_337cf8f8fee6",
       "name": "Susmita Thapa",
@@ -10537,20 +10595,84 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_8d313ad54a292b950185062f",
       "lastLoginAt": "2026-12-25T05:50:41.156Z",
-      "lastActiveAt": "2026-12-25T05:50:41.156Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-25T06:45:31.245Z",
+      "onlineSinceAt": "2026-12-25T05:50:44.914Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Signed in (Class 12)",
-      "isActiveTab": true,
+      "currentSection": "Grade XII Mathematics · notes",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "103.191.161.241",
-      "activityLog": [],
+      "activityLog": [
+        {
+          "at": "2026-12-25T05:58:42.160Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "103.191.161.241"
+        },
+        {
+          "at": "2026-12-25T05:52:19.274Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "103.191.161.241"
+        },
+        {
+          "at": "2026-12-25T05:52:09.812Z",
+          "type": "heartbeat",
+          "view": "IOE (Entrance Prep) Mathematics · notes",
+          "detail": "",
+          "section": "IOE (Entrance Prep) Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "103.191.161.241"
+        },
+        {
+          "at": "2026-12-25T05:52:03.158Z",
+          "type": "view",
+          "view": "Viewing Others · Olympiad Questions",
+          "detail": "",
+          "section": "Viewing Others · Olympiad Questions",
+          "device": "Chrome · Windows",
+          "ip": "103.191.161.241"
+        },
+        {
+          "at": "2026-12-25T05:51:58.392Z",
+          "type": "view",
+          "view": "Viewing Others · Posts (all)",
+          "detail": "",
+          "section": "Viewing Others · Posts (all)",
+          "device": "Chrome · Windows",
+          "ip": "103.191.161.241"
+        },
+        {
+          "at": "2026-12-25T05:51:46.867Z",
+          "type": "view",
+          "view": "Viewing Others · Olympiad Questions",
+          "detail": "",
+          "section": "Viewing Others · Olympiad Questions",
+          "device": "Chrome · Windows",
+          "ip": "103.191.161.241"
+        },
+        {
+          "at": "2026-12-25T05:50:44.914Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "103.191.161.241"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-02",
       "updatedAt": "2026-12-02T01:33:12.233Z",
@@ -23464,7 +23586,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5e890dd9ba1cbd43172135c6",
       "lastLoginAt": "2026-12-19T11:42:45.109Z",
-      "lastActiveAt": "2026-12-25T05:50:00.169Z",
+      "lastActiveAt": "2026-12-25T05:54:00.047Z",
       "onlineSinceAt": "2026-12-25T05:39:43.832Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
