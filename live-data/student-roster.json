@@ -1,6 +1,6 @@
 {
-  "revision": 1821,
-  "lastUpdated": "2026-12-25T03:53:39.792Z",
+  "revision": 1822,
+  "lastUpdated": "2026-12-25T05:06:16.272Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798175176272_aog7",
+      "timestamp": "2026-12-25T05:06:16.272Z",
+      "userId": "usr_337cf8f8fee6",
+      "email": "thapasusmita632@gmail.com",
+      "actor": "Susmita Thapa (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1798164557848_nq0r",
       "timestamp": "2026-12-25T02:09:17.848Z",
@@ -1200,18 +1209,67 @@
       "actor": "aayusha baral (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796403429242_unoi",
-      "timestamp": "2026-12-04T16:57:09.242Z",
-      "userId": "usr_2e8f0de5bd0f",
-      "email": "1000physicshours@gmail.com",
-      "actor": "Kismat Sharma (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (IOE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_337cf8f8fee6",
+      "name": "Susmita Thapa",
+      "username": "susmita-48",
+      "email": "thapasusmita632@gmail.com",
+      "canonicalEmail": "thapasusmita632@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-25T05:06:16.212Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$a259d540f5f7a5f71b20ccabb01bdb5c$a515586698a09b6acba3dca90e37e1664055569cf5e1fda58adb32fe6befc7386b53aa9c3af0ed8eb178a9392bd4297b78de7a23e7e03ea36fa99089f072b125",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-25T05:06:16.212Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_46c6d679f2ee17081665800e",
+      "lastLoginAt": "2026-12-25T05:06:16.212Z",
+      "lastActiveAt": "2026-12-25T05:06:16.212Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "27.34.73.8",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-25",
+      "updatedAt": "2026-12-25T05:06:16.272Z",
+      "lastModifiedBy": "Susmita Thapa (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798175176272_co0j",
+          "timestamp": "2026-12-25T05:06:16.272Z",
+          "actor": "Susmita Thapa (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_7005b113b7e0",
       "name": "Suyash Dangol",
