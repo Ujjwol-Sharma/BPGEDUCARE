@@ -1,6 +1,6 @@
 {
-  "revision": 1825,
-  "lastUpdated": "2026-12-25T07:55:32.000Z",
+  "revision": 1826,
+  "lastUpdated": "2026-12-25T10:17:41.235Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798193861234_pnm4",
+      "timestamp": "2026-12-25T10:17:41.234Z",
+      "userId": "usr_490e7db8712f",
+      "email": "jwarchanaachal2020@gmail.com",
+      "actor": "Admin Console",
+      "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+      "details": "Aachal: GOLD active via verified payment (1YMNX83)"
+    },
     {
       "id": "raud_1798181144272_c95s",
       "timestamp": "2026-12-25T06:45:44.272Z",
@@ -1200,15 +1209,6 @@
       "actor": "dev parajuli (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796441345590_2r89",
-      "timestamp": "2026-12-05T03:29:05.590Z",
-      "userId": "usr_992bb963bc42",
-      "email": "snehajaisii7@gmail.com",
-      "actor": "sneha jaisi (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
@@ -1522,12 +1522,12 @@
       "canonicalEmail": "jwarchanaachal2020@gmail.com",
       "grade": "Class 12",
       "classKey": "class-12",
-      "plan": "free",
-      "planExpiresAt": "",
-      "planExplicitlySet": false,
+      "plan": "gold",
+      "planExpiresAt": "2027-12-25T10:17:41.234Z",
+      "planExplicitlySet": true,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "pending",
+      "paymentStatus": "paid",
       "emailVerified": true,
       "verifiedAt": "2026-12-23T16:05:10.535Z",
       "verificationMethod": "email_otp",
@@ -1588,9 +1588,16 @@
         "notif_1797146343959"
       ],
       "joinedAt": "2026-12-23",
-      "updatedAt": "2026-12-25T07:55:31.999Z",
-      "lastModifiedBy": "Aachal (Student)",
+      "updatedAt": "2026-12-25T10:17:41.234Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1798193861234_r9wr",
+          "timestamp": "2026-12-25T10:17:41.234Z",
+          "actor": "Admin Console",
+          "action": "PAYMENT_CONFIRMED_PLAN_ACTIVATED",
+          "details": "Order BPG-2026-00155 (Txn 1YMNX83, NPR 1999) confirmed PAID. Plan FREE -> GOLD (expires 2027-12-25)"
+        },
         {
           "id": "aud_1798185331999_l23i",
           "timestamp": "2026-12-25T07:55:31.999Z",
