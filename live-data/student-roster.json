@@ -1,6 +1,6 @@
 {
-  "revision": 1824,
-  "lastUpdated": "2026-12-25T06:45:44.272Z",
+  "revision": 1825,
+  "lastUpdated": "2026-12-25T07:55:32.000Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1527,7 +1527,7 @@
       "planExplicitlySet": false,
       "legacyAccess": false,
       "accountStatus": "active",
-      "paymentStatus": "none",
+      "paymentStatus": "pending",
       "emailVerified": true,
       "verifiedAt": "2026-12-23T16:05:10.535Z",
       "verificationMethod": "email_otp",
@@ -1544,27 +1544,60 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_722cbef80a4dcece9480d805",
       "lastLoginAt": "2026-12-23T16:05:10.535Z",
-      "lastActiveAt": "2026-12-23T16:05:10.535Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-25T07:55:25.748Z",
+      "onlineSinceAt": "2026-12-25T07:55:01.770Z",
+      "currentView": "On Checkout (Padandas)",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "On Checkout (Padandas)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
-      "ipAddress": "27.34.72.202",
-      "activityLog": [],
+      "deviceInfo": "Chrome · Android",
+      "ipAddress": "27.34.72.178",
+      "activityLog": [
+        {
+          "at": "2026-12-25T07:55:31.977Z",
+          "type": "payment",
+          "section": "Submitted Payment BPG-2026-00155 (Padandas · Rs. 1,999)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.178"
+        },
+        {
+          "at": "2026-12-25T07:55:25.748Z",
+          "type": "tab_visibility",
+          "view": "On Checkout (Padandas)",
+          "detail": "",
+          "section": "On Checkout (Padandas)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.178"
+        },
+        {
+          "at": "2026-12-25T07:55:01.770Z",
+          "type": "heartbeat",
+          "view": "On Checkout (Padandas)",
+          "detail": "",
+          "section": "On Checkout (Padandas)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.178"
+        }
+      ],
       "readNotificationIds": [
         "notif_1797146343959"
       ],
       "joinedAt": "2026-12-23",
-      "updatedAt": "2026-12-23T16:05:10.595Z",
-      "lastModifiedBy": "Aachal (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-25T07:55:31.999Z",
+      "lastModifiedBy": "Aachal (Student)",
       "auditLog": [
+        {
+          "id": "aud_1798185331999_l23i",
+          "timestamp": "2026-12-25T07:55:31.999Z",
+          "actor": "Aachal (Student)",
+          "action": "PAYMENT_PROOF_SUBMITTED",
+          "details": "Order BPG-2026-00155 [VRF-MWW42T] (Padandas, Rs. 1,999, eSewa, TxCode 1YMNX83) submitted with receipt"
+        },
         {
           "id": "aud_1798041910595_ewng",
           "timestamp": "2026-12-23T16:05:10.595Z",
