@@ -1,6 +1,6 @@
 {
-  "revision": 1832,
-  "lastUpdated": "2026-12-25T14:59:13.918Z",
+  "revision": 1833,
+  "lastUpdated": "2026-12-25T15:25:32.035Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -6750,8 +6750,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_4e0e3a7c267219c01a5fa37d",
       "lastLoginAt": "2026-12-22T23:55:54.037Z",
-      "lastActiveAt": "2026-12-23T16:04:22.164Z",
-      "onlineSinceAt": "2026-12-23T15:40:24.895Z",
+      "lastActiveAt": "2026-12-25T15:25:19.646Z",
+      "onlineSinceAt": "2026-12-25T15:25:19.646Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 5/8)",
       "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 5/8)",
@@ -28522,16 +28522,16 @@
       "googleSub": "",
       "avatarUrl": "",
       "hasPassword": true,
-      "passkey": "scrypt$78de6a39c188b27a8769d9e07404c23b$cc7921b151559a874d5015435dcb01f18345d780d4cd351617c8b601831b1704dcd96a0890b757d6b80f73bf7b7eb039825e5236ae27f2d2518bce0fa94cea5c",
+      "passkey": "scrypt$e9bcaeca33bd55ea13545a86f4121def$11b8f95bc415a3174917fa5fa4deeef01f4fbf4d4451d794b10c6bc0a834ef9d3662cd854bd2ed3a06677bb00f1bcccf96a2c133cd6ced6e7b3a6255699480c4",
       "otpVerified": true,
       "termsAccepted": true,
       "termsVersion": "2026-11-27",
       "termsAcceptedAt": "2026-12-03T15:43:16.844Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_dca424e27a2c972123855f11",
-      "lastLoginAt": "2026-12-03T15:43:28.458Z",
-      "lastActiveAt": "2026-12-03T15:47:37.596Z",
+      "activeSessionId": "sid_74a47712e1dce2b94937819c",
+      "lastLoginAt": "2026-12-25T15:25:32.034Z",
+      "lastActiveAt": "2026-12-25T15:25:32.034Z",
       "onlineSinceAt": "2026-12-03T15:47:16.775Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
@@ -28543,7 +28543,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Safari on iPhone",
-      "ipAddress": "111.119.35.2",
+      "ipAddress": "103.124.97.142",
       "activityLog": [
         {
           "at": "2026-12-03T15:47:37.596Z",
@@ -28569,9 +28569,16 @@
         "notif_1795797749481"
       ],
       "joinedAt": "2026-11-26",
-      "updatedAt": "2026-11-26T02:50:14.535Z",
-      "lastModifiedBy": "Divya Bhandari (Email OTP Sign-Up)",
+      "updatedAt": "2026-12-25T15:25:32.034Z",
+      "lastModifiedBy": "Divya Bhandari (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1798212332034_4foi",
+          "timestamp": "2026-12-25T15:25:32.034Z",
+          "actor": "Divya Bhandari (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1795661414535_a7v5",
           "timestamp": "2026-11-26T02:50:14.535Z",
