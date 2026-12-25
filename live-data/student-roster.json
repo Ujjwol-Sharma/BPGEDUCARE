@@ -1,6 +1,6 @@
 {
-  "revision": 1827,
-  "lastUpdated": "2026-12-25T10:18:05.939Z",
+  "revision": 1828,
+  "lastUpdated": "2026-12-25T11:20:11.359Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798197611359_iy1e",
+      "timestamp": "2026-12-25T11:20:11.359Z",
+      "userId": "usr_a95cfb68f8bd",
+      "email": "bishessshrestha684@gmail.com",
+      "actor": "Bishess shrestha (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798193885939_9yd5",
       "timestamp": "2026-12-25T10:18:05.939Z",
@@ -1200,18 +1209,67 @@
       "actor": "Ashim Adhikari (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (IOE)"
-    },
-    {
-      "id": "raud_1796450042206_8ymp",
-      "timestamp": "2026-12-05T05:54:02.206Z",
-      "userId": "usr_40f1b3500364",
-      "email": "gahatrajajiliya@gmail.com",
-      "actor": "Ajiliya Gahatraj (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 10)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_a95cfb68f8bd",
+      "name": "Bishess shrestha",
+      "username": "bishess",
+      "email": "bishessshrestha684@gmail.com",
+      "canonicalEmail": "bishessshrestha684@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-25T11:20:11.295Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$adada9485c66645cf866caf8088a9639$7104ff6960df2d1be2d255b1aa3d16ebc5ea043048a4e78a82777ed1b90265b6cbb91fc9a6584fa0374510a87886b8e3548cd848b12e25759d68476abd43bb96",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-25T11:20:11.295Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_dd9eb3bc5c0b1babf3a6fde4",
+      "lastLoginAt": "2026-12-25T11:20:11.295Z",
+      "lastActiveAt": "2026-12-25T11:20:11.295Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on iPhone",
+      "ipAddress": "160.250.254.214",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-25",
+      "updatedAt": "2026-12-25T11:20:11.359Z",
+      "lastModifiedBy": "Bishess shrestha (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798197611359_kqr3",
+          "timestamp": "2026-12-25T11:20:11.359Z",
+          "actor": "Bishess shrestha (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_b1bb666d0d9e",
       "name": "Kripesh Lamsal",
