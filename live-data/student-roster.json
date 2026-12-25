@@ -1,6 +1,6 @@
 {
-  "revision": 1817,
-  "lastUpdated": "2026-12-24T16:12:48.690Z",
+  "revision": 1818,
+  "lastUpdated": "2026-12-25T02:09:17.849Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798164557848_nq0r",
+      "timestamp": "2026-12-25T02:09:17.848Z",
+      "userId": "usr_7005b113b7e0",
+      "email": "suyashdangol1@gmail.com",
+      "actor": "Suyash Dangol (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798107877660_2lya",
       "timestamp": "2026-12-24T10:24:37.660Z",
@@ -1200,18 +1209,67 @@
       "actor": "Kismat Sharma (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (IOE)"
-    },
-    {
-      "id": "raud_1796395830739_4hbm",
-      "timestamp": "2026-12-04T14:50:30.739Z",
-      "userId": "usr_a346a14afa60",
-      "email": "nitishagautam08@gmail.com",
-      "actor": "Nitisha Gautam (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 10)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_7005b113b7e0",
+      "name": "Suyash Dangol",
+      "username": "suyash_dangol",
+      "email": "suyashdangol1@gmail.com",
+      "canonicalEmail": "suyashdangol1@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-25T02:09:17.788Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$b5e2eab0236a3c274d9ef699b9effb66$f4afd5aa742a2e682d96fe2ebc776624d23f76c2a41b34d9038cf1d1a06a12bc910358cb3684470fd10745f2aa720f819b97c4253612fed90d9b9a4d4e5e9683",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-25T02:09:17.788Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_0dbcfd64c656b8cd378192a4",
+      "lastLoginAt": "2026-12-25T02:09:17.788Z",
+      "lastActiveAt": "2026-12-25T02:09:17.788Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.129.134.206",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-25",
+      "updatedAt": "2026-12-25T02:09:17.848Z",
+      "lastModifiedBy": "Suyash Dangol (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798164557848_8f0f",
+          "timestamp": "2026-12-25T02:09:17.848Z",
+          "actor": "Suyash Dangol (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_eea88ce18ad9",
       "name": "Madhu Thapa",
@@ -2979,8 +3037,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_cf83f12ae4b4abd6e7c26380",
       "lastLoginAt": "2026-12-16T13:05:49.033Z",
-      "lastActiveAt": "2026-12-24T14:58:56.867Z",
-      "onlineSinceAt": "2026-12-24T14:57:55.830Z",
+      "lastActiveAt": "2026-12-25T02:09:02.120Z",
+      "onlineSinceAt": "2026-12-25T01:53:40.648Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
@@ -2993,6 +3051,33 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.255.21",
       "activityLog": [
+        {
+          "at": "2026-12-25T01:53:48.672Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.21"
+        },
+        {
+          "at": "2026-12-25T01:53:46.013Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.21"
+        },
+        {
+          "at": "2026-12-25T01:53:40.648Z",
+          "type": "view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "160.250.255.21"
+        },
         {
           "at": "2026-12-22T16:35:55.615Z",
           "type": "heartbeat",
@@ -29141,11 +29226,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_2a4436872803fa8f3e4a7e10",
       "lastLoginAt": "2026-12-23T00:28:40.723Z",
-      "lastActiveAt": "2026-12-24T14:16:33.593Z",
-      "onlineSinceAt": "2026-12-24T14:15:53.060Z",
-      "currentView": "Grade XII Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-25T01:54:54.694Z",
+      "onlineSinceAt": "2026-12-25T01:54:32.089Z",
+      "currentView": "Grade XII → Unit 03 Analytic Geometry",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 03 Analytic Geometry · Sub-Topics & PDFs",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -29155,6 +29240,15 @@
       "deviceInfo": "Chrome · Android",
       "ipAddress": "27.34.72.168",
       "activityLog": [
+        {
+          "at": "2026-12-25T01:54:46.900Z",
+          "type": "view",
+          "view": "Grade XII → Unit 03 Analytic Geometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 03 Analytic Geometry · Sub-Topics & PDFs",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.168"
+        },
         {
           "at": "2026-12-24T14:15:53.060Z",
           "type": "heartbeat",
