@@ -1,6 +1,6 @@
 {
-  "revision": 1835,
-  "lastUpdated": "2026-12-26T01:36:19.536Z",
+  "revision": 1836,
+  "lastUpdated": "2026-12-26T01:39:17.214Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -1242,21 +1242,69 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_14b6d2b2681ca8212439459d",
       "lastLoginAt": "2026-12-26T01:36:19.466Z",
-      "lastActiveAt": "2026-12-26T01:36:19.466Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-26T01:39:10.686Z",
+      "onlineSinceAt": "2026-12-26T01:38:38.886Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPhone",
+      "deviceInfo": "Safari · iOS",
       "ipAddress": "27.34.72.222",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2026-12-26T01:39:10.686Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Safari · iOS",
+          "ip": "27.34.72.222"
+        },
+        {
+          "at": "2026-12-26T01:38:43.581Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Safari · iOS",
+          "ip": "27.34.72.222"
+        },
+        {
+          "at": "2026-12-26T01:38:41.847Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Safari · iOS",
+          "ip": "27.34.72.222"
+        },
+        {
+          "at": "2026-12-26T01:38:40.626Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Safari · iOS",
+          "ip": "27.34.72.222"
+        },
+        {
+          "at": "2026-12-26T01:38:38.886Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · mocktests",
+          "detail": "",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Safari · iOS",
+          "ip": "27.34.72.222"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-12-26",
       "updatedAt": "2026-12-26T01:36:19.535Z",
       "lastModifiedBy": "Supriya poudel (Email OTP Sign-Up)",
@@ -27137,8 +27185,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_90088ca27679848a9dba2dc2",
       "lastLoginAt": "2026-12-01T15:01:38.562Z",
-      "lastActiveAt": "2026-12-25T15:57:55.115Z",
-      "onlineSinceAt": "2026-12-25T15:51:55.187Z",
+      "lastActiveAt": "2026-12-26T01:38:51.420Z",
+      "onlineSinceAt": "2026-12-26T01:38:51.420Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
