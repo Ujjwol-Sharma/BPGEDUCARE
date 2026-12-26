@@ -1,6 +1,6 @@
 {
-  "revision": 1851,
-  "lastUpdated": "2026-12-26T15:09:06.520Z",
+  "revision": 1852,
+  "lastUpdated": "2026-12-26T15:29:13.497Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798298953497_3cr4",
+      "timestamp": "2026-12-26T15:29:13.497Z",
+      "userId": "usr_64428f9e2199",
+      "email": "dilasharana2307@gmail.com",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "details": "Live alert to @dilasha: \"Notice from BPG EDUCARE Admin\" — Hope you are prepearing well"
+    },
     {
       "id": "raud_1798297264283_fo1v",
       "timestamp": "2026-12-26T15:01:04.283Z",
@@ -1198,15 +1207,6 @@
       "userId": "usr_3fdb4cb9942a",
       "email": "shishirtimilsina66@gmail.com",
       "actor": "Shishir Timilsina (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796468505469_6w74",
-      "timestamp": "2026-12-05T11:01:45.469Z",
-      "userId": "usr_5e7aca2606c1",
-      "email": "sabinatiwari320@gmail.com",
-      "actor": "Sabina Tiwari (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
     }
@@ -2420,7 +2420,15 @@
       "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": false,
       "suspensionReason": "",
-      "pendingAlerts": [],
+      "pendingAlerts": [
+        {
+          "id": "alrt_1798298953497_4123",
+          "title": "Notice from BPG EDUCARE Admin",
+          "message": "Hope you are prepearing well",
+          "from": "BPG EDUCARE Super Admin",
+          "createdAt": "2026-12-26T15:29:13.497Z"
+        }
+      ],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
@@ -2538,9 +2546,16 @@
         "notif_1797146343959"
       ],
       "joinedAt": "2026-12-21",
-      "updatedAt": "2026-12-25T10:18:05.939Z",
-      "lastModifiedBy": "Admin Console",
+      "updatedAt": "2026-12-26T15:29:13.497Z",
+      "lastModifiedBy": "Super Admin",
       "auditLog": [
+        {
+          "id": "aud_1798298953497_lc7n",
+          "timestamp": "2026-12-26T15:29:13.497Z",
+          "actor": "Super Admin",
+          "action": "SEND_LIVE_ALERT",
+          "details": "Notice from BPG EDUCARE Admin: Hope you are prepearing well"
+        },
         {
           "id": "aud_1798193885939_gumq",
           "timestamp": "2026-12-25T10:18:05.939Z",

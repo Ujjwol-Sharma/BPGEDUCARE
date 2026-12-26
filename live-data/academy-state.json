@@ -6904,7 +6904,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 618,
+  "revision": 619,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
@@ -7031,6 +7031,15 @@
   ],
   "explicitSafeDelete": true,
   "adminAuditLog": [
+    {
+      "id": "saud_1798298953497_377247",
+      "timestamp": "2026-12-26T15:29:13.497Z",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "userId": "usr_64428f9e2199",
+      "email": "dilasharana2307@gmail.com",
+      "details": "Live alert to @dilasha: \"Notice from BPG EDUCARE Admin\" — Hope you are prepearing well"
+    },
     {
       "id": "saud_1798297264283_7e576d",
       "timestamp": "2026-12-26T15:01:04.283Z",
