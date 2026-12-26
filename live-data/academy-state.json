@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T04:06:14.449Z",
+  "lastUpdated": "2026-12-26T05:08:45.759Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -4566,6 +4566,48 @@
   ],
   "payments": [
     {
+      "id": "pay_1798261725760_7d3h",
+      "orderId": "BPG-2026-00157",
+      "verifyToken": "VRF-73SWVV",
+      "userId": "usr_997361c1c488",
+      "studentName": "Sandip Dhakal",
+      "fullName": "Sandip Dhakal",
+      "username": "sandip__24",
+      "email": "dipsondhakal45@gmail.com",
+      "canonicalEmail": "dipsondhakal45@gmail.com",
+      "classKey": "class-10",
+      "className": "Class 10",
+      "planKey": "gold",
+      "planId": "gold",
+      "planLabel": "Padandas",
+      "planName": "Padandas",
+      "isUpgrade": false,
+      "upgradeFromLabel": "",
+      "baseAmount": 1999,
+      "discountAmount": 0,
+      "promoCode": "",
+      "finalAmount": 1999,
+      "expectedAmount": 1999,
+      "amount": "Rs. 1,999",
+      "currency": "NPR",
+      "wallet": "eSewa",
+      "method": "eSewa",
+      "txCode": "",
+      "transactionId": "",
+      "senderInfo": "",
+      "receiptImage": "",
+      "flaggedFake": false,
+      "orderSignature": "5fc0ab3b2f823ecc718cc21cdf81c708fa508108c8c03a6a6e9bf317cf9d8572",
+      "status": "created",
+      "rejectionReason": "",
+      "verifiedBy": "",
+      "verifiedAt": "",
+      "adminNote": "Order created on server; awaiting QR payment and transaction code.",
+      "createdAt": "2026-12-26T05:08:45.759Z",
+      "updatedAt": "2026-12-26T05:08:45.759Z",
+      "reviewedAt": ""
+    },
+    {
       "id": "pay_1798257974449_71j5",
       "orderId": "BPG-2026-00156",
       "verifyToken": "VRF-SR28LV",
@@ -6820,7 +6862,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 614,
+  "revision": 615,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
