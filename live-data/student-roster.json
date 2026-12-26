@@ -1,6 +1,6 @@
 {
-  "revision": 1839,
-  "lastUpdated": "2026-12-26T07:26:39.816Z",
+  "revision": 1840,
+  "lastUpdated": "2026-12-26T07:28:07.845Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -24098,11 +24098,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5e890dd9ba1cbd43172135c6",
       "lastLoginAt": "2026-12-19T11:42:45.109Z",
-      "lastActiveAt": "2026-12-25T15:56:57.232Z",
-      "onlineSinceAt": "2026-12-25T15:50:57.442Z",
-      "currentView": "PDF Reader · Unit 05 Calculus",
-      "currentDetail": "2.1  Integration · Concept PDF (Page 2/12)",
-      "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 2/12)",
+      "lastActiveAt": "2026-12-26T07:27:55.075Z",
+      "onlineSinceAt": "2026-12-26T07:26:55.069Z",
+      "currentView": "Grade XII Mathematics · notes",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -24112,6 +24112,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "160.250.254.70",
       "activityLog": [
+        {
+          "at": "2026-12-26T07:26:55.069Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.70"
+        },
         {
           "at": "2026-12-25T14:58:45.266Z",
           "type": "heartbeat",
@@ -24637,15 +24646,6 @@
         {
           "at": "2026-12-03T11:32:41.748Z",
           "type": "tab_visibility",
-          "view": "Grade XII Mathematics · syllabus",
-          "detail": "",
-          "section": "Grade XII Mathematics · syllabus",
-          "device": "Chrome · Windows",
-          "ip": "160.250.255.177"
-        },
-        {
-          "at": "2026-12-03T11:32:26.144Z",
-          "type": "heartbeat",
           "view": "Grade XII Mathematics · syllabus",
           "detail": "",
           "section": "Grade XII Mathematics · syllabus",
@@ -27586,21 +27586,105 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0d33b6ef2c49b7f139ba182f",
       "lastLoginAt": "2026-12-26T07:26:39.815Z",
-      "lastActiveAt": "2026-12-26T07:26:39.815Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2026-12-26T07:27:59.102Z",
+      "onlineSinceAt": "2026-12-26T07:26:47.906Z",
+      "currentView": "Viewing Others · Question Bank",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Viewing Others · Question Bank",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPad",
+      "deviceInfo": "Safari · iOS",
       "ipAddress": "103.129.135.206",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2026-12-26T07:27:59.102Z",
+          "type": "view",
+          "view": "Viewing Others · Question Bank",
+          "detail": "",
+          "section": "Viewing Others · Question Bank",
+          "device": "Safari · iOS",
+          "ip": "103.129.135.206"
+        },
+        {
+          "at": "2026-12-26T07:27:47.571Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Safari · iOS",
+          "ip": "103.129.135.206"
+        },
+        {
+          "at": "2026-12-26T07:27:46.262Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Safari · iOS",
+          "ip": "103.129.135.206"
+        },
+        {
+          "at": "2026-12-26T07:27:45.280Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Safari · iOS",
+          "ip": "103.129.135.206"
+        },
+        {
+          "at": "2026-12-26T07:27:42.639Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Safari · iOS",
+          "ip": "103.129.135.206"
+        },
+        {
+          "at": "2026-12-26T07:27:20.647Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Safari · iOS",
+          "ip": "103.129.135.206"
+        },
+        {
+          "at": "2026-12-26T07:27:13.770Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Safari · iOS",
+          "ip": "103.129.135.206"
+        },
+        {
+          "at": "2026-12-26T07:27:13.744Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Safari · iOS",
+          "ip": "103.129.135.206"
+        },
+        {
+          "at": "2026-12-26T07:26:47.906Z",
+          "type": "view",
+          "view": "Grade XII → Unit 02 Trigonometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
+          "device": "Safari · iOS",
+          "ip": "103.129.135.206"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-11-26",
       "updatedAt": "2026-12-26T07:26:39.815Z",
       "lastModifiedBy": "Bidhan Parajuli (Password Reset)",
@@ -32782,7 +32866,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_2ab9bc3a5c8b285902ddc60a",
       "lastLoginAt": "2026-12-24T14:23:36.753Z",
-      "lastActiveAt": "2026-12-26T07:26:33.133Z",
+      "lastActiveAt": "2026-12-26T07:27:52.744Z",
       "onlineSinceAt": "2026-12-26T07:26:33.133Z",
       "currentView": "PDF Reader · Unit 03 Analytic Geometry",
       "currentDetail": "1.1 Circle · Concept PDF (Page 2/6)",
