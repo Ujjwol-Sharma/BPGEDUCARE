@@ -6904,7 +6904,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 619,
+  "revision": 620,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
@@ -7031,6 +7031,15 @@
   ],
   "explicitSafeDelete": true,
   "adminAuditLog": [
+    {
+      "id": "saud_1798298971024_f6436d",
+      "timestamp": "2026-12-26T15:29:31.024Z",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "userId": "usr_25e888886ae4",
+      "email": "creativechessclub01@gmail.com",
+      "details": "Live alert to @prachan: \"Notice from BPG EDUCARE Admin\" — Hope you are prepearing well"
+    },
     {
       "id": "saud_1798298953497_377247",
       "timestamp": "2026-12-26T15:29:13.497Z",

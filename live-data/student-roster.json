@@ -1,6 +1,6 @@
 {
-  "revision": 1852,
-  "lastUpdated": "2026-12-26T15:29:13.497Z",
+  "revision": 1853,
+  "lastUpdated": "2026-12-26T15:29:31.024Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798298971024_383w",
+      "timestamp": "2026-12-26T15:29:31.024Z",
+      "userId": "usr_25e888886ae4",
+      "email": "creativechessclub01@gmail.com",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "details": "Live alert to @prachan: \"Notice from BPG EDUCARE Admin\" — Hope you are prepearing well"
+    },
     {
       "id": "raud_1798298953497_3cr4",
       "timestamp": "2026-12-26T15:29:13.497Z",
@@ -1198,15 +1207,6 @@
       "userId": "usr_8cad905221ef",
       "email": "kripaadhikari44@gmail.com",
       "actor": "Kripa Adhikari (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796468514765_8231",
-      "timestamp": "2026-12-05T11:01:54.765Z",
-      "userId": "usr_3fdb4cb9942a",
-      "email": "shishirtimilsina66@gmail.com",
-      "actor": "Shishir Timilsina (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
     }
@@ -10907,20 +10907,30 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_13051c104136c21ba36fc741",
       "lastLoginAt": "2026-12-02T03:15:52.197Z",
-      "lastActiveAt": "2026-12-02T03:15:52.197Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
+      "lastActiveAt": "2026-12-26T15:29:16.043Z",
+      "onlineSinceAt": "2026-12-26T15:29:16.043Z",
+      "currentView": "PDF Reader · Unit 05 Calculus",
+      "currentDetail": "2.1  Integration · Concept PDF (Page 1/12)",
+      "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 1/12)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
-      "ipAddress": "27.34.73.72",
-      "activityLog": [],
+      "deviceInfo": "Chrome · Android",
+      "ipAddress": "27.34.73.31",
+      "activityLog": [
+        {
+          "at": "2026-12-26T15:29:16.043Z",
+          "type": "heartbeat",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 1/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 1/12)",
+          "device": "Chrome · Android",
+          "ip": "27.34.73.31"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-02",
       "updatedAt": "2026-12-02T03:15:52.257Z",
@@ -21299,20 +21309,37 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0c27182898773b4422d72ac4",
       "lastLoginAt": "2026-12-22T15:33:32.830Z",
-      "lastActiveAt": "2026-12-26T15:09:03.210Z",
-      "onlineSinceAt": "2026-12-26T15:08:03.197Z",
+      "lastActiveAt": "2026-12-26T15:29:23.313Z",
+      "onlineSinceAt": "2026-12-26T15:29:23.313Z",
       "currentView": "Home",
       "currentDetail": "",
       "currentSection": "Home",
-      "isActiveTab": false,
+      "isActiveTab": true,
       "suspensionReason": "",
-      "pendingAlerts": [],
+      "pendingAlerts": [
+        {
+          "id": "alrt_1798298971024_e1a8",
+          "title": "Notice from BPG EDUCARE Admin",
+          "message": "Hope you are prepearing well",
+          "from": "BPG EDUCARE Super Admin",
+          "createdAt": "2026-12-26T15:29:31.024Z"
+        }
+      ],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.187",
       "activityLog": [
+        {
+          "at": "2026-12-26T15:29:23.313Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.187"
+        },
         {
           "at": "2026-12-26T15:08:03.197Z",
           "type": "heartbeat",
@@ -21841,15 +21868,6 @@
           "section": "Grade XII → Unit 07 Statistics and Probability · Sub-Topics & PDFs",
           "device": "Chrome · Windows",
           "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:37:20.516Z",
-          "type": "view",
-          "view": "Grade XII Mathematics · notes",
-          "detail": "",
-          "section": "Viewing CLASS-12 Lesson",
-          "device": "Chrome on Windows",
-          "ip": "27.34.72.165"
         }
       ],
       "readNotificationIds": [
@@ -21857,9 +21875,16 @@
         "notif_1797146343959"
       ],
       "joinedAt": "2026-11-27",
-      "updatedAt": "2026-12-15T07:54:23.706Z",
-      "lastModifiedBy": "Creative Chess Club (Student)",
+      "updatedAt": "2026-12-26T15:29:31.024Z",
+      "lastModifiedBy": "Super Admin",
       "auditLog": [
+        {
+          "id": "aud_1798298971024_5nup",
+          "timestamp": "2026-12-26T15:29:31.024Z",
+          "actor": "Super Admin",
+          "action": "SEND_LIVE_ALERT",
+          "details": "Notice from BPG EDUCARE Admin: Hope you are prepearing well"
+        },
         {
           "id": "aud_1797321263706_2gp9",
           "timestamp": "2026-12-15T07:54:23.706Z",
