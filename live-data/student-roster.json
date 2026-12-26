@@ -1,6 +1,6 @@
 {
-  "revision": 1854,
-  "lastUpdated": "2026-12-26T15:29:35.408Z",
+  "revision": 1855,
+  "lastUpdated": "2026-12-26T15:29:41.402Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -2413,22 +2413,14 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_1d22e398f3ad753554b014a6",
       "lastLoginAt": "2026-12-25T14:59:13.917Z",
-      "lastActiveAt": "2026-12-26T15:05:42.230Z",
-      "onlineSinceAt": "2026-12-26T15:05:42.230Z",
+      "lastActiveAt": "2026-12-26T15:29:41.401Z",
+      "onlineSinceAt": "2026-12-26T15:29:41.401Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": false,
       "suspensionReason": "",
-      "pendingAlerts": [
-        {
-          "id": "alrt_1798298953497_4123",
-          "title": "Notice from BPG EDUCARE Admin",
-          "message": "Hope you are prepearing well",
-          "from": "BPG EDUCARE Super Admin",
-          "createdAt": "2026-12-26T15:29:13.497Z"
-        }
-      ],
+      "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
@@ -21309,11 +21301,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0c27182898773b4422d72ac4",
       "lastLoginAt": "2026-12-22T15:33:32.830Z",
-      "lastActiveAt": "2026-12-26T15:29:35.407Z",
+      "lastActiveAt": "2026-12-26T15:29:38.398Z",
       "onlineSinceAt": "2026-12-26T15:29:23.313Z",
-      "currentView": "Grade XII Mathematics · notes",
-      "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentView": "Grade XII → Unit 01 Algebra",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -21323,6 +21315,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.187",
       "activityLog": [
+        {
+          "at": "2026-12-26T15:29:38.398Z",
+          "type": "tab_visibility",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.187"
+        },
         {
           "at": "2026-12-26T15:29:35.407Z",
           "type": "heartbeat",
@@ -21846,15 +21847,6 @@
         {
           "at": "2026-11-29T17:38:42.158Z",
           "type": "tab_visibility",
-          "view": "IOE (Entrance Prep) Mathematics · notes",
-          "detail": "",
-          "section": "IOE (Entrance Prep) Mathematics · notes",
-          "device": "Chrome · Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:38:09.336Z",
-          "type": "heartbeat",
           "view": "IOE (Entrance Prep) Mathematics · notes",
           "detail": "",
           "section": "IOE (Entrance Prep) Mathematics · notes",
