@@ -1,6 +1,6 @@
 {
-  "revision": 1834,
-  "lastUpdated": "2026-12-25T15:57:58.409Z",
+  "revision": 1835,
+  "lastUpdated": "2026-12-26T01:36:19.536Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798248979536_mwzv",
+      "timestamp": "2026-12-26T01:36:19.536Z",
+      "userId": "usr_8212dc0f89a3",
+      "email": "poudelsupriya428@gmail.com",
+      "actor": "Supriya poudel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798214278408_9zzs",
       "timestamp": "2026-12-25T15:57:58.408Z",
@@ -1200,18 +1209,67 @@
       "actor": "Ajiliya Gahatraj (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 10)"
-    },
-    {
-      "id": "raud_1796451928503_n1lb",
-      "timestamp": "2026-12-05T06:25:28.503Z",
-      "userId": "usr_fcea9558879f",
-      "email": "aananshreesmgr@gmail.com",
-      "actor": "Kajal Magar (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 10)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_8212dc0f89a3",
+      "name": "Supriya poudel",
+      "username": "supriya_1",
+      "email": "poudelsupriya428@gmail.com",
+      "canonicalEmail": "poudelsupriya428@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-26T01:36:19.466Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$0d5522cee8e3809a33e9c7af9142bbc4$2b96d22f94661e7ca8a1d1ff177be2df41c925bc2a9ad2f1e22052ed424515c4cb1b9b3ad891761da2ba95f282fe017d6c312f0ac37040452d8f31eef69fb159",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-26T01:36:19.466Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_14b6d2b2681ca8212439459d",
+      "lastLoginAt": "2026-12-26T01:36:19.466Z",
+      "lastActiveAt": "2026-12-26T01:36:19.466Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPhone",
+      "ipAddress": "27.34.72.222",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-26",
+      "updatedAt": "2026-12-26T01:36:19.535Z",
+      "lastModifiedBy": "Supriya poudel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798248979535_y94q",
+          "timestamp": "2026-12-26T01:36:19.535Z",
+          "actor": "Supriya poudel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_2a078271378b",
       "name": "Nischal Sunar",
