@@ -1,6 +1,6 @@
 {
-  "revision": 1853,
-  "lastUpdated": "2026-12-26T15:29:31.024Z",
+  "revision": 1854,
+  "lastUpdated": "2026-12-26T15:29:35.408Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -21309,28 +21309,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0c27182898773b4422d72ac4",
       "lastLoginAt": "2026-12-22T15:33:32.830Z",
-      "lastActiveAt": "2026-12-26T15:29:23.313Z",
+      "lastActiveAt": "2026-12-26T15:29:35.407Z",
       "onlineSinceAt": "2026-12-26T15:29:23.313Z",
-      "currentView": "Home",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Home",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": true,
       "suspensionReason": "",
-      "pendingAlerts": [
-        {
-          "id": "alrt_1798298971024_e1a8",
-          "title": "Notice from BPG EDUCARE Admin",
-          "message": "Hope you are prepearing well",
-          "from": "BPG EDUCARE Super Admin",
-          "createdAt": "2026-12-26T15:29:31.024Z"
-        }
-      ],
+      "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.187",
       "activityLog": [
+        {
+          "at": "2026-12-26T15:29:35.407Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.187"
+        },
         {
           "at": "2026-12-26T15:29:23.313Z",
           "type": "tab_visibility",
@@ -21857,15 +21858,6 @@
           "view": "IOE (Entrance Prep) Mathematics · notes",
           "detail": "",
           "section": "IOE (Entrance Prep) Mathematics · notes",
-          "device": "Chrome · Windows",
-          "ip": "27.34.72.165"
-        },
-        {
-          "at": "2026-11-29T17:37:47.290Z",
-          "type": "heartbeat",
-          "view": "Grade XII → Unit 07 Statistics and Probability",
-          "detail": "Sub-Topics & PDFs",
-          "section": "Grade XII → Unit 07 Statistics and Probability · Sub-Topics & PDFs",
           "device": "Chrome · Windows",
           "ip": "27.34.72.165"
         }
