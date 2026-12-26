@@ -6904,7 +6904,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 616,
+  "revision": 618,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
@@ -7031,6 +7031,15 @@
   ],
   "explicitSafeDelete": true,
   "adminAuditLog": [
+    {
+      "id": "saud_1798297264283_7e576d",
+      "timestamp": "2026-12-26T15:01:04.283Z",
+      "actor": "Super Admin",
+      "action": "SEND_LIVE_ALERT",
+      "userId": "usr_b4eddc09034f",
+      "email": "kusumxetri97@gmail.com",
+      "details": "Live alert to @kusum: \"Offical\" — How are you feeling? with our site"
+    },
     {
       "id": "saud_1796139003342_b54f3a",
       "timestamp": "2026-12-01T15:30:03.342Z",
