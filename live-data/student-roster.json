@@ -1,6 +1,6 @@
 {
-  "revision": 1836,
-  "lastUpdated": "2026-12-26T01:39:17.214Z",
+  "revision": 1837,
+  "lastUpdated": "2026-12-26T04:29:55.597Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798259395596_ehma",
+      "timestamp": "2026-12-26T04:29:55.596Z",
+      "userId": "usr_a1ec8e071755",
+      "email": "pratikwagle96@gmail.com",
+      "actor": "Pratik Wagle (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798248979536_mwzv",
       "timestamp": "2026-12-26T01:36:19.536Z",
@@ -1200,18 +1209,67 @@
       "actor": "Prakriti Ayrahca (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796457103980_lkkj",
-      "timestamp": "2026-12-05T07:51:43.980Z",
-      "userId": "usr_c7475630e686",
-      "email": "kamalagahatraj8@gmail.com",
-      "actor": "Ajiliya Gahatraj (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 10)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_a1ec8e071755",
+      "name": "Pratik Wagle",
+      "username": "vortexviper",
+      "email": "pratikwagle96@gmail.com",
+      "canonicalEmail": "pratikwagle96@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-26T04:29:55.536Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$8a2ef374e39d85e0dce4549453e219f7$51d4fb08ed9dd734032e8e7e8ed5a87c54f635c734583b7d88b8070e4a3e697674192c85585fa412bf9f9a5fcc1881cdbef3bbf6e672934ed1554c51efd4e1e3",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-26T04:29:55.536Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_6442fab4313d7a63cab5157d",
+      "lastLoginAt": "2026-12-26T04:29:55.536Z",
+      "lastActiveAt": "2026-12-26T04:29:55.536Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "113.199.235.188",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-26",
+      "updatedAt": "2026-12-26T04:29:55.596Z",
+      "lastModifiedBy": "Pratik Wagle (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798259395596_bvld",
+          "timestamp": "2026-12-26T04:29:55.596Z",
+          "actor": "Pratik Wagle (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_8212dc0f89a3",
       "name": "Supriya poudel",
@@ -1766,20 +1824,74 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_722cbef80a4dcece9480d805",
       "lastLoginAt": "2026-12-23T16:05:10.535Z",
-      "lastActiveAt": "2026-12-25T07:55:25.748Z",
-      "onlineSinceAt": "2026-12-25T07:55:01.770Z",
-      "currentView": "On Checkout (Padandas)",
+      "lastActiveAt": "2026-12-26T04:07:33.434Z",
+      "onlineSinceAt": "2026-12-26T04:06:14.695Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "On Checkout (Padandas)",
-      "isActiveTab": true,
+      "currentSection": "Grade XII Mathematics · notes",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Android",
-      "ipAddress": "27.34.72.178",
+      "ipAddress": "27.34.72.148",
       "activityLog": [
+        {
+          "at": "2026-12-26T04:06:38.257Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.148"
+        },
+        {
+          "at": "2026-12-26T04:06:37.737Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · mocktests",
+          "detail": "",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.148"
+        },
+        {
+          "at": "2026-12-26T04:06:33.813Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.148"
+        },
+        {
+          "at": "2026-12-26T04:06:33.150Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.148"
+        },
+        {
+          "at": "2026-12-26T04:06:31.578Z",
+          "type": "tab_visibility",
+          "view": "On Checkout (Padandas)",
+          "detail": "",
+          "section": "On Checkout (Padandas)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.148"
+        },
+        {
+          "at": "2026-12-26T04:06:14.695Z",
+          "type": "checkout",
+          "view": "On Checkout (Padandas)",
+          "detail": "",
+          "section": "On Checkout (Padandas)",
+          "device": "Chrome · Android",
+          "ip": "27.34.72.148"
+        },
         {
           "at": "2026-12-25T07:55:31.977Z",
           "type": "payment",
@@ -15796,20 +15908,65 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_9ab2bb396e4be81b73fea31d",
       "lastLoginAt": "2026-12-19T08:58:42.549Z",
-      "lastActiveAt": "2026-12-19T12:22:23.514Z",
-      "onlineSinceAt": "2026-12-19T12:21:48.720Z",
-      "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 3/25)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 3/25)",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-12-26T04:29:40.259Z",
+      "onlineSinceAt": "2026-12-26T04:24:49.425Z",
+      "currentView": "Grade XII Mathematics · notes",
+      "currentDetail": "",
+      "currentSection": "Grade XII Mathematics · notes",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Edge · Windows",
-      "ipAddress": "27.34.72.168",
+      "ipAddress": "103.225.246.90",
       "activityLog": [
+        {
+          "at": "2026-12-26T04:27:59.124Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Edge · Windows",
+          "ip": "103.225.246.90"
+        },
+        {
+          "at": "2026-12-26T04:27:36.579Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Edge · Windows",
+          "ip": "103.225.246.90"
+        },
+        {
+          "at": "2026-12-26T04:25:19.177Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Edge · Windows",
+          "ip": "103.225.246.90"
+        },
+        {
+          "at": "2026-12-26T04:24:49.425Z",
+          "type": "tab_visibility",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Edge · Windows",
+          "ip": "103.225.246.90"
+        },
+        {
+          "at": "2026-12-26T04:06:40.222Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Edge · Windows",
+          "ip": "103.225.246.90"
+        },
         {
           "at": "2026-12-19T12:22:23.514Z",
           "type": "pdf_page",
@@ -27185,8 +27342,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_90088ca27679848a9dba2dc2",
       "lastLoginAt": "2026-12-01T15:01:38.562Z",
-      "lastActiveAt": "2026-12-26T01:38:51.420Z",
-      "onlineSinceAt": "2026-12-26T01:38:51.420Z",
+      "lastActiveAt": "2026-12-26T04:29:51.487Z",
+      "onlineSinceAt": "2026-12-26T04:06:51.461Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
@@ -27197,7 +27354,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "113.199.235.118",
+      "ipAddress": "185.177.126.153",
       "activityLog": [
         {
           "at": "2026-12-25T14:58:55.161Z",
