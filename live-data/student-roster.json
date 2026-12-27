@@ -1,6 +1,6 @@
 {
-  "revision": 1859,
-  "lastUpdated": "2026-12-27T06:07:03.221Z",
+  "revision": 1860,
+  "lastUpdated": "2026-12-27T07:23:15.723Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798356195723_witd",
+      "timestamp": "2026-12-27T07:23:15.723Z",
+      "userId": "usr_a674f4b48639",
+      "email": "boharaarush@gmail.com",
+      "actor": "Arush Bohara (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798332666522_sma1",
       "timestamp": "2026-12-27T00:51:06.522Z",
@@ -1200,18 +1209,67 @@
       "actor": "Nabya Giri (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 10)"
-    },
-    {
-      "id": "raud_1796528336823_ioac",
-      "timestamp": "2026-12-06T03:38:56.823Z",
-      "userId": "usr_f22a66d7a3cf",
-      "email": "subanipaudel00@gmail.com",
-      "actor": "Happydaze.. (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 10)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_a674f4b48639",
+      "name": "Arush Bohara",
+      "username": "arush",
+      "email": "boharaarush@gmail.com",
+      "canonicalEmail": "boharaarush@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-27T07:23:15.661Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$f48db3ec557c41cb330d5fb74639dff4$cbc8879a1c41b44ce793e1d2e23ca6c2ea03f4d6b246754e8df8d52b8d24eafdbe7d1f38a8819f0860137ecdaa381a0c758c1772963abe428b29b418b9bf7dde",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-27T07:23:15.661Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_f550a6cef4468755a2bea521",
+      "lastLoginAt": "2026-12-27T07:23:15.661Z",
+      "lastActiveAt": "2026-12-27T07:23:15.661Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "103.190.40.90",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-27",
+      "updatedAt": "2026-12-27T07:23:15.722Z",
+      "lastModifiedBy": "Arush Bohara (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798356195722_4ghl",
+          "timestamp": "2026-12-27T07:23:15.722Z",
+          "actor": "Arush Bohara (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_11c0fa86f337",
       "name": "Saroj Karki",
@@ -4373,20 +4431,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0f87665acdadbb85614a5119",
       "lastLoginAt": "2026-12-15T12:00:33.191Z",
-      "lastActiveAt": "2026-12-21T14:49:12.284Z",
-      "onlineSinceAt": "2026-12-21T14:47:22.064Z",
-      "currentView": "On Checkout (Padandas)",
+      "lastActiveAt": "2026-12-27T07:19:01.490Z",
+      "onlineSinceAt": "2026-12-27T07:19:01.490Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "On Checkout (Padandas)",
-      "isActiveTab": true,
+      "currentSection": "Grade XII Mathematics · notes",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Safari · iOS",
-      "ipAddress": "150.107.107.36",
+      "ipAddress": "150.107.107.38",
       "activityLog": [
+        {
+          "at": "2026-12-27T07:19:01.490Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Safari · iOS",
+          "ip": "150.107.107.38"
+        },
         {
           "at": "2026-12-21T14:49:30.348Z",
           "type": "payment",
