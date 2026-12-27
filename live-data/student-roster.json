@@ -1,6 +1,6 @@
 {
-  "revision": 1855,
-  "lastUpdated": "2026-12-26T15:29:41.402Z",
+  "revision": 1856,
+  "lastUpdated": "2026-12-27T00:51:06.523Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798332666522_sma1",
+      "timestamp": "2026-12-27T00:51:06.522Z",
+      "userId": "usr_11c0fa86f337",
+      "email": "kaflesaroj15@gmail.com",
+      "actor": "Saroj Karki (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 10)"
+    },
     {
       "id": "raud_1798298971024_383w",
       "timestamp": "2026-12-26T15:29:31.024Z",
@@ -1200,18 +1209,67 @@
       "actor": "Happydaze.. (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 10)"
-    },
-    {
-      "id": "raud_1796528122367_oje6",
-      "timestamp": "2026-12-06T03:35:22.367Z",
-      "userId": "usr_8cad905221ef",
-      "email": "kripaadhikari44@gmail.com",
-      "actor": "Kripa Adhikari (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_11c0fa86f337",
+      "name": "Saroj Karki",
+      "username": "saroj10",
+      "email": "kaflesaroj15@gmail.com",
+      "canonicalEmail": "kaflesaroj15@gmail.com",
+      "grade": "Class 10",
+      "classKey": "class-10",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-27T00:51:06.456Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$377ceb4f1b3746263647bf597f31348e$1832d6817641fa16d8f4292b71b6271b375f2a8312c0f45ded2dcd33ae478b3b443d7e1a5bcf5eb4d44fcd109584319ef9a0ffc265a8e47ad2df48a8b5c0bd80",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-27T00:51:06.456Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_1de82b6a65fed54a5f18d8f7",
+      "lastLoginAt": "2026-12-27T00:51:06.456Z",
+      "lastActiveAt": "2026-12-27T00:51:06.456Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "103.129.134.168",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-27",
+      "updatedAt": "2026-12-27T00:51:06.522Z",
+      "lastModifiedBy": "Saroj Karki (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798332666522_jyjr",
+          "timestamp": "2026-12-27T00:51:06.522Z",
+          "actor": "Saroj Karki (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 10"
+        }
+      ]
+    },
     {
       "userId": "usr_997361c1c488",
       "name": "Sandip Dhakal",
