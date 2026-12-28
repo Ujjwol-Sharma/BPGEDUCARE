@@ -1,6 +1,6 @@
 {
-  "revision": 1863,
-  "lastUpdated": "2026-12-28T14:51:21.927Z",
+  "revision": 1864,
+  "lastUpdated": "2026-12-28T14:52:43.090Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798469563089_pypv",
+      "timestamp": "2026-12-28T14:52:43.089Z",
+      "userId": "usr_9240f2bcb32d",
+      "email": "pbidhan154@gmail.com",
+      "actor": "Balen (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798356195723_witd",
       "timestamp": "2026-12-27T07:23:15.723Z",
@@ -1200,18 +1209,67 @@
       "actor": "Prashamsha Gautam (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 10)"
-    },
-    {
-      "id": "raud_1796562511595_jwm8",
-      "timestamp": "2026-12-06T13:08:31.595Z",
-      "userId": "usr_39c8387f3687",
-      "email": "bindugiri2083@gmail.com",
-      "actor": "Nabya Giri (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 10)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_9240f2bcb32d",
+      "name": "Balen",
+      "username": "seeyou",
+      "email": "pbidhan154@gmail.com",
+      "canonicalEmail": "pbidhan154@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-28T14:52:43.029Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$d723e8f0b961cdec5dec4a14a10654bb$ce4e813a5d97a3024c3873bdd0c693b1f47815a2d4ac099ff4a845d2180510bf425a098143b46620d2fe8493fee609b30fab6be53635a622083897c697db1de2",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-28T14:52:43.029Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_4d4d6d05055e030097769c74",
+      "lastLoginAt": "2026-12-28T14:52:43.029Z",
+      "lastActiveAt": "2026-12-28T14:52:43.029Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Safari on iPad",
+      "ipAddress": "150.107.107.57",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-28",
+      "updatedAt": "2026-12-28T14:52:43.089Z",
+      "lastModifiedBy": "Balen (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798469563089_mdqw",
+          "timestamp": "2026-12-28T14:52:43.089Z",
+          "actor": "Balen (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_a674f4b48639",
       "name": "Arush Bohara",
@@ -33862,11 +33920,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_38ca921e312f85b36a759985",
       "lastLoginAt": "2026-12-14T13:33:09.610Z",
-      "lastActiveAt": "2026-12-28T14:50:46.436Z",
+      "lastActiveAt": "2026-12-28T14:51:46.779Z",
       "onlineSinceAt": "2026-12-28T14:49:46.666Z",
-      "currentView": "Grade XII Mathematics · live",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · live",
+      "currentSection": "Home",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -33876,6 +33934,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.181",
       "activityLog": [
+        {
+          "at": "2026-12-28T14:51:46.779Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.181"
+        },
         {
           "at": "2026-12-28T14:50:46.436Z",
           "type": "heartbeat",
