@@ -1,6 +1,6 @@
 {
-  "revision": 1861,
-  "lastUpdated": "2026-12-27T15:00:20.755Z",
+  "revision": 1862,
+  "lastUpdated": "2026-12-28T14:21:07.943Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -32585,20 +32585,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_b6279e77ac17e222b62865b4",
       "lastLoginAt": "2026-12-21T13:16:14.893Z",
-      "lastActiveAt": "2026-12-21T14:14:36.300Z",
-      "onlineSinceAt": "2026-12-21T14:14:36.300Z",
-      "currentView": "PDF Reader · Olympiad",
-      "currentDetail": "Olympiad Set A (Page 1/4)",
-      "currentSection": "PDF Reader · Olympiad · Olympiad Set A (Page 1/4)",
+      "lastActiveAt": "2026-12-28T13:14:13.043Z",
+      "onlineSinceAt": "2026-12-28T13:14:10.785Z",
+      "currentView": "Home",
+      "currentDetail": "",
+      "currentSection": "Home",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari · iOS",
-      "ipAddress": "103.129.134.240",
+      "deviceInfo": "Chrome · Windows",
+      "ipAddress": "103.129.134.170",
       "activityLog": [
+        {
+          "at": "2026-12-28T13:14:10.785Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "103.129.134.170"
+        },
         {
           "at": "2026-12-21T14:14:36.300Z",
           "type": "tab_visibility",
@@ -33844,11 +33853,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_38ca921e312f85b36a759985",
       "lastLoginAt": "2026-12-14T13:33:09.610Z",
-      "lastActiveAt": "2026-12-27T15:00:14.315Z",
-      "onlineSinceAt": "2026-12-27T14:49:14.290Z",
-      "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 2/25)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 2/25)",
+      "lastActiveAt": "2026-12-28T14:21:05.364Z",
+      "onlineSinceAt": "2026-12-28T13:14:25.524Z",
+      "currentView": "Home",
+      "currentDetail": "",
+      "currentSection": "Home",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -33856,8 +33865,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "27.34.72.187",
+      "ipAddress": "27.34.72.181",
       "activityLog": [
+        {
+          "at": "2026-12-28T13:14:25.524Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.181"
+        },
         {
           "at": "2026-12-27T14:49:14.290Z",
           "type": "heartbeat",
@@ -33878,7 +33896,8 @@
         }
       ],
       "readNotificationIds": [
-        "notif_mock_live_mt_1795626947423"
+        "notif_mock_live_mt_1795626947423",
+        "notif_1797146343959"
       ],
       "joinedAt": "2026-11-24",
       "updatedAt": "2026-11-27T14:08:30.864Z",
