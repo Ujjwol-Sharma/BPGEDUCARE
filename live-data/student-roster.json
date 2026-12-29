@@ -1,6 +1,6 @@
 {
-  "revision": 1865,
-  "lastUpdated": "2026-12-29T09:41:07.903Z",
+  "revision": 1866,
+  "lastUpdated": "2026-12-29T14:20:21.034Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -14865,16 +14865,16 @@
       "googleSub": "",
       "avatarUrl": "",
       "hasPassword": true,
-      "passkey": "scrypt$569343e21ca85f2d66520f9620e12925$ec9fa1d0c1d0da887d757602f8b810c6b39e6c0c584f6a6da0d8a1b8cafe64d979423b55bd590a718020514fe5bff05f85cddd7a8c36d83bc43d8477a3dffba5",
+      "passkey": "scrypt$2b24ade7418a22c972182f4d291f76cd$36fffcdc3a170ee911d98089da3928218bb802b2320537969cc99714a6f640631122cb84dd113188cdad56306404eb75c14644f0239814db30129b98d86c56d2",
       "otpVerified": true,
       "termsAccepted": true,
       "termsVersion": "2026-11-27",
       "termsAcceptedAt": "2026-11-29T16:11:17.625Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_4e9aa3c9d91e6fa70de869e1",
-      "lastLoginAt": "2026-12-01T12:19:25.430Z",
-      "lastActiveAt": "2026-12-16T12:17:02.337Z",
+      "activeSessionId": "sid_85bc977df54e14a00d83dd14",
+      "lastLoginAt": "2026-12-29T14:20:21.033Z",
+      "lastActiveAt": "2026-12-29T14:20:21.033Z",
       "onlineSinceAt": "2026-12-16T12:15:24.729Z",
       "currentView": "Grade XI Mathematics · live",
       "currentDetail": "",
@@ -14885,8 +14885,8 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome · Android",
-      "ipAddress": "27.34.72.143",
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "27.34.72.138",
       "activityLog": [
         {
           "at": "2026-12-16T12:17:02.337Z",
@@ -14951,9 +14951,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-29",
-      "updatedAt": "2026-12-01T12:17:54.875Z",
+      "updatedAt": "2026-12-29T14:20:21.033Z",
       "lastModifiedBy": "Aayush Bhandari (Password Reset)",
       "auditLog": [
+        {
+          "id": "aud_1798554021033_w5d4",
+          "timestamp": "2026-12-29T14:20:21.033Z",
+          "actor": "Aayush Bhandari (Password Reset)",
+          "action": "PASSWORD_RESET",
+          "details": "Reset password via verified 6-digit email code"
+        },
         {
           "id": "aud_1796127474876_ylyu",
           "timestamp": "2026-12-01T12:17:54.875Z",
