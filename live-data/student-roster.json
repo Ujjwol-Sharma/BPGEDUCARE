@@ -1,6 +1,6 @@
 {
-  "revision": 1869,
-  "lastUpdated": "2026-12-30T03:45:45.091Z",
+  "revision": 1870,
+  "lastUpdated": "2026-12-30T04:39:25.706Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798605565706_exbx",
+      "timestamp": "2026-12-30T04:39:25.706Z",
+      "userId": "usr_56afd236b87b",
+      "email": "arnavforwork19@gmail.com",
+      "actor": "Arnav Banstola (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1798469563089_pypv",
       "timestamp": "2026-12-28T14:52:43.089Z",
@@ -1200,18 +1209,67 @@
       "actor": "junesh gharti (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796564127959_m7y0",
-      "timestamp": "2026-12-06T13:35:27.959Z",
-      "userId": "usr_ef8171faca11",
-      "email": "prashamshagautam01@gmail.com",
-      "actor": "Prashamsha Gautam (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 10)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_56afd236b87b",
+      "name": "Arnav Banstola",
+      "username": "arnav_banstola",
+      "email": "arnavforwork19@gmail.com",
+      "canonicalEmail": "arnavforwork19@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-30T04:39:25.637Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$11deefbdcf9c59315d8cf919614774a8$b51d5aa619b236d17b279540a5447e85cbe96fe6773befde4de2c848ae3be5f86ccd85583e447e3ecdcf6c1c606eab730092ac37020410385f27d1f7c8a03db2",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-30T04:39:25.637Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_a0fc641494fcbff5e8c0dbba",
+      "lastLoginAt": "2026-12-30T04:39:25.637Z",
+      "lastActiveAt": "2026-12-30T04:39:25.637Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "113.199.235.165",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-30",
+      "updatedAt": "2026-12-30T04:39:25.706Z",
+      "lastModifiedBy": "Arnav Banstola (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798605565706_j5wy",
+          "timestamp": "2026-12-30T04:39:25.706Z",
+          "actor": "Arnav Banstola (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_9240f2bcb32d",
       "name": "Balen",
@@ -33991,8 +34049,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_38ca921e312f85b36a759985",
       "lastLoginAt": "2026-12-14T13:33:09.610Z",
-      "lastActiveAt": "2026-12-30T03:45:11.355Z",
-      "onlineSinceAt": "2026-12-30T03:19:58.802Z",
+      "lastActiveAt": "2026-12-30T04:39:11.936Z",
+      "onlineSinceAt": "2026-12-30T04:31:12.131Z",
       "currentView": "Home",
       "currentDetail": "",
       "currentSection": "Home",
