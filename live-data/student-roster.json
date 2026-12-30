@@ -1,6 +1,6 @@
 {
-  "revision": 1870,
-  "lastUpdated": "2026-12-30T04:39:25.706Z",
+  "revision": 1871,
+  "lastUpdated": "2026-12-30T05:02:11.282Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -22263,20 +22263,29 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_540c45a220ef0b973960073d",
       "lastLoginAt": "2026-12-16T07:26:30.776Z",
-      "lastActiveAt": "2026-12-20T07:26:44.862Z",
-      "onlineSinceAt": "2026-12-20T07:24:32.956Z",
-      "currentView": "Grade XII → Unit 01 Algebra",
-      "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
-      "isActiveTab": false,
+      "lastActiveAt": "2026-12-30T05:02:01.753Z",
+      "onlineSinceAt": "2026-12-30T05:02:01.753Z",
+      "currentView": "PDF Reader · Unit 02 Trigonometry",
+      "currentDetail": "Trigonometry  Complete-2083 · Concept PDF (Page 5/6)",
+      "currentSection": "PDF Reader · Unit 02 Trigonometry · Trigonometry  Complete-2083 · Concept PDF (Page 5/6)",
+      "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · macOS",
-      "ipAddress": "27.34.73.97",
+      "ipAddress": "27.34.73.14",
       "activityLog": [
+        {
+          "at": "2026-12-30T05:02:01.753Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 02 Trigonometry",
+          "detail": "Trigonometry  Complete-2083 · Concept PDF (Page 5/6)",
+          "section": "PDF Reader · Unit 02 Trigonometry · Trigonometry  Complete-2083 · Concept PDF (Page 5/6)",
+          "device": "Chrome · macOS",
+          "ip": "27.34.73.14"
+        },
         {
           "at": "2026-12-20T07:25:04.835Z",
           "type": "heartbeat",
@@ -22767,13 +22776,6 @@
           "at": "2026-11-29T16:51:16.615Z",
           "type": "pdf_page",
           "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Practice Questions PDF) · Page 3/25",
-          "device": "Chrome on macOS",
-          "ip": "27.34.73.78"
-        },
-        {
-          "at": "2026-11-29T16:51:12.092Z",
-          "type": "pdf_page",
-          "section": "Viewing Unit 01 Algebra → 1.1 Permutation and Combination (Practice Questions PDF) · Page 2/25",
           "device": "Chrome on macOS",
           "ip": "27.34.73.78"
         }
@@ -34253,9 +34255,9 @@
       "hasPassword": false,
       "passkey": "scrypt$f0157121f8cc1e22ee43f216e4cfe6c9$9ddf53e6252f20956cfafb283010d0d24f30e9f0d187a61228544659a1c9a7515e36224dd8fdcb7d7823f163179bbb8b2ecd14ab33b285488bc8f028d280237b",
       "otpVerified": false,
-      "termsAccepted": false,
-      "termsVersion": "",
-      "termsAcceptedAt": "",
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-30T05:02:11.281Z",
       "ioeAccess": false,
       "mustChangePassword": false,
       "activeSessionId": "",
