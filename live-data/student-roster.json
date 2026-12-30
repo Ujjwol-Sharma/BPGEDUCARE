@@ -1,6 +1,6 @@
 {
-  "revision": 1873,
-  "lastUpdated": "2026-12-30T10:51:13.116Z",
+  "revision": 1874,
+  "lastUpdated": "2026-12-30T15:39:21.044Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798645161044_z6o9",
+      "timestamp": "2026-12-30T15:39:21.044Z",
+      "userId": "usr_002c500a9edf",
+      "email": "davidjamarkattel0@gmail.com",
+      "actor": "David Jamarkattel (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798627873115_u4tt",
       "timestamp": "2026-12-30T10:51:13.115Z",
@@ -1200,18 +1209,67 @@
       "actor": "Shristi bhatta (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (IOE)"
-    },
-    {
-      "id": "raud_1796564385760_pxhb",
-      "timestamp": "2026-12-06T13:39:45.760Z",
-      "userId": "usr_27b4bcb3d607",
-      "email": "dikshyabhusal820@gmail.com",
-      "actor": "Dikshya Bhusal (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_002c500a9edf",
+      "name": "David Jamarkattel",
+      "username": "david",
+      "email": "davidjamarkattel0@gmail.com",
+      "canonicalEmail": "davidjamarkattel0@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-30T15:39:20.982Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$26883b836cf13a5117a1295e1a0e5b06$009165a600556ca6f6f5bfcf66e172e8dc88a7cb1824e4e4de92ac3dd7b1ab0e575d9b40a6c0caf6ca1bb6d40b203206c42277d364f185a3b8c8c2718732bdbb",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-30T15:39:20.982Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_3a7d65f9fdc84dd9ea24ef72",
+      "lastLoginAt": "2026-12-30T15:39:20.982Z",
+      "lastActiveAt": "2026-12-30T15:39:20.982Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "150.107.107.54",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-30",
+      "updatedAt": "2026-12-30T15:39:21.044Z",
+      "lastModifiedBy": "David Jamarkattel (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798645161044_9qpx",
+          "timestamp": "2026-12-30T15:39:21.044Z",
+          "actor": "David Jamarkattel (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_31c9ab4b6dcc",
       "name": "Ayush Sharma",
@@ -24498,8 +24556,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5e890dd9ba1cbd43172135c6",
       "lastLoginAt": "2026-12-19T11:42:45.109Z",
-      "lastActiveAt": "2026-12-29T09:40:46.811Z",
-      "onlineSinceAt": "2026-12-29T09:27:45.044Z",
+      "lastActiveAt": "2026-12-30T15:38:42.097Z",
+      "onlineSinceAt": "2026-12-30T15:14:42.372Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
@@ -24510,7 +24568,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "160.250.255.94",
+      "ipAddress": "160.250.255.221",
       "activityLog": [
         {
           "at": "2026-12-26T07:26:55.069Z",
@@ -34120,8 +34178,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_38ca921e312f85b36a759985",
       "lastLoginAt": "2026-12-14T13:33:09.610Z",
-      "lastActiveAt": "2026-12-30T10:50:36.782Z",
-      "onlineSinceAt": "2026-12-30T10:25:36.774Z",
+      "lastActiveAt": "2026-12-30T15:27:16.308Z",
+      "onlineSinceAt": "2026-12-30T15:15:16.285Z",
       "currentView": "Home",
       "currentDetail": "",
       "currentSection": "Home",
@@ -34132,7 +34190,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "27.34.72.150",
+      "ipAddress": "27.34.72.155",
       "activityLog": [
         {
           "at": "2026-12-30T03:32:14.758Z",
