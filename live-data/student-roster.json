@@ -1,6 +1,6 @@
 {
-  "revision": 1872,
-  "lastUpdated": "2026-12-30T05:02:43.213Z",
+  "revision": 1873,
+  "lastUpdated": "2026-12-30T10:51:13.116Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798627873115_u4tt",
+      "timestamp": "2026-12-30T10:51:13.115Z",
+      "userId": "usr_31c9ab4b6dcc",
+      "email": "ayushsharma1200000@gmail.com",
+      "actor": "Ayush Sharma (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (IOE)"
+    },
     {
       "id": "raud_1798605565706_exbx",
       "timestamp": "2026-12-30T04:39:25.706Z",
@@ -1200,18 +1209,67 @@
       "actor": "Dikshya Bhusal (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796564128231_fl45",
-      "timestamp": "2026-12-06T13:35:28.231Z",
-      "userId": "usr_45acbcba65a9",
-      "email": "juneshgharti10@gmail.com",
-      "actor": "junesh gharti (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_31c9ab4b6dcc",
+      "name": "Ayush Sharma",
+      "username": "ayush_7",
+      "email": "ayushsharma1200000@gmail.com",
+      "canonicalEmail": "ayushsharma1200000@gmail.com",
+      "grade": "IOE",
+      "classKey": "after-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-30T10:51:13.049Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$bc2d24acf792aaba0fc05adba58738d5$8414d8c36b931fb3bdc4397849905c3f28bec2a005940ecc5d12abbc0f6c39a91b826fc5e80ed3e4b7d84993abfe6608faf291f3f7ffb2f6725e2c3badeb99f2",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-30T10:51:13.049Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_01625a008bde00a03f55d16a",
+      "lastLoginAt": "2026-12-30T10:51:13.049Z",
+      "lastActiveAt": "2026-12-30T10:51:13.049Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "165.99.60.94",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-30",
+      "updatedAt": "2026-12-30T10:51:13.115Z",
+      "lastModifiedBy": "Ayush Sharma (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798627873115_coic",
+          "timestamp": "2026-12-30T10:51:13.115Z",
+          "actor": "Ayush Sharma (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in IOE"
+        }
+      ]
+    },
     {
       "userId": "usr_56afd236b87b",
       "name": "Arnav Banstola",
@@ -3862,11 +3920,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_cf83f12ae4b4abd6e7c26380",
       "lastLoginAt": "2026-12-16T13:05:49.033Z",
-      "lastActiveAt": "2026-12-28T14:51:07.897Z",
-      "onlineSinceAt": "2026-12-28T14:50:47.971Z",
-      "currentView": "Grade XII Mathematics · live",
+      "lastActiveAt": "2026-12-30T10:32:42.888Z",
+      "onlineSinceAt": "2026-12-30T10:25:07.918Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · live",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -3874,8 +3932,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "160.250.255.20",
+      "ipAddress": "160.250.254.37",
       "activityLog": [
+        {
+          "at": "2026-12-30T10:25:07.918Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.37"
+        },
         {
           "at": "2026-12-25T01:53:48.672Z",
           "type": "heartbeat",
@@ -34053,8 +34120,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_38ca921e312f85b36a759985",
       "lastLoginAt": "2026-12-14T13:33:09.610Z",
-      "lastActiveAt": "2026-12-30T05:02:11.932Z",
-      "onlineSinceAt": "2026-12-30T05:02:11.932Z",
+      "lastActiveAt": "2026-12-30T10:50:36.782Z",
+      "onlineSinceAt": "2026-12-30T10:25:36.774Z",
       "currentView": "Home",
       "currentDetail": "",
       "currentSection": "Home",
