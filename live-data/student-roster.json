@@ -1,6 +1,6 @@
 {
-  "revision": 1874,
-  "lastUpdated": "2026-12-30T15:39:21.044Z",
+  "revision": 1875,
+  "lastUpdated": "2026-12-30T23:54:02.149Z",
   "classSwitchRequests": [
     {
       "id": "csr_1796825855743_12vl",
@@ -310,6 +310,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798674842149_wigp",
+      "timestamp": "2026-12-30T23:54:02.149Z",
+      "userId": "usr_950261ed472e",
+      "email": "pragatiaryal206@gmail.com",
+      "actor": "Pragati Aryal (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798645161044_z6o9",
       "timestamp": "2026-12-30T15:39:21.044Z",
@@ -1200,18 +1209,67 @@
       "actor": "Anushka Pahari (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 10)"
-    },
-    {
-      "id": "raud_1796564864620_8px9",
-      "timestamp": "2026-12-06T13:47:44.620Z",
-      "userId": "usr_f3f1bb48a7bc",
-      "email": "shristi.bhatta2020@gmail.com",
-      "actor": "Shristi bhatta (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (IOE)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_950261ed472e",
+      "name": "Pragati Aryal",
+      "username": "pragati_aryal",
+      "email": "pragatiaryal206@gmail.com",
+      "canonicalEmail": "pragatiaryal206@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-30T23:54:02.079Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$6641045361ab3bb7e6436cc3ff95931c$346803b0db75e6c8b2a6b291f8316e0dcb641d930a690cda06d275e599c602c59e11516c583fa71efac206214154b8fb7c4d42ce049b5c3f80286d4d026bb60f",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-30T23:54:02.079Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_2a8e11d65a73781eab765017",
+      "lastLoginAt": "2026-12-30T23:54:02.079Z",
+      "lastActiveAt": "2026-12-30T23:54:02.079Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "49.244.0.26",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-30",
+      "updatedAt": "2026-12-30T23:54:02.149Z",
+      "lastModifiedBy": "Pragati Aryal (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798674842149_3tvw",
+          "timestamp": "2026-12-30T23:54:02.149Z",
+          "actor": "Pragati Aryal (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_002c500a9edf",
       "name": "David Jamarkattel",
