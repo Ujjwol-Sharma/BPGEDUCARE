@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T03:09:31.998Z",
+  "lastUpdated": "2026-12-31T03:23:12.127Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1430,6 +1430,25 @@
                   "fileSizeBytes": 491644,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1796093479074_0.jpg"
+                },
+                {
+                  "id": "lpdf_1798687395139_0",
+                  "title": "Pair of straight lines (note For IOE)",
+                  "fileName": "Pair of straight lines (note For IOE).pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1798687395139_0",
+                  "subTopicId": "sub_1796017484374_2",
+                  "subTopicTitle": "1.2 Pair of straight lines",
+                  "pdfSlot": "concept",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-31",
+                  "storageKey": "pdfs/lpdf_1798687395139_0.pdf",
+                  "fileSizeBytes": 280010,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1798687395139_0.jpg"
                 }
               ],
               "videos": []
@@ -6974,7 +6993,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 636,
+  "revision": 637,
   "explicitDeleteUploadId": "lpdf_1798685978768_0",
   "posts": [
     {
