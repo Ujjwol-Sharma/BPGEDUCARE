@@ -1,6 +1,6 @@
 {
-  "revision": 1883,
-  "lastUpdated": "2026-12-31T13:59:44.089Z",
+  "revision": 1884,
+  "lastUpdated": "2026-12-31T14:11:14.547Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -32161,21 +32161,69 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_0729ed1036a6127f7d406ebb",
       "lastLoginAt": "2026-12-12T16:11:34.087Z",
-      "lastActiveAt": "2026-12-12T16:11:34.087Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
+      "lastActiveAt": "2026-12-31T14:11:02.730Z",
+      "onlineSinceAt": "2026-12-31T14:10:55.150Z",
+      "currentView": "Grade XII → Unit 01 Algebra",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
-      "ipAddress": "203.9.211.198",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "deviceInfo": "Chrome · Android",
+      "ipAddress": "203.9.211.70",
+      "activityLog": [
+        {
+          "at": "2026-12-31T14:11:02.730Z",
+          "type": "view",
+          "view": "Grade XII → Unit 01 Algebra",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 01 Algebra · Sub-Topics & PDFs",
+          "device": "Chrome · Android",
+          "ip": "203.9.211.70"
+        },
+        {
+          "at": "2026-12-31T14:11:01.447Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "203.9.211.70"
+        },
+        {
+          "at": "2026-12-31T14:11:00.164Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · mocktests",
+          "detail": "",
+          "section": "Grade XII Mathematics · mocktests",
+          "device": "Chrome · Android",
+          "ip": "203.9.211.70"
+        },
+        {
+          "at": "2026-12-31T14:10:55.154Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Android",
+          "ip": "203.9.211.70"
+        },
+        {
+          "at": "2026-12-31T14:10:55.150Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · syllabus",
+          "detail": "",
+          "section": "Grade XII Mathematics · syllabus",
+          "device": "Chrome · Android",
+          "ip": "203.9.211.70"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2026-11-25",
       "updatedAt": "2026-12-12T16:11:34.087Z",
       "lastModifiedBy": "Shirish Tripathi (Password Reset)",
