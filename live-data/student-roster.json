@@ -1,6 +1,6 @@
 {
-  "revision": 1876,
-  "lastUpdated": "2026-12-31T03:10:41.291Z",
+  "revision": 1877,
+  "lastUpdated": "2026-12-31T03:11:23.017Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -13,10 +13,11 @@
       "requestedClassKey": "class-11",
       "requestedGrade": "Class 11",
       "reason": "",
-      "status": "pending",
+      "status": "approved",
       "adminNote": "",
       "submittedAt": "2026-12-31T03:10:41.290Z",
-      "reviewedAt": ""
+      "reviewedAt": "2026-12-31T03:11:23.016Z",
+      "reviewedBy": "Admin Console"
     },
     {
       "id": "csr_1796825855743_12vl",
@@ -326,6 +327,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798686683017_ncd7",
+      "timestamp": "2026-12-31T03:11:23.017Z",
+      "userId": "usr_358b294bfb3b",
+      "email": "bishnupdgautam2@gmail.com",
+      "actor": "Admin Console",
+      "action": "CLASS_SWITCH_APPROVED",
+      "details": "Binisa Gautam: switch approved Class 12 -> Class 11"
+    },
     {
       "id": "raud_1798686641290_0qbj",
       "timestamp": "2026-12-31T03:10:41.290Z",
@@ -1216,15 +1226,6 @@
       "actor": "Spandan (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796567052229_bdak",
-      "timestamp": "2026-12-06T14:24:12.229Z",
-      "userId": "usr_21a50ef209c4",
-      "email": "karkiaashish835@gmail.com",
-      "actor": "Aashish Karki (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
@@ -1316,20 +1317,30 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_3a7d65f9fdc84dd9ea24ef72",
       "lastLoginAt": "2026-12-30T15:39:20.982Z",
-      "lastActiveAt": "2026-12-30T15:39:20.982Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
-      "isActiveTab": true,
+      "lastActiveAt": "2026-12-31T03:11:17.418Z",
+      "onlineSinceAt": "2026-12-31T03:11:17.418Z",
+      "currentView": "Grade XII → Unit 02 Trigonometry",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
-      "ipAddress": "150.107.107.54",
-      "activityLog": [],
+      "deviceInfo": "Chrome · Windows",
+      "ipAddress": "150.107.107.50",
+      "activityLog": [
+        {
+          "at": "2026-12-31T03:11:17.418Z",
+          "type": "heartbeat",
+          "view": "Grade XII → Unit 02 Trigonometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "150.107.107.50"
+        }
+      ],
       "readNotificationIds": [],
       "joinedAt": "2026-12-30",
       "updatedAt": "2026-12-30T15:39:21.044Z",
@@ -18067,8 +18078,8 @@
       "username": "binisa",
       "email": "bishnupdgautam2@gmail.com",
       "canonicalEmail": "bishnupdgautam2@gmail.com",
-      "grade": "Class 12",
-      "classKey": "class-12",
+      "grade": "Class 11",
+      "classKey": "class-11",
       "plan": "free",
       "planExpiresAt": "",
       "planExplicitlySet": false,
@@ -18091,11 +18102,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_cc15dc1137fe69f481e5e79e",
       "lastLoginAt": "2026-12-10T09:37:22.236Z",
-      "lastActiveAt": "2026-12-13T12:37:24.106Z",
-      "onlineSinceAt": "2026-12-13T12:31:44.519Z",
-      "currentView": "Grade XII Mathematics · live",
+      "lastActiveAt": "2026-12-31T03:10:57.725Z",
+      "onlineSinceAt": "2026-12-31T03:10:57.725Z",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · live",
+      "currentSection": "Home",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -18103,8 +18114,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "113.199.234.76",
+      "ipAddress": "27.34.73.31",
       "activityLog": [
+        {
+          "at": "2026-12-31T03:10:57.725Z",
+          "type": "tab_visibility",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "27.34.73.31"
+        },
         {
           "at": "2026-12-13T12:31:44.519Z",
           "type": "tab_visibility",
@@ -18171,9 +18191,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-29",
-      "updatedAt": "2026-12-31T03:10:41.290Z",
-      "lastModifiedBy": "Binisa Gautam (Student)",
+      "updatedAt": "2026-12-31T03:11:23.017Z",
+      "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1798686683017_d8e9",
+          "timestamp": "2026-12-31T03:11:23.017Z",
+          "actor": "Admin Console",
+          "action": "CLASS_SWITCH_APPROVED",
+          "details": "Approved class switch from Class 12 to Class 11"
+        },
         {
           "id": "aud_1798686641290_gk2z",
           "timestamp": "2026-12-31T03:10:41.290Z",
