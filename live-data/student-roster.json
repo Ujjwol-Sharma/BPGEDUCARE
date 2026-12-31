@@ -1,6 +1,6 @@
 {
-  "revision": 1879,
-  "lastUpdated": "2026-12-31T12:23:31.062Z",
+  "revision": 1880,
+  "lastUpdated": "2026-12-31T12:49:34.901Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -327,6 +327,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798721374901_xal4",
+      "timestamp": "2026-12-31T12:49:34.901Z",
+      "userId": "usr_42f6d8c7ec5d",
+      "email": "kcd04435@gmail.com",
+      "actor": "Dipesh Kc (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1798719811062_uavo",
       "timestamp": "2026-12-31T12:23:31.062Z",
@@ -1217,18 +1226,67 @@
       "actor": "Pravesh Thapa (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 10)"
-    },
-    {
-      "id": "raud_1796616080317_524g",
-      "timestamp": "2026-12-07T04:01:20.317Z",
-      "userId": "usr_9b77cefbba3f",
-      "email": "sworupadhikari1010@gmail.com",
-      "actor": "Sworup Adhikari (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_42f6d8c7ec5d",
+      "name": "Dipesh Kc",
+      "username": "dipesh",
+      "email": "kcd04435@gmail.com",
+      "canonicalEmail": "kcd04435@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-31T12:49:34.840Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$52fdab6dd43c685536706f31adb1f853$e2aeab9e074cc55b8990a243b1c0f7aca17f0f1eb18607a1f0eac9dea20ed989237399280b712f4472afee5e44a7e19dda15d45ab10d866f7c7ee21f6d5d54dc",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-31T12:49:34.840Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_762852895f449411a485f38a",
+      "lastLoginAt": "2026-12-31T12:49:34.840Z",
+      "lastActiveAt": "2026-12-31T12:49:34.840Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "165.101.165.213",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T12:49:34.901Z",
+      "lastModifiedBy": "Dipesh Kc (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798721374901_vu01",
+          "timestamp": "2026-12-31T12:49:34.901Z",
+          "actor": "Dipesh Kc (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
+    },
     {
       "userId": "usr_93a0839a3641",
       "name": "Sarisha Ghimire",
@@ -28899,11 +28957,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_3d131883158e4362ffbd999b",
       "lastLoginAt": "2026-12-30T01:53:41.177Z",
-      "lastActiveAt": "2026-12-30T03:44:46.645Z",
-      "onlineSinceAt": "2026-12-30T03:19:45.765Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-31T12:49:29.222Z",
+      "onlineSinceAt": "2026-12-31T12:49:29.222Z",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Home",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -28911,8 +28969,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "160.250.255.147",
+      "ipAddress": "160.250.254.230",
       "activityLog": [
+        {
+          "at": "2026-12-31T12:49:29.222Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "160.250.254.230"
+        },
         {
           "at": "2026-12-30T03:19:45.765Z",
           "type": "tab_visibility",
@@ -34351,8 +34418,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_38ca921e312f85b36a759985",
       "lastLoginAt": "2026-12-14T13:33:09.610Z",
-      "lastActiveAt": "2026-12-31T12:23:26.713Z",
-      "onlineSinceAt": "2026-12-31T12:23:26.713Z",
+      "lastActiveAt": "2026-12-31T12:49:25.954Z",
+      "onlineSinceAt": "2026-12-31T12:49:25.954Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
