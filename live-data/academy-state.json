@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T03:07:56.444Z",
+  "lastUpdated": "2026-12-31T03:09:21.311Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1522,7 +1522,7 @@
                   "pdfSlot": "concept",
                   "publishStatus": "published",
                   "publishAt": "",
-                  "minPlan": "note",
+                  "minPlan": "free",
                   "adminAssignedPlan": true,
                   "uploadedAt": "2026-12-01",
                   "storageKey": "pdfs/lpdf_1796093641943_0.pdf",
@@ -6974,7 +6974,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 633,
+  "revision": 634,
   "explicitDeleteUploadId": "lpdf_1798685978768_0",
   "posts": [
     {
