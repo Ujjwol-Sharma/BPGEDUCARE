@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T03:01:59.839Z",
+  "lastUpdated": "2026-12-31T03:04:20.646Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1314,6 +1314,25 @@
                   "fileSizeBytes": 1038713,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1798686102709_0.jpg"
+                },
+                {
+                  "id": "lpdf_1798686260976_0",
+                  "title": "Logic,Set and Real numbers",
+                  "fileName": "Logic,Set and Real numbers.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1798686260976_0",
+                  "subTopicId": "sub_1796017917705_1",
+                  "subTopicTitle": "1.1 logic ,set and real numbers",
+                  "pdfSlot": "concept",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-31",
+                  "storageKey": "pdfs/lpdf_1798686260976_0.pdf",
+                  "fileSizeBytes": 830144,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1798686260976_0.jpg"
                 }
               ],
               "videos": []
@@ -6920,7 +6939,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 625,
+  "revision": 626,
   "explicitDeleteUploadId": "lpdf_1798685978768_0",
   "posts": [
     {
