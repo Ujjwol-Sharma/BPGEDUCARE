@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T02:59:39.520Z",
+  "lastUpdated": "2026-12-31T02:59:51.742Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1269,10 +1269,6 @@
                 {
                   "id": "sub_1796017917705_1",
                   "title": "1.1 logic ,set and real numbers"
-                },
-                {
-                  "id": "sub_1796017936437_2",
-                  "title": "1.2 Real numbers"
                 },
                 {
                   "id": "sub_1796017950480_3",
@@ -6924,7 +6920,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 621,
+  "revision": 622,
   "explicitDeleteUploadId": "lpdf_1796084617929_0",
   "posts": [
     {
