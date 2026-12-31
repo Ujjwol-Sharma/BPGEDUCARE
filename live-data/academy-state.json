@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T03:06:34.609Z",
+  "lastUpdated": "2026-12-31T03:07:30.434Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1349,7 +1349,27 @@
                   "title": "Trigonometric Equations and General Values"
                 }
               ],
-              "pdfs": [],
+              "pdfs": [
+                {
+                  "id": "lpdf_1798686452304_0",
+                  "title": "Trigonometry practice questions (final)",
+                  "fileName": "Trigonometry practice questions (final).pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1798686452304_0",
+                  "subTopicId": "sub_1796017381072_1",
+                  "subTopicTitle": "1.1 Inverse Circular Functions",
+                  "pdfSlot": "concept",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-31",
+                  "storageKey": "pdfs/lpdf_1798686452304_0.pdf",
+                  "fileSizeBytes": 410925,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1798686452304_0.jpg"
+                }
+              ],
               "videos": []
             },
             {
@@ -6935,7 +6955,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 631,
+  "revision": 632,
   "explicitDeleteUploadId": "lpdf_1798685978768_0",
   "posts": [
     {
