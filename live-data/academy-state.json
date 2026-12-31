@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T02:57:46.446Z",
+  "lastUpdated": "2026-12-31T02:59:39.520Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1299,7 +1299,27 @@
                   "title": "Complex number"
                 }
               ],
-              "pdfs": [],
+              "pdfs": [
+                {
+                  "id": "lpdf_1798685978768_0",
+                  "title": "Function and curve sketching practice questions plus note",
+                  "fileName": "Function and curve sketching practice questions plus note.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1798685978768_0",
+                  "subTopicId": "sub_1796017917705_1",
+                  "subTopicTitle": "1.1 logic ,set and real numbers",
+                  "pdfSlot": "concept",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-31",
+                  "storageKey": "pdfs/lpdf_1798685978768_0.pdf",
+                  "fileSizeBytes": 1038713,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1798685978768_0.jpg"
+                }
+              ],
               "videos": []
             },
             {
