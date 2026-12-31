@@ -1,6 +1,6 @@
 {
-  "revision": 1877,
-  "lastUpdated": "2026-12-31T03:11:23.017Z",
+  "revision": 1878,
+  "lastUpdated": "2026-12-31T03:11:23.061Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -16,7 +16,7 @@
       "status": "approved",
       "adminNote": "",
       "submittedAt": "2026-12-31T03:10:41.290Z",
-      "reviewedAt": "2026-12-31T03:11:23.016Z",
+      "reviewedAt": "2026-12-31T03:11:23.061Z",
       "reviewedBy": "Admin Console"
     },
     {
@@ -327,6 +327,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798686683061_hq0m",
+      "timestamp": "2026-12-31T03:11:23.061Z",
+      "userId": "usr_358b294bfb3b",
+      "email": "bishnupdgautam2@gmail.com",
+      "actor": "Admin Console",
+      "action": "CLASS_SWITCH_APPROVED",
+      "details": "Binisa Gautam: switch approved Class 11 -> Class 11"
+    },
     {
       "id": "raud_1798686683017_ncd7",
       "timestamp": "2026-12-31T03:11:23.017Z",
@@ -1215,15 +1224,6 @@
       "userId": "usr_bb0af9e9b49b",
       "email": "mndlucky123@gmail.com",
       "actor": "Lucky Mandal (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796568477173_u7l1",
-      "timestamp": "2026-12-06T14:47:57.173Z",
-      "userId": "usr_f2e10398f56b",
-      "email": "koiralaspandan40@gmail.com",
-      "actor": "Spandan (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
     }
@@ -18191,9 +18191,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-29",
-      "updatedAt": "2026-12-31T03:11:23.017Z",
+      "updatedAt": "2026-12-31T03:11:23.061Z",
       "lastModifiedBy": "Admin Console",
       "auditLog": [
+        {
+          "id": "aud_1798686683061_gmj6",
+          "timestamp": "2026-12-31T03:11:23.061Z",
+          "actor": "Admin Console",
+          "action": "CLASS_SWITCH_APPROVED",
+          "details": "Approved class switch from Class 11 to Class 11"
+        },
         {
           "id": "aud_1798686683017_d8e9",
           "timestamp": "2026-12-31T03:11:23.017Z",
