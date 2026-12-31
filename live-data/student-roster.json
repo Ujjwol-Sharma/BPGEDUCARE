@@ -1,6 +1,6 @@
 {
-  "revision": 1880,
-  "lastUpdated": "2026-12-31T12:49:34.901Z",
+  "revision": 1882,
+  "lastUpdated": "2026-12-31T13:27:30.916Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -327,6 +327,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798723646484_j2fi",
+      "timestamp": "2026-12-31T13:27:26.484Z",
+      "userId": "usr_3dcbfe1d34cc",
+      "email": "paudelsushannt2010@gmail.com",
+      "actor": "SUSHANT PAUDEL (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 11)"
+    },
     {
       "id": "raud_1798721374901_xal4",
       "timestamp": "2026-12-31T12:49:34.901Z",
@@ -1217,15 +1226,6 @@
       "actor": "spandan (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796653739147_5wke",
-      "timestamp": "2026-12-07T14:28:59.147Z",
-      "userId": "usr_a39e38fd578c",
-      "email": "veshpra2@gmail.com",
-      "actor": "Pravesh Thapa (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 10)"
     }
   ],
   "accounts": [
@@ -34418,11 +34418,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_38ca921e312f85b36a759985",
       "lastLoginAt": "2026-12-14T13:33:09.610Z",
-      "lastActiveAt": "2026-12-31T12:49:25.954Z",
-      "onlineSinceAt": "2026-12-31T12:49:25.954Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2026-12-31T13:27:25.650Z",
+      "onlineSinceAt": "2026-12-31T13:26:25.936Z",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Home",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -34432,6 +34432,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.186",
       "activityLog": [
+        {
+          "at": "2026-12-31T13:27:25.650Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.186"
+        },
         {
           "at": "2026-12-31T12:23:26.713Z",
           "type": "heartbeat",
@@ -34853,6 +34862,64 @@
       "updatedAt": "2026-11-23T15:00:00.000Z",
       "lastModifiedBy": "Recovered from Initial Roster Backup",
       "auditLog": []
+    },
+    {
+      "userId": "usr_3dcbfe1d34cc",
+      "name": "SUSHANT PAUDEL",
+      "username": "sushant",
+      "email": "paudelsushannt2010@gmail.com",
+      "canonicalEmail": "paudelsushannt2010@gmail.com",
+      "grade": "Class 11",
+      "classKey": "class-11",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-31T13:27:26.425Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$4e8f98d7dfe218447abd474a62caaf18$69ec6625b03b78f6b6595c06125d7edc6458c32895ad845be4af6642e7b5cfa86cbdd8b2b4486f0ddf3996d7cfbed5b33cdc7c08592b3d9c28c113cb3b55624c",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-31T13:27:26.425Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_fe1ad6360a282bb910952487",
+      "lastLoginAt": "2026-12-31T13:27:26.425Z",
+      "lastActiveAt": "2026-12-31T13:27:26.425Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "160.250.255.66",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T13:27:26.483Z",
+      "lastModifiedBy": "SUSHANT PAUDEL (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798723646483_ftni",
+          "timestamp": "2026-12-31T13:27:26.483Z",
+          "actor": "SUSHANT PAUDEL (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 11"
+        }
+      ]
     }
   ]
 }
