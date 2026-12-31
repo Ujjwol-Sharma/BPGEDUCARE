@@ -1,7 +1,23 @@
 {
-  "revision": 1875,
-  "lastUpdated": "2026-12-30T23:54:02.149Z",
+  "revision": 1876,
+  "lastUpdated": "2026-12-31T03:10:41.291Z",
   "classSwitchRequests": [
+    {
+      "id": "csr_1798686641290_8581",
+      "userId": "usr_358b294bfb3b",
+      "studentName": "Binisa Gautam",
+      "email": "bishnupdgautam2@gmail.com",
+      "canonicalEmail": "bishnupdgautam2@gmail.com",
+      "currentClassKey": "class-12",
+      "currentGrade": "Class 12",
+      "requestedClassKey": "class-11",
+      "requestedGrade": "Class 11",
+      "reason": "",
+      "status": "pending",
+      "adminNote": "",
+      "submittedAt": "2026-12-31T03:10:41.290Z",
+      "reviewedAt": ""
+    },
     {
       "id": "csr_1796825855743_12vl",
       "userId": "usr_0a03684c1307",
@@ -310,6 +326,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798686641290_0qbj",
+      "timestamp": "2026-12-31T03:10:41.290Z",
+      "userId": "usr_358b294bfb3b",
+      "email": "bishnupdgautam2@gmail.com",
+      "actor": "Binisa Gautam (Student)",
+      "action": "CLASS_SWITCH_REQUESTED",
+      "details": "Requested switch from Class 12 to Class 11"
+    },
     {
       "id": "raud_1798674842149_wigp",
       "timestamp": "2026-12-30T23:54:02.149Z",
@@ -1200,15 +1225,6 @@
       "actor": "Aashish Karki (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 11)"
-    },
-    {
-      "id": "raud_1796565264763_wcs6",
-      "timestamp": "2026-12-06T13:54:24.763Z",
-      "userId": "usr_063c8f7b38f2",
-      "email": "anushkapahari17@gmail.com",
-      "actor": "Anushka Pahari (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 10)"
     }
   ],
   "accounts": [
@@ -18155,9 +18171,16 @@
       ],
       "readNotificationIds": [],
       "joinedAt": "2026-11-29",
-      "updatedAt": "2026-12-01T01:55:23.099Z",
-      "lastModifiedBy": "Binisa Gautam (Password Reset)",
+      "updatedAt": "2026-12-31T03:10:41.290Z",
+      "lastModifiedBy": "Binisa Gautam (Student)",
       "auditLog": [
+        {
+          "id": "aud_1798686641290_gk2z",
+          "timestamp": "2026-12-31T03:10:41.290Z",
+          "actor": "Binisa Gautam (Student)",
+          "action": "CLASS_SWITCH_REQUESTED",
+          "details": "Requested switch from Class 12 to Class 11"
+        },
         {
           "id": "aud_1796090123099_vl3z",
           "timestamp": "2026-12-01T01:55:23.099Z",
