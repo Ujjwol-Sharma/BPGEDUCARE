@@ -1,6 +1,6 @@
 {
-  "revision": 1884,
-  "lastUpdated": "2026-12-31T14:11:14.547Z",
+  "revision": 1885,
+  "lastUpdated": "2026-12-31T14:18:38.665Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -24845,8 +24845,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_5e890dd9ba1cbd43172135c6",
       "lastLoginAt": "2026-12-19T11:42:45.109Z",
-      "lastActiveAt": "2026-12-30T15:38:42.097Z",
-      "onlineSinceAt": "2026-12-30T15:14:42.372Z",
+      "lastActiveAt": "2026-12-31T14:18:36.712Z",
+      "onlineSinceAt": "2026-12-31T14:15:36.746Z",
       "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · notes",
@@ -24857,7 +24857,7 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "160.250.255.221",
+      "ipAddress": "160.250.255.4",
       "activityLog": [
         {
           "at": "2026-12-26T07:26:55.069Z",
@@ -27755,9 +27755,9 @@
       "hasPassword": true,
       "passkey": "scrypt$fe981762559b22a479d0a219dc0f9fa3$e043535d87cd522de3e7d95fb6a1ce81aedae56eb0d5c105b2b2b7322c877743c9375288e3e089febcd4dd49936b5475c8c3518462a67e15047e8c3da3ba6d48",
       "otpVerified": false,
-      "termsAccepted": false,
-      "termsVersion": "",
-      "termsAcceptedAt": "",
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-31T14:18:38.665Z",
       "ioeAccess": false,
       "mustChangePassword": false,
       "activeSessionId": "",
@@ -28292,11 +28292,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_6211d8f4e6b425c5eb1f2570",
       "lastLoginAt": "2026-12-18T13:53:04.447Z",
-      "lastActiveAt": "2026-12-18T15:30:18.084Z",
-      "onlineSinceAt": "2026-12-18T15:19:17.941Z",
-      "currentView": "Grade XII Mathematics · live",
-      "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · live",
+      "lastActiveAt": "2026-12-31T14:18:29.651Z",
+      "onlineSinceAt": "2026-12-31T14:14:59.937Z",
+      "currentView": "Grade XII → Unit 02 Trigonometry",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -28304,8 +28304,62 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "113.199.232.23",
+      "ipAddress": "113.199.234.98",
       "activityLog": [
+        {
+          "at": "2026-12-31T14:18:29.651Z",
+          "type": "tab_visibility",
+          "view": "Grade XII → Unit 02 Trigonometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "113.199.234.98"
+        },
+        {
+          "at": "2026-12-31T14:17:42.205Z",
+          "type": "tab_visibility",
+          "view": "Grade XII → Unit 02 Trigonometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "113.199.234.98"
+        },
+        {
+          "at": "2026-12-31T14:16:41.269Z",
+          "type": "tab_visibility",
+          "view": "Grade XII → Unit 02 Trigonometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "113.199.234.98"
+        },
+        {
+          "at": "2026-12-31T14:15:41.015Z",
+          "type": "tab_visibility",
+          "view": "Grade XII → Unit 02 Trigonometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "113.199.234.98"
+        },
+        {
+          "at": "2026-12-31T14:15:17.198Z",
+          "type": "heartbeat",
+          "view": "Grade XII → Unit 02 Trigonometry",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 02 Trigonometry · Sub-Topics & PDFs",
+          "device": "Chrome · Windows",
+          "ip": "113.199.234.98"
+        },
+        {
+          "at": "2026-12-31T14:14:59.937Z",
+          "type": "view",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Chrome on Windows",
+          "ip": "113.199.234.98"
+        },
         {
           "at": "2026-12-18T14:02:19.117Z",
           "type": "heartbeat",
