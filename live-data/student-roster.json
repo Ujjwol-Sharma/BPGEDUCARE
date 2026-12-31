@@ -1,6 +1,6 @@
 {
-  "revision": 1882,
-  "lastUpdated": "2026-12-31T13:27:30.916Z",
+  "revision": 1883,
+  "lastUpdated": "2026-12-31T13:59:44.089Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -327,6 +327,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798725584089_vmz4",
+      "timestamp": "2026-12-31T13:59:44.089Z",
+      "userId": "usr_06137a4a1092",
+      "email": "oxyreigne@gmail.com",
+      "actor": "Oxyreign (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798723646484_j2fi",
       "timestamp": "2026-12-31T13:27:26.484Z",
@@ -1217,18 +1226,67 @@
       "actor": "Prakriti Poudel (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796655728102_lsjy",
-      "timestamp": "2026-12-07T15:02:08.102Z",
-      "userId": "usr_c136ad13edf5",
-      "email": "spandantripathi12@gmail.com",
-      "actor": "spandan (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_06137a4a1092",
+      "name": "Oxyreign",
+      "username": "oxyreign",
+      "email": "oxyreigne@gmail.com",
+      "canonicalEmail": "oxyreigne@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2026-12-31T13:59:44.028Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$589e1e9544f4c6f90b49efcbbf2b24a1$7fdf6ca3e31515edb27159b3d49e5e5e4da97908803bce82c582bc8d3a701992414d196ec18a79bb07b5702b751d59312ffd6b3f85bd67abb0fedc6c5feb7da8",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2026-12-31T13:59:44.028Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_24393f95101ba7beacb2b8f0",
+      "lastLoginAt": "2026-12-31T13:59:44.028Z",
+      "lastActiveAt": "2026-12-31T13:59:44.028Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Android",
+      "ipAddress": "113.199.234.98",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T13:59:44.089Z",
+      "lastModifiedBy": "Oxyreign (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798725584089_tace",
+          "timestamp": "2026-12-31T13:59:44.089Z",
+          "actor": "Oxyreign (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_42f6d8c7ec5d",
       "name": "Dipesh Kc",
@@ -34418,11 +34476,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_38ca921e312f85b36a759985",
       "lastLoginAt": "2026-12-14T13:33:09.610Z",
-      "lastActiveAt": "2026-12-31T13:27:25.650Z",
-      "onlineSinceAt": "2026-12-31T13:26:25.936Z",
-      "currentView": "Home",
+      "lastActiveAt": "2026-12-31T13:59:25.688Z",
+      "onlineSinceAt": "2026-12-31T13:59:25.688Z",
+      "currentView": "Grade XII Mathematics · notes",
       "currentDetail": "",
-      "currentSection": "Home",
+      "currentSection": "Grade XII Mathematics · notes",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -34432,6 +34490,15 @@
       "deviceInfo": "Chrome · Windows",
       "ipAddress": "27.34.72.186",
       "activityLog": [
+        {
+          "at": "2026-12-31T13:59:25.688Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · notes",
+          "detail": "",
+          "section": "Grade XII Mathematics · notes",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.186"
+        },
         {
           "at": "2026-12-31T13:27:25.650Z",
           "type": "heartbeat",
