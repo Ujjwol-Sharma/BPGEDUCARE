@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T03:07:30.434Z",
+  "lastUpdated": "2026-12-31T03:07:56.444Z",
   "faculty": {
     "name": "Bishnu Prasad Gautam",
     "nickname": "(BPG Sir)",
@@ -1368,6 +1368,25 @@
                   "fileSizeBytes": 410925,
                   "hasFile": true,
                   "coverStorageKey": "covers/lpdf_1798686452304_0.jpg"
+                },
+                {
+                  "id": "lpdf_1798686479293_0",
+                  "title": "Trigonometric Equation",
+                  "fileName": "Trigonometric Equation.pdf",
+                  "fileUrl": "",
+                  "coverImage": "/api/content-access?itemType=pdf-cover&pdfId=lpdf_1798686479293_0",
+                  "subTopicId": "sub_1796017419354_2",
+                  "subTopicTitle": "Trigonometric Equations and General Values",
+                  "pdfSlot": "concept",
+                  "publishStatus": "published",
+                  "publishAt": "",
+                  "minPlan": "free",
+                  "adminAssignedPlan": true,
+                  "uploadedAt": "2026-12-31",
+                  "storageKey": "pdfs/lpdf_1798686479293_0.pdf",
+                  "fileSizeBytes": 184007,
+                  "hasFile": true,
+                  "coverStorageKey": "covers/lpdf_1798686479293_0.jpg"
                 }
               ],
               "videos": []
@@ -6955,7 +6974,7 @@
       "reviewedAt": ""
     }
   ],
-  "revision": 632,
+  "revision": 633,
   "explicitDeleteUploadId": "lpdf_1798685978768_0",
   "posts": [
     {
