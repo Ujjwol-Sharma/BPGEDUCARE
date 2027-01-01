@@ -1,6 +1,6 @@
 {
-  "revision": 1888,
-  "lastUpdated": "2026-12-31T14:42:19.595Z",
+  "revision": 1889,
+  "lastUpdated": "2027-01-01T01:40:07.763Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -327,6 +327,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798767607763_elbe",
+      "timestamp": "2027-01-01T01:40:07.763Z",
+      "userId": "usr_1f96b16430f6",
+      "email": "rosedip456@gmail.com",
+      "actor": "rosedip karki (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798725584089_vmz4",
       "timestamp": "2026-12-31T13:59:44.089Z",
@@ -1217,18 +1226,67 @@
       "actor": "aarnav nagila (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796661635102_hbq1",
-      "timestamp": "2026-12-07T16:40:35.102Z",
-      "userId": "usr_728675d78db9",
-      "email": "pprakritipoudel@gmail.com",
-      "actor": "Prakriti Poudel (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_1f96b16430f6",
+      "name": "rosedip karki",
+      "username": "rosedip",
+      "email": "rosedip456@gmail.com",
+      "canonicalEmail": "rosedip456@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2027-01-01T01:40:07.703Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$06353ce6ccd70ddb488ca7c0f4bb9744$b4c649a0e6e19670009e61c15115e38a027f9afa886ca4e7f7ba9e79bdfbf0135f5096679b4fa87c03634636377a50781664ec77c3f25893796f9c975cfecf62",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2027-01-01T01:40:07.703Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_30e912f2993d5226cf8a5621",
+      "lastLoginAt": "2027-01-01T01:40:07.703Z",
+      "lastActiveAt": "2027-01-01T01:40:07.703Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "103.129.134.171",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2027-01-01",
+      "updatedAt": "2027-01-01T01:40:07.763Z",
+      "lastModifiedBy": "rosedip karki (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798767607763_q39p",
+          "timestamp": "2027-01-01T01:40:07.763Z",
+          "actor": "rosedip karki (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_06137a4a1092",
       "name": "Oxyreign",
