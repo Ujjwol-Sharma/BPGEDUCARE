@@ -1,6 +1,6 @@
 {
-  "revision": 1898,
-  "lastUpdated": "2027-01-01T15:56:26.424Z",
+  "revision": 1899,
+  "lastUpdated": "2027-01-01T16:36:21.095Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -327,6 +327,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798821381095_wwxi",
+      "timestamp": "2027-01-01T16:36:21.095Z",
+      "userId": "usr_f1f315723492",
+      "email": "ayusharanabhat2009@gmail.com",
+      "actor": "mira (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798818686400_3lu1",
       "timestamp": "2027-01-01T15:51:26.400Z",
@@ -1217,18 +1226,67 @@
       "actor": "Sandesh Chhetri (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796780695875_il84",
-      "timestamp": "2026-12-09T01:44:55.875Z",
-      "userId": "usr_7c1e89fd8c95",
-      "email": "pratikshyarana497@gmail.com",
-      "actor": "Praktisha Ranabhat (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_f1f315723492",
+      "name": "mira",
+      "username": "miraeo",
+      "email": "ayusharanabhat2009@gmail.com",
+      "canonicalEmail": "ayusharanabhat2009@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2027-01-01T16:36:21.030Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$008a18cda3fc3fc3335c9faf494bd1fd$b3ea7810e05edf7ecf532d630a355d0fa976fbac38efa2d7bef4a3f1ffdbe7c5d536db35d4af55e99770abbec3131bb7d53390443f850393b6b4f4878a8635de",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2027-01-01T16:36:21.030Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_16eec8ba4c6659f891c40db2",
+      "lastLoginAt": "2027-01-01T16:36:21.030Z",
+      "lastActiveAt": "2027-01-01T16:36:21.030Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "160.250.254.179",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2027-01-01",
+      "updatedAt": "2027-01-01T16:36:21.095Z",
+      "lastModifiedBy": "mira (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798821381095_fz0z",
+          "timestamp": "2027-01-01T16:36:21.095Z",
+          "actor": "mira (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_77f61b8b935b",
       "name": "Bardan Adhikari",
@@ -34940,8 +34998,8 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_38ca921e312f85b36a759985",
       "lastLoginAt": "2026-12-14T13:33:09.610Z",
-      "lastActiveAt": "2027-01-01T15:56:19.501Z",
-      "onlineSinceAt": "2027-01-01T15:56:19.501Z",
+      "lastActiveAt": "2027-01-01T16:35:30.289Z",
+      "onlineSinceAt": "2027-01-01T16:11:31.327Z",
       "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
       "currentSection": "Grade XII Mathematics · live",
