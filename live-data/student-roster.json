@@ -1,6 +1,6 @@
 {
-  "revision": 1896,
-  "lastUpdated": "2027-01-01T15:51:26.400Z",
+  "revision": 1897,
+  "lastUpdated": "2027-01-01T15:56:23.960Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -1259,21 +1259,60 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_db226243434c5270500bfa51",
       "lastLoginAt": "2027-01-01T15:51:26.340Z",
-      "lastActiveAt": "2027-01-01T15:51:26.340Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
+      "lastActiveAt": "2027-01-01T15:56:12.980Z",
+      "onlineSinceAt": "2027-01-01T15:55:56.644Z",
+      "currentView": "Grade XII → Unit 06 Computational Methods",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 06 Computational Methods · Sub-Topics & PDFs",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Edge on Windows",
+      "deviceInfo": "Edge · Windows",
       "ipAddress": "27.34.73.19",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2027-01-01T15:56:12.980Z",
+          "type": "view",
+          "view": "Grade XII → Unit 06 Computational Methods",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 06 Computational Methods · Sub-Topics & PDFs",
+          "device": "Edge · Windows",
+          "ip": "27.34.73.19"
+        },
+        {
+          "at": "2027-01-01T15:56:07.946Z",
+          "type": "view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Edge on Windows",
+          "ip": "27.34.73.19"
+        },
+        {
+          "at": "2027-01-01T15:55:58.243Z",
+          "type": "view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Edge on Windows",
+          "ip": "27.34.73.19"
+        },
+        {
+          "at": "2027-01-01T15:55:56.644Z",
+          "type": "view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing CLASS-12 Lesson",
+          "device": "Edge on Windows",
+          "ip": "27.34.73.19"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2027-01-01",
       "updatedAt": "2027-01-01T15:51:26.400Z",
       "lastModifiedBy": "Bardan Adhikari (Email OTP Sign-Up)",
@@ -34901,11 +34940,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_38ca921e312f85b36a759985",
       "lastLoginAt": "2026-12-14T13:33:09.610Z",
-      "lastActiveAt": "2026-12-31T13:59:25.688Z",
-      "onlineSinceAt": "2026-12-31T13:59:25.688Z",
-      "currentView": "Grade XII Mathematics · notes",
+      "lastActiveAt": "2027-01-01T15:56:19.501Z",
+      "onlineSinceAt": "2027-01-01T15:56:19.501Z",
+      "currentView": "Grade XII Mathematics · live",
       "currentDetail": "",
-      "currentSection": "Grade XII Mathematics · notes",
+      "currentSection": "Grade XII Mathematics · live",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -34913,8 +34952,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "27.34.72.186",
+      "ipAddress": "27.34.72.169",
       "activityLog": [
+        {
+          "at": "2027-01-01T15:56:19.501Z",
+          "type": "heartbeat",
+          "view": "Grade XII Mathematics · live",
+          "detail": "",
+          "section": "Grade XII Mathematics · live",
+          "device": "Chrome · Windows",
+          "ip": "27.34.72.169"
+        },
         {
           "at": "2026-12-31T13:59:25.688Z",
           "type": "heartbeat",
