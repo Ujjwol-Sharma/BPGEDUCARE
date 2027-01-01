@@ -1,6 +1,6 @@
 {
-  "revision": 1891,
-  "lastUpdated": "2027-01-01T12:04:56.333Z",
+  "revision": 1892,
+  "lastUpdated": "2027-01-01T12:06:13.658Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -1273,7 +1273,9 @@
       "deviceInfo": "Chrome on Android",
       "ipAddress": "27.34.72.150",
       "activityLog": [],
-      "readNotificationIds": [],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2027-01-01",
       "updatedAt": "2027-01-01T12:04:56.333Z",
       "lastModifiedBy": "Saffron Shree Tamang (Email OTP Sign-Up)",
@@ -1870,7 +1872,7 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_f550a6cef4468755a2bea521",
       "lastLoginAt": "2026-12-27T07:23:15.661Z",
-      "lastActiveAt": "2027-01-01T12:04:52.337Z",
+      "lastActiveAt": "2027-01-01T12:06:12.324Z",
       "onlineSinceAt": "2027-01-01T12:04:12.411Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
       "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
