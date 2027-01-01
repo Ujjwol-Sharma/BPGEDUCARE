@@ -1,6 +1,6 @@
 {
-  "revision": 1893,
-  "lastUpdated": "2027-01-01T15:41:20.253Z",
+  "revision": 1894,
+  "lastUpdated": "2027-01-01T15:43:05.128Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -1259,21 +1259,42 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_713b64855238f1f24e3ae12b",
       "lastLoginAt": "2027-01-01T15:41:20.186Z",
-      "lastActiveAt": "2027-01-01T15:41:20.186Z",
-      "onlineSinceAt": "",
-      "currentView": "",
-      "currentDetail": "",
-      "currentSection": "",
-      "isActiveTab": true,
+      "lastActiveAt": "2027-01-01T15:42:39.077Z",
+      "onlineSinceAt": "2027-01-01T15:42:20.600Z",
+      "currentView": "Grade XII → Unit 06 Computational Methods",
+      "currentDetail": "Sub-Topics & PDFs",
+      "currentSection": "Grade XII → Unit 06 Computational Methods · Sub-Topics & PDFs",
+      "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Edge on Windows",
+      "deviceInfo": "Edge · Windows",
       "ipAddress": "113.199.235.205",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2027-01-01T15:42:39.077Z",
+          "type": "tab_visibility",
+          "view": "Grade XII → Unit 06 Computational Methods",
+          "detail": "Sub-Topics & PDFs",
+          "section": "Grade XII → Unit 06 Computational Methods · Sub-Topics & PDFs",
+          "device": "Edge · Windows",
+          "ip": "113.199.235.205"
+        },
+        {
+          "at": "2027-01-01T15:42:20.600Z",
+          "type": "view",
+          "view": "",
+          "detail": "",
+          "section": "Viewing CLASS-12 PDF",
+          "device": "Edge on Windows",
+          "ip": "113.199.235.205"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2027-01-01",
       "updatedAt": "2027-01-01T15:41:20.252Z",
       "lastModifiedBy": "Nischal Adhikari (Email OTP Sign-Up)",
