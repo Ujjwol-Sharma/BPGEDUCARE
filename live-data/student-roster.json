@@ -1,6 +1,6 @@
 {
-  "revision": 1895,
-  "lastUpdated": "2027-01-01T15:43:11.714Z",
+  "revision": 1896,
+  "lastUpdated": "2027-01-01T15:51:26.400Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -327,6 +327,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798818686400_3lu1",
+      "timestamp": "2027-01-01T15:51:26.400Z",
+      "userId": "usr_77f61b8b935b",
+      "email": "bg.bardan007@gmail.com",
+      "actor": "Bardan Adhikari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798818080253_7hqz",
       "timestamp": "2027-01-01T15:41:20.253Z",
@@ -1217,18 +1226,67 @@
       "actor": "Praktisha Ranabhat (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796776285259_wmlf",
-      "timestamp": "2026-12-09T00:31:25.259Z",
-      "userId": "usr_8c1e4fdf0974",
-      "email": "ankitthapa200811@gmail.com",
-      "actor": "Ankit Thapa (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_77f61b8b935b",
+      "name": "Bardan Adhikari",
+      "username": "bgbardan",
+      "email": "bg.bardan007@gmail.com",
+      "canonicalEmail": "bgbardan007@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2027-01-01T15:51:26.340Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$ccce4c17020873750e856cfde260ae73$a2256b4c8e6e342f7a7c7359e0652b3d605f8ed81ba02c4b2d39b82515dfd068dce80775485a5de0dd6df942883e7a08cd988571b1153935bf777923949adb33",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2027-01-01T15:51:26.340Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_db226243434c5270500bfa51",
+      "lastLoginAt": "2027-01-01T15:51:26.340Z",
+      "lastActiveAt": "2027-01-01T15:51:26.340Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Edge on Windows",
+      "ipAddress": "27.34.73.19",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2027-01-01",
+      "updatedAt": "2027-01-01T15:51:26.400Z",
+      "lastModifiedBy": "Bardan Adhikari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798818686400_h438",
+          "timestamp": "2027-01-01T15:51:26.400Z",
+          "actor": "Bardan Adhikari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_21c518291202",
       "name": "Nischal Adhikari",
@@ -1259,11 +1317,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_713b64855238f1f24e3ae12b",
       "lastLoginAt": "2027-01-01T15:41:20.186Z",
-      "lastActiveAt": "2027-01-01T15:42:39.077Z",
-      "onlineSinceAt": "2027-01-01T15:42:20.600Z",
-      "currentView": "Grade XII → Unit 06 Computational Methods",
-      "currentDetail": "Sub-Topics & PDFs",
-      "currentSection": "Grade XII → Unit 06 Computational Methods · Sub-Topics & PDFs",
+      "lastActiveAt": "2027-01-01T15:51:05.581Z",
+      "onlineSinceAt": "2027-01-01T15:51:00.687Z",
+      "currentView": "PDF Reader · Unit 05 Calculus",
+      "currentDetail": "2.1  Integration · Concept PDF (Page 12/12)",
+      "currentSection": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 12/12)",
       "isActiveTab": false,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -1273,6 +1331,24 @@
       "deviceInfo": "Edge · Windows",
       "ipAddress": "113.199.235.205",
       "activityLog": [
+        {
+          "at": "2027-01-01T15:51:05.581Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 12/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 12/12)",
+          "device": "Edge · Windows",
+          "ip": "113.199.235.205"
+        },
+        {
+          "at": "2027-01-01T15:51:00.687Z",
+          "type": "pdf_page",
+          "view": "PDF Reader · Unit 05 Calculus",
+          "detail": "2.1  Integration · Concept PDF (Page 11/12)",
+          "section": "PDF Reader · Unit 05 Calculus · 2.1  Integration · Concept PDF (Page 11/12)",
+          "device": "Edge · Windows",
+          "ip": "113.199.235.205"
+        },
         {
           "at": "2027-01-01T15:42:39.077Z",
           "type": "tab_visibility",
