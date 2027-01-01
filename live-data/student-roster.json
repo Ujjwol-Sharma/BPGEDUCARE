@@ -1,6 +1,6 @@
 {
-  "revision": 1892,
-  "lastUpdated": "2027-01-01T12:06:13.658Z",
+  "revision": 1893,
+  "lastUpdated": "2027-01-01T15:41:20.253Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -327,6 +327,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798818080253_7hqz",
+      "timestamp": "2027-01-01T15:41:20.253Z",
+      "userId": "usr_21c518291202",
+      "email": "a42049077@gmail.com",
+      "actor": "Nischal Adhikari (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798805096333_ista",
       "timestamp": "2027-01-01T12:04:56.333Z",
@@ -1217,18 +1226,67 @@
       "actor": "Ankit Thapa (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796735810988_71f8",
-      "timestamp": "2026-12-08T13:16:50.988Z",
-      "userId": "usr_2afb2091ef8c",
-      "email": "samipthapa2227@gmail.com",
-      "actor": "Samip Thapa (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_21c518291202",
+      "name": "Nischal Adhikari",
+      "username": "nba",
+      "email": "a42049077@gmail.com",
+      "canonicalEmail": "a42049077@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2027-01-01T15:41:20.186Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$bfd507bbb38c9b49cbb65416fd42a461$965fde55639193ad9b07f3178b344219bc0f032c802f0478ada0051910b3211c63671ca177fe1af74b27f04aceccd7def75b079ac52ea7aaba065abf40f5ff13",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2027-01-01T15:41:20.186Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_713b64855238f1f24e3ae12b",
+      "lastLoginAt": "2027-01-01T15:41:20.186Z",
+      "lastActiveAt": "2027-01-01T15:41:20.186Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Edge on Windows",
+      "ipAddress": "113.199.235.205",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2027-01-01",
+      "updatedAt": "2027-01-01T15:41:20.252Z",
+      "lastModifiedBy": "Nischal Adhikari (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798818080252_ugrn",
+          "timestamp": "2027-01-01T15:41:20.252Z",
+          "actor": "Nischal Adhikari (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_0ce5e2c5e693",
       "name": "Saffron Shree Tamang",
