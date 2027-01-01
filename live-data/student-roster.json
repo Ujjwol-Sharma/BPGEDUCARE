@@ -1,6 +1,6 @@
 {
-  "revision": 1889,
-  "lastUpdated": "2027-01-01T01:40:07.763Z",
+  "revision": 1890,
+  "lastUpdated": "2027-01-01T02:03:38.900Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -1259,21 +1259,42 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_30e912f2993d5226cf8a5621",
       "lastLoginAt": "2027-01-01T01:40:07.703Z",
-      "lastActiveAt": "2027-01-01T01:40:07.703Z",
-      "onlineSinceAt": "",
-      "currentView": "",
+      "lastActiveAt": "2027-01-01T02:03:34.039Z",
+      "onlineSinceAt": "2027-01-01T02:03:11.789Z",
+      "currentView": "Home",
       "currentDetail": "",
-      "currentSection": "",
+      "currentSection": "Home",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Windows",
+      "deviceInfo": "Chrome · Windows",
       "ipAddress": "103.129.134.171",
-      "activityLog": [],
-      "readNotificationIds": [],
+      "activityLog": [
+        {
+          "at": "2027-01-01T02:03:34.039Z",
+          "type": "heartbeat",
+          "view": "Home",
+          "detail": "",
+          "section": "Home",
+          "device": "Chrome · Windows",
+          "ip": "103.129.134.171"
+        },
+        {
+          "at": "2027-01-01T02:03:11.789Z",
+          "type": "tab_visibility",
+          "view": "On Checkout (Topper)",
+          "detail": "",
+          "section": "On Checkout (Topper)",
+          "device": "Chrome · Windows",
+          "ip": "103.129.134.171"
+        }
+      ],
+      "readNotificationIds": [
+        "notif_1797146343959"
+      ],
       "joinedAt": "2027-01-01",
       "updatedAt": "2027-01-01T01:40:07.763Z",
       "lastModifiedBy": "rosedip karki (Email OTP Sign-Up)",
