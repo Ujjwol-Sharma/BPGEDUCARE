@@ -1,6 +1,6 @@
 {
-  "revision": 1903,
-  "lastUpdated": "2027-01-02T12:43:06.500Z",
+  "revision": 1904,
+  "lastUpdated": "2027-01-02T14:22:40.589Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -7893,9 +7893,9 @@
       "termsAcceptedAt": "2026-12-09T00:31:25.195Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_7d6aacba8a6c04e5f2bdf7a9",
-      "lastLoginAt": "2026-12-18T14:40:23.628Z",
-      "lastActiveAt": "2026-12-18T14:40:23.628Z",
+      "activeSessionId": "sid_782fdb25a9acdc9299245824",
+      "lastLoginAt": "2027-01-02T14:22:40.589Z",
+      "lastActiveAt": "2027-01-02T14:22:40.589Z",
       "onlineSinceAt": "2026-12-17T16:10:15.040Z",
       "currentView": "PDF Reader · Olympiad",
       "currentDetail": "Plus 2 Quiz Collections (Page 1/28)",
@@ -7906,8 +7906,8 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Chrome on Android",
-      "ipAddress": "160.250.254.15",
+      "deviceInfo": "Chrome on Windows",
+      "ipAddress": "160.250.254.84",
       "activityLog": [
         {
           "at": "2026-12-17T16:10:20.018Z",
