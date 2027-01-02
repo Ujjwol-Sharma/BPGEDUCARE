@@ -1,6 +1,6 @@
 {
-  "revision": 1902,
-  "lastUpdated": "2027-01-02T08:40:29.600Z",
+  "revision": 1903,
+  "lastUpdated": "2027-01-02T12:43:06.500Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -327,6 +327,15 @@
     }
   ],
   "auditLog": [
+    {
+      "id": "raud_1798893786499_7lph",
+      "timestamp": "2027-01-02T12:43:06.499Z",
+      "userId": "usr_018f3bc4fb24",
+      "email": "sudeeplamichhane92@gmail.com",
+      "actor": "Sudeep Lamichhane (Email OTP Sign-Up)",
+      "action": "ACCOUNT_CREATED",
+      "details": "Registered via Email OTP (Class 12)"
+    },
     {
       "id": "raud_1798821381095_wwxi",
       "timestamp": "2027-01-01T16:36:21.095Z",
@@ -1217,18 +1226,67 @@
       "actor": "Sulab kc (Email OTP Sign-Up)",
       "action": "ACCOUNT_CREATED",
       "details": "Registered via Email OTP (Class 12)"
-    },
-    {
-      "id": "raud_1796823646604_gvk4",
-      "timestamp": "2026-12-09T13:40:46.604Z",
-      "userId": "usr_1d539adabdef",
-      "email": "sandeshchhetri078@gmail.com",
-      "actor": "Sandesh Chhetri (Email OTP Sign-Up)",
-      "action": "ACCOUNT_CREATED",
-      "details": "Registered via Email OTP (Class 12)"
     }
   ],
   "accounts": [
+    {
+      "userId": "usr_018f3bc4fb24",
+      "name": "Sudeep Lamichhane",
+      "username": "sudeep",
+      "email": "sudeeplamichhane92@gmail.com",
+      "canonicalEmail": "sudeeplamichhane92@gmail.com",
+      "grade": "Class 12",
+      "classKey": "class-12",
+      "plan": "free",
+      "planExpiresAt": "",
+      "planExplicitlySet": false,
+      "legacyAccess": false,
+      "accountStatus": "active",
+      "paymentStatus": "none",
+      "emailVerified": true,
+      "verifiedAt": "2027-01-02T12:43:06.440Z",
+      "verificationMethod": "email_otp",
+      "googleLinked": false,
+      "googleSub": "",
+      "avatarUrl": "",
+      "hasPassword": true,
+      "passkey": "scrypt$6a8b0599e050e621fb488819cd891e62$1f31d6e74f1a6aae93a03d95a2c0399d4b92975bdd4b8b0d95a2d777c526816c064e761947a64396e86b07998cc526ac1646e4988d4192abcf3d02dd96521e7a",
+      "otpVerified": true,
+      "termsAccepted": true,
+      "termsVersion": "2026-11-27",
+      "termsAcceptedAt": "2027-01-02T12:43:06.440Z",
+      "ioeAccess": false,
+      "mustChangePassword": false,
+      "activeSessionId": "sid_21e8ebfa636c4a54258d8513",
+      "lastLoginAt": "2027-01-02T12:43:06.440Z",
+      "lastActiveAt": "2027-01-02T12:43:06.440Z",
+      "onlineSinceAt": "",
+      "currentView": "",
+      "currentDetail": "",
+      "currentSection": "",
+      "isActiveTab": true,
+      "suspensionReason": "",
+      "pendingAlerts": [],
+      "fakePaymentStrikes": 0,
+      "paymentBlocked": false,
+      "fraudFlagged": false,
+      "deviceInfo": "Edge on Windows",
+      "ipAddress": "160.250.254.227",
+      "activityLog": [],
+      "readNotificationIds": [],
+      "joinedAt": "2027-01-02",
+      "updatedAt": "2027-01-02T12:43:06.499Z",
+      "lastModifiedBy": "Sudeep Lamichhane (Email OTP Sign-Up)",
+      "auditLog": [
+        {
+          "id": "aud_1798893786499_bkh2",
+          "timestamp": "2027-01-02T12:43:06.499Z",
+          "actor": "Sudeep Lamichhane (Email OTP Sign-Up)",
+          "action": "ACCOUNT_CREATED",
+          "details": "Verified email via 6-digit OTP and enrolled in Class 12"
+        }
+      ]
+    },
     {
       "userId": "usr_f1f315723492",
       "name": "mira",
@@ -2124,11 +2182,11 @@
       "mustChangePassword": false,
       "activeSessionId": "sid_f550a6cef4468755a2bea521",
       "lastLoginAt": "2026-12-27T07:23:15.661Z",
-      "lastActiveAt": "2027-01-01T12:06:12.324Z",
-      "onlineSinceAt": "2027-01-01T12:04:12.411Z",
+      "lastActiveAt": "2027-01-02T12:43:04.952Z",
+      "onlineSinceAt": "2027-01-02T12:42:16.226Z",
       "currentView": "PDF Reader · Unit 01 Algebra",
-      "currentDetail": "1.1 Permutation and Combination · Concept PDF (Page 1/25)",
-      "currentSection": "PDF Reader · Unit 01 Algebra · 1.1 Permutation and Combination · Concept PDF (Page 1/25)",
+      "currentDetail": "1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+      "currentSection": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 1/8)",
       "isActiveTab": true,
       "suspensionReason": "",
       "pendingAlerts": [],
@@ -2136,8 +2194,17 @@
       "paymentBlocked": false,
       "fraudFlagged": false,
       "deviceInfo": "Chrome · Windows",
-      "ipAddress": "103.190.40.153",
+      "ipAddress": "103.190.40.118",
       "activityLog": [
+        {
+          "at": "2027-01-02T12:42:16.226Z",
+          "type": "tab_visibility",
+          "view": "PDF Reader · Unit 01 Algebra",
+          "detail": "1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+          "section": "PDF Reader · Unit 01 Algebra · 1.2 Binomial Theorem · Concept PDF (Page 1/8)",
+          "device": "Chrome · Windows",
+          "ip": "103.190.40.118"
+        },
         {
           "at": "2027-01-01T12:04:12.411Z",
           "type": "heartbeat",
