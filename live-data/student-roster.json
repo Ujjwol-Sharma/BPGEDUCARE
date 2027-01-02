@@ -1,6 +1,6 @@
 {
-  "revision": 1899,
-  "lastUpdated": "2027-01-01T16:36:21.095Z",
+  "revision": 1900,
+  "lastUpdated": "2027-01-02T00:49:06.224Z",
   "classSwitchRequests": [
     {
       "id": "csr_1798686641290_8581",
@@ -6195,9 +6195,9 @@
       "termsAcceptedAt": "2026-12-12T16:49:22.562Z",
       "ioeAccess": false,
       "mustChangePassword": false,
-      "activeSessionId": "sid_2be3c6b23654eebc04be45dc",
-      "lastLoginAt": "2026-12-12T16:49:22.562Z",
-      "lastActiveAt": "2026-12-12T16:49:22.562Z",
+      "activeSessionId": "sid_b2648bcc320bb32434a3f184",
+      "lastLoginAt": "2027-01-02T00:49:06.224Z",
+      "lastActiveAt": "2027-01-02T00:49:06.224Z",
       "onlineSinceAt": "",
       "currentView": "",
       "currentDetail": "",
@@ -6208,8 +6208,8 @@
       "fakePaymentStrikes": 0,
       "paymentBlocked": false,
       "fraudFlagged": false,
-      "deviceInfo": "Safari on iPhone",
-      "ipAddress": "27.34.111.246",
+      "deviceInfo": "Safari on macOS",
+      "ipAddress": "27.34.112.134",
       "activityLog": [],
       "readNotificationIds": [],
       "joinedAt": "2026-12-12",
